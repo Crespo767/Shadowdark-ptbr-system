@@ -62,7 +62,26 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 on Spellcasting Checks"
+        "originalName": "+1 on Spellcasting Checks",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bruxa",
+            "Cavaleiro de São Ydris",
+            "Mago",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Bruxa",
+            "Talentos de classe: Cavaleiro de São Ydris",
+            "Talentos de Classe: Mago",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -99,7 +118,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Seafarer"
+        "originalName": "Seafarer",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Lobo do Mar"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -139,7 +167,20 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Melee Attacks and Damage"
+        "originalName": "+1 to Melee Attacks and Damage",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Guerreiro",
+            "Ranger"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Guerreiro",
+            "Talentos de classe: Ranger"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -176,7 +217,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Go Berserk"
+        "originalName": "Go Berserk",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Lobo do Mar"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Lobo do Mar"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -213,7 +265,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Sleep a Creature"
+        "originalName": "Sleep a Creature",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [],
+          "tables": [
+            "Talentos da Lótus negra"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -253,7 +314,18 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Ranged Attacks and Damage"
+        "originalName": "+1 to Ranged Attacks and Damage",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Ranger"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de classe: Ranger"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -290,7 +362,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Additional Omen Use"
+        "originalName": "Additional Omen Use",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -330,7 +413,20 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Damage"
+        "originalName": "+1 to Damage",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Cavaleiro do Deserto",
+            "Lobo do Mar"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Lobo do Mar"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -341,7 +437,7 @@
       "level": 0,
       "properties": [],
       "source": {
-        "title": ""
+        "title": "core-rules"
       },
       "talentClass": "level"
     },
@@ -367,7 +463,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Prolific"
+        "originalName": "Prolific",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Bardo (Legado)"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -404,7 +509,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Patron"
+        "originalName": "Patron",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Profanador"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -441,7 +555,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Magic Resistance"
+        "originalName": "Magic Resistance",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Titânia"
+          ],
+          "tables": [
+            "Dádivas Patronais: Titânia"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -478,7 +603,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Demonic Possession"
+        "originalName": "Demonic Possession",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Cavaleiro de São Ydris"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -517,7 +651,39 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Charisma"
+        "originalName": "+1 to Charisma",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro do Deserto",
+            "Guerreiro",
+            "Ladrão",
+            "Lutador de Arena",
+            "Mago",
+            "Profanador",
+            "Ranger",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": [
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de Classe: Profanador",
+            "Talentos de classe: Ranger",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -556,7 +722,18 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Weapon Mastery"
+        "originalName": "Weapon Mastery",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Guerreiro"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Guerreiro"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -593,7 +770,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Advantage on Melee Attacks"
+        "originalName": "Advantage on Melee Attacks",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Almazzat"
+          ],
+          "tables": [
+            "Dádivas Patronais: Almazzat"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -632,7 +820,50 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+2 to Strength"
+        "originalName": "+2 to Strength",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro de São Ydris",
+            "Cavaleiro do Deserto",
+            "Combatente Basilisco",
+            "Guerreiro",
+            "Ladrão",
+            "Lobo do Mar",
+            "Lutador de Arena",
+            "Mago",
+            "Ranger",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [
+            "Almazzat",
+            "Kytheros",
+            "O Homem-Salgueiro"
+          ],
+          "tables": [
+            "Dádivas Patronais: Almazzat",
+            "Dádivas Patronais: Kytheros",
+            "Dádivas Patronais: O Homem-Salgueiro",
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro de São Ydris",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Combatente Basilisco",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lobo do Mar",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de classe: Ranger",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -669,7 +900,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Charge"
+        "originalName": "Charge",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Cavaleiro do Deserto"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -706,7 +946,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Immunity to Acid"
+        "originalName": "Immunity to Acid",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Mugdulblub"
+          ],
+          "tables": [
+            "Dádivas Patronais: Mugdulblub"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -745,7 +996,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Hauler"
+        "originalName": "Hauler",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Guerreiro"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -784,7 +1044,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Spellcasting (Witch)"
+        "originalName": "Spellcasting (Witch)",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Bruxa"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -823,7 +1092,37 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Constitution"
+        "originalName": "+1 to Constitution",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro do Deserto",
+            "Ladrão",
+            "Lutador de Arena",
+            "Mago",
+            "Profanador",
+            "Ranger",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": [
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de Classe: Profanador",
+            "Talentos de classe: Ranger",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -860,7 +1159,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Max 2 HP Rolls"
+        "originalName": "Max 2 HP Rolls",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Mugdulblub"
+          ],
+          "tables": [
+            "Dádivas Patronais: Mugdulblub"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -899,7 +1209,33 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Melee Attacks"
+        "originalName": "+1 to Melee Attacks",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Cavaleiro de São Ydris",
+            "Cavaleiro do Deserto",
+            "Lutador de Arena",
+            "Profanador",
+            "Ras-Godai",
+            "Sacerdote"
+          ],
+          "patrons": [
+            "Almazzat",
+            "O Homem-Salgueiro"
+          ],
+          "tables": [
+            "Dádivas Patronais: Almazzat",
+            "Dádivas Patronais: O Homem-Salgueiro",
+            "Talentos de classe: Cavaleiro de São Ydris",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Profanador",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -938,7 +1274,18 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "D12 Weapon Damage Die"
+        "originalName": "D12 Weapon Damage Die",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Ranger"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de classe: Ranger"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -975,7 +1322,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 XP for Secrets"
+        "originalName": "+1 XP for Secrets",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Shune, a Maléfica"
+          ],
+          "tables": [
+            "Dádivas Patronais: Shune, a Maléfica"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -1012,7 +1370,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Old Gods"
+        "originalName": "Old Gods",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Lobo do Mar"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -1049,7 +1416,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Slime Form"
+        "originalName": "Slime Form",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Mugdulblub"
+          ],
+          "tables": [
+            "Dádivas Patronais: Mugdulblub"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -1086,7 +1464,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Morale Checks at DC 18"
+        "originalName": "Morale Checks at DC 18",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [],
+          "tables": [
+            "Talentos da Lótus negra"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -1127,7 +1514,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Destined"
+        "originalName": "Destined",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -1164,7 +1560,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Learn Melee Weapon"
+        "originalName": "Learn Melee Weapon",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Almazzat"
+          ],
+          "tables": [
+            "Dádivas Patronais: Almazzat"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -1201,7 +1608,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Basilisk Blood"
+        "originalName": "Basilisk Blood",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Combatente Basilisco"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -1238,7 +1654,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Make a Random Magic Item"
+        "originalName": "Make a Random Magic Item",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Mago"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Mago"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -1277,7 +1704,18 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Armor Mastery"
+        "originalName": "Armor Mastery",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Guerreiro"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Guerreiro"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -1314,7 +1752,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Smoke Step"
+        "originalName": "Smoke Step",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Ras-Godai"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -1353,7 +1800,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Grit (Dexterity)"
+        "originalName": "Grit (Dexterity)",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Guerreiro"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -1390,7 +1846,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Ambitious"
+        "originalName": "Ambitious",
+        "talentMeta": {
+          "category": "ancestry",
+          "ancestries": [
+            "Humano"
+          ],
+          "classes": [],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "MFeFmA2ubOJxaTwm",
@@ -1429,7 +1894,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Farsight (Spell)"
+        "originalName": "Farsight (Spell)",
+        "talentMeta": {
+          "category": "ancestry",
+          "ancestries": [
+            "Elfo"
+          ],
+          "classes": [],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "MFeFmA2ubOJxaTwm",
@@ -1466,7 +1940,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Teleport"
+        "originalName": "Teleport",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "O Homem-Salgueiro"
+          ],
+          "tables": [
+            "Dádivas Patronais: O Homem-Salgueiro"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -1505,7 +1990,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Spellcasting (Priest)"
+        "originalName": "Spellcasting (Priest)",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Sacerdote"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -1542,7 +2036,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Learn Extra Spell"
+        "originalName": "Learn Extra Spell",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Classes Conjuradoras"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -1581,7 +2084,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Grit (Strength)"
+        "originalName": "Grit (Strength)",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Guerreiro"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -1618,7 +2130,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Walk on Water"
+        "originalName": "Walk on Water",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [],
+          "tables": [
+            "Talentos da Lótus negra"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -1655,7 +2176,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Add Wisdom to Roll"
+        "originalName": "Add Wisdom to Roll",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Kytheros"
+          ],
+          "tables": [
+            "Dádivas Patronais: Kytheros"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -1694,7 +2226,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Knack (Spellcasting)"
+        "originalName": "Knack (Spellcasting)",
+        "talentMeta": {
+          "category": "ancestry",
+          "ancestries": [
+            "Kobold"
+          ],
+          "classes": [],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "MFeFmA2ubOJxaTwm",
@@ -1731,7 +2272,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Keen Senses"
+        "originalName": "Keen Senses",
+        "talentMeta": {
+          "category": "ancestry",
+          "ancestries": [
+            "Goblin"
+          ],
+          "classes": [],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "MFeFmA2ubOJxaTwm",
@@ -1768,7 +2318,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Force Morale Check"
+        "originalName": "Force Morale Check",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "O Homem-Salgueiro"
+          ],
+          "tables": [
+            "Dádivas Patronais: O Homem-Salgueiro"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -1807,7 +2368,18 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Backstab +1 Damage Dice"
+        "originalName": "Backstab +1 Damage Dice",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Ladrão"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Ladrão"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -1846,7 +2418,39 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Strength"
+        "originalName": "+1 to Strength",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro do Deserto",
+            "Guerreiro",
+            "Ladrão",
+            "Lutador de Arena",
+            "Mago",
+            "Profanador",
+            "Ranger",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": [
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de Classe: Profanador",
+            "Talentos de classe: Ranger",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -1885,7 +2489,22 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Spellcasting Advantage"
+        "originalName": "Spellcasting Advantage",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bruxa",
+            "Mago",
+            "Sacerdote"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Bruxa",
+            "Talentos de Classe: Mago",
+            "Talentos de Classe: Sacerdote"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -1922,7 +2541,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Read Mind of Creature"
+        "originalName": "Read Mind of Creature",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Shune, a Maléfica"
+          ],
+          "tables": [
+            "Dádivas Patronais: Shune, a Maléfica"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -1959,7 +2589,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Presence"
+        "originalName": "Presence",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Bardo (Legado)"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -1996,7 +2635,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Triple Damage Assassin"
+        "originalName": "Triple Damage Assassin",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [],
+          "tables": [
+            "Talentos da Lótus negra"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -2035,7 +2683,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Backstab"
+        "originalName": "Backstab",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Ladrão"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2072,7 +2729,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Shield Wall"
+        "originalName": "Shield Wall",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Lobo do Mar"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2111,7 +2777,39 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Intelligence"
+        "originalName": "+1 to Intelligence",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro do Deserto",
+            "Guerreiro",
+            "Ladrão",
+            "Lutador de Arena",
+            "Mago",
+            "Profanador",
+            "Ranger",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": [
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de Classe: Profanador",
+            "Talentos de classe: Ranger",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -2148,7 +2846,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Learning Spells"
+        "originalName": "Learning Spells",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Mago"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2187,7 +2894,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Mighty"
+        "originalName": "Mighty",
+        "talentMeta": {
+          "category": "ancestry",
+          "ancestries": [
+            "Meio-Orc"
+          ],
+          "classes": [],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "MFeFmA2ubOJxaTwm",
@@ -2224,7 +2940,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Learn Seer Spell"
+        "originalName": "Learn Seer Spell",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -2261,7 +2988,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Turn Undead"
+        "originalName": "Turn Undead",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Sacerdote"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2301,7 +3037,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Stout"
+        "originalName": "Stout",
+        "talentMeta": {
+          "category": "ancestry",
+          "ancestries": [
+            "Anão"
+          ],
+          "classes": [],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "MFeFmA2ubOJxaTwm",
@@ -2338,7 +3083,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Ride any Creature"
+        "originalName": "Ride any Creature",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Cavaleiro do Deserto"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de classe: Cavaleiro do Deserto"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -2375,7 +3131,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Find a Random Priest or Wizard Wand"
+        "originalName": "Find a Random Priest or Wizard Wand",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Bardo"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -2415,7 +3182,18 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Weapon Attacks and Damage"
+        "originalName": "+1 to Weapon Attacks and Damage",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Combatente Basilisco"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Combatente Basilisco"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -2454,7 +3232,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Magical Dabbler"
+        "originalName": "Magical Dabbler",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Bardo (Legado)"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2491,7 +3278,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Immunity to Poison"
+        "originalName": "Immunity to Poison",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Mugdulblub"
+          ],
+          "tables": [
+            "Dádivas Patronais: Mugdulblub"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -2528,7 +3326,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Patron Boon"
+        "originalName": "Patron Boon",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Profanador"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2567,7 +3374,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Spellcasting (Seer)"
+        "originalName": "Spellcasting (Seer)",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2604,7 +3420,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Deity"
+        "originalName": "Deity",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Sacerdote"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2644,7 +3469,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Stone Skin"
+        "originalName": "Stone Skin",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Combatente Basilisco"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2683,7 +3517,22 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Melee Damage"
+        "originalName": "+1 to Melee Damage",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Lutador de Arena"
+          ],
+          "patrons": [
+            "Almazzat"
+          ],
+          "tables": [
+            "Dádivas Patronais: Almazzat",
+            "Talentos da Lótus negra",
+            "Talentos de Classe: Lutador de Arena"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -2720,7 +3569,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Omen"
+        "originalName": "Omen",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2757,7 +3615,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Flourish"
+        "originalName": "Flourish",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Lutador de Arena"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2794,7 +3661,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Learn Wizard Spell"
+        "originalName": "Learn Wizard Spell",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Mago"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Mago"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -2833,7 +3711,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Spellcasting (Wizard)"
+        "originalName": "Spellcasting (Wizard)",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Mago"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2872,7 +3759,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Thievery"
+        "originalName": "Thievery",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Ladrão"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -2911,7 +3807,44 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+2 to Charisma"
+        "originalName": "+2 to Charisma",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Bruxa",
+            "Cavaleiro de São Ydris",
+            "Cavaleiro do Deserto",
+            "Guerreiro",
+            "Ladrão",
+            "Lobo do Mar",
+            "Lutador de Arena",
+            "Mago",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [
+            "Titânia"
+          ],
+          "tables": [
+            "Dádivas Patronais: Titânia",
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de Classe: Bruxa",
+            "Talentos de classe: Cavaleiro de São Ydris",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lobo do Mar",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -2950,7 +3883,21 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Initiative Advantage"
+        "originalName": "Initiative Advantage",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Ladrão"
+          ],
+          "patrons": [
+            "Almazzat"
+          ],
+          "tables": [
+            "Dádivas Patronais: Almazzat",
+            "Talentos de Classe: Ladrão"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -2989,7 +3936,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Magic Missile Advantage"
+        "originalName": "Magic Missile Advantage",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Mago"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -3026,7 +3982,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Knack (Luck)"
+        "originalName": "Knack (Luck)",
+        "talentMeta": {
+          "category": "ancestry",
+          "ancestries": [
+            "Kobold"
+          ],
+          "classes": [],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "MFeFmA2ubOJxaTwm",
@@ -3066,7 +4031,26 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Melee and Ranged Attacks"
+        "originalName": "+1 to Melee and Ranged Attacks",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro do Deserto",
+            "Guerreiro",
+            "Ladrão",
+            "Lobo do Mar"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lobo do Mar"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3105,7 +4089,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Spellcasting (Knight of St. Ydris)"
+        "originalName": "Spellcasting (Knight of St. Ydris)",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Cavaleiro de São Ydris"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -3144,7 +4137,27 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Ranged Attacks"
+        "originalName": "+1 to Ranged Attacks",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Cavaleiro de São Ydris",
+            "Profanador",
+            "Sacerdote"
+          ],
+          "patrons": [
+            "O Homem-Salgueiro",
+            "Titânia"
+          ],
+          "tables": [
+            "Dádivas Patronais: O Homem-Salgueiro",
+            "Dádivas Patronais: Titânia",
+            "Talentos de classe: Cavaleiro de São Ydris",
+            "Talentos de Classe: Profanador",
+            "Talentos de Classe: Sacerdote"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3181,7 +4194,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 use per day of Petrifying Gaze"
+        "originalName": "+1 use per day of Petrifying Gaze",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Combatente Basilisco"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Combatente Basilisco"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3218,7 +4242,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Additional HP"
+        "originalName": "Additional HP",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [],
+          "tables": [
+            "Talentos da Lótus negra"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3255,7 +4288,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Learn Witch Spell"
+        "originalName": "Learn Witch Spell",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bruxa"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Bruxa"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3294,7 +4338,46 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+2 to Constitution"
+        "originalName": "+2 to Constitution",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro de São Ydris",
+            "Cavaleiro do Deserto",
+            "Combatente Basilisco",
+            "Guerreiro",
+            "Ladrão",
+            "Lobo do Mar",
+            "Lutador de Arena",
+            "Mago",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [
+            "Almazzat",
+            "Mugdulblub"
+          ],
+          "tables": [
+            "Dádivas Patronais: Almazzat",
+            "Dádivas Patronais: Mugdulblub",
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro de São Ydris",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Combatente Basilisco",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lobo do Mar",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3331,7 +4414,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Herbalism"
+        "originalName": "Herbalism",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Ranger"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -3368,7 +4460,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to AC"
+        "originalName": "+1 to AC",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Kytheros"
+          ],
+          "tables": [
+            "Dádivas Patronais: Kytheros"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -3407,7 +4510,42 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+2 to Intelligence"
+        "originalName": "+2 to Intelligence",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro do Deserto",
+            "Guerreiro",
+            "Ladrão",
+            "Lobo do Mar",
+            "Lutador de Arena",
+            "Mago",
+            "Ranger",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [
+            "Shune, a Maléfica"
+          ],
+          "tables": [
+            "Dádivas Patronais: Shune, a Maléfica",
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lobo do Mar",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de classe: Ranger",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3444,7 +4582,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Last stand"
+        "originalName": "Last stand",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Lutador de Arena"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -3481,7 +4628,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Relentless"
+        "originalName": "Relentless",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Lutador de Arena"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -3518,7 +4674,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Immunity to Cold"
+        "originalName": "Immunity to Cold",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Mugdulblub"
+          ],
+          "tables": [
+            "Dádivas Patronais: Mugdulblub"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -3555,7 +4722,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Wayfinder"
+        "originalName": "Wayfinder",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Ranger"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -3594,7 +4770,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Farsight (Ranged)"
+        "originalName": "Farsight (Ranged)",
+        "talentMeta": {
+          "category": "ancestry",
+          "ancestries": [
+            "Elfo"
+          ],
+          "classes": [],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "MFeFmA2ubOJxaTwm",
@@ -3631,7 +4816,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Poisons Training"
+        "originalName": "Poisons Training",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Ras-Godai"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de classe: Ras-Godai"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3670,7 +4866,39 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Dexterity"
+        "originalName": "+1 to Dexterity",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro do Deserto",
+            "Guerreiro",
+            "Ladrão",
+            "Lutador de Arena",
+            "Mago",
+            "Profanador",
+            "Ranger",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": [
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de Classe: Profanador",
+            "Talentos de classe: Ranger",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3709,7 +4937,38 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+2 to Wisdom"
+        "originalName": "+2 to Wisdom",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro do Deserto",
+            "Guerreiro",
+            "Ladrão",
+            "Lobo do Mar",
+            "Lutador de Arena",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [
+            "Kytheros"
+          ],
+          "tables": [
+            "Dádivas Patronais: Kytheros",
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lobo do Mar",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3746,7 +5005,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Mount"
+        "originalName": "Mount",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Cavaleiro do Deserto"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -3783,7 +5051,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Increased Flourish Heal"
+        "originalName": "Increased Flourish Heal",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Lutador de Arena"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Lutador de Arena"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3820,7 +5099,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Basilisk Egg"
+        "originalName": "Basilisk Egg",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Combatente Basilisco"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Combatente Basilisco"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3857,7 +5147,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Improved Presence DC"
+        "originalName": "Improved Presence DC",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Bardo"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3894,7 +5195,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Avoid Entrapment/Injury"
+        "originalName": "Avoid Entrapment/Injury",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [],
+          "tables": [
+            "Talentos da Lótus negra"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3931,7 +5241,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Teleport to Familiar"
+        "originalName": "Teleport to Familiar",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bruxa"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Bruxa"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -3968,7 +5289,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Learn to Wield a Longbow"
+        "originalName": "Learn to Wield a Longbow",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Titânia"
+          ],
+          "tables": [
+            "Dádivas Patronais: Titânia"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -4005,7 +5337,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Bardic Arts"
+        "originalName": "Bardic Arts",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Bardo (Legado)"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -4044,7 +5385,18 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Upgrade Destined Die"
+        "originalName": "Upgrade Destined Die",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4081,7 +5433,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Black Lotus"
+        "originalName": "Black Lotus",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Ras-Godai"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -4118,7 +5479,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Learn a Wizard Spell"
+        "originalName": "Learn a Wizard Spell",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Shune, a Maléfica"
+          ],
+          "tables": [
+            "Dádivas Patronais: Shune, a Maléfica"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -4155,7 +5527,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Implacable"
+        "originalName": "Implacable",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Lutador de Arena"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -4192,7 +5573,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Walk on Sheer Surfaces"
+        "originalName": "Walk on Sheer Surfaces",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [],
+          "tables": [
+            "Talentos da Lótus negra"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4229,7 +5619,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Paralyze a Target"
+        "originalName": "Paralyze a Target",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [],
+          "tables": [
+            "Talentos da Lótus negra"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4266,7 +5665,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Herbalism Check Advantage"
+        "originalName": "Herbalism Check Advantage",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Ranger"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de classe: Ranger"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4303,7 +5713,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Trained Assassin"
+        "originalName": "Trained Assassin",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Ras-Godai"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -4340,7 +5759,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Hide from Creature"
+        "originalName": "Hide from Creature",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [],
+          "tables": [
+            "Talentos da Lótus negra"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4379,7 +5807,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 AC Dual Wield"
+        "originalName": "+1 AC Dual Wield",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [],
+          "tables": [
+            "Talentos da Lótus negra"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4416,7 +5853,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Additional Use of Charge"
+        "originalName": "Additional Use of Charge",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Cavaleiro do Deserto"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de classe: Cavaleiro do Deserto"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4453,7 +5901,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Hypnotize"
+        "originalName": "Hypnotize",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Titânia"
+          ],
+          "tables": [
+            "Dádivas Patronais: Titânia"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -4490,7 +5949,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Petrifying Gaze"
+        "originalName": "Petrifying Gaze",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Combatente Basilisco"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -4527,7 +5995,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Ignore All Damage"
+        "originalName": "Ignore All Damage",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Lutador de Arena"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Lutador de Arena"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4564,7 +6043,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Additional Use of Smoke Step"
+        "originalName": "Additional Use of Smoke Step",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Ras-Godai"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de classe: Ras-Godai"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4601,7 +6091,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Duality"
+        "originalName": "Duality",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Lobo do Mar"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Lobo do Mar"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4640,7 +6141,16 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Beginner's Luck"
+        "originalName": "Beginner's Luck",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Nivel 0"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -4677,7 +6187,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Familiar"
+        "originalName": "Familiar",
+        "talentMeta": {
+          "category": "class",
+          "ancestries": [],
+          "classes": [
+            "Bruxa"
+          ],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "8t1Gmpgn1Q6HXJAz",
@@ -4716,7 +6235,54 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+2 to Dexterity"
+        "originalName": "+2 to Dexterity",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro de São Ydris",
+            "Cavaleiro do Deserto",
+            "Combatente Basilisco",
+            "Guerreiro",
+            "Ladrão",
+            "Lobo do Mar",
+            "Lutador de Arena",
+            "Mago",
+            "Ranger",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [
+            "Kytheros",
+            "Mugdulblub",
+            "O Homem-Salgueiro",
+            "Shune, a Maléfica",
+            "Titânia"
+          ],
+          "tables": [
+            "Dádivas Patronais: Kytheros",
+            "Dádivas Patronais: Mugdulblub",
+            "Dádivas Patronais: O Homem-Salgueiro",
+            "Dádivas Patronais: Shune, a Maléfica",
+            "Dádivas Patronais: Titânia",
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro de São Ydris",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Combatente Basilisco",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lobo do Mar",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de classe: Ranger",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4755,7 +6321,39 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Wisdom"
+        "originalName": "+1 to Wisdom",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo",
+            "Cavaleiro do Deserto",
+            "Guerreiro",
+            "Ladrão",
+            "Lutador de Arena",
+            "Mago",
+            "Profanador",
+            "Ranger",
+            "Ras-Godai",
+            "Sacerdote",
+            "Vidente"
+          ],
+          "patrons": [],
+          "tables": [
+            "Distribuir entre Atributos",
+            "Talentos de Classe: Bardo",
+            "Talentos de classe: Cavaleiro do Deserto",
+            "Talentos de Classe: Guerreiro",
+            "Talentos de Classe: Ladrão",
+            "Talentos de Classe: Lutador de Arena",
+            "Talentos de Classe: Mago",
+            "Talentos de Classe: Profanador",
+            "Talentos de classe: Ranger",
+            "Talentos de classe: Ras-Godai",
+            "Talentos de Classe: Sacerdote",
+            "Talentos de Classe: Vidente"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4792,7 +6390,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Force GM Reroll"
+        "originalName": "Force GM Reroll",
+        "talentMeta": {
+          "category": "patronBoon",
+          "ancestries": [],
+          "classes": [],
+          "patrons": [
+            "Kytheros"
+          ],
+          "tables": [
+            "Dádivas Patronais: Kytheros"
+          ]
+        }
       }
     },
     "folder": "TcpWrnecaN2k2gYr",
@@ -4831,7 +6440,18 @@
     ],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "+1 to Magical Dabbler Rolls"
+        "originalName": "+1 to Magical Dabbler Rolls",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Bardo"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de Classe: Bardo"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4868,7 +6488,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Demonic Possession Bonus"
+        "originalName": "Demonic Possession Bonus",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Cavaleiro de São Ydris"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de classe: Cavaleiro de São Ydris"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4905,7 +6536,18 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Additional Black Lotus Talent"
+        "originalName": "Additional Black Lotus Talent",
+        "talentMeta": {
+          "category": "level",
+          "ancestries": [],
+          "classes": [
+            "Ras-Godai"
+          ],
+          "patrons": [],
+          "tables": [
+            "Talentos de classe: Ras-Godai"
+          ]
+        }
       }
     },
     "folder": "Z4zDnZoxthjHXo5V",
@@ -4942,7 +6584,16 @@
     "effects": [],
     "flags": {
       "shadowdark-ptbr-system": {
-        "originalName": "Stealthy"
+        "originalName": "Stealthy",
+        "talentMeta": {
+          "category": "ancestry",
+          "ancestries": [
+            "Halfling"
+          ],
+          "classes": [],
+          "patrons": [],
+          "tables": []
+        }
       }
     },
     "folder": "MFeFmA2ubOJxaTwm",

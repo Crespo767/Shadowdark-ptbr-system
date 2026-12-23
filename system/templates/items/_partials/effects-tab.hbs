@@ -1,6 +1,13 @@
 <section class="tab tab-effects" data-group="primary" data-tab="tab-effects">
 	<div class="grid-1-columns">
+		<p class="sd-info-hint">{{localize "SHADOWDARK.effects.info.intro"}}</p>
 		{{> _partials/predefined-effects-selector}}
 		{{> items/_partials/effects/active-effects-list}}
+		{{#unless hasEffects}}
+			<div class="sd-empty-state">
+				<strong>{{localize "SHADOWDARK.effects.info.empty_title"}}</strong>
+				<p>{{localize "SHADOWDARK.effects.info.empty_body"}}</p>
+			</div>
+		{{/unless}}
 	</div>
 </section>

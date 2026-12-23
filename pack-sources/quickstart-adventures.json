@@ -6052,7 +6052,7 @@
         "type": "NPC"
       }
     ],
-    "caption": "Uma aventura de níveis 1 3 para Shadowdark RPG",
+    "caption": "Uma aventura de níveis 1–3 para Shadowdark RPG",
     "cards": [],
     "combats": [],
     "description": "<p>Muito tempo atrás, um poderoso enclave de guerreiros habitava o interior da Cidadela Perdida. Eles adoravam a touros em seus cultos ritualísticos cada vez mais sangrentos, que culminaram na transformação de seu líder, Minoros, no <strong>Minotauro Escarlate</strong>. Esse avatar imortal da fúria assassinou todos os guerreiros em uma única noite de caos. Entretanto, alguns de seus servos conseguiram escapar pelos corredores ocultos que eram utilizados pelos membros inferiores do enclave. Esses <strong>homens-fera</strong> se esconderam na cidadela caída, reprimidos pelo medo supersticioso do mundo exterior.</p>",
@@ -6682,7 +6682,7 @@
         "type": "Macro"
       }
     ],
-    "img": "icons/svg/mystery-man.svg",
+    "img": "systems/shadowdark-ptbr-system/assets/adventures/cidadela-perdida-minotauro-escarlate.webp",
     "items": [
       {
         "_id": "gtfx2i7YimBMi2bo",

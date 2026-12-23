@@ -20,7 +20,8 @@ const TR_DIR = 'C:/Users/heito/Documents/FoundryVTT/Data/modules/shadowdark-rpg-
 const OUT_SOURCES_DIR = path.join(ROOT, 'pack-sources');
 const OUT_PACKS_DIR = path.join(ROOT, 'system', 'packs');
 
-// Process rollable-tables LAST so document-linked table results resolve translated PT-BR names
+// Process spells BEFORE guides/adventures/tables so remapped spell UUIDs resolve,
+// and rollable-tables LAST so document-linked table results resolve translated PT-BR names
 const PACKS = [
   'ancestries',
   'backgrounds',
@@ -35,15 +36,36 @@ const PACKS = [
   'monsters',
   'patrons-and-deities',
   'properties',
+  'spells',
   'quickstart-adventures',
   'quickstart-guides',
   'quickstart-pregens',
   'solodark-journals',
   'spell-effects',
-  'spells',
   'talents',
   'rollable-tables',
 ];
+
+const GEAR_NAME_OVERRIDES = {
+  W2fFimb0y85wmOMb: 'Frasco',
+  bGrhQMkhE2qwjL4j: 'Garrafa',
+  tDNafhuDDdiVNUMy: 'Flechas (5)',
+};
+
+const GEAR_DROP_IDS = new Set([
+  'krielHVQxel7Jjtm', // Orphan duplicate of Cravos de Ferro (EPndk3DPOEOSvbga)
+]);
+
+const SHARED_SPELLS_FOLDER_ID = 'SDSharedSpelFold';
+const SHARED_SPELLS_FOLDER_DOC = {
+  _id: SHARED_SPELLS_FOLDER_ID,
+  name: 'Compartilhadas',
+  type: 'Item',
+  folder: null,
+  sorting: 'a',
+  color: null,
+  description: '',
+};
 
 const PACK_SET = new Set(PACKS);
 const SYS_ID = 'shadowdark-ptbr-system';
@@ -109,7 +131,7 @@ function shouldBlankInsteadOfIcon(fieldKey) {
   return /^(src|foreground|thumb|background)$/i.test(fieldKey);
 }
 
-function sanitizeValue(val, fieldKey = '') {
+function sanitizeValue(val, fieldKey = '', spellIdRemap = null) {
   if (typeof val === 'string') {
     let s = val;
 
@@ -136,6 +158,14 @@ function sanitizeValue(val, fieldKey = '') {
     s = s.replaceAll('Compendium.shadowdark.', `Compendium.${SYS_ID}.`);
     s = s.replaceAll('"system.shadowdark"', `"system.${SYS_ID}"`);
 
+    // Remap deduplicated spell UUIDs to their canonical merged entry
+    if (spellIdRemap && spellIdRemap.size > 0 && s.includes(`.spells.`)) {
+      s = s.replace(
+        /(Compendium\.shadowdark-ptbr-system\.spells\.(?:Item\.)?)([A-Za-z0-9]+)/g,
+        (full, prefix, id) => (spellIdRemap.has(id) ? `${prefix}${spellIdRemap.get(id)}` : full)
+      );
+    }
+
     // Exact restricted asset replacements
     if (isRestrictedImagePath(s)) {
       if (s.trim().startsWith('<') || s.includes('src="') || s.includes("src='")) {
@@ -153,7 +183,7 @@ function sanitizeValue(val, fieldKey = '') {
   }
 
   if (Array.isArray(val)) {
-    return val.map(v => sanitizeValue(v, fieldKey));
+    return val.map(v => sanitizeValue(v, fieldKey, spellIdRemap));
   }
 
   if (val && typeof val === 'object') {
@@ -162,7 +192,7 @@ function sanitizeValue(val, fieldKey = '') {
       if (k === 'background' && v && typeof v === 'object' && typeof v.src === 'string' && isRestrictedImagePath(v.src)) {
         out[k] = { ...v, src: '' };
       } else {
-        out[k] = sanitizeValue(v, k);
+        out[k] = sanitizeValue(v, k, spellIdRemap);
       }
     }
     return out;
@@ -268,7 +298,8 @@ function translateAdventureDoc(adv, entry) {
   setOriginalName(adv, adv.name);
   if (entry.name) adv.name = entry.name;
   if (entry.description) adv.description = entry.description;
-  if (entry.caption) adv.caption = entry.caption;
+  if (entry.caption) adv.caption = entry.caption.replace(/\bníveis\s+1\s+3\b/i, 'níveis 1–3');
+  adv.img = `systems/${SYS_ID}/assets/adventures/cidadela-perdida-minotauro-escarlate.webp`;
 
   if (Array.isArray(adv.folders) && entry.folders) {
     for (const f of adv.folders) {
@@ -399,7 +430,93 @@ function getKeyParts(key) {
   };
 }
 
-async function processPack(packName, uuidToPtName, colIdToPtName) {
+const TALENT_ORIGIN_FALLBACKS = {
+  'Bravura (Destreza)': { classes: ['Guerreiro'] },
+  'Bravura (Força)': { classes: ['Guerreiro'] },
+  'Aprender uma Magia Extra': { classes: ['Classes Conjuradoras'] },
+};
+
+function getOrCreateTalentMeta(map, talentId) {
+  if (!talentId) return null;
+  if (!map.has(talentId)) {
+    map.set(talentId, {
+      ancestries: new Set(),
+      classes: new Set(),
+      patrons: new Set(),
+      tables: new Set(),
+    });
+  }
+  return map.get(talentId);
+}
+
+function extractTalentIdFromUuid(uuid) {
+  if (typeof uuid !== 'string') return null;
+  const m = uuid.match(/\.talents\.(?:Item\.)?([A-Za-z0-9]+)$/);
+  return m ? m[1] : null;
+}
+
+async function enrichTalentsPack(talentMetaById) {
+  const srcJsonPath = path.join(OUT_SOURCES_DIR, 'talents.json');
+  const outDir = path.join(OUT_PACKS_DIR, 'talents');
+  const data = JSON.parse(fs.readFileSync(srcJsonPath, 'utf8'));
+
+  let enrichedCount = 0;
+  let sourceFixedCount = 0;
+
+  for (const [k, doc] of Object.entries(data)) {
+    if (!k.startsWith('!items!')) continue;
+    const tid = k.split('!')[2];
+    const entryMeta = talentMetaById.get(tid);
+    const ancestries = new Set(entryMeta ? entryMeta.ancestries : []);
+    const classes = new Set(entryMeta ? entryMeta.classes : []);
+    const patrons = new Set(entryMeta ? entryMeta.patrons : []);
+    const tables = new Set(entryMeta ? entryMeta.tables : []);
+
+    const fb = TALENT_ORIGIN_FALLBACKS[doc.name];
+    if (fb) {
+      for (const c of fb.classes || []) classes.add(c);
+      for (const a of fb.ancestries || []) ancestries.add(a);
+      for (const p of fb.patrons || []) patrons.add(p);
+    }
+
+    if (!doc.flags || typeof doc.flags !== 'object') doc.flags = {};
+    if (!doc.flags[SYS_ID] || typeof doc.flags[SYS_ID] !== 'object') doc.flags[SYS_ID] = {};
+    doc.flags[SYS_ID].talentMeta = {
+      category: doc.system?.talentClass || 'level',
+      ancestries: [...ancestries].sort((a, b) => a.localeCompare(b, 'pt-BR')),
+      classes: [...classes].sort((a, b) => a.localeCompare(b, 'pt-BR')),
+      patrons: [...patrons].sort((a, b) => a.localeCompare(b, 'pt-BR')),
+      tables: [...tables].sort((a, b) => a.localeCompare(b, 'pt-BR')),
+    };
+    enrichedCount++;
+
+    if (!doc.system) doc.system = {};
+    if (!doc.system.source || typeof doc.system.source !== 'object') {
+      doc.system.source = { title: 'core-rules' };
+      sourceFixedCount++;
+    } else if (!doc.system.source.title) {
+      doc.system.source.title = 'core-rules';
+      sourceFixedCount++;
+    }
+  }
+
+  fs.writeFileSync(srcJsonPath, JSON.stringify(data, null, 2) + '\n', 'utf8');
+
+  if (fs.existsSync(outDir)) {
+    fs.rmSync(outDir, { recursive: true, force: true });
+  }
+  fs.mkdirSync(outDir, { recursive: true });
+  const outDb = new ClassicLevel(outDir, { valueEncoding: 'json' });
+  await outDb.open();
+  const batch = outDb.batch();
+  for (const [k, v] of Object.entries(data)) batch.put(k, v);
+  await batch.write();
+  await outDb.close();
+
+  console.log(`Enriched ${enrichedCount} talents with origin metadata (filled ${sourceFixedCount} missing source.title).`);
+}
+
+async function processPack(packName, uuidToPtName, colIdToPtName, talentMetaById, tablePtNames, spellIdRemap) {
   const srcDir = path.join(SRC_PACKS_DIR, packName);
   const rawEntries = await readAllEntries(srcDir);
   const tr = loadTranslation(packName);
@@ -431,6 +548,11 @@ async function processPack(packName, uuidToPtName, colIdToPtName) {
   for (const [key, origDoc] of rawEntries) {
     const doc = structuredClone(origDoc);
     const parts = getKeyParts(key);
+
+    // Drop exact orphan duplicate in gear
+    if (packName === 'gear' && parts?.collection === 'items' && GEAR_DROP_IDS.has(parts.parentId)) {
+      continue;
+    }
 
     if (parts && tr) {
       const col = parts.collection;
@@ -568,7 +690,12 @@ async function processPack(packName, uuidToPtName, colIdToPtName) {
       }
     }
 
-    const sanitized = sanitizeValue(doc);
+    // Disambiguate distinct gear items that shared translated names
+    if (packName === 'gear' && parts?.collection === 'items' && GEAR_NAME_OVERRIDES[parts.parentId]) {
+      doc.name = GEAR_NAME_OVERRIDES[parts.parentId];
+    }
+
+    const sanitized = sanitizeValue(doc, '', spellIdRemap);
     processed.push([key, sanitized]);
 
     // Register top-level translated names for rollable-tables resolution
@@ -576,6 +703,91 @@ async function processPack(packName, uuidToPtName, colIdToPtName) {
       const docType = COLLECTION_TO_DOC_TYPE[parts.collection];
       uuidToPtName.set(`Compendium.${SYS_ID}.${packName}.${docType}.${parts.parentId}`, sanitized.name);
       colIdToPtName.set(`${SYS_ID}.${packName}:${parts.parentId}`, sanitized.name);
+      if (packName === 'rollable-tables' && parts.collection === 'tables') {
+        tablePtNames.set(parts.parentId, sanitized.name);
+      }
+    }
+
+    // Collect reverse links to talents for the Details tab metadata
+    if (parts && talentMetaById) {
+      if (packName === 'ancestries' && parts.collection === 'items' && sanitized?.name) {
+        for (const u of (sanitized.system?.talents || [])) {
+          const tid = extractTalentIdFromUuid(u);
+          if (tid) getOrCreateTalentMeta(talentMetaById, tid).ancestries.add(sanitized.name);
+        }
+      } else if (packName === 'classes' && parts.collection === 'items' && sanitized?.name) {
+        const classTalents = [
+          ...(sanitized.system?.talents || []),
+          ...(sanitized.system?.talentChoice?.talents || []),
+        ];
+        for (const u of classTalents) {
+          const tid = extractTalentIdFromUuid(u);
+          if (tid) getOrCreateTalentMeta(talentMetaById, tid).classes.add(sanitized.name);
+        }
+      } else if (packName === 'rollable-tables' && parts.collection === 'tables.results') {
+        const tName = tablePtNames.get(parts.parentId) || '';
+        let tid = extractTalentIdFromUuid(sanitized?.documentUuid);
+        if (!tid && sanitized?.documentCollection === `${SYS_ID}.talents` && sanitized?.documentId) {
+          tid = sanitized.documentId;
+        }
+        if (tid) {
+          const m = getOrCreateTalentMeta(talentMetaById, tid);
+          if (tName) {
+            m.tables.add(tName);
+            if (/^Talentos de Classe:/i.test(tName)) {
+              m.classes.add(tName.replace(/^Talentos de Classe:\s*/i, '').trim());
+            } else if (/^Dádivas Patronais:/i.test(tName)) {
+              m.patrons.add(tName.replace(/^Dádivas Patronais:\s*/i, '').trim());
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // Deduplicate identical spells shared across classes/sources into 1 canonical entry each
+  if (packName === 'spells' && spellIdRemap) {
+    const byName = new Map();
+    for (const entry of processed) {
+      const [k, v] = entry;
+      if (!k.startsWith('!items!')) continue;
+      const list = byName.get(v.name) || [];
+      list.push(entry);
+      byName.set(v.name, list);
+    }
+    const dropKeys = new Set();
+    let mergedGroups = 0;
+    for (const [, group] of byName.entries()) {
+      if (group.length < 2) continue;
+      mergedGroups++;
+      group.sort((a, b) => {
+        const ac = a[1].system?.source?.title === 'core-rules' ? 0 : 1;
+        const bc = b[1].system?.source?.title === 'core-rules' ? 0 : 1;
+        if (ac !== bc) return ac - bc;
+        return a[1]._id.localeCompare(b[1]._id);
+      });
+      const [, keepDoc] = group[0];
+      const mergedClasses = new Set(keepDoc.system?.class || []);
+      for (const [dupKey, dupDoc] of group.slice(1)) {
+        for (const c of (dupDoc.system?.class || [])) mergedClasses.add(c);
+        spellIdRemap.set(dupDoc._id, keepDoc._id);
+        dropKeys.add(dupKey);
+      }
+      if (!keepDoc.system) keepDoc.system = {};
+      keepDoc.system.class = [...mergedClasses].sort();
+      keepDoc.folder = SHARED_SPELLS_FOLDER_ID;
+      // Update global maps for canonical spell
+      uuidToPtName.set(`Compendium.${SYS_ID}.spells.Item.${keepDoc._id}`, keepDoc.name);
+      colIdToPtName.set(`${SYS_ID}.spells:${keepDoc._id}`, keepDoc.name);
+    }
+    if (mergedGroups > 0) {
+      const kept = processed.filter(([k]) => !dropKeys.has(k));
+      kept.push([`!folders!${SHARED_SPELLS_FOLDER_ID}`, SHARED_SPELLS_FOLDER_DOC]);
+      processed.length = 0;
+      processed.push(...kept);
+      topTotal -= dropKeys.size;
+      topTranslated -= dropKeys.size;
+      console.log(`    [dedup spells] merged ${dropKeys.size} duplicates across ${mergedGroups} shared spells -> folder "Compartilhadas".`);
     }
   }
 
@@ -622,10 +834,13 @@ async function main() {
 
   const uuidToPtName = new Map();
   const colIdToPtName = new Map();
+  const talentMetaById = new Map();
+  const tablePtNames = new Map();
+  const spellIdRemap = new Map();
 
-  console.log(`Building ${PACKS.length} native PT-BR compendiums (two-pass for rollable-tables)...`);
+  console.log(`Building ${PACKS.length} native PT-BR compendiums (dedup gear/spells + two-pass rollable-tables)...`);
   for (const packName of PACKS) {
-    const res = await processPack(packName, uuidToPtName, colIdToPtName);
+    const res = await processPack(packName, uuidToPtName, colIdToPtName, talentMetaById, tablePtNames, spellIdRemap);
     const pct = res.topTotal ? Math.round((res.topTranslated / res.topTotal) * 100) : 100;
     const subInfo = res.subTotal ? ` | sub: ${res.subTranslated}/${res.subTotal}` : '';
     const fInfo = res.foldersTotal ? ` | folders: ${res.foldersTranslated}/${res.foldersTotal}` : '';
@@ -633,6 +848,7 @@ async function main() {
       `  [${res.hasTr ? 'PT-BR' : 'ORIG '}] ${res.packName.padEnd(22)} total=${String(res.entries).padStart(4)} | docs: ${res.topTranslated}/${res.topTotal} (${pct}%)${subInfo}${fInfo}`
     );
   }
+  await enrichTalentsPack(talentMetaById);
   console.log(`Indexed ${uuidToPtName.size} translated document UUIDs. Done!`);
 }
 

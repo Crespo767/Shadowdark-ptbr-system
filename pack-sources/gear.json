@@ -2499,7 +2499,7 @@
     },
     "folder": "0ws7y8D3IktigkiB",
     "img": "icons/consumables/potions/bottle-corked-empty.webp",
-    "name": "Frasco ou Garrafa",
+    "name": "Frasco",
     "system": {
       "broken": false,
       "cost": {
@@ -2802,7 +2802,7 @@
     },
     "folder": "0ws7y8D3IktigkiB",
     "img": "icons/consumables/potions/bottle-bulb-empty-glass.webp",
-    "name": "Frasco ou Garrafa",
+    "name": "Garrafa",
     "system": {
       "broken": false,
       "cost": {
@@ -3461,67 +3461,6 @@
       "default": 0
     }
   },
-  "!items!krielHVQxel7Jjtm": {
-    "_id": "krielHVQxel7Jjtm",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Iron Spikes"
-      }
-    },
-    "folder": "0ws7y8D3IktigkiB",
-    "img": "icons/tools/fasteners/pin-spiked.webp",
-    "name": "Cravos de Ferro",
-    "system": {
-      "broken": false,
-      "cost": {
-        "cp": 0,
-        "gp": 1,
-        "sp": 0
-      },
-      "description": "<p>Cravos resistentes. Cada um deles tem um buraco para passar corda. Podem ser martelados com armas ou com outro cravo de ferro.</p>",
-      "equipped": false,
-      "isAmmunition": false,
-      "light": {
-        "active": false,
-        "hasBeenUsed": false,
-        "isSource": false,
-        "longevityMins": 60,
-        "remainingSecs": 3600,
-        "template": "torch"
-      },
-      "magicItem": false,
-      "properties": [],
-      "quantity": 10,
-      "scroll": false,
-      "slots": {
-        "free_carry": 0,
-        "per_slot": 10,
-        "slots_used": 1
-      },
-      "source": {
-        "title": ""
-      },
-      "stashed": false,
-      "treasure": false
-    },
-    "type": "Basic",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
   "!items!lCWOUkVp4N1geMRt": {
     "_id": "lCWOUkVp4N1geMRt",
     "effects": [],
@@ -3956,7 +3895,7 @@
     },
     "folder": "aDuF91SrY1z6oZoL",
     "img": "icons/weapons/ammunition/arrows-barbed-white.webp",
-    "name": "Flechas",
+    "name": "Flechas (5)",
     "system": {
       "broken": false,
       "cost": {

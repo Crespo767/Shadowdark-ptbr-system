@@ -390,11 +390,12 @@
         "originalName": "Control Water"
       }
     },
-    "folder": "EDfN0tPLXXsmyaEn",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/water/pseudopod-swirl-blue.webp",
     "name": "Controlar Água",
     "system": {
       "class": [
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
         "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "none",
@@ -437,12 +438,13 @@
         "originalName": "Charm Person"
       }
     },
-    "folder": "7DWu9AynRV2zb9Rw",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/life/heart-shadow-red.webp",
     "name": "Encantar Pessoa",
     "system": {
       "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
+        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
       ],
       "damageType": "none",
       "description": "<p>Você encanta magicamente um humanoide de nível 2 ou menor e que esteja Perto de você. Ele passa a considerá-lo um amigo enquanto a magia durar.</p><p>A magia se encerra caso ele perceba que você ou seus aliados fizeram qualquer coisa para machucá-lo.</p><p>O alvo saberá que você o encantou magicamente depois que a magia for encerrada.</p>\n<p>Role [[/r 1d8]] para determinar quantos dias durará o efeito.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Z0YwWUGs3WYC6OGn]</p>",
@@ -570,53 +572,6 @@
       "default": 0
     }
   },
-  "!items!1ZAZQsFvPBEZPkVP": {
-    "_id": "1ZAZQsFvPBEZPkVP",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Polymorph"
-      }
-    },
-    "folder": "GjEoxJ1IlFDjGKIa",
-    "img": "icons/creatures/amphibians/frog-confused-green-blue.webp",
-    "name": "Polimorfia",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
-      ],
-      "damageType": "none",
-      "description": "<p>Você transforma uma criatura que você toca em outra criatura natural de mesmo tamanho ou menor, à sua escolha. Qualquer equipamento que o alvo carregue se mescla à sua nova forma.</p><p> O alvo ganha as características e atributos físicos da criatura, porém retém suas próprias características e atributos não físicos.</p><p> Se o alvo chegar a 0 ponto de vida, ele retorna à sua verdadeira forma com metade de seus PV anteriores.</p><p> Seu alvo pode ser qualquer criatura voluntária, ou uma criatura involuntária cujo nível seja menor ou igual à metade do seu nível, arredondando para baixo (mínimo de 1).</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Item.Hc3xUBBlZLxWNKYV]</p>",
-      "duration": {
-        "type": "rounds",
-        "value": "10"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "touch",
-      "source": {
-        "title": "cursed-scroll-1"
-      },
-      "tier": 4
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
   "!items!1bakBCbVDXHiRvTN": {
     "_id": "1bakBCbVDXHiRvTN",
     "effects": [],
@@ -672,12 +627,13 @@
         "originalName": "Divination"
       }
     },
-    "folder": "24bp7luJolmj7e9e",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/light/projectile-stars-blue.webp",
     "name": "Presságio",
     "system": {
       "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
+        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
       ],
       "damageType": "none",
       "description": "<p>Você lança os ossos divinatórios ou espia a escuridão entre as estrelas, procurando por um presságio.</p><p> Você pode fazer uma pergunta de “sim” ou “não” ao MJ. Ele responderá honestamente “sim” ou “não”.</p><p> Se você conjurar essa magia mais de uma vez em 24 horas, considere uma falha no teste de conjuração como uma falha crítica.</p>",
@@ -907,12 +863,14 @@
         "originalName": "Speak with Dead"
       }
     },
-    "folder": "JWPZqQ3Dk9n1iW1g",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/death/skull-humanoid-worn-teal.webp",
     "name": "Falar com Mortos",
     "system": {
       "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
+        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND",
+        "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "none",
       "description": "<p>Um cadáver que você toca responde às suas perguntas com uma voz distante e sibilante.</p><p> Você pode fazer até três perguntas de “sim” ou “não” ao cadáver (uma de cada vez). O MJ irá responder honestamente “sim” ou “não” a cada uma delas.</p><p> Se você conjurar essa magia mais de uma vez em 24 horas, considere uma falha no teste de conjuração como uma falha crítica.</p>",
@@ -1048,11 +1006,12 @@
         "originalName": "Augury"
       }
     },
-    "folder": "IqNdoEHw03QSMA55",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
     "name": "Augúrio",
     "system": {
       "class": [
+        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND",
         "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "none",
@@ -1210,53 +1169,6 @@
         "title": "core-rules"
       },
       "tier": 1
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
-  "!items!524WqghzcYDMxaPo": {
-    "_id": "524WqghzcYDMxaPo",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Shapechanger"
-      }
-    },
-    "folder": "8JSBHA3M9HLBIWmB",
-    "img": "icons/magic/nature/wolf-paw-glow-orange.webp",
-    "name": "Metamorfose",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
-      ],
-      "damageType": "none",
-      "description": "<p>Você se transforma, assim como qualquer equipamento que estiver carregando, em outra criatura natural que você já tenha visto e que seja de nível 10 ou menor. Você assume as características e os atributos físicos da criatura, mas mantém suas próprias características e atributos não físicos (incluindo INT, SAB e CAR).</p><p> Se você chegar a 0 ponto de vida enquanto estiver sob efeito dessa magia, você retorna à sua verdadeira forma com 1 PV</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Item.F89CJeindj8k8oiC]</p>",
-      "duration": {
-        "type": "focus",
-        "value": "1"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "self",
-      "source": {
-        "title": "cursed-scroll-1"
-      },
-      "tier": 5
     },
     "type": "Spell",
     "_stats": {
@@ -1539,53 +1451,6 @@
         "title": "cursed-scroll-1"
       },
       "tier": 3
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
-  "!items!9MlXio0rabdfEgIr": {
-    "_id": "9MlXio0rabdfEgIr",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Charm Person"
-      }
-    },
-    "folder": "bstYVdHWm575lPri",
-    "img": "icons/magic/life/heart-shadow-red.webp",
-    "name": "Encantar Pessoa",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
-      ],
-      "damageType": "none",
-      "description": "<p>Você encanta magicamente um humanoide de nível 2 ou menor e que esteja Perto de você. Ele passa a considerá-lo um amigo enquanto a magia durar.</p><p>A magia se encerra caso ele perceba que você ou seus aliados fizeram qualquer coisa para machucá-lo.</p><p>O alvo saberá que você o encantou magicamente depois que a magia for encerrada.</p>\n<p>Role [[/r 1d8]] para determinar quantos dias durará o efeito.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Z0YwWUGs3WYC6OGn]</p>",
-      "duration": {
-        "type": "days",
-        "value": "1d8"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "near",
-      "source": {
-        "title": "cursed-scroll-1"
-      },
-      "tier": 1
     },
     "type": "Spell",
     "_stats": {
@@ -1941,12 +1806,13 @@
         "originalName": "Protection From Evil"
       }
     },
-    "folder": "7DWu9AynRV2zb9Rw",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/defensive/shield-barrier-deflect-teal.webp",
     "name": "Proteção contra o Mal",
     "system": {
       "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
+        "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "none",
       "description": "<p>Enquanto a magia durar, seres caóticos têm Desvantagem em jogadas de ataque e conjurações hostis contra o alvo. Esses seres também não podem possuir, induzir ou encantar o alvo.</p><p> Quando a magia é conjurada em um alvo já possuído, a entidade que o possui faz um teste de Carisma contra o último teste de conjuração. Se falhar, a entidade será expulsa.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.H7v5Izebo8O45DXB]</p>",
@@ -2458,12 +2324,13 @@
         "originalName": "Scrying"
       }
     },
-    "folder": "a6WcvmZpOASURb60",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/perception/eye-ringed-glow-angry-small-teal.webp",
     "name": "Vidência",
     "system": {
       "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
+        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
       ],
       "damageType": "none",
       "description": "<p>Você observa através de uma bola de cristal ou de um espelho d’água, invocando imagens de um lugar distante.</p><p> Enquanto a magia durar, você pode enxergar e ouvir uma criatura ou local à sua escolha, que precisa estar no mesmo plano que você.</p><p> Essa magia tem CD 18 para conjurar se você tentar visualizar uma criatura ou local que não seja familiar a você. </p><p>A cada rodada, as criaturas que você visualiza podem fazer um teste de SAB contra o seu último teste de conjuração. Em um sucesso, elas ficam cientes da sua observação mágica.</p>",
@@ -3351,11 +3218,12 @@
         "originalName": "Light"
       }
     },
-    "folder": "Gi0Kjg7bAAVEqjvM",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/light/explosion-star-glow-yellow.webp",
     "name": "Luz",
     "system": {
       "class": [
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
         "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "none",
@@ -3633,12 +3501,13 @@
         "originalName": "Invisibility"
       }
     },
-    "folder": "riXhNqeauiWpVKAz",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
     "name": "Invisibilidade",
     "system": {
       "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
+        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
       ],
       "damageType": "none",
       "description": "<p>Uma criatura que você toca se torna invisível enquanto a magia durar.</p><p> A magia se encerra se o alvo atacar ou conjurar uma magia.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.SMXbMbXcj5hLvTjY]</p>",
@@ -3654,53 +3523,6 @@
         "title": "core-rules"
       },
       "tier": 2
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
-  "!items!Pc1xrhY9eutcralv": {
-    "_id": "Pc1xrhY9eutcralv",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Scrying"
-      }
-    },
-    "folder": "8JSBHA3M9HLBIWmB",
-    "img": "icons/magic/perception/orb-crystal-ball-scrying.webp",
-    "name": "Vidência",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
-      ],
-      "damageType": "none",
-      "description": "<p>Você observa através de uma bola de cristal ou de um espelho d’água, invocando imagens de um lugar distante.</p><p> Enquanto a magia durar, você pode enxergar e ouvir uma criatura ou local à sua escolha, que precisa estar no mesmo plano que você.</p><p> Essa magia tem CD 18 para conjurar se você tentar visualizar uma criatura ou local que não seja familiar a você. </p><p>A cada rodada, as criaturas que você visualiza podem fazer um teste de SAB contra o seu último teste de conjuração. Em um sucesso, elas ficam cientes da sua observação mágica.</p>",
-      "duration": {
-        "type": "focus",
-        "value": "1"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "self",
-      "source": {
-        "title": "cursed-scroll-1"
-      },
-      "tier": 5
     },
     "type": "Spell",
     "_stats": {
@@ -4330,53 +4152,6 @@
       "default": 0
     }
   },
-  "!items!TKDuwFu1hP2lX549": {
-    "_id": "TKDuwFu1hP2lX549",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Control Water"
-      }
-    },
-    "folder": "24bp7luJolmj7e9e",
-    "img": "icons/magic/water/pseudopod-swirl-blue.webp",
-    "name": "Controlar Água",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
-      ],
-      "damageType": "none",
-      "description": "<p>Você move e molda a água. Você pode fazer um corpo de água de até 30 metros (em largura e em profundidade) mudar a sua forma, desafiar a gravidade, ou fluir em uma direção diferente.</p>",
-      "duration": {
-        "type": "focus",
-        "value": "1"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "far",
-      "source": {
-        "title": "core-rules"
-      },
-      "tier": 4
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
   "!items!UM8jX1AsGm1FQVs2": {
     "_id": "UM8jX1AsGm1FQVs2",
     "effects": [],
@@ -4479,12 +4254,13 @@
         "originalName": "Dimension Door"
       }
     },
-    "folder": "24bp7luJolmj7e9e",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/air/air-burst-spiral-large-yellow.webp",
     "name": "Porta Dimensional",
     "system": {
       "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
+        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
       ],
       "damageType": "none",
       "description": "<p>Você teleporta a si mesmo, e até uma outra criatura voluntária e que esteja Adjacente, para qualquer lugar que você possa ver.</p>",
@@ -4612,100 +4388,6 @@
       "default": 0
     }
   },
-  "!items!WCWsRH7oi6ARjE6F": {
-    "_id": "WCWsRH7oi6ARjE6F",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Light"
-      }
-    },
-    "folder": "7DWu9AynRV2zb9Rw",
-    "img": "icons/magic/light/explosion-star-glow-yellow.webp",
-    "name": "Luz",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
-      ],
-      "damageType": "none",
-      "description": "<p>Um objeto que você toca se ilumina com uma luz brilhante e que não emite calor, clareando até a distância Perto, durante 1 hora de tempo real.</p><p>@UUID[Compendium.shadowdark-ptbr-system.gear.Item.PkQXG3AaHNMVwGTc]</p><p>@UUID[Compendium.shadowdark-ptbr-system.gear.Item.BBDG7QpHOFXG6sKe]</p><p>@UUID[Compendium.shadowdark-ptbr-system.gear.Item.rjNBToTJCYLLdVcT]</p>",
-      "duration": {
-        "type": "realTime",
-        "value": "1h"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "close",
-      "source": {
-        "title": "core-rules"
-      },
-      "tier": 1
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
-  "!items!WlnajkFi0WquohS1": {
-    "_id": "WlnajkFi0WquohS1",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Plane Shift"
-      }
-    },
-    "folder": "a6WcvmZpOASURb60",
-    "img": "icons/magic/time/day-night-sunset-sunrise.webp",
-    "name": "Transição Planar",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
-      ],
-      "damageType": "none",
-      "description": "<p>Você dobra o espaço e o tempo, transportando a si mesmo e a todas as criaturas Adjacentes e voluntárias para um local em outro plano, à sua escolha.</p><p> A menos que você já tenha visitado o local anteriormente, você surge em um lugar aleatório no plano de destino.</p>",
-      "duration": {
-        "type": "instant",
-        "value": "1"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "close",
-      "source": {
-        "title": "core-rules"
-      },
-      "tier": 5
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
   "!items!XBt4wA37ypUiXkp6": {
     "_id": "XBt4wA37ypUiXkp6",
     "effects": [],
@@ -4780,53 +4462,6 @@
       "range": "near",
       "source": {
         "title": "core-rules"
-      },
-      "tier": 2
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
-  "!items!XqmdS3rvMT9LlznC": {
-    "_id": "XqmdS3rvMT9LlznC",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Alter Self"
-      }
-    },
-    "folder": "0CqAJEHgk6zHXr8Y",
-    "img": "icons/magic/control/energy-stream-link-spiral-orange.webp",
-    "name": "Alterar-se",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
-      ],
-      "damageType": "none",
-      "description": "<p>Você altera magicamente a sua forma física, ganhando uma característica que modifica sua anatomia atual.</p><p> Por exemplo, você pode fazer crescer guelras funcionais em seu pescoço, ou adicionar garras de urso aos seus dedos. Essa magia não pode fazer crescer asas ou membros.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.f2RsbovyTLEZvxuF]</p>",
-      "duration": {
-        "type": "rounds",
-        "value": "5"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "self",
-      "source": {
-        "title": "cursed-scroll-1"
       },
       "tier": 2
     },
@@ -4988,100 +4623,6 @@
       "default": 0
     }
   },
-  "!items!ZNBBGiXdR7bEpE79": {
-    "_id": "ZNBBGiXdR7bEpE79",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Protection From Evil"
-      }
-    },
-    "folder": "Gi0Kjg7bAAVEqjvM",
-    "img": "icons/magic/defensive/shield-barrier-deflect-teal.webp",
-    "name": "Proteção contra o Mal",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
-      ],
-      "damageType": "none",
-      "description": "<p>Enquanto a magia durar, seres caóticos têm Desvantagem em jogadas de ataque e conjurações hostis contra o alvo. Esses seres também não podem possuir, induzir ou encantar o alvo.</p><p> Quando a magia é conjurada em um alvo já possuído, a entidade que o possui faz um teste de Carisma contra o último teste de conjuração. Se falhar, a entidade será expulsa.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.H7v5Izebo8O45DXB]</p>",
-      "duration": {
-        "type": "focus",
-        "value": "1"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "close",
-      "source": {
-        "title": "core-rules"
-      },
-      "tier": 1
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
-  "!items!aAtNTK2HLJ77HB3z": {
-    "_id": "aAtNTK2HLJ77HB3z",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Augury"
-      }
-    },
-    "folder": "0CqAJEHgk6zHXr8Y",
-    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
-    "name": "Augúrio",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
-      ],
-      "damageType": "none",
-      "description": "<p>Você interpreta o significado de presságios e prenúncios sobrenaturais. Faça uma pergunta ao MJ sobre um curso de ação específico. O MJ responderá se aquela ação será “próspera” ou resultará em um “infortúnio”.</p>",
-      "duration": {
-        "type": "instant",
-        "value": "1"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "self",
-      "source": {
-        "title": "cursed-scroll-1"
-      },
-      "tier": 2
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
   "!items!ahqUZZwx5YLL44tn": {
     "_id": "ahqUZZwx5YLL44tn",
     "effects": [],
@@ -5137,12 +4678,13 @@
         "originalName": "Polymorph"
       }
     },
-    "folder": "24bp7luJolmj7e9e",
+    "folder": "SDSharedSpelFold",
     "img": "icons/creatures/amphibians/frog-confused-green-blue.webp",
     "name": "Polimorfia",
     "system": {
       "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
+        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
       ],
       "damageType": "none",
       "description": "<p>Você transforma uma criatura que você toca em outra criatura natural de mesmo tamanho ou menor, à sua escolha. Qualquer equipamento que o alvo carregue se mescla à sua nova forma.</p><p> O alvo ganha as características e atributos físicos da criatura, porém retém suas próprias características e atributos não físicos.</p><p> Se o alvo chegar a 0 ponto de vida, ele retorna à sua verdadeira forma com metade de seus PV anteriores.</p><p> Seu alvo pode ser qualquer criatura voluntária, ou uma criatura involuntária cujo nível seja menor ou igual à metade do seu nível, arredondando para baixo (mínimo de 1).</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Item.Hc3xUBBlZLxWNKYV]</p>",
@@ -5552,53 +5094,6 @@
       "default": 0
     }
   },
-  "!items!eKnWZ0LDw93oEqFt": {
-    "_id": "eKnWZ0LDw93oEqFt",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Invisibility"
-      }
-    },
-    "folder": "0CqAJEHgk6zHXr8Y",
-    "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
-    "name": "Invisibilidade",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
-      ],
-      "damageType": "none",
-      "description": "<p>Uma criatura que você toca se torna invisível enquanto a magia durar.</p><p> A magia se encerra se o alvo atacar ou conjurar uma magia.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.SMXbMbXcj5hLvTjY]</p>",
-      "duration": {
-        "type": "rounds",
-        "value": "10"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "close",
-      "source": {
-        "title": "cursed-scroll-1"
-      },
-      "tier": 2
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
   "!items!eQnV4AQwj9kOkGmn": {
     "_id": "eQnV4AQwj9kOkGmn",
     "effects": [],
@@ -5701,11 +5196,12 @@
         "originalName": "Plane Shift"
       }
     },
-    "folder": "S2MLlGpmsIRnqf6Z",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/time/day-night-sunset-sunrise.webp",
     "name": "Transição Planar",
     "system": {
       "class": [
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
         "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "none",
@@ -5769,53 +5265,6 @@
         "title": "core-rules"
       },
       "tier": 1
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
-  "!items!gxSxaMo8eh8mLYYH": {
-    "_id": "gxSxaMo8eh8mLYYH",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Dimension Door"
-      }
-    },
-    "folder": "GjEoxJ1IlFDjGKIa",
-    "img": "icons/magic/air/air-burst-spiral-large-yellow.webp",
-    "name": "Porta Dimensional",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
-      ],
-      "damageType": "none",
-      "description": "<p>Você teleporta a si mesmo, e até uma outra criatura voluntária e que esteja Adjacente, para qualquer lugar que você possa ver.</p>",
-      "duration": {
-        "type": "instant",
-        "value": "1"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "self",
-      "source": {
-        "title": "cursed-scroll-1"
-      },
-      "tier": 4
     },
     "type": "Spell",
     "_stats": {
@@ -6304,53 +5753,6 @@
       "default": 0
     }
   },
-  "!items!mSj7rWHDvhIIBsAm": {
-    "_id": "mSj7rWHDvhIIBsAm",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Speak with Dead"
-      }
-    },
-    "folder": "sE2Ooa1HgAMXmCra",
-    "img": "icons/magic/death/skull-humanoid-worn-teal.webp",
-    "name": "Falar com Mortos",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
-      ],
-      "damageType": "none",
-      "description": "<p>Um cadáver que você toca responde às suas perguntas com uma voz distante e sibilante.</p><p> Você pode fazer até três perguntas de “sim” ou “não” ao cadáver (uma de cada vez). O MJ irá responder honestamente “sim” ou “não” a cada uma delas.</p><p> Se você conjurar essa magia mais de uma vez em 24 horas, considere uma falha no teste de conjuração como uma falha crítica.</p>",
-      "duration": {
-        "type": "instant",
-        "value": "1"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "close",
-      "source": {
-        "title": "cursed-scroll-1"
-      },
-      "tier": 3
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
   "!items!n1I5OLR6M2e0jLbi": {
     "_id": "n1I5OLR6M2e0jLbi",
     "effects": [],
@@ -6500,12 +5902,13 @@
         "originalName": "Alter Self"
       }
     },
-    "folder": "riXhNqeauiWpVKAz",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/control/energy-stream-link-spiral-orange.webp",
     "name": "Alterar-se",
     "system": {
       "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
+        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
       ],
       "damageType": "none",
       "description": "<p>Você altera magicamente a sua forma física, ganhando uma característica que modifica sua anatomia atual.</p><p> Por exemplo, você pode fazer crescer guelras funcionais em seu pescoço, ou adicionar garras de urso aos seus dedos. Essa magia não pode fazer crescer asas ou membros.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.f2RsbovyTLEZvxuF]</p>",
@@ -6735,12 +6138,13 @@
         "originalName": "Shapechanger"
       }
     },
-    "folder": "a6WcvmZpOASURb60",
+    "folder": "SDSharedSpelFold",
     "img": "icons/magic/nature/wolf-paw-glow-orange.webp",
     "name": "Metamorfose",
     "system": {
       "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
+        "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs",
+        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
       ],
       "damageType": "none",
       "description": "<p>Você se transforma, assim como qualquer equipamento que estiver carregando, em outra criatura natural que você já tenha visto e que seja de nível 10 ou menor. Você assume as características e os atributos físicos da criatura, mas mantém suas próprias características e atributos não físicos (incluindo INT, SAB e CAR).</p><p> Se você chegar a 0 ponto de vida enquanto estiver sob efeito dessa magia, você retorna à sua verdadeira forma com 1 PV</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Item.F89CJeindj8k8oiC]</p>",
@@ -7150,53 +6554,6 @@
       "default": 0
     }
   },
-  "!items!u5L1U39xj8Jfdl8A": {
-    "_id": "u5L1U39xj8Jfdl8A",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Speak with Dead"
-      }
-    },
-    "folder": "DzARPzBmfc6ssBqS",
-    "img": "icons/magic/death/skull-humanoid-worn-teal.webp",
-    "name": "Falar com Mortos",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
-      ],
-      "damageType": "none",
-      "description": "<p>Um cadáver que você toca responde às suas perguntas com uma voz distante e sibilante.</p><p> Você pode fazer até três perguntas de “sim” ou “não” ao cadáver (uma de cada vez). O MJ irá responder honestamente “sim” ou “não” a cada uma delas.</p><p> Se você conjurar essa magia mais de uma vez em 24 horas, considere uma falha no teste de conjuração como uma falha crítica.</p>",
-      "duration": {
-        "type": "instant",
-        "value": "1"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "close",
-      "source": {
-        "title": "core-rules"
-      },
-      "tier": 3
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
   "!items!u8WU3mY6O498LDsQ": {
     "_id": "u8WU3mY6O498LDsQ",
     "effects": [],
@@ -7432,53 +6789,6 @@
       "default": 0
     }
   },
-  "!items!vJpDgIOWYiUYX5jv": {
-    "_id": "vJpDgIOWYiUYX5jv",
-    "effects": [],
-    "flags": {
-      "shadowdark-ptbr-system": {
-        "originalName": "Divination"
-      }
-    },
-    "folder": "GjEoxJ1IlFDjGKIa",
-    "img": "icons/magic/light/projectile-stars-blue.webp",
-    "name": "Presságio",
-    "system": {
-      "class": [
-        "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND"
-      ],
-      "damageType": "none",
-      "description": "<p>Você lança os ossos divinatórios ou espia a escuridão entre as estrelas, procurando por um presságio.</p><p> Você pode fazer uma pergunta de “sim” ou “não” ao MJ. Ele responderá honestamente “sim” ou “não”.</p><p> Se você conjurar essa magia mais de uma vez em 24 horas, considere uma falha no teste de conjuração como uma falha crítica.</p>",
-      "duration": {
-        "type": "instant",
-        "value": "1"
-      },
-      "formula": "",
-      "lost": false,
-      "properties": [],
-      "range": "self",
-      "source": {
-        "title": "cursed-scroll-1"
-      },
-      "tier": 4
-    },
-    "type": "Spell",
-    "_stats": {
-      "coreVersion": "13.350",
-      "systemId": null,
-      "systemVersion": null,
-      "createdTime": null,
-      "modifiedTime": null,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null,
-      "exportSource": null
-    },
-    "sort": 0,
-    "ownership": {
-      "default": 0
-    }
-  },
   "!items!wKrVyVF3ey5suZeA": {
     "_id": "wKrVyVF3ey5suZeA",
     "effects": [],
@@ -7666,5 +6976,14 @@
     "ownership": {
       "default": 0
     }
+  },
+  "!folders!SDSharedSpelFold": {
+    "_id": "SDSharedSpelFold",
+    "name": "Compartilhadas",
+    "type": "Item",
+    "folder": null,
+    "sorting": "a",
+    "color": null,
+    "description": ""
   }
 }

@@ -304,13 +304,29 @@ export default class ItemSheetSD extends foundry.appv1.sheets.ItemSheet {
 	async getSources(context) {
 		context.sources = await shadowdark.compendiums.sources();
 
-		const itemSource = context.sources.find(
-			s => s.uuid === context.item.system.source.title
-		);
+		const sourceKey = context.item.system.source?.title ?? "";
+		const itemSource = context.sources.find(s => s.uuid === sourceKey);
 
-		context.sourceLoaded = itemSource || context.item.system.source.title === ""
+		context.sourceLoaded = itemSource || sourceKey === ""
 			? true
 			: false;
+
+		const descKey = `SHADOWDARK.source_info.desc.${sourceKey}`;
+		const desc = sourceKey && game.i18n.has(descKey)
+			? game.i18n.localize(descKey)
+			: "";
+
+		const pack = context.item.pack ? game.packs.get(context.item.pack) : null;
+		const packLabel = pack ? pack.metadata.label : "";
+
+		context.sourceInfo = {
+			hasSource: Boolean(sourceKey),
+			title: itemSource?.name
+				|| (sourceKey ? sourceKey : game.i18n.localize("SHADOWDARK.source_info.none")),
+			description: desc,
+			originalName: context.item.flags?.["shadowdark-ptbr-system"]?.originalName ?? "",
+			packLabel,
+		};
 	}
 
 
@@ -346,9 +362,13 @@ export default class ItemSheetSD extends foundry.appv1.sheets.ItemSheet {
 
 		await this.getSources(context);
 
+		const effectsList = Array.from(context.item.effects ?? []);
 		foundry.utils.mergeObject(context, {
 			config: CONFIG.SHADOWDARK,
 			editable: this.isEditable,
+			effectCount: effectsList.length,
+			effectNames: effectsList.map(e => e.name).filter(Boolean),
+			hasEffects: effectsList.length > 0,
 			itemType: game.i18n.localize(`SHADOWDARK.item.type.${context.item.type}`),
 			predefinedEffects: await shadowdark.effects.getPredefinedEffectsList(),
 			system: context.item.system,
@@ -512,6 +532,28 @@ export default class ItemSheetSD extends foundry.appv1.sheets.ItemSheet {
 			class: false,
 			level: true,
 			patronBoon: true,
+		};
+
+		const talentClass = context.item.system.talentClass || "level";
+		const helpKey = `SHADOWDARK.talent.info.category_help.${talentClass}`;
+		const meta = context.item.flags?.["shadowdark-ptbr-system"]?.talentMeta ?? {};
+		const ancestries = Array.isArray(meta.ancestries) ? meta.ancestries : [];
+		const classes = Array.isArray(meta.classes) ? meta.classes : [];
+		const patrons = Array.isArray(meta.patrons) ? meta.patrons : [];
+		const tables = Array.isArray(meta.tables) ? meta.tables : [];
+
+		context.talentInfo = {
+			categoryHelp: game.i18n.has(helpKey) ? game.i18n.localize(helpKey) : "",
+			ancestries,
+			classes,
+			patrons,
+			tables,
+			hasLinks: ancestries.length > 0 || classes.length > 0 || patrons.length > 0 || tables.length > 0,
+			hasEffects: context.hasEffects,
+			effectNames: context.effectNames,
+			automationText: context.hasEffects
+				? game.i18n.format("SHADOWDARK.talent.info.automation_active", { count: context.effectCount })
+				: game.i18n.localize("SHADOWDARK.talent.info.automation_manual"),
 		};
 	}
 

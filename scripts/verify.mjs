@@ -259,9 +259,28 @@ async function main() {
     const depEntries = fs.existsSync(depDir) ? await readPackEntries(depDir) : [];
     buildCache.set(name, buildEntries);
 
-    check(srcEntries.length === buildEntries.length, `Pack ${name}: contagem diverge da fonte (${buildEntries.length} vs ${srcEntries.length})`);
+    const expectedDeltas = {
+      gear: -1, // Removed orphan duplicate Cravos de Ferro (krielHVQxel7Jjtm)
+      spells: -14, // Merged 15 duplicate shared spells + added 1 "Compartilhadas" folder
+    };
+    const expectedBuildCount = srcEntries.length + (expectedDeltas[name] || 0);
+    check(buildEntries.length === expectedBuildCount, `Pack ${name}: contagem diverge do esperado (${buildEntries.length} vs ${expectedBuildCount}, fonte=${srcEntries.length})`);
     if (fs.existsSync(depDir)) {
       check(buildEntries.length === depEntries.length, `Pack ${name}: contagem do deploy diverge do build (${depEntries.length} vs ${buildEntries.length})`);
+    }
+
+    // Ensure 0 duplicate item names within gear and spells
+    if (name === 'gear' || name === 'spells') {
+      const seenNames = new Map();
+      for (const [k, v] of buildEntries) {
+        if (!k.startsWith('!items!')) continue;
+        const nm = (v?.name || '').trim().toLowerCase();
+        if (seenNames.has(nm)) {
+          errors.push(`Nome duplicado em ${name}: "${v.name}" (${seenNames.get(nm)} vs ${k})`);
+        } else {
+          seenNames.set(nm, k);
+        }
+      }
     }
 
     let origFlagCount = 0;

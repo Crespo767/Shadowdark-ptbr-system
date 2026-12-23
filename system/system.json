@@ -89,7 +89,7 @@
     },
     {
       "name": "class-abilities",
-      "label": "Talentos de Classe",
+      "label": "Habilidades de Classe",
       "system": "shadowdark-ptbr-system",
       "path": "packs/class-abilities",
       "type": "Item",

@@ -21,4 +21,71 @@
 			{{/if}}
 		</div>
 	</div>
+
+	<div class="sd-info-card">
+		{{#if talentInfo.categoryHelp}}
+			<p class="sd-info-hint">{{talentInfo.categoryHelp}}</p>
+		{{/if}}
+
+		<h4>{{localize "SHADOWDARK.talent.info.origin_title"}}</h4>
+		{{#if talentInfo.hasLinks}}
+			{{#if talentInfo.ancestries.length}}
+				<div class="sd-info-row">
+					<span class="sd-info-label">{{localize "SHADOWDARK.talent.info.ancestries"}}:</span>
+					<div class="sd-badge-list">
+						{{#each talentInfo.ancestries as |name|}}
+							<span class="sd-badge">{{name}}</span>
+						{{/each}}
+					</div>
+				</div>
+			{{/if}}
+			{{#if talentInfo.classes.length}}
+				<div class="sd-info-row">
+					<span class="sd-info-label">{{localize "SHADOWDARK.talent.info.classes"}}:</span>
+					<div class="sd-badge-list">
+						{{#each talentInfo.classes as |name|}}
+							<span class="sd-badge">{{name}}</span>
+						{{/each}}
+					</div>
+				</div>
+			{{/if}}
+			{{#if talentInfo.patrons.length}}
+				<div class="sd-info-row">
+					<span class="sd-info-label">{{localize "SHADOWDARK.talent.info.patrons"}}:</span>
+					<div class="sd-badge-list">
+						{{#each talentInfo.patrons as |name|}}
+							<span class="sd-badge">{{name}}</span>
+						{{/each}}
+					</div>
+				</div>
+			{{/if}}
+			{{#if talentInfo.tables.length}}
+				<div class="sd-info-row">
+					<span class="sd-info-label">{{localize "SHADOWDARK.talent.info.tables"}}:</span>
+					<div class="sd-badge-list">
+						{{#each talentInfo.tables as |name|}}
+							<span class="sd-badge sd-badge-muted">{{name}}</span>
+						{{/each}}
+					</div>
+				</div>
+			{{/if}}
+		{{else}}
+			<p class="sd-info-muted">{{localize "SHADOWDARK.talent.info.no_origin"}}</p>
+		{{/if}}
+
+		<h4>{{localize "SHADOWDARK.talent.info.automation_title"}}</h4>
+		<p class="sd-info-text">{{talentInfo.automationText}}</p>
+		{{#if talentInfo.effectNames.length}}
+			<div class="sd-badge-list">
+				{{#each talentInfo.effectNames as |ename|}}
+					<span class="sd-badge sd-badge-accent">{{ename}}</span>
+				{{/each}}
+			</div>
+		{{/if}}
+
+		{{#if descriptionHTML}}
+			<h4>{{localize "SHADOWDARK.talent.info.summary_title"}}</h4>
+			<div class="sd-rule-preview">{{{descriptionHTML}}}</div>
+		{{/if}}
+	</div>
 </section>
