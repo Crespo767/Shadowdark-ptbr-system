@@ -1,0 +1,4201 @@
+{
+  "!items!0McK66FvDi42pjiu": {
+    "_id": "0McK66FvDi42pjiu",
+    "effects": [
+      "Pw5zyo8apyAphCG2"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Stuck"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/traps/trap-jaw-steel.webp",
+    "name": "Condição: Imobilizado",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem não pode se mover até ser libertado.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!2UFWFSeffj7vrSSR": {
+    "_id": "2UFWFSeffj7vrSSR",
+    "effects": [
+      "iTrME6gdEDXnxloZ"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Unconscious"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-body-life-soul-purple.webp",
+    "name": "Condição: Inconsciente",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está inconsciente.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!4OcLCPW1pxzTua7d": {
+    "_id": "4OcLCPW1pxzTua7d",
+    "effects": [
+      "qSuLDWBjPNH2wizr"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Beguiled"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/control/hypnosis-mesmerism-pendulum.webp",
+    "name": "Estado: Seduzido",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem é seduzido.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": 1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!5S5y0GWE2akNYJiq": {
+    "_id": "5S5y0GWE2akNYJiq",
+    "effects": [
+      "iatMWq8uzO8KPaxd"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Drained (6)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condição: Exausto (6)",
+    "system": {
+      "category": "effect",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!6Hd5Dzf2TnXL9Gxs": {
+    "_id": "6Hd5Dzf2TnXL9Gxs",
+    "effects": [
+      "CyZNMVHNjIMTM0g7"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Afraid"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/control/fear-fright-white.webp",
+    "name": "Condição: Amedrontado",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está com medo.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": 1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!74xpXmPIMUYnyt1M": {
+    "_id": "74xpXmPIMUYnyt1M",
+    "effects": [
+      "PAkmxzlF6cIsPNkt"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Life Drain (3)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/hand-light-pink.webp",
+    "name": "Condição: Dreno de Vida (3)",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!7DNtQwX31lpChHZH": {
+    "_id": "7DNtQwX31lpChHZH",
+    "effects": [
+      "jtCuGSncFiHgfNgZ"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Compelled"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/control/energy-stream-link-spiral-white.webp",
+    "name": "Condição: Contido",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está restringido.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!7yyr32LQtbwxDTAF": {
+    "_id": "7yyr32LQtbwxDTAF",
+    "effects": [
+      "8N8VrjrYr7pGris5"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Laughing"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/sonic/scream-wail-shout-teal.webp",
+    "name": "Condição: Rindo",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem fica rindo.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!BcWf0hoWC2DZyaFH": {
+    "_id": "BcWf0hoWC2DZyaFH",
+    "effects": [
+      "iatMWq8uzO8KPaxd"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Drained (5)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condição: Exausto (5)",
+    "system": {
+      "category": "effect",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": 1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!DihIx1S94zeXV3oM": {
+    "_id": "DihIx1S94zeXV3oM",
+    "effects": [
+      "Ck88Wezyv7vfvNGV"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Petrified"
+      }
+    },
+    "folder": null,
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "name": "Condição: Petrificado",
+    "system": {
+      "category": "effect",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!FoXNI5CfBkJOvJ9c": {
+    "_id": "FoXNI5CfBkJOvJ9c",
+    "effects": [
+      "9LKEdqM5gksbj8xV"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Asleep"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/control/sleep-bubble-purple.webp",
+    "name": "Condição: Adormecido",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!GQDiR0cXfb86m83P": {
+    "_id": "GQDiR0cXfb86m83P",
+    "effects": [
+      "iatMWq8uzO8KPaxd"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Drained (4)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condição: Exausto (4)",
+    "system": {
+      "category": "effect",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Grd46xo0lgHLtfVe": {
+    "_id": "Grd46xo0lgHLtfVe",
+    "effects": [
+      "xE08WjX14HjHwSJC"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Blind"
+      }
+    },
+    "folder": null,
+    "img": "icons/creatures/eyes/humanoid-single-blind.webp",
+    "name": "Cegueira",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem cego tem uma desvantagem em tarefas que exigem visão.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!HBDRaw3YhM22PJK2": {
+    "_id": "HBDRaw3YhM22PJK2",
+    "effects": [
+      "PAkmxzlF6cIsPNkt"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Life Drain (2)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/hand-light-pink.webp",
+    "name": "Condição: Dreno de Vida (2)",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!LDzTLiVPs1Qvyrzk": {
+    "_id": "LDzTLiVPs1Qvyrzk",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Invisible"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+    "name": "Condição: Invisível",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está invisível.</p>",
+      "duration": {
+        "type": "rounds",
+        "value": 10
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!MUNwczWej0Bo8x4S": {
+    "_id": "MUNwczWej0Bo8x4S",
+    "effects": [
+      "M044441XNDJq00mV"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Effect: Stimulant"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/perception/eye-tendrils-web-purple.webp",
+    "name": "Efeito: Alterado",
+    "system": {
+      "category": "effect",
+      "description": "<p>@UUID[Compendium.shadowdark-ptbr-system.class-abilities.Item.EhaA5tBROfrws1Kx]</p>",
+      "duration": {
+        "type": "rounds",
+        "value": 10
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!NytuNX2lLUibvXSB": {
+    "_id": "NytuNX2lLUibvXSB",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Banished"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/holy/projectiles-blades-salvo-yellow.webp",
+    "name": "Condição: Banido",
+    "system": {
+      "category": "effect",
+      "description": "",
+      "duration": {
+        "type": "rounds",
+        "value": 5
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!OL2kOP05K96L9JV9": {
+    "_id": "OL2kOP05K96L9JV9",
+    "effects": [
+      "rEjr6iPhgVuFTCWl"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Possessed"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/perception/hand-eye-pink.webp",
+    "name": "Condição: Possuído",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem fica possuído.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!OvpXs6E4W6Ta6LJZ": {
+    "_id": "OvpXs6E4W6Ta6LJZ",
+    "effects": [
+      "38EONK96mLJWmtGS"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Enfeebled (Wis)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Condição: Enfraquecido (SAB)",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está enfraquecido.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!PY16IzWMkbYbGAWJ": {
+    "_id": "PY16IzWMkbYbGAWJ",
+    "effects": [
+      "PAkmxzlF6cIsPNkt"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Disease (4)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/death/skull-poison-green.webp",
+    "name": "Condição: Doença (4)",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!ROTpAUAHx5s4AZZh": {
+    "_id": "ROTpAUAHx5s4AZZh",
+    "effects": [
+      "5Q6foTiBhvvLG7y3"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Paralyzed"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/water/barrier-ice-crystal-wall-faceted-blue.webp",
+    "name": "Condição: Paralizado",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem fica paralisado.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!SQzniFDNODQRLoNi": {
+    "_id": "SQzniFDNODQRLoNi",
+    "effects": [
+      "gbK3h5sv3mNm3v3R"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Stupified"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/water/barrier-ice-water-cube.webp",
+    "name": "Condição: Espantado",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem fica espantado.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!T7PD6qqfanwAMEzo": {
+    "_id": "T7PD6qqfanwAMEzo",
+    "effects": [
+      "h8IoE9DUt8lyCAgQ"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Cursed"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-body-explode-disintegrate.webp",
+    "name": "Estado: Amaldiçoado",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está amaldiçoado</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!WRFmdFxvPhVKXQB2": {
+    "_id": "WRFmdFxvPhVKXQB2",
+    "effects": [
+      "PAkmxzlF6cIsPNkt"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Disease (1)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/death/skull-poison-green.webp",
+    "name": "Condição: Doença (1)",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!XPk44UuWpkKBxyf3": {
+    "_id": "XPk44UuWpkKBxyf3",
+    "effects": [
+      "F7lcubzHfIM4jQDu"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Enfeebled (Cha)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Condição: Enfraquecido (CAR)",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está enfraquecido.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": 1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!dmEiJzqy55xVYfD2": {
+    "_id": "dmEiJzqy55xVYfD2",
+    "effects": [
+      "niI5k5QCYV7npdse"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Enfeebled (Int)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Condição: Enfraquecido (INT)",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está enfraquecido.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!eAWhmC9ZXzjhIa1H": {
+    "_id": "eAWhmC9ZXzjhIa1H",
+    "effects": [
+      "PAkmxzlF6cIsPNkt"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Life Drain (1)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/hand-light-pink.webp",
+    "name": "Condição: Dreno de Vida (1)",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!fDUPAItc64pmW5zM": {
+    "_id": "fDUPAItc64pmW5zM",
+    "effects": [
+      "g02s1plvTDRI6Ido"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Charmed"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/life/heart-shadow-red.webp",
+    "name": "Condição: Enfeitiçado",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem fica encatando e considera a fonte um amigo</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!fHiOjFwljNOeJ2aX": {
+    "_id": "fHiOjFwljNOeJ2aX",
+    "effects": [
+      "iatMWq8uzO8KPaxd"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Drained (1)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condição: Exausto (1)",
+    "system": {
+      "category": "effect",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!fMXSo5UqQD0fedRc": {
+    "_id": "fMXSo5UqQD0fedRc",
+    "effects": [
+      "PAkmxzlF6cIsPNkt"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Disease (2)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/death/skull-poison-green.webp",
+    "name": "Condição: Doença (2)",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!fkb9HwrPEq9mlZbb": {
+    "_id": "fkb9HwrPEq9mlZbb",
+    "effects": [
+      "uBrDknMQigqBcbl0"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Enfeebled (Con)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Condição: Enfraquecido (CON)",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está enfraquecido.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": 1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!iU2qaminUz77BQ0L": {
+    "_id": "iU2qaminUz77BQ0L",
+    "effects": [
+      "7mCWjMOGoEUpJlGc"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Gibbering"
+      }
+    },
+    "folder": null,
+    "img": "icons/creatures/abilities/mouth-teeth-human.webp",
+    "name": "Condição: Balbuciando",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem balbucia.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!jT3yIGZpBlEYa2va": {
+    "_id": "jT3yIGZpBlEYa2va",
+    "effects": [
+      "iatMWq8uzO8KPaxd"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Drained (3)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condição: Exausto (3)",
+    "system": {
+      "category": "effect",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!lsVOr4eduzSNGkVY": {
+    "_id": "lsVOr4eduzSNGkVY",
+    "effects": [
+      "O8bVaWHv6gSA7mPq"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Enfeebled (Dex)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Condição: Enfraquecido (DES)",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está enfraquecido.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": 1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!mqOVlejHMZAvqnn4": {
+    "_id": "mqOVlejHMZAvqnn4",
+    "effects": [
+      "iatMWq8uzO8KPaxd"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Drained (2)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condição: Exausto (2)",
+    "system": {
+      "category": "effect",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": 1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!ov1K3L3kuKj8hCUG": {
+    "_id": "ov1K3L3kuKj8hCUG",
+    "effects": [
+      "O8bVaWHv6gSA7mPq"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Enfeebled (Str)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Condição: Enfraquecido (FOR)",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está enfraquecido.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!pcBuNszkAjGRJ0XX": {
+    "_id": "pcBuNszkAjGRJ0XX",
+    "effects": [
+      "XGGzrINaGvRwwXPC"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Fragile"
+      }
+    },
+    "folder": null,
+    "img": "icons/commodities/bones/bone-broken-grey.webp",
+    "name": "Condição: Fragilizado",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem fica frágil e sofre dano dobrado.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!piycdXLudXTFLG0k": {
+    "_id": "piycdXLudXTFLG0k",
+    "effects": [
+      "LmXXpHviIuB684gX"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Invisible (Stealthy)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+    "name": "Condição: Invisível (Discreto)",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está invisível.</p>",
+      "duration": {
+        "type": "rounds",
+        "value": 3
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!pkvfOgSt7c86e1dw": {
+    "_id": "pkvfOgSt7c86e1dw",
+    "effects": [
+      "PAkmxzlF6cIsPNkt"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Life Drain (4)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/unholy/hand-light-pink.webp",
+    "name": "Condição: Dreno de Vida (4)",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!rW7oltlWDmteEpV7": {
+    "_id": "rW7oltlWDmteEpV7",
+    "effects": [
+      "xyhx2skwDPYWZ20G"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Polymorphed"
+      }
+    },
+    "folder": null,
+    "img": "icons/creatures/mammals/rodent-rat-diseaed-gray.webp",
+    "name": "Condição: Polimorfado",
+    "system": {
+      "category": "condition",
+      "description": "<p>O personagem está polimorfo.</p>",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!rbOmeG3R2mmiiIMT": {
+    "_id": "rbOmeG3R2mmiiIMT",
+    "effects": [
+      "YPYxo5WhLBPCnkRd"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Bug Brain"
+      }
+    },
+    "folder": null,
+    "img": "icons/creatures/invertebrates/centipede-brown.webp",
+    "name": "Estado: Cérebro de inseto",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!vmcHEQWOyX933G1R": {
+    "_id": "vmcHEQWOyX933G1R",
+    "effects": [
+      "3XkiakzqwT78EG4j"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Mesmerized"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/control/hypnosis-mesmerism-pendulum.webp",
+    "name": "Condição: Fascinado",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "focus",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!wDCrj4X7ccqB2jA8": {
+    "_id": "wDCrj4X7ccqB2jA8",
+    "effects": [
+      "PAkmxzlF6cIsPNkt"
+    ],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Condition: Disease (3)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/death/skull-poison-green.webp",
+    "name": "Condição: Doença (3)",
+    "system": {
+      "category": "condition",
+      "description": "",
+      "duration": {
+        "type": "unlimited",
+        "value": -1
+      },
+      "effectPanel": {
+        "show": true
+      },
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "start": {
+        "combatTime": null,
+        "value": 0
+      },
+      "tokenIcon": {
+        "show": true
+      }
+    },
+    "type": "Effect",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items.effects!0McK66FvDi42pjiu.Pw5zyo8apyAphCG2": {
+    "_id": "Pw5zyo8apyAphCG2",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/environment/traps/trap-jaw-steel.webp",
+    "name": "Condition: Stuck",
+    "origin": "Item.0McK66FvDi42pjiu",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!2UFWFSeffj7vrSSR.iTrME6gdEDXnxloZ": {
+    "_id": "iTrME6gdEDXnxloZ",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-body-life-soul-purple.webp",
+    "name": "Condition: Unconscious",
+    "origin": "Item.2UFWFSeffj7vrSSR",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!4OcLCPW1pxzTua7d.qSuLDWBjPNH2wizr": {
+    "_id": "qSuLDWBjPNH2wizr",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/control/hypnosis-mesmerism-pendulum.webp",
+    "name": "Condition: Beguiled",
+    "origin": "Item.4OcLCPW1pxzTua7d",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!5S5y0GWE2akNYJiq.iatMWq8uzO8KPaxd": {
+    "_id": "iatMWq8uzO8KPaxd",
+    "changes": [
+      {
+        "key": "system.abilities.wis.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-6"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": null,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condition: Drained (6)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!6Hd5Dzf2TnXL9Gxs.CyZNMVHNjIMTM0g7": {
+    "_id": "CyZNMVHNjIMTM0g7",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/control/fear-fright-white.webp",
+    "name": "Condition: Afraid",
+    "origin": "Item.6Hd5Dzf2TnXL9Gxs",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!74xpXmPIMUYnyt1M.PAkmxzlF6cIsPNkt": {
+    "_id": "PAkmxzlF6cIsPNkt",
+    "changes": [
+      {
+        "key": "system.abilities.con.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-3"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/hand-light-pink.webp",
+    "name": "Condition: Life Drain (3)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!7DNtQwX31lpChHZH.jtCuGSncFiHgfNgZ": {
+    "_id": "jtCuGSncFiHgfNgZ",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/control/energy-stream-link-spiral-white.webp",
+    "name": "Condition: Compelled",
+    "origin": "Item.7DNtQwX31lpChHZH",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!7yyr32LQtbwxDTAF.8N8VrjrYr7pGris5": {
+    "_id": "8N8VrjrYr7pGris5",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/sonic/scream-wail-shout-teal.webp",
+    "name": "Condition: Laughing",
+    "origin": "Item.7yyr32LQtbwxDTAF",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!BcWf0hoWC2DZyaFH.iatMWq8uzO8KPaxd": {
+    "_id": "iatMWq8uzO8KPaxd",
+    "changes": [
+      {
+        "key": "system.abilities.wis.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-5"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": null,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condition: Drained (5)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!DihIx1S94zeXV3oM.Ck88Wezyv7vfvNGV": {
+    "_id": "Ck88Wezyv7vfvNGV",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "name": "Condition: Petrified",
+    "origin": "Item.XbrayNCUis3pV0XU",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!FoXNI5CfBkJOvJ9c.9LKEdqM5gksbj8xV": {
+    "_id": "9LKEdqM5gksbj8xV",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/control/sleep-bubble-purple.webp",
+    "name": "Condition: Asleep",
+    "origin": "Item.FoXNI5CfBkJOvJ9c",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!GQDiR0cXfb86m83P.iatMWq8uzO8KPaxd": {
+    "_id": "iatMWq8uzO8KPaxd",
+    "changes": [
+      {
+        "key": "system.abilities.wis.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-4"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": null,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condition: Drained (4)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!Grd46xo0lgHLtfVe.xE08WjX14HjHwSJC": {
+    "_id": "xE08WjX14HjHwSJC",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/creatures/eyes/humanoid-single-blind.webp",
+    "name": "Blind",
+    "origin": "Item.Grd46xo0lgHLtfVe",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!HBDRaw3YhM22PJK2.PAkmxzlF6cIsPNkt": {
+    "_id": "PAkmxzlF6cIsPNkt",
+    "changes": [
+      {
+        "key": "system.abilities.con.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-2"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/hand-light-pink.webp",
+    "name": "Condition: Life Drain (2)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!MUNwczWej0Bo8x4S.M044441XNDJq00mV": {
+    "_id": "M044441XNDJq00mV",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": 10,
+      "seconds": null,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/perception/eye-tendrils-web-purple.webp",
+    "name": "Perceiving Advantage",
+    "origin": "Item.E9GhofNgwIJ7N2A4",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!OL2kOP05K96L9JV9.rEjr6iPhgVuFTCWl": {
+    "_id": "rEjr6iPhgVuFTCWl",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/perception/hand-eye-pink.webp",
+    "name": "Condition: Possessed",
+    "origin": "Item.OL2kOP05K96L9JV9",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!OvpXs6E4W6Ta6LJZ.38EONK96mLJWmtGS": {
+    "_id": "38EONK96mLJWmtGS",
+    "changes": [
+      {
+        "key": "system.abilities.wis.value",
+        "mode": 5,
+        "priority": null,
+        "value": "3"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Permanent Ability (Wis)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!PY16IzWMkbYbGAWJ.PAkmxzlF6cIsPNkt": {
+    "_id": "PAkmxzlF6cIsPNkt",
+    "changes": [
+      {
+        "key": "system.abilities.con.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-4"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/death/skull-poison-green.webp",
+    "name": "Condition: Disease (4)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!ROTpAUAHx5s4AZZh.5Q6foTiBhvvLG7y3": {
+    "_id": "5Q6foTiBhvvLG7y3",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/water/barrier-ice-crystal-wall-faceted-blue.webp",
+    "name": "Condition: Paralyzed",
+    "origin": "Item.ROTpAUAHx5s4AZZh",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!SQzniFDNODQRLoNi.gbK3h5sv3mNm3v3R": {
+    "_id": "gbK3h5sv3mNm3v3R",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/water/barrier-ice-water-cube.webp",
+    "name": "Condition: Stupified",
+    "origin": "Item.SQzniFDNODQRLoNi",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!T7PD6qqfanwAMEzo.h8IoE9DUt8lyCAgQ": {
+    "_id": "h8IoE9DUt8lyCAgQ",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-body-explode-disintegrate.webp",
+    "name": "Condition: Cursed",
+    "origin": "Item.T7PD6qqfanwAMEzo",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!WRFmdFxvPhVKXQB2.PAkmxzlF6cIsPNkt": {
+    "_id": "PAkmxzlF6cIsPNkt",
+    "changes": [
+      {
+        "key": "system.abilities.con.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-1"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/death/skull-poison-green.webp",
+    "name": "Condition: Disease (1)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!XPk44UuWpkKBxyf3.F7lcubzHfIM4jQDu": {
+    "_id": "F7lcubzHfIM4jQDu",
+    "changes": [
+      {
+        "key": "system.abilities.cha.value",
+        "mode": 5,
+        "priority": null,
+        "value": "3"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Permanent Ability (Cha)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!dmEiJzqy55xVYfD2.niI5k5QCYV7npdse": {
+    "_id": "niI5k5QCYV7npdse",
+    "changes": [
+      {
+        "key": "system.abilities.int.value",
+        "mode": 5,
+        "priority": null,
+        "value": "3"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Permanent Ability (Int)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!eAWhmC9ZXzjhIa1H.PAkmxzlF6cIsPNkt": {
+    "_id": "PAkmxzlF6cIsPNkt",
+    "changes": [
+      {
+        "key": "system.abilities.con.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-1"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/hand-light-pink.webp",
+    "name": "Condition: Life Drain (1)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!fDUPAItc64pmW5zM.g02s1plvTDRI6Ido": {
+    "_id": "g02s1plvTDRI6Ido",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/life/heart-shadow-red.webp",
+    "name": "Charmed",
+    "origin": "Item.fDUPAItc64pmW5zM",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!fHiOjFwljNOeJ2aX.iatMWq8uzO8KPaxd": {
+    "_id": "iatMWq8uzO8KPaxd",
+    "changes": [
+      {
+        "key": "system.abilities.wis.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-1"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": null,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condition: Drained (1)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!fMXSo5UqQD0fedRc.PAkmxzlF6cIsPNkt": {
+    "_id": "PAkmxzlF6cIsPNkt",
+    "changes": [
+      {
+        "key": "system.abilities.con.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-2"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/death/skull-poison-green.webp",
+    "name": "Condition: Disease (2)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!fkb9HwrPEq9mlZbb.uBrDknMQigqBcbl0": {
+    "_id": "uBrDknMQigqBcbl0",
+    "changes": [
+      {
+        "key": "system.abilities.con.value",
+        "mode": 5,
+        "priority": null,
+        "value": "3"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Permanent Ability (Con)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!iU2qaminUz77BQ0L.7mCWjMOGoEUpJlGc": {
+    "_id": "7mCWjMOGoEUpJlGc",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/creatures/abilities/mouth-teeth-human.webp",
+    "name": "Condition: Gibbering",
+    "origin": "Item.iU2qaminUz77BQ0L",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!jT3yIGZpBlEYa2va.iatMWq8uzO8KPaxd": {
+    "_id": "iatMWq8uzO8KPaxd",
+    "changes": [
+      {
+        "key": "system.abilities.wis.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-3"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": null,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condition: Drained (3)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!lsVOr4eduzSNGkVY.O8bVaWHv6gSA7mPq": {
+    "_id": "O8bVaWHv6gSA7mPq",
+    "changes": [
+      {
+        "key": "system.abilities.dex.value",
+        "mode": 5,
+        "priority": null,
+        "value": "3"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Permanent Ability (Dex)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!mqOVlejHMZAvqnn4.iatMWq8uzO8KPaxd": {
+    "_id": "iatMWq8uzO8KPaxd",
+    "changes": [
+      {
+        "key": "system.abilities.wis.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-2"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": null,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-body-life-soul-green.webp",
+    "name": "Condition: Drained (2)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!ov1K3L3kuKj8hCUG.O8bVaWHv6gSA7mPq": {
+    "_id": "O8bVaWHv6gSA7mPq",
+    "changes": [
+      {
+        "key": "system.abilities.str.value",
+        "mode": 5,
+        "priority": null,
+        "value": "3"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "name": "Permanent Ability (Str)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!pcBuNszkAjGRJ0XX.XGGzrINaGvRwwXPC": {
+    "_id": "XGGzrINaGvRwwXPC",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/commodities/bones/bone-broken-grey.webp",
+    "name": "Condition: Fragile",
+    "origin": "Item.pcBuNszkAjGRJ0XX",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!piycdXLudXTFLG0k.LmXXpHviIuB684gX": {
+    "_id": "LmXXpHviIuB684gX",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": 3,
+      "seconds": null,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+    "name": "Condition: Invisible",
+    "origin": "Item.SMXbMbXcj5hLvTjY",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!pkvfOgSt7c86e1dw.PAkmxzlF6cIsPNkt": {
+    "_id": "PAkmxzlF6cIsPNkt",
+    "changes": [
+      {
+        "key": "system.abilities.con.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-4"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/unholy/hand-light-pink.webp",
+    "name": "Condition: Life Drain (4)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!rW7oltlWDmteEpV7.xyhx2skwDPYWZ20G": {
+    "_id": "xyhx2skwDPYWZ20G",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/creatures/mammals/rodent-rat-diseaed-gray.webp",
+    "name": "Condition: Polymorphed",
+    "origin": "Item.rW7oltlWDmteEpV7",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!rbOmeG3R2mmiiIMT.YPYxo5WhLBPCnkRd": {
+    "_id": "YPYxo5WhLBPCnkRd",
+    "changes": [
+      {
+        "key": "system.abilities.int.value",
+        "mode": 5,
+        "priority": null,
+        "value": "1"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/creatures/invertebrates/centipede-brown.webp",
+    "name": "Condition: Bug Brain",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!vmcHEQWOyX933G1R.3XkiakzqwT78EG4j": {
+    "_id": "3XkiakzqwT78EG4j",
+    "changes": [],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/control/hypnosis-mesmerism-pendulum.webp",
+    "name": "Condition: Mesmerized",
+    "origin": "Item.vmcHEQWOyX933G1R",
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  },
+  "!items.effects!wDCrj4X7ccqB2jA8.PAkmxzlF6cIsPNkt": {
+    "_id": "PAkmxzlF6cIsPNkt",
+    "changes": [
+      {
+        "key": "system.abilities.con.value",
+        "mode": 2,
+        "priority": null,
+        "value": "-3"
+      }
+    ],
+    "description": "",
+    "disabled": false,
+    "duration": {
+      "combat": null,
+      "rounds": null,
+      "seconds": 1,
+      "startRound": null,
+      "startTime": null,
+      "startTurn": null,
+      "turns": null
+    },
+    "flags": {},
+    "img": "icons/magic/death/skull-poison-green.webp",
+    "name": "Condition: Disease (3)",
+    "origin": null,
+    "statuses": [],
+    "system": {},
+    "tint": "#ffffff",
+    "transfer": true,
+    "type": "base",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0
+  }
+}

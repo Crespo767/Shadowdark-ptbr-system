@@ -1,0 +1,534 @@
+{
+  "!folders!PSy2VLMOiI1jkUmn": {
+    "_id": "PSy2VLMOiI1jkUmn",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Raro",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rare"
+      }
+    }
+  },
+  "!folders!aDYnRuOBkR4FXCDR": {
+    "_id": "aDYnRuOBkR4FXCDR",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Comum",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Common"
+      }
+    }
+  },
+  "!items!1iECxGKqGpV3k6VZ": {
+    "_id": "1iECxGKqGpV3k6VZ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Orcish"
+      }
+    },
+    "folder": "aDYnRuOBkR4FXCDR",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Orc",
+    "system": {
+      "description": "<p>Orcs</p>",
+      "properties": [],
+      "rarity": "common",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!DBK9gi6d0SGVlRwv": {
+    "_id": "DBK9gi6d0SGVlRwv",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Dwarvish"
+      }
+    },
+    "folder": "aDYnRuOBkR4FXCDR",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Anão",
+    "system": {
+      "description": "<p>Dwarves</p>",
+      "properties": [],
+      "rarity": "common",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!DQzHvoMWSZ0eiRWP": {
+    "_id": "DQzHvoMWSZ0eiRWP",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Common"
+      }
+    },
+    "folder": "aDYnRuOBkR4FXCDR",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Comum",
+    "system": {
+      "description": "<p>Most humanoids</p>",
+      "properties": [],
+      "rarity": "common",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!EP8NdjL8B5xXK7u9": {
+    "_id": "EP8NdjL8B5xXK7u9",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Celestial"
+      }
+    },
+    "folder": "PSy2VLMOiI1jkUmn",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Celestial",
+    "system": {
+      "description": "<p>Angels</p>",
+      "properties": [],
+      "rarity": "rare",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!FQcnF3JQRw9wL7PN": {
+    "_id": "FQcnF3JQRw9wL7PN",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Thanian"
+      }
+    },
+    "folder": "aDYnRuOBkR4FXCDR",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Thaniano",
+    "system": {
+      "description": "<p>Minotaurs, beastmen, manticores</p>",
+      "properties": [],
+      "rarity": "common",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!FluOqMSSPoS6hT1H": {
+    "_id": "FluOqMSSPoS6hT1H",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Reptilian"
+      }
+    },
+    "folder": "aDYnRuOBkR4FXCDR",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Reptiliano",
+    "system": {
+      "description": "<p>Lizardfolk, viperians</p>",
+      "properties": [],
+      "rarity": "common",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!GVbmj6D47b9lbOHz": {
+    "_id": "GVbmj6D47b9lbOHz",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Draconic"
+      }
+    },
+    "folder": "PSy2VLMOiI1jkUmn",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Dacrônico",
+    "system": {
+      "description": "<p>Dragons</p>",
+      "properties": [],
+      "rarity": "rare",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Lf6kATbC1uNPLnPi": {
+    "_id": "Lf6kATbC1uNPLnPi",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Sylvan"
+      }
+    },
+    "folder": "aDYnRuOBkR4FXCDR",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Silvestre",
+    "system": {
+      "description": "<p>Centaurs, dryads, faeries</p>",
+      "properties": [],
+      "rarity": "common",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!MtNt0wGJ3OaDVl7x": {
+    "_id": "MtNt0wGJ3OaDVl7x",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Merran"
+      }
+    },
+    "folder": "aDYnRuOBkR4FXCDR",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Merrano",
+    "system": {
+      "description": "<p>Merfolk, sahuagin, sirens</p>",
+      "properties": [],
+      "rarity": "common",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!NN9wFGgwk49oOQeN": {
+    "_id": "NN9wFGgwk49oOQeN",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Goblin"
+      }
+    },
+    "folder": "aDYnRuOBkR4FXCDR",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Goblin",
+    "system": {
+      "description": "<p>Bugbears, goblins, hobgoblins</p>",
+      "properties": [],
+      "rarity": "common",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!b5yBrLaRIl7ZEWKu": {
+    "_id": "b5yBrLaRIl7ZEWKu",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Diabolic"
+      }
+    },
+    "folder": "PSy2VLMOiI1jkUmn",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Diabólico",
+    "system": {
+      "description": "<p>Demons, devils</p>",
+      "properties": [],
+      "rarity": "rare",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!hW4BI5ySXhxQiYiV": {
+    "_id": "hW4BI5ySXhxQiYiV",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Giant"
+      }
+    },
+    "folder": "aDYnRuOBkR4FXCDR",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Gigante",
+    "system": {
+      "description": "<p>Giants, ogres, trolls</p>",
+      "properties": [],
+      "rarity": "common",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!ufwua5RXnJXlA0St": {
+    "_id": "ufwua5RXnJXlA0St",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Primordial"
+      }
+    },
+    "folder": "PSy2VLMOiI1jkUmn",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Primordial",
+    "system": {
+      "description": "<p>Elder things, elementals</p>",
+      "properties": [],
+      "rarity": "rare",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!wABiw5UhzG2G8Kpa": {
+    "_id": "wABiw5UhzG2G8Kpa",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Elvish"
+      }
+    },
+    "folder": "aDYnRuOBkR4FXCDR",
+    "img": "icons/tools/scribal/ink-quill-pink.webp",
+    "name": "Élfico",
+    "system": {
+      "description": "<p>Elves</p>",
+      "properties": [],
+      "rarity": "common",
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Language",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  }
+}

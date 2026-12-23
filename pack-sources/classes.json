@@ -1,0 +1,2985 @@
+{
+  "!items!035nuVkU9q2wtMPs": {
+    "_id": "035nuVkU9q2wtMPs",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Wizard"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Mago",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [],
+      "classAbilities": [],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.RQ0vogfVtJGuT9oT",
+      "description": "<p>Adeptos tatuados com runas, sábios usando óculos, e bruxas conjuradoras de chamas que ousam manipular as terríveis forças da magia.</p>",
+      "hitPoints": "d4",
+      "languages": {
+        "common": 2,
+        "fixed": [],
+        "rare": 2,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "spellcasting": {
+        "ability": "int",
+        "baseDifficulty": 10,
+        "class": "",
+        "spellsknown": {
+          "1": {
+            "1": 3,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": 4,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": 4,
+            "2": 1,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": 4,
+            "2": 2,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": 4,
+            "2": 2,
+            "3": 1,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": 4,
+            "2": 3,
+            "3": 2,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": 4,
+            "2": 3,
+            "3": 2,
+            "4": 1,
+            "5": null
+          },
+          "8": {
+            "1": 4,
+            "2": 4,
+            "3": 2,
+            "4": 2,
+            "5": null
+          },
+          "9": {
+            "1": 4,
+            "2": 4,
+            "3": 3,
+            "4": 2,
+            "5": 1
+          },
+          "10": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 2,
+            "5": 2
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.LFMT8qZ6ZL3LvYFM",
+        "Compendium.shadowdark-ptbr-system.talents.Item.Td6iQW4hVJLZLVLi",
+        "Compendium.shadowdark-ptbr-system.talents.Item.VRZxd1xswPr1GaKs"
+      ],
+      "titles": [
+        {
+          "chaotic": "Adepto",
+          "from": 1,
+          "lawful": "Aprendiz",
+          "neutral": "Xamã",
+          "to": 2
+        },
+        {
+          "chaotic": "Canalizador",
+          "from": 3,
+          "lawful": "Conjurador",
+          "neutral": "Vidente",
+          "to": 4
+        },
+        {
+          "chaotic": "Bruxo",
+          "from": 5,
+          "lawful": "Arcanista",
+          "neutral": "Guardião",
+          "to": 6
+        },
+        {
+          "chaotic": "Diabolista",
+          "from": 7,
+          "lawful": "Magista",
+          "neutral": "Sábio",
+          "to": 8
+        },
+        {
+          "chaotic": "Feiticeiro",
+          "from": 9,
+          "lawful": "Arquimago",
+          "neutral": "Druida",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.9eTpsuEuzL3Vaxge",
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!0uVUOXKuX9xfJ600": {
+    "_id": "0uVUOXKuX9xfJ600",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Knight of St. Ydris"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Cavaleiro de São Ydris",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": true,
+      "allMeleeWeapons": true,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.UWp4WkkiaBMSXYPE"
+      ],
+      "classAbilities": [
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.dsFmHTTuERiQePky"
+      ],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.vPME2uXw5RuoKEP8",
+      "description": "<p>Cavaleiros amaldiçoados que trilham o caminho de São Ydris, o Profano, o Possuído. Eles abraçam a escuridão para lutar contra ela, purificando o mal com golpes de aço e feitiçaria proibida.</p>",
+      "hitPoints": "d6",
+      "languages": {
+        "common": 0,
+        "fixed": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.b5yBrLaRIl7ZEWKu"
+        ],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      },
+      "spellcasting": {
+        "ability": "cha",
+        "baseDifficulty": 10,
+        "class": "Compendium.shadowdark-ptbr-system.classes.Item.KGnBAFiTiLHZJUND",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": 1,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": 2,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": 3,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": 3,
+            "2": 1,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": 3,
+            "2": 2,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": 3,
+            "2": 3,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": 3,
+            "2": 3,
+            "3": 1,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": 3,
+            "2": 3,
+            "3": 2,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.59TWYCe5pl1P6Znj",
+        "Compendium.shadowdark-ptbr-system.talents.Item.XRW3jhpTni15hwFc"
+      ],
+      "titles": [
+        {
+          "chaotic": "Traidor",
+          "from": 1,
+          "lawful": "Árbitro",
+          "neutral": "Irmão/Irmã",
+          "to": 2
+        },
+        {
+          "chaotic": "Caído",
+          "from": 3,
+          "lawful": "Executor",
+          "neutral": "Exorcista",
+          "to": 4
+        },
+        {
+          "chaotic": "Perjuro",
+          "from": 5,
+          "lawful": "Cavaleiro Marechal",
+          "neutral": "Cavaleiro Reverendo",
+          "to": 6
+        },
+        {
+          "chaotic": "Renegado",
+          "from": 7,
+          "lawful": "Juiz",
+          "neutral": "Inquisidor",
+          "to": 8
+        },
+        {
+          "chaotic": "Lorde Demônio",
+          "from": 9,
+          "lawful": "Justiceiro",
+          "neutral": "Grande Inquisidor",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.eeVEJexfirwWzOVu"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!112M28Tvi2ju06BE": {
+    "_id": "112M28Tvi2ju06BE",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Bard (Legacy)"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Bardo (Legado)",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.DeqtKQQzI6HTYvV0",
+        "Compendium.shadowdark-ptbr-system.gear.Item.EoTEHXApVDS7rHfw",
+        "Compendium.shadowdark-ptbr-system.gear.Item.UWp4WkkiaBMSXYPE"
+      ],
+      "classAbilities": [
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.jg2sUC3nIAI8sT18",
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.oCNpE6bnZjPIdOO1"
+      ],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.ZzffJkaIfmdPzdE7",
+      "description": "<p>Bardos são viajantes bem-vindos e conselheiros sábios; sua tarefa é proteger e compartilhar o conhecimento que é repassado através das eras.</p>",
+      "hitPoints": "d6",
+      "languages": {
+        "common": 4,
+        "fixed": [],
+        "rare": 1,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "bard-and-ranger"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.3gJPMZ8M4paFtm1n",
+        "Compendium.shadowdark-ptbr-system.talents.Item.J4KYu5M32T81yE1f",
+        "Compendium.shadowdark-ptbr-system.talents.Item.j7nfbsMivwfCVkN0",
+        "Compendium.shadowdark-ptbr-system.talents.Item.Om7QWre7U4Tbh84B"
+      ],
+      "titles": [
+        {
+          "chaotic": "Malandro",
+          "from": 1,
+          "lawful": "Contador de Histórias",
+          "neutral": "Buscador",
+          "to": 2
+        },
+        {
+          "chaotic": "Charlatão",
+          "from": 3,
+          "lawful": "Trovador",
+          "neutral": "Testemunha",
+          "to": 4
+        },
+        {
+          "chaotic": "Satirista",
+          "from": 5,
+          "lawful": "Filósofo",
+          "neutral": "Orador",
+          "to": 6
+        },
+        {
+          "chaotic": "Língua de Prata",
+          "from": 7,
+          "lawful": "Poeta",
+          "neutral": "Voz",
+          "to": 8
+        },
+        {
+          "chaotic": "Arauto da Ruína",
+          "from": 9,
+          "lawful": "Mestre Poeta",
+          "neutral": "Arauto da Verdade",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.9eTpsuEuzL3Vaxge",
+        "Compendium.shadowdark-ptbr-system.gear.Item.brIFMH0sOVmqX02N",
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng",
+        "Compendium.shadowdark-ptbr-system.gear.Item.eeVEJexfirwWzOVu",
+        "Compendium.shadowdark-ptbr-system.gear.Item.jGZyVuFJnW7QcBFX",
+        "Compendium.shadowdark-ptbr-system.gear.Item.KQTWQwznjK80gVEU",
+        "Compendium.shadowdark-ptbr-system.gear.Item.UfHAWj5weH111Bea"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!6LEKsG1HEw3dbo27": {
+    "_id": "6LEKsG1HEw3dbo27",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Level 0"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Nivel 0",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": true,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": true,
+      "armor": [],
+      "classAbilities": [],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": null,
+      "description": "<p>Algumas aventuras começam com PJs de nível 0 — camponeses fracos, que ainda não adquiriram as habilidades necessárias para se tornarem aventureiros. Personagens de nível 0 são frágeis.</p><p>O MJ deve consultar A Provação, na pág. 118, para melhor compreensão.</p><p>Como os personagens de nível 0 têm a sorte de principiante, eles podem utilizar todos os equipamentos até alcançarem o nível 1.</p><p> Personagens de nível 0 começam com:</p><ul><li><p>Atributos, pág. 15.</p></li><li><p>Escolha de ancestralidade, pág. 16.</p></li><li><p>Pontos de vida iguais ao seu modificador de Constituição (mínimo de 1).</p></li><li><p>Antecedente, pág. 26.</p></li><li><p>Escolha de alinhamento, pág. 27.</p></li><li><p>Equipamento inicial, pág. 33.</p></li></ul><p>Personagens de nível 0 alcançam o nível 1 após sobreviverem à sua primeira aventura (veja a pág. 39).</p>",
+      "hitPoints": "",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.uMEh2Cwn7uKjEVSK"
+      ],
+      "titles": [
+        {
+          "chaotic": "",
+          "from": null,
+          "lawful": "",
+          "neutral": "",
+          "to": null
+        }
+      ],
+      "weapons": []
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!7tlVtlk1zbMQz8qF": {
+    "_id": "7tlVtlk1zbMQz8qF",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ras-Godai"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Ras-Godai",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.EoTEHXApVDS7rHfw"
+      ],
+      "classAbilities": [
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.yDByoMchtApfpKcS"
+      ],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.0vRwhfQgvAkzToHN",
+      "description": "<p>Assassinos vestidos de preto que treinam desde a infância em um mosteiro oculto no deserto. Eles ganham seus poderes místicos de uma lendária flor de lótus negra que lhes foi concedida por um demônio.</p>",
+      "hitPoints": "d6",
+      "languages": {
+        "common": 0,
+        "fixed": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.b5yBrLaRIl7ZEWKu"
+        ],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "__not_spellcaster__",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.CpNGUp8xcCZZpeS2",
+        "Compendium.shadowdark-ptbr-system.talents.Item.mOje5GCpl0pQ9WdM",
+        "Compendium.shadowdark-ptbr-system.talents.Item.pOuKrF2CMkxt7EQG"
+      ],
+      "titles": [
+        {
+          "chaotic": "Acólito",
+          "from": 1,
+          "lawful": "Acólito",
+          "neutral": "Acólito",
+          "to": 2
+        },
+        {
+          "chaotic": "Caminho da Sombra",
+          "from": 3,
+          "lawful": "Caminho do Espelho",
+          "neutral": "Caminho do Fogo",
+          "to": 4
+        },
+        {
+          "chaotic": "Monge",
+          "from": 5,
+          "lawful": "Monge",
+          "neutral": "Monge",
+          "to": 6
+        },
+        {
+          "chaotic": "Assassino",
+          "from": 7,
+          "lawful": "Mestre",
+          "neutral": "Lâmina Demoníaca",
+          "to": 8
+        },
+        {
+          "chaotic": "Lótus Negra",
+          "from": 9,
+          "lawful": "Lótus Branca",
+          "neutral": "Lótus Vermelha",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.brIFMH0sOVmqX02N",
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng",
+        "Compendium.shadowdark-ptbr-system.gear.Item.DKBDkJ3LcRv8scLv",
+        "Compendium.shadowdark-ptbr-system.gear.Item.FkcwP4cmpdM5pcOm",
+        "Compendium.shadowdark-ptbr-system.gear.Item.iMu2tHuqGfJ7XjsS",
+        "Compendium.shadowdark-ptbr-system.gear.Item.LW3MgxeOaEPPaiY2",
+        "Compendium.shadowdark-ptbr-system.gear.Item.sDHZZx1xaCRPmhXY"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!C6wkCa2w5dlgSq7f": {
+    "_id": "C6wkCa2w5dlgSq7f",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Thief"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Ladrão",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.EoTEHXApVDS7rHfw",
+        "Compendium.shadowdark-ptbr-system.gear.Item.UDyHeJCreIFZ9y2I"
+      ],
+      "classAbilities": [],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.sLMGErVzVfKaLW7r",
+      "description": "<p>Assassinos que se esgueiram por telhados, vigaristas sorridentes ou escaladores encapuzados que podem arrancar uma pedra preciosa das garras de um demônio adormecido e vendê-la pelo dobro de seu preço.</p>",
+      "hitPoints": "d4",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "__not_spellcaster__",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.KLDZKFY6SrqQKSva",
+        "Compendium.shadowdark-ptbr-system.talents.Item.TiaXUSTLoJpjfyxD"
+      ],
+      "titles": [
+        {
+          "chaotic": "Rufião",
+          "from": 1,
+          "lawful": "Malandro",
+          "neutral": "Bandoleiro",
+          "to": 2
+        },
+        {
+          "chaotic": "Degolador",
+          "from": 3,
+          "lawful": "Assaltante",
+          "neutral": "Fora da Lei",
+          "to": 4
+        },
+        {
+          "chaotic": "Sombra",
+          "from": 5,
+          "lawful": "Trapaceiro",
+          "neutral": "Ladino",
+          "to": 6
+        },
+        {
+          "chaotic": "Assassino",
+          "from": 7,
+          "lawful": "Subchefe",
+          "neutral": "Renegado",
+          "to": 8
+        },
+        {
+          "chaotic": "Fantasma",
+          "from": 9,
+          "lawful": "Chefe",
+          "neutral": "Rei/Rainha dos Bandidos",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng",
+        "Compendium.shadowdark-ptbr-system.gear.Item.eeVEJexfirwWzOVu",
+        "Compendium.shadowdark-ptbr-system.gear.Item.JM2XN855QYNhgtre",
+        "Compendium.shadowdark-ptbr-system.gear.Item.KQTWQwznjK80gVEU",
+        "Compendium.shadowdark-ptbr-system.gear.Item.UfHAWj5weH111Bea"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!KGnBAFiTiLHZJUND": {
+    "_id": "KGnBAFiTiLHZJUND",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Witch"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Bruxa",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.EoTEHXApVDS7rHfw"
+      ],
+      "classAbilities": [],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.fifOKQmilp9Y45lf",
+      "description": "<p>Velhas recurvadas, resmungando em cima de caldeirões, xamãs sujos de sangue e argila entoando canções, e donzelas exiladas de olhos brancos que veem segredos e presságios.</p>",
+      "hitPoints": "d4",
+      "languages": {
+        "common": 0,
+        "fixed": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.b5yBrLaRIl7ZEWKu",
+          "Compendium.shadowdark-ptbr-system.languages.Item.Lf6kATbC1uNPLnPi",
+          "Compendium.shadowdark-ptbr-system.languages.Item.ufwua5RXnJXlA0St"
+        ],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      },
+      "spellcasting": {
+        "ability": "cha",
+        "baseDifficulty": 10,
+        "class": "",
+        "spellsknown": {
+          "1": {
+            "1": 3,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": 4,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": 4,
+            "2": 1,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": 4,
+            "2": 2,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": 4,
+            "2": 2,
+            "3": 1,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": 4,
+            "2": 3,
+            "3": 2,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": 4,
+            "2": 3,
+            "3": 2,
+            "4": 1,
+            "5": null
+          },
+          "8": {
+            "1": 4,
+            "2": 4,
+            "3": 2,
+            "4": 2,
+            "5": null
+          },
+          "9": {
+            "1": 4,
+            "2": 4,
+            "3": 3,
+            "4": 2,
+            "5": 1
+          },
+          "10": {
+            "1": 4,
+            "2": 4,
+            "3": 4,
+            "4": 2,
+            "5": 2
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.7XtnCM9VdxVmh6D3",
+        "Compendium.shadowdark-ptbr-system.talents.Item.uO91xIibpFDLiPSF"
+      ],
+      "titles": [
+        {
+          "chaotic": "Sussurradora",
+          "from": 1,
+          "lawful": "Vidente",
+          "neutral": "Xamã",
+          "to": 2
+        },
+        {
+          "chaotic": "Praguejante",
+          "from": 3,
+          "lawful": "Adivinha",
+          "neutral": "Conjuradora",
+          "to": 4
+        },
+        {
+          "chaotic": "Megera/Ancião",
+          "from": 5,
+          "lawful": "Profeta",
+          "neutral": "Clarividente",
+          "to": 6
+        },
+        {
+          "chaotic": "Velha/Tio",
+          "from": 7,
+          "lawful": "A Sábia",
+          "neutral": "Médium",
+          "to": 8
+        },
+        {
+          "chaotic": "Baba",
+          "from": 9,
+          "lawful": "Baba",
+          "neutral": "Baba",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.9eTpsuEuzL3Vaxge",
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Ox27sOstCqZfKIBI": {
+    "_id": "Ox27sOstCqZfKIBI",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Pit Fighter"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Lutador de Arena",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": true,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.EoTEHXApVDS7rHfw",
+        "Compendium.shadowdark-ptbr-system.gear.Item.UWp4WkkiaBMSXYPE"
+      ],
+      "classAbilities": [
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.6snDwCm38HjvO1uv",
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.z5uKTDf4wtkipQ4s"
+      ],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.owING8sYmiI43Od0",
+      "description": "<p>Guerreiros ensanguentados rodeando uns aos outros em uma arena barulhenta, bandidos do deserto cheios de cicatrizes duelando pelo direito de liderar sua gangue, ou ousados valentões de taverna que nunca recusam um desafio.</p>",
+      "hitPoints": "d8",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "__not_spellcaster__",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.bjZGm9FtinFh2ltV",
+        "Compendium.shadowdark-ptbr-system.talents.Item.bOzxndFquBDYnQRz",
+        "Compendium.shadowdark-ptbr-system.talents.Item.oB9wBu7jggoRpHcK",
+        "Compendium.shadowdark-ptbr-system.talents.Item.T0wlSdIulbrDOKoZ"
+      ],
+      "titles": [
+        {
+          "chaotic": "Arruaceiro",
+          "from": 1,
+          "lawful": "Novato",
+          "neutral": "Azarão",
+          "to": 2
+        },
+        {
+          "chaotic": "Valentão",
+          "from": 3,
+          "lawful": "Gladiador",
+          "neutral": "Revelação",
+          "to": 4
+        },
+        {
+          "chaotic": "Canalha",
+          "from": 5,
+          "lawful": "Herói",
+          "neutral": "Coringa",
+          "to": 6
+        },
+        {
+          "chaotic": "Vilão",
+          "from": 7,
+          "lawful": "Campeão",
+          "neutral": "Vencedor",
+          "to": 8
+        },
+        {
+          "chaotic": "Lenda",
+          "from": 9,
+          "lawful": "Lenda",
+          "neutral": "Lenda",
+          "to": 10
+        }
+      ],
+      "weapons": []
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!SIEizdu3Jv9DHY1m": {
+    "_id": "SIEizdu3Jv9DHY1m",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ranger"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Ranger",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.DeqtKQQzI6HTYvV0",
+        "Compendium.shadowdark-ptbr-system.gear.Item.EoTEHXApVDS7rHfw"
+      ],
+      "classAbilities": [
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.Ussun0GbRMiJZ8vP",
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.i8PZF77jaVDkCE6n",
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.3fck7HFRfDywsjQk",
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.UzSmg3aLstFcNsUa",
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.EhaA5tBROfrws1Kx"
+      ],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.PPsLlxyDTbhy1aRI",
+      "description": "<p>Rastreadores habilidosos, andarilhos furtivos e guerreiros incomparáveis que têm as terras selvagens como lar.</p>",
+      "hitPoints": "d8",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "bard-and-ranger"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "__not_spellcaster__",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.cUz7U8n0amQd5QQM",
+        "Compendium.shadowdark-ptbr-system.talents.Item.ZjCvQZ7k4hBa9y2I"
+      ],
+      "titles": [
+        {
+          "chaotic": "Encapuzado",
+          "from": 1,
+          "lawful": "Andarilho",
+          "neutral": "Estrangeiro",
+          "to": 2
+        },
+        {
+          "chaotic": "Fora da Lei",
+          "from": 3,
+          "lawful": "Caminhante",
+          "neutral": "Viajante",
+          "to": 4
+        },
+        {
+          "chaotic": "Fugitivo",
+          "from": 5,
+          "lawful": "Guaridão",
+          "neutral": "Forasteiro",
+          "to": 6
+        },
+        {
+          "chaotic": "Exilado",
+          "from": 7,
+          "lawful": "Protetor",
+          "neutral": "Recluso",
+          "to": 8
+        },
+        {
+          "chaotic": "Pária",
+          "from": 9,
+          "lawful": "Sentinela",
+          "neutral": "Eremita",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.9eTpsuEuzL3Vaxge",
+        "Compendium.shadowdark-ptbr-system.gear.Item.brIFMH0sOVmqX02N",
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng",
+        "Compendium.shadowdark-ptbr-system.gear.Item.GzA5T0aewhouRsa3",
+        "Compendium.shadowdark-ptbr-system.gear.Item.KQTWQwznjK80gVEU",
+        "Compendium.shadowdark-ptbr-system.gear.Item.UfHAWj5weH111Bea",
+        "Compendium.shadowdark-ptbr-system.gear.Item.ZPUhNMmwXXrtbCXi"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!WWzTbubXXXfl2vXY": {
+    "_id": "WWzTbubXXXfl2vXY",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Basilisk Warrior"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Combatente Basilisco",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [],
+      "classAbilities": [
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.Jkl9j4RZ2WYy0Gmd"
+      ],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.khLpCbi8HThFjy9a",
+      "description": "<p>Combatentes de olhos ardentes que cobrem a própria pele com lama e pedra. Seu estilo de combate ancestral imita a postura régia e os golpes ferozes de um basilisco.</p>",
+      "hitPoints": "1d8",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-4"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "__not_spellcaster__",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.BarVISFqT8lpSQ0W",
+        "Compendium.shadowdark-ptbr-system.talents.Item.RyaDaPST58N9e7aJ",
+        "Compendium.shadowdark-ptbr-system.talents.Item.sb3i47Vr6bthh48x"
+      ],
+      "titles": [
+        {
+          "chaotic": "Combatente de Pedra",
+          "from": 1,
+          "lawful": "Combatente de Pedra",
+          "neutral": "Combatente de Pedra",
+          "to": 2
+        },
+        {
+          "chaotic": "Pedra Afiada",
+          "from": 3,
+          "lawful": "Pedra Forte",
+          "neutral": "Pedra Silenciosa",
+          "to": 4
+        },
+        {
+          "chaotic": "Matador",
+          "from": 5,
+          "lawful": "Protetor",
+          "neutral": "Vigilante",
+          "to": 6
+        },
+        {
+          "chaotic": "Serpente da Lua",
+          "from": 7,
+          "lawful": "Serpente do Sol",
+          "neutral": "Serpente do Céu",
+          "to": 8
+        },
+        {
+          "chaotic": "Basilisco Obsidiana",
+          "from": 9,
+          "lawful": "Basilisco Âmbar",
+          "neutral": "Basilisco Safira",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.brIFMH0sOVmqX02N",
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng",
+        "Compendium.shadowdark-ptbr-system.gear.Item.dILnVh0uKk3lRjbH",
+        "Compendium.shadowdark-ptbr-system.gear.Item.JM2XN855QYNhgtre",
+        "Compendium.shadowdark-ptbr-system.gear.Item.YFoaXoW5JCM4z768"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!fEWU4eBsIyUygRJG": {
+    "_id": "fEWU4eBsIyUygRJG",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Sea Wolf"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Lobo do Mar",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.DeqtKQQzI6HTYvV0",
+        "Compendium.shadowdark-ptbr-system.gear.Item.EoTEHXApVDS7rHfw",
+        "Compendium.shadowdark-ptbr-system.gear.Item.UWp4WkkiaBMSXYPE"
+      ],
+      "classAbilities": [],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.r87J1r4hXVNnPDUK",
+      "description": "<p>Invasores dos mares que percorrem as ilhas em busca de pilhagem em dracares com cabeça de dragão. Quando a trombeta de guerra soa, eles se tornam ferozes berserks e donzelas do escudo que desejam agradar aos seus deuses com uma morte honrosa.</p>",
+      "hitPoints": "d8",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "__not_spellcaster__",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.0xDRcHPPcmO5NHOG",
+        "Compendium.shadowdark-ptbr-system.talents.Item.A8Siwy6S27LwEkx5",
+        "Compendium.shadowdark-ptbr-system.talents.Item.KMMpRWDsIybiDW7u"
+      ],
+      "titles": [
+        {
+          "chaotic": "Escória",
+          "from": 1,
+          "lawful": "Povo Livre",
+          "neutral": "Errante",
+          "to": 2
+        },
+        {
+          "chaotic": "Invasor",
+          "from": 3,
+          "lawful": "Escudeiro",
+          "neutral": "Explorador",
+          "to": 4
+        },
+        {
+          "chaotic": "Saqueador",
+          "from": 5,
+          "lawful": "Tano",
+          "neutral": "Aventureiro",
+          "to": 6
+        },
+        {
+          "chaotic": "Conquistador",
+          "from": 7,
+          "lawful": "Jarl",
+          "neutral": "Renomado",
+          "to": 8
+        },
+        {
+          "chaotic": "Usurpador",
+          "from": 9,
+          "lawful": "Rei/Rainha",
+          "neutral": "Lendário",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.3DxwBvjceq0FxcsC",
+        "Compendium.shadowdark-ptbr-system.gear.Item.9Pnhl6SOsbf6qDmt",
+        "Compendium.shadowdark-ptbr-system.gear.Item.brIFMH0sOVmqX02N",
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng",
+        "Compendium.shadowdark-ptbr-system.gear.Item.GzA5T0aewhouRsa3",
+        "Compendium.shadowdark-ptbr-system.gear.Item.ZPUhNMmwXXrtbCXi"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!hO7KrvqDRH6kvftJ": {
+    "_id": "hO7KrvqDRH6kvftJ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Fighter"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Guerreiro",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": true,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": true,
+      "armor": [],
+      "classAbilities": [],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.dExHo4P85MgpwHd9",
+      "description": "<p>Gladiadores ensanguentados usando armaduras amassadas, duelistas acrobáticos com suas espadas de arremesso, ou arqueiros élficos de visão aguçada que forjam suas lendas com aço e coragem.</p>",
+      "hitPoints": "d8",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "__not_spellcaster__",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.DGZqkVUtcmxejdm1",
+        "Compendium.shadowdark-ptbr-system.talents.Item.F0NXUJcnBOYKzhMi"
+      ],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.5bpWuaT0KTNzuzCu",
+        "Compendium.shadowdark-ptbr-system.talents.Item.7JTDRLtHc6FOrIEc"
+      ],
+      "titles": [
+        {
+          "chaotic": "Valete",
+          "from": 1,
+          "lawful": "Escudeiro",
+          "neutral": "Guerreiro",
+          "to": 2
+        },
+        {
+          "chaotic": "Bandido",
+          "from": 3,
+          "lawful": "Ginete",
+          "neutral": "Bárbaro",
+          "to": 4
+        },
+        {
+          "chaotic": "Matador",
+          "from": 5,
+          "lawful": "Cavaleiro",
+          "neutral": "Berserk",
+          "to": 6
+        },
+        {
+          "chaotic": "Saqueador",
+          "from": 7,
+          "lawful": "Barão",
+          "neutral": "Chefe de Guerra",
+          "to": 8
+        },
+        {
+          "chaotic": "Senhor da Guerra",
+          "from": 9,
+          "lawful": "Lorde/Dama",
+          "neutral": "Líder",
+          "to": 10
+        }
+      ],
+      "weapons": []
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!nFz0c666A4wUcBNS": {
+    "_id": "nFz0c666A4wUcBNS",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Desert Rider"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Cavaleiro do Deserto",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.EoTEHXApVDS7rHfw",
+        "Compendium.shadowdark-ptbr-system.gear.Item.UWp4WkkiaBMSXYPE"
+      ],
+      "classAbilities": [
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.Ecajh7eY7lBEHuMv"
+      ],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.vwwDlzGjfaiM0R4S",
+      "description": "<p>Bárbaros uivantes rugindo pela areia em cavalos selvagens, espiões élficos empunhando lâminas curvas sobre camelos prateados, ou bandidos envoltos em sedas coloridas e galopando em esguios garanhões do deserto.</p>",
+      "hitPoints": "d8",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "__not_spellcaster__",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.6tUOlXmD8WspE6UI",
+        "Compendium.shadowdark-ptbr-system.talents.Item.fXOG1tWCuBTQdgEl"
+      ],
+      "titles": [
+        {
+          "chaotic": "Bandido",
+          "from": 1,
+          "lawful": "Batedor",
+          "neutral": "Rato",
+          "to": 2
+        },
+        {
+          "chaotic": "Bandoleiro",
+          "from": 3,
+          "lawful": "Corredor das Areias",
+          "neutral": "Raposa",
+          "to": 4
+        },
+        {
+          "chaotic": "Invasor",
+          "from": 5,
+          "lawful": "Pioneiro",
+          "neutral": "Lobo",
+          "to": 6
+        },
+        {
+          "chaotic": "Praga",
+          "from": 7,
+          "lawful": "Vento Veloz",
+          "neutral": "Tigre",
+          "to": 8
+        },
+        {
+          "chaotic": "Rei/Rainha dos Bandidos",
+          "from": 9,
+          "lawful": "Corredor da Tempestade",
+          "neutral": "Dragão",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.4nmzFv43ua8nZDS7",
+        "Compendium.shadowdark-ptbr-system.gear.Item.B3ZPeUtbChN8lrDm",
+        "Compendium.shadowdark-ptbr-system.gear.Item.brIFMH0sOVmqX02N",
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng",
+        "Compendium.shadowdark-ptbr-system.gear.Item.DKBDkJ3LcRv8scLv",
+        "Compendium.shadowdark-ptbr-system.gear.Item.GgSheZNm2cOQYpZP",
+        "Compendium.shadowdark-ptbr-system.gear.Item.JM2XN855QYNhgtre",
+        "Compendium.shadowdark-ptbr-system.gear.Item.UfHAWj5weH111Bea",
+        "Compendium.shadowdark-ptbr-system.gear.Item.ZPUhNMmwXXrtbCXi"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!oZWzXx1WRLg286zD": {
+    "_id": "oZWzXx1WRLg286zD",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Priest"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Sacerdote",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": true,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [],
+      "classAbilities": [],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.CtkKBhsOpV1v5YjX",
+      "description": "<p>Templários cruzados, xamãs proféticos, ou fanáticos com olhos enlouquecidos que empunham o poder de seus deuses para expurgar os impuros.</p>",
+      "hitPoints": "d6",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 1,
+        "selectOptions": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.b5yBrLaRIl7ZEWKu",
+          "Compendium.shadowdark-ptbr-system.languages.Item.EP8NdjL8B5xXK7u9",
+          "Compendium.shadowdark-ptbr-system.languages.Item.ufwua5RXnJXlA0St"
+        ]
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      },
+      "spellcasting": {
+        "ability": "wis",
+        "baseDifficulty": 10,
+        "class": "",
+        "spellsknown": {
+          "1": {
+            "1": 2,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": 3,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": 3,
+            "2": 1,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": 3,
+            "2": 2,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": 3,
+            "2": 2,
+            "3": 1,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": 3,
+            "2": 2,
+            "3": 2,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": 3,
+            "2": 3,
+            "3": 2,
+            "4": 1,
+            "5": null
+          },
+          "8": {
+            "1": 3,
+            "2": 3,
+            "3": 2,
+            "4": 2,
+            "5": null
+          },
+          "9": {
+            "1": 3,
+            "2": 3,
+            "3": 2,
+            "4": 2,
+            "5": 1
+          },
+          "10": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 2,
+            "5": 2
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.EYRxfb5BUEzH1w3b",
+        "Compendium.shadowdark-ptbr-system.talents.Item.LfHTnYW8I65x8Y31",
+        "Compendium.shadowdark-ptbr-system.talents.Item.QxhyKNW4aDQqolMi"
+      ],
+      "titles": [
+        {
+          "chaotic": "Iniciado",
+          "from": 1,
+          "lawful": "Acólito",
+          "neutral": "Rastreador",
+          "to": 2
+        },
+        {
+          "chaotic": "Fanático",
+          "from": 3,
+          "lawful": "Cruzado",
+          "neutral": "Invocador",
+          "to": 4
+        },
+        {
+          "chaotic": "Cultista",
+          "from": 5,
+          "lawful": "Templário",
+          "neutral": "Arúspice",
+          "to": 6
+        },
+        {
+          "chaotic": "Carrasco",
+          "from": 7,
+          "lawful": "Campeão",
+          "neutral": "Místico",
+          "to": 8
+        },
+        {
+          "chaotic": "Cavaleiro do Caos",
+          "from": 9,
+          "lawful": "Paladino",
+          "neutral": "Oráculo",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.9eTpsuEuzL3Vaxge",
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng",
+        "Compendium.shadowdark-ptbr-system.gear.Item.eeVEJexfirwWzOVu",
+        "Compendium.shadowdark-ptbr-system.gear.Item.jGZyVuFJnW7QcBFX",
+        "Compendium.shadowdark-ptbr-system.gear.Item.JM2XN855QYNhgtre",
+        "Compendium.shadowdark-ptbr-system.gear.Item.z98LNu4yOIe1B1eg",
+        "Compendium.shadowdark-ptbr-system.gear.Item.ZPUhNMmwXXrtbCXi"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!waXnHdAHSHSo0dQI": {
+    "_id": "waXnHdAHSHSo0dQI",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Warlock"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Profanador",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.DeqtKQQzI6HTYvV0",
+        "Compendium.shadowdark-ptbr-system.gear.Item.EoTEHXApVDS7rHfw",
+        "Compendium.shadowdark-ptbr-system.gear.Item.UWp4WkkiaBMSXYPE"
+      ],
+      "classAbilities": [],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.xM3hghlK5nvo46Vo",
+      "description": "<p>Guerreiros uivantes com dentes afiados, arautos do Juízo Final pregando sobre a Dissolução com olhar selvagem, e caçadores de histórias encapuzados escondendo suas Marcas de Shune.</p>",
+      "hitPoints": "d6",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 1,
+        "selectOptions": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.b5yBrLaRIl7ZEWKu",
+          "Compendium.shadowdark-ptbr-system.languages.Item.EP8NdjL8B5xXK7u9",
+          "Compendium.shadowdark-ptbr-system.languages.Item.GVbmj6D47b9lbOHz",
+          "Compendium.shadowdark-ptbr-system.languages.Item.Lf6kATbC1uNPLnPi",
+          "Compendium.shadowdark-ptbr-system.languages.Item.ufwua5RXnJXlA0St"
+        ]
+      },
+      "patron": {
+        "required": true,
+        "startingBoons": 1
+      },
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      },
+      "spellcasting": {
+        "ability": "",
+        "baseDifficulty": 10,
+        "class": "__not_spellcaster__",
+        "spellsknown": {
+          "1": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "8": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "9": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "10": {
+            "1": null,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.4pcEgD8oLA5euovK",
+        "Compendium.shadowdark-ptbr-system.talents.Item.QqkXMqBROibRbKd3"
+      ],
+      "titles": [
+        {
+          "chaotic": "Marcado",
+          "from": 1,
+          "lawful": "Favorecido",
+          "neutral": "Escolhido",
+          "to": 2
+        },
+        {
+          "chaotic": "Fanático",
+          "from": 3,
+          "lawful": "Arauto",
+          "neutral": "Canalizador",
+          "to": 4
+        },
+        {
+          "chaotic": "Ocultista",
+          "from": 5,
+          "lawful": "Eminente",
+          "neutral": "Profetizado",
+          "to": 6
+        },
+        {
+          "chaotic": "Campeão",
+          "from": 7,
+          "lawful": "Exaltado",
+          "neutral": "Transcendente",
+          "to": 8
+        },
+        {
+          "chaotic": "Precursor",
+          "from": 9,
+          "lawful": "Encarnação",
+          "neutral": "Avatar",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng",
+        "Compendium.shadowdark-ptbr-system.gear.Item.eeVEJexfirwWzOVu",
+        "Compendium.shadowdark-ptbr-system.gear.Item.jGZyVuFJnW7QcBFX",
+        "Compendium.shadowdark-ptbr-system.gear.Item.JM2XN855QYNhgtre",
+        "Compendium.shadowdark-ptbr-system.gear.Item.ZPUhNMmwXXrtbCXi"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!xdjod5gPhNPIkLth": {
+    "_id": "xdjod5gPhNPIkLth",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Seer"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "name": "Vidente",
+    "system": {
+      "alignment": "neutral",
+      "allArmor": false,
+      "allMeleeWeapons": false,
+      "allRangedWeapons": false,
+      "allWeapons": false,
+      "armor": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.EoTEHXApVDS7rHfw"
+      ],
+      "classAbilities": [
+        "Compendium.shadowdark-ptbr-system.class-abilities.Item.pRO1kFMnFkkcYOgC"
+      ],
+      "classAbilityChoiceCount": 0,
+      "classAbilityChoices": [],
+      "classTalentTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.XU4gJD2AK8FCeEZh",
+      "description": "<p>Oráculos sinistros com odor de fumaça e sangue. Eles desvendam os sussurros dos deuses ao ler as runas, os ossos e as estrelas. Seus conhecimentos sobre o destino lhes permitem moldá-lo.</p>",
+      "hitPoints": "d6",
+      "languages": {
+        "common": 0,
+        "fixed": [],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "patron": {
+        "required": false,
+        "startingBoons": 0
+      },
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      },
+      "spellcasting": {
+        "ability": "wis",
+        "baseDifficulty": 10,
+        "class": "",
+        "spellsknown": {
+          "1": {
+            "1": 1,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "2": {
+            "1": 2,
+            "2": null,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "3": {
+            "1": 2,
+            "2": 1,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "4": {
+            "1": 2,
+            "2": 2,
+            "3": null,
+            "4": null,
+            "5": null
+          },
+          "5": {
+            "1": 2,
+            "2": 2,
+            "3": 1,
+            "4": null,
+            "5": null
+          },
+          "6": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": null,
+            "5": null
+          },
+          "7": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 1,
+            "5": null
+          },
+          "8": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": null
+          },
+          "9": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 1
+          },
+          "10": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          }
+        }
+      },
+      "talentChoiceCount": 0,
+      "talentChoices": [],
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.Az2fXCwgo5C3x2X7",
+        "Compendium.shadowdark-ptbr-system.talents.Item.Qu0KqU3KzzRS1oer",
+        "Compendium.shadowdark-ptbr-system.talents.Item.SsgeL6OKpvpltElv"
+      ],
+      "titles": [
+        {
+          "chaotic": "Bruxo da Sebe",
+          "from": 1,
+          "lawful": "Guia",
+          "neutral": "Adivinho",
+          "to": 2
+        },
+        {
+          "chaotic": "Sussurrador",
+          "from": 3,
+          "lawful": "Encantador",
+          "neutral": "Entoador",
+          "to": 4
+        },
+        {
+          "chaotic": "Leitor de Ossos",
+          "from": 5,
+          "lawful": "Leitor de Runas",
+          "neutral": "Leitor de Estrelas",
+          "to": 6
+        },
+        {
+          "chaotic": "O Temido",
+          "from": 7,
+          "lawful": "O Sábio",
+          "neutral": "O Abençoado",
+          "to": 8
+        },
+        {
+          "chaotic": "Vidente de Loki",
+          "from": 9,
+          "lawful": "Vidente de Odin",
+          "neutral": "Vidente de Freya",
+          "to": 10
+        }
+      ],
+      "weapons": [
+        "Compendium.shadowdark-ptbr-system.gear.Item.brIFMH0sOVmqX02N",
+        "Compendium.shadowdark-ptbr-system.gear.Item.C3mc5OlKPSJNMrng",
+        "Compendium.shadowdark-ptbr-system.gear.Item.P4aAkDkgwR9zcATw"
+      ]
+    },
+    "type": "Class",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  }
+}

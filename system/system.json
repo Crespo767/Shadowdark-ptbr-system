@@ -1,0 +1,338 @@
+{
+  "id": "shadowdark-ptbr-system",
+  "title": "Shadowdark-ptbr-system",
+  "description": "Sistema Shadowdark RPG em Português do Brasil (PT-BR) nativo para Foundry VTT.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "url": "https://github.com/Crespo767/Shadowdark-ptbr-system",
+  "manifest": "",
+  "download": "",
+  "authors": [
+    {
+      "name": "Shadowdark-ptbr-system"
+    },
+    {
+      "name": "Paul Maskelyne (código-base MIT)"
+    },
+    {
+      "name": "Luiz Bertoni & colaboradores (tradução PT-BR)"
+    }
+  ],
+  "esmodules": [
+    "shadowdark.mjs"
+  ],
+  "documentTypes": {
+    "Actor": {
+      "Player": {},
+      "NPC": {},
+      "Light": {}
+    },
+    "Item": {
+      "Ancestry": {},
+      "Armor": {},
+      "Background": {},
+      "Basic": {},
+      "Boon": {},
+      "Class": {},
+      "Class Ability": {},
+      "Deity": {},
+      "Effect": {},
+      "Gem": {},
+      "Language": {},
+      "NPC Attack": {},
+      "NPC Special Attack": {},
+      "NPC Feature": {},
+      "Patron": {},
+      "Potion": {},
+      "Property": {},
+      "Scroll": {},
+      "Spell": {},
+      "Talent": {},
+      "Wand": {},
+      "Weapon": {}
+    }
+  },
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "i18n/pt-BR.json"
+    },
+    {
+      "lang": "en",
+      "name": "English (PT-BR)",
+      "path": "i18n/pt-BR.json"
+    }
+  ],
+  "styles": [
+    "css/shadowdark.css"
+  ],
+  "packs": [
+    {
+      "name": "ancestries",
+      "label": "Ancestralidades",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/ancestries",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "backgrounds",
+      "label": "Antecedentes",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/backgrounds",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "class-abilities",
+      "label": "Talentos de Classe",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/class-abilities",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "classes",
+      "label": "Classes",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/classes",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "conditions",
+      "label": "Condições",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/conditions",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "documentation",
+      "label": "Documentação",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/documentation",
+      "type": "JournalEntry",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "gear",
+      "label": "Equipamento",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/gear",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "languages",
+      "label": "Idiomas",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/languages",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "macros",
+      "label": "Macros",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/macros",
+      "type": "Macro",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "magic-items",
+      "label": "Itens Mágicos",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/magic-items",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "monsters",
+      "label": "Monstros",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/monsters",
+      "type": "Actor",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "patrons-and-deities",
+      "label": "Patronos e Divindades",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/patrons-and-deities",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "properties",
+      "label": "Propriedades",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/properties",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "quickstart-adventures",
+      "label": "Aventuras do Guia Rápido",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/quickstart-adventures",
+      "type": "Adventure",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "quickstart-guides",
+      "label": "Guias Rápidos",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/quickstart-guides",
+      "type": "JournalEntry",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "quickstart-pregens",
+      "label": "Personagens Prontos",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/quickstart-pregens",
+      "type": "Actor",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "rollable-tables",
+      "label": "Tabelas Aleatórias",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/rollable-tables",
+      "type": "RollTable",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "solodark-journals",
+      "label": "SoloDark",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/solodark-journals",
+      "type": "JournalEntry",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "spell-effects",
+      "label": "Efeitos de Magias",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/spell-effects",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "spells",
+      "label": "Magias",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/spells",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "talents",
+      "label": "Talentos",
+      "system": "shadowdark-ptbr-system",
+      "path": "packs/talents",
+      "type": "Item",
+      "private": false,
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Sistema Shadowdark",
+      "sorting": "a",
+      "color": "#22252b",
+      "packs": [
+        "conditions",
+        "gear",
+        "macros",
+        "magic-items",
+        "monsters",
+        "properties",
+        "rollable-tables",
+        "spell-effects",
+        "spells"
+      ],
+      "folders": [
+        {
+          "name": "Opções de Personagem",
+          "sorting": "a",
+          "color": "#262626",
+          "packs": [
+            "ancestries",
+            "backgrounds",
+            "class-abilities",
+            "classes",
+            "languages",
+            "patrons-and-deities",
+            "talents"
+          ]
+        },
+        {
+          "name": "Diários",
+          "sorting": "a",
+          "color": "#262626",
+          "packs": [
+            "documentation",
+            "solodark-journals"
+          ]
+        },
+        {
+          "name": "Guia Rápido",
+          "sorting": "a",
+          "color": "#262626",
+          "packs": [
+            "quickstart-adventures",
+            "quickstart-guides",
+            "quickstart-pregens"
+          ]
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "hotReload": {
+      "extensions": [
+        "css",
+        "hbs",
+        "json"
+      ],
+      "paths": [
+        "css",
+        "i18n",
+        "templates"
+      ]
+    }
+  },
+  "grid": {
+    "distance": 5,
+    "units": "ft"
+  },
+  "socket": true,
+  "initiative": "@initiative",
+  "primaryTokenAttribute": "attributes.hp"
+}

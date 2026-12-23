@@ -1,0 +1,360 @@
+{
+  "!items!0lJ8Pj0UPsbSSUTm": {
+    "_id": "0lJ8Pj0UPsbSSUTm",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Half-Orc"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/group.webp",
+    "name": "Meio-Orc",
+    "system": {
+      "description": "<p>Guerreiros imponentes e com presas, que são tão implacáveis quanto os orcs e tão ousados quanto os humanos. Você conhece os idiomas Comum e Orc.</p>",
+      "languages": {
+        "common": 0,
+        "fixed": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.1iECxGKqGpV3k6VZ",
+          "Compendium.shadowdark-ptbr-system.languages.Item.DQzHvoMWSZ0eiRWP"
+        ],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "nameTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.noInf0ReaXapH7xb",
+      "properties": [],
+      "randomWeight": 1,
+      "source": {
+        "title": "core-rules"
+      },
+      "talentChoiceCount": 1,
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.LR6h4lXVXwx7AFQ6"
+      ]
+    },
+    "type": "Ancestry",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!80h0XXptGDZvGAIZ": {
+    "_id": "80h0XXptGDZvGAIZ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Dwarf"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/group.webp",
+    "name": "Anão",
+    "system": {
+      "description": "<p>Povo corajoso e robusto, tão resiliente \nquanto os reinos de pedra que eles esculpem dentro das montanhas. Você conhece os idiomas Comum \ne Anão.</p>",
+      "languages": {
+        "common": 0,
+        "fixed": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.DBK9gi6d0SGVlRwv",
+          "Compendium.shadowdark-ptbr-system.languages.Item.DQzHvoMWSZ0eiRWP"
+        ],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "nameTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.IVnsYyvJAM36YQsv",
+      "properties": [],
+      "randomWeight": 2,
+      "source": {
+        "title": "core-rules"
+      },
+      "talentChoiceCount": 1,
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.MW43tnJr6lqE1Ty8"
+      ]
+    },
+    "type": "Ancestry",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!855WNm4l1T7S8akj": {
+    "_id": "855WNm4l1T7S8akj",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Kobold"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/group.webp",
+    "name": "Kobold",
+    "system": {
+      "description": "<p>Pequenos humanoides reptilianos com traços caninos, inclinados à engenhoca, à construção de armadilhas e dotados de um leve toque de magia.</p>",
+      "languages": {
+        "common": 0,
+        "fixed": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.DQzHvoMWSZ0eiRWP",
+          "Compendium.shadowdark-ptbr-system.languages.Item.GVbmj6D47b9lbOHz"
+        ],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "nameTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.swiCqIGo0Bb3sJyI",
+      "properties": [],
+      "randomWeight": 1,
+      "source": {
+        "title": "bard-and-ranger"
+      },
+      "talentChoiceCount": 1,
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.GVAi0l6mfRillxwZ",
+        "Compendium.shadowdark-ptbr-system.talents.Item.VjrDCzm64JmpoqjL"
+      ]
+    },
+    "type": "Ancestry",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!QG1lAZeLfBtXR6zh": {
+    "_id": "QG1lAZeLfBtXR6zh",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Goblin"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/group.webp",
+    "name": "Goblin",
+    "system": {
+      "description": "<p>Criaturas verdes e espertas que prosperam em locais escuros e apertados. Os goblins são tão ferozes quanto pequenos. Você conhece os idiomas Comum e Goblin.</p>",
+      "languages": {
+        "common": 0,
+        "fixed": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.DQzHvoMWSZ0eiRWP",
+          "Compendium.shadowdark-ptbr-system.languages.Item.NN9wFGgwk49oOQeN"
+        ],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "nameTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.PCDY6HMLaToPHurV",
+      "properties": [],
+      "randomWeight": 1,
+      "source": {
+        "title": "core-rules"
+      },
+      "talentChoiceCount": 1,
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.Gf5dApLfOorbQn4R"
+      ]
+    },
+    "type": "Ancestry",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!mpqXJtii4nj4ukKk": {
+    "_id": "mpqXJtii4nj4ukKk",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Elf"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/group.webp",
+    "name": "Elfo",
+    "system": {
+      "description": "<p>Povo etéreo e gracioso, que venera \no conhecimento e a beleza. Os elfos enxergam longe e vivem bastante. Você conhece os idiomas Comum, Élfico e Silvestre.</p>",
+      "languages": {
+        "common": 0,
+        "fixed": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.DQzHvoMWSZ0eiRWP",
+          "Compendium.shadowdark-ptbr-system.languages.Item.Lf6kATbC1uNPLnPi",
+          "Compendium.shadowdark-ptbr-system.languages.Item.wABiw5UhzG2G8Kpa"
+        ],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "nameTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.44P8mz0yaCsTtKeq",
+      "properties": [],
+      "randomWeight": 2,
+      "source": {
+        "title": "core-rules"
+      },
+      "talentChoiceCount": 1,
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.dTEZW21LUNoYL3JU",
+        "Compendium.shadowdark-ptbr-system.talents.Item.E3EcGGdGYuEWWj47"
+      ]
+    },
+    "type": "Ancestry",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!rglUPGtBSAAG3dhK": {
+    "_id": "rglUPGtBSAAG3dhK",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Halfling"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/group.webp",
+    "name": "Halfling",
+    "system": {
+      "description": "<p>Pequenos e alegres habitantes do campo, com personalidades travessas. Eles apreciam os prazeres simples da vida. Você conhece o idioma Comum.</p>",
+      "languages": {
+        "common": 0,
+        "fixed": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.DQzHvoMWSZ0eiRWP"
+        ],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "nameTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.zIJh954RRbmssIFq",
+      "properties": [],
+      "randomWeight": 2,
+      "source": {
+        "title": "core-rules"
+      },
+      "talentChoiceCount": 1,
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.zkOiprnKS5uttiO6"
+      ]
+    },
+    "type": "Ancestry",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!w3gbUH2DOBxfZPHO": {
+    "_id": "w3gbUH2DOBxfZPHO",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Human"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/group.webp",
+    "name": "Humano",
+    "system": {
+      "description": "<p>Povo corajoso, adaptável e diverso que aprende de forma rápida e realiza feitos poderosos. Você conhece o idioma Comum e um idioma comum adicional.</p>",
+      "languages": {
+        "common": 1,
+        "fixed": [
+          "Compendium.shadowdark-ptbr-system.languages.Item.DQzHvoMWSZ0eiRWP"
+        ],
+        "rare": 0,
+        "select": 0,
+        "selectOptions": []
+      },
+      "nameTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.ZbrMK1WDNtz1ajJn",
+      "properties": [],
+      "randomWeight": 4,
+      "source": {
+        "title": "core-rules"
+      },
+      "talentChoiceCount": 1,
+      "talents": [
+        "Compendium.shadowdark-ptbr-system.talents.Item.DYWFJu5XeazJYc0P"
+      ]
+    },
+    "type": "Ancestry",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  }
+}

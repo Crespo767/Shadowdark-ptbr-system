@@ -1,0 +1,13 @@
+{
+  "name": "shadowdark-ptbr-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema Shadowdark RPG em Português do Brasil (PT-BR) nativo para Foundry VTT",
+  "type": "module",
+  "scripts": {
+    "build:packs": "node ./scripts/build-packs.mjs",
+    "deploy": "node ./scripts/deploy.mjs",
+    "verify": "node ./scripts/verify.mjs",
+    "build": "node ./scripts/build-packs.mjs && node ./scripts/deploy.mjs && node ./scripts/verify.mjs"
+  }
+}

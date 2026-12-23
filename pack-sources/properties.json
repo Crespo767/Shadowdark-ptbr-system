@@ -1,0 +1,678 @@
+{
+  "!folders!HwVNTdYe7cKVBJC7": {
+    "_id": "HwVNTdYe7cKVBJC7",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Armadura",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Armor"
+      }
+    }
+  },
+  "!folders!vFaoMFPGDGlKn4gF": {
+    "_id": "vFaoMFPGDGlKn4gF",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Arma",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Weapon"
+      }
+    }
+  },
+  "!items!61gM0DuJQwLbIBwu": {
+    "_id": "61gM0DuJQwLbIBwu",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shield"
+      }
+    },
+    "folder": "HwVNTdYe7cKVBJC7",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Escudo",
+    "system": {
+      "description": "<p>Oferece uma proteção suplementar.</p>",
+      "itemType": "armor",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!98zYioBHqik74KBV": {
+    "_id": "98zYioBHqik74KBV",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Bolas"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Boleadeira",
+    "system": {
+      "description": "<p> Quando você atinge uma criatura com pernas, e que seja do tamanho de um cavalo ou menor, a velocidade do alvo é reduzida para Adjacente até que ele se liberte ([[check 15 str]] ou [[check 15 dex]]).</p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!F4wv0ycualMPaoco": {
+    "_id": "F4wv0ycualMPaoco",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Disadvantage/Swim"
+      }
+    },
+    "folder": "HwVNTdYe7cKVBJC7",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Desvantagem em Nado",
+    "system": {
+      "description": "<p>Você tem desvantagem em nado enquanto vestir essa armadura.</p>",
+      "itemType": "armor",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!HyqHR9AhIDkm4La9": {
+    "_id": "HyqHR9AhIDkm4La9",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Loading"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Recarregável",
+    "system": {
+      "description": "<p>Você deve abrir mão\ndo seu movimento para recarregar\nessa arma.</p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!K5d1agm6gzaTLr1k": {
+    "_id": "K5d1agm6gzaTLr1k",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Lash"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Alça",
+    "system": {
+      "description": "<p>Quando você faz um ataque à distância com esta arma, ela não sai da sua mão.</p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!M5iKSTKd3UgtZT8K": {
+    "_id": "M5iKSTKd3UgtZT8K",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shuriken"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Shuriken",
+    "system": {
+      "description": "<p>Pode ser lançada contra \no solo. Criaturas vivas que pisarem \nnela sofrem 1 de dano e só podem \nse mover com metade de sua \nvelocidade por 10 rodadas.</p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Op1yKvM7uq5pdopr": {
+    "_id": "Op1yKvM7uq5pdopr",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Sundering"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Ruptura",
+    "system": {
+      "description": "<p><span style=\"font-family: Signika, sans-serif\">Quando for atingido \npor um ataque corpo a corpo, você \npode optar por destruir essa arma \nou armadura para negar todo o dano \ndo ataque.</span></p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!R9rw4pKdIHfJJoyJ": {
+    "_id": "R9rw4pKdIHfJJoyJ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Returning"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Retorna",
+    "system": {
+      "description": "<p>Depois de um ataque a distância essa arma retorna a sua mão. </p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-4"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!WhfSBiji8VG1mMzV": {
+    "_id": "WhfSBiji8VG1mMzV",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Disadvantage/Stealth"
+      }
+    },
+    "folder": "HwVNTdYe7cKVBJC7",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Desvantagem em Furtividade",
+    "system": {
+      "description": "<p>Você tem desvantagem em furtividade enquanto vestir essa armadura.</p>",
+      "itemType": "armor",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!b6Gm2ULKj2qyy2xJ": {
+    "_id": "b6Gm2ULKj2qyy2xJ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Two-Handed"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Duas Mãos",
+    "system": {
+      "description": "<p>Você precisar usar essa arma com as duas mãos.</p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!bAzl6RH1PW95ZkFE": {
+    "_id": "bAzl6RH1PW95ZkFE",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Sundering"
+      }
+    },
+    "folder": "HwVNTdYe7cKVBJC7",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Ruptura",
+    "system": {
+      "description": "<p><span style=\"font-family: Signika, sans-serif\">Quando for atingido \npor um ataque corpo a corpo, você \npode optar por destruir essa arma \nou armadura para negar todo o dano \ndo ataque.</span></p>",
+      "itemType": "armor",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!c35ROL1nXwC840kC": {
+    "_id": "c35ROL1nXwC840kC",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Thrown"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Arremesso",
+    "system": {
+      "description": "<p>Você pode arremessar essa arma para realizar um ataque à distância, usando FOR ou DES.</p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!e5RpI0crHweCVt8B": {
+    "_id": "e5RpI0crHweCVt8B",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Breakable"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Quebrável",
+    "system": {
+      "description": "<p>Essa arma quebra em um ataque de resultado natural 1.</p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-4"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!jq0m0lGb7QOCSJXL": {
+    "_id": "jq0m0lGb7QOCSJXL",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Occupies One Hand"
+      }
+    },
+    "folder": "HwVNTdYe7cKVBJC7",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Ocupa uma Mão",
+    "system": {
+      "description": "<p>Você não pode usar uma de suas mãos enquanto usa esse objeto.</p>",
+      "itemType": "armor",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!kBLs47xhX1snaDGA": {
+    "_id": "kBLs47xhX1snaDGA",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "No Swim"
+      }
+    },
+    "folder": "HwVNTdYe7cKVBJC7",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Não Nada",
+    "system": {
+      "description": "<p>Você não pode nadar enquanto vestir essa armadura.</p>",
+      "itemType": "armor",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!qEIYaQ9j2EUmSrx6": {
+    "_id": "qEIYaQ9j2EUmSrx6",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Versatile"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Versátil",
+    "system": {
+      "description": "<p>Você pode usar essa arma com uma ou com as duas mãos. Use o dado de dano mais alto se você estiver usando as duas mãos.</p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!rqQwpoeWEqi0ZcYK": {
+    "_id": "rqQwpoeWEqi0ZcYK",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Finesse"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Acuidade",
+    "system": {
+      "description": "<p>Você pode usar FOR ou DES quando atacar com essa arma.</p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!vobaPJfoZ1e50eab": {
+    "_id": "vobaPJfoZ1e50eab",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Blowgun"
+      }
+    },
+    "folder": "vFaoMFPGDGlKn4gF",
+    "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+    "name": "Zarabatana",
+    "system": {
+      "description": "<p>Atirar com essa arma \r\nenquanto está escondido não revela \r\nsua posição.</p>",
+      "itemType": "weapon",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      }
+    },
+    "type": "Property",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  }
+}

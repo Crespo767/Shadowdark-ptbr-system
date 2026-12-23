@@ -1,0 +1,2144 @@
+{
+  "!folders!InLbadov5GPzXI6c": {
+    "_id": "InLbadov5GPzXI6c",
+    "color": null,
+    "description": "",
+    "folder": null,
+    "name": "Livro Básico",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Core"
+      }
+    }
+  },
+  "!folders!Ow9U3BiGFKGjRrIn": {
+    "_id": "Ow9U3BiGFKGjRrIn",
+    "color": null,
+    "description": "",
+    "folder": null,
+    "name": "Diabólico",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Diabolical"
+      }
+    }
+  },
+  "!folders!pl9dhvRO02wkiizP": {
+    "_id": "pl9dhvRO02wkiizP",
+    "color": null,
+    "description": "",
+    "folder": null,
+    "name": "Nórdico",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Nord"
+      }
+    }
+  },
+  "!items!1CgMEWzO7oYmtAJI": {
+    "_id": "1CgMEWzO7oYmtAJI",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Forager"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Coletor",
+    "system": {
+      "description": "<p>Você sabe diferenciar o que é comestível do que é mortal</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!2IzlwgK0gaN5dLZR": {
+    "_id": "2IzlwgK0gaN5dLZR",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Marked"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Marcado",
+    "system": {
+      "description": "<p>Você carrega uma marca sobrenatural. Maldição ou dom?</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!2bf6cUSTzdI7CMHE": {
+    "_id": "2bf6cUSTzdI7CMHE",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Jeweler"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Joalheiro",
+    "system": {
+      "description": "<p> Você pode identificar valores e autenticidade facilmente</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!3DsDoOyPNZCm8NuZ": {
+    "_id": "3DsDoOyPNZCm8NuZ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Drifter"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Errante",
+    "system": {
+      "description": "<p>Você ainda não encontrou um jarl digno da sua lealdade</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!4QQNmFHKVIY6aOpW": {
+    "_id": "4QQNmFHKVIY6aOpW",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Sailor"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Marinheiro",
+    "system": {
+      "description": "<p>Pirata, corsário ou mercador: os mares são seus</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!4yyHJ6PnRarj7yQh": {
+    "_id": "4yyHJ6PnRarj7yQh",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Enforcer"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Executor",
+    "system": {
+      "description": "<p>Executor</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!5X2qZ9nhGItRoEbj": {
+    "_id": "5X2qZ9nhGItRoEbj",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ascetic"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Asceta",
+    "system": {
+      "description": "<p>As pessoas o temem, mas buscam você por conselhos</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!6mOOO14scyeP9RHY": {
+    "_id": "6mOOO14scyeP9RHY",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Amnesiac"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Amnésico",
+    "system": {
+      "description": "<p>Seu passado é um borrão, mas algumas memórias retornam</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!6y5G8ftyLbC52Rhb": {
+    "_id": "6y5G8ftyLbC52Rhb",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Fugitive"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Fugitivo",
+    "system": {
+      "description": "<p>Um salvador anônimo ajudou você a desaparecer</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!81vgneJwN31fxsLt": {
+    "_id": "81vgneJwN31fxsLt",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shipwright"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Carpinteiro Naval",
+    "system": {
+      "description": "<p>Você sabe construir e consertar dracares</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!9oLzgHFxOyD7y8rx": {
+    "_id": "9oLzgHFxOyD7y8rx",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Nobleborn"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Sangue Nobre",
+    "system": {
+      "description": "<p>Você é o filho de 1d6: 1–5. jarl, 6. rei</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!AENjm94YYccY8zP4": {
+    "_id": "AENjm94YYccY8zP4",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Bowyer"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Fabricante de Arcos",
+    "system": {
+      "description": "<p>Você pode construir e consertar arcos ou flechas</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!BPrzA42xfky9tKJY": {
+    "_id": "BPrzA42xfky9tKJY",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Sacrifice"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Sacrifício",
+    "system": {
+      "description": "<p>Você seria sacrificado em um ritual, mas escapou</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!BnzYvlJv5QVk5zbz": {
+    "_id": "BnzYvlJv5QVk5zbz",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Displaced"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Desalojado",
+    "system": {
+      "description": "<p>Você fugiu após um jarl rival atacar seu vilarejo</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Ca3oriMsfAdfg7kL": {
+    "_id": "Ca3oriMsfAdfg7kL",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Orphaned"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Órfão",
+    "system": {
+      "description": "<p>Um guardião incomum o resgatou e o criou</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!CbWJYt3JL7mvjCSG": {
+    "_id": "CbWJYt3JL7mvjCSG",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Outcast"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Exilado",
+    "system": {
+      "description": "<p>Você foi exilado por crimes, sejam eles reais ou suposições</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Ek0cVNauz71yiuNN": {
+    "_id": "Ek0cVNauz71yiuNN",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Healer"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Curador",
+    "system": {
+      "description": "<p>Você entende como a vida e a morte se interligam</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Ev3IVBU0Sb7Fcwib": {
+    "_id": "Ev3IVBU0Sb7Fcwib",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Minstrel"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Menestrel",
+    "system": {
+      "description": "<p>Você viajou por longas distâncias com seu charme e talento</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!FFpcGx1BHYtcCje2": {
+    "_id": "FFpcGx1BHYtcCje2",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Far Traveler"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Viajante Distante",
+    "system": {
+      "description": "<p>Você conhece muitos povos e costumes distantes</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!FRz7qiokf1r9BcjJ": {
+    "_id": "FRz7qiokf1r9BcjJ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Scout"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Batedor",
+    "system": {
+      "description": "<p>Você sobreviveu graças à furtividade, observação e velocidade</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!FZnDY1pVzHEIQt0A": {
+    "_id": "FZnDY1pVzHEIQt0A",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Fisher"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Pescador",
+    "system": {
+      "description": "<p>Você conhece todas as criaturas e lendas marítimas</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!GSP55wqhqc1BwneQ": {
+    "_id": "GSP55wqhqc1BwneQ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Hunter"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Caçador",
+    "system": {
+      "description": "<p>Você sabe se mover silenciosamente nos ermos</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!HC6jelhcQuBrysjO": {
+    "_id": "HC6jelhcQuBrysjO",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Skald"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Skald",
+    "system": {
+      "description": "<p>Você é um poeta e conhece todas as baladas antigas</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!IciCrV0cEOXxV5GI": {
+    "_id": "IciCrV0cEOXxV5GI",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "God's Blood"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Sangue Divino",
+    "system": {
+      "description": "<p>Você descende de um deus, e carrega uma marca dele</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!LhjuWtZ2jpvhLXPd": {
+    "_id": "LhjuWtZ2jpvhLXPd",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Mercenary"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Mercenário",
+    "system": {
+      "description": "<p>Você lutou contra amigos e inimigos pelo seu dinheiro</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!MWFmtBqh0WrZG8sn": {
+    "_id": "MWFmtBqh0WrZG8sn",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Feytouched"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Tocado Pelo Feérico",
+    "system": {
+      "description": "<p>Uma fada se tornou sua amiga durante sua infância</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!NIx2lDW62eRK9tLu": {
+    "_id": "NIx2lDW62eRK9tLu",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Banished"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Banido",
+    "system": {
+      "description": "<p>Seu povo o exilou por crimes que você supostamente cometeu</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Nz2sB1nyv4ebWXoF": {
+    "_id": "Nz2sB1nyv4ebWXoF",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Wolfchild"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Criança-lobo",
+    "system": {
+      "description": "<p>Muito tempo atrás, você entrou na cidade vestindo peles</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!QGPfVeAbnZGwj9S7": {
+    "_id": "QGPfVeAbnZGwj9S7",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Herbalist"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Herbalista",
+    "system": {
+      "description": "<p>Você conhece plantas, remédios e venenos</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Ss7yXzx0Z6dhKKHr": {
+    "_id": "Ss7yXzx0Z6dhKKHr",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Thieves' Guild"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Guilda dos Ladrões",
+    "system": {
+      "description": "<p>Você tem conexões, contatos e dívidas</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!SyMVhs93jQqceGEm": {
+    "_id": "SyMVhs93jQqceGEm",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Heroborn"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Estirpe Heroica",
+    "system": {
+      "description": "<p>Você é descendente de um guerreiro famoso</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!TpcMjA90euBpch0M": {
+    "_id": "TpcMjA90euBpch0M",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crafter"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Artesão",
+    "system": {
+      "description": "<p>Você consegue construir e consertar qualquer item útil</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!UNZMpUhRPHKQSz9T": {
+    "_id": "UNZMpUhRPHKQSz9T",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Demonborn"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Nascido do Demônio",
+    "system": {
+      "description": "<p>Um de seus ancestrais é um demônio poderoso</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!UlC61DRdwHpl8dpt": {
+    "_id": "UlC61DRdwHpl8dpt",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Soldier"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Soldado",
+    "system": {
+      "description": "<p>Você serviu como combatente em um exército organizado</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!WPurxk1YhBu4ZwzW": {
+    "_id": "WPurxk1YhBu4ZwzW",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Chirurgeon"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Cirurgião",
+    "system": {
+      "description": "<p>Você entende de anatomia, cirurgias e primeiros socorros</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!XAvZJdWjVktu5WwW": {
+    "_id": "XAvZJdWjVktu5WwW",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Chosen"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Escolhido",
+    "system": {
+      "description": "<p>Uma entidade sobrenatural escolheu você para um propósito</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!XRTdSQPsvCZwW1i2": {
+    "_id": "XRTdSQPsvCZwW1i2",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Hermit"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Eremita",
+    "system": {
+      "description": "<p>Os ermos (e suas criaturas) são a sua família</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!bVjstfOGFSqWbzlf": {
+    "_id": "bVjstfOGFSqWbzlf",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Livestock Farmer"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Criador de Gado",
+    "system": {
+      "description": "<p>Você tem uma boa intuição sobre todos os animais</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!bjRcNLr4JLeLs2Mi": {
+    "_id": "bjRcNLr4JLeLs2Mi",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Seer's Apprentice"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Aprendiz de Vidente",
+    "system": {
+      "description": "<p>Você conhece um pouco das artes místicas</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!bwm7Abf6MxjyDm1L": {
+    "_id": "bwm7Abf6MxjyDm1L",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Barbarian"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Bárbaro",
+    "system": {
+      "description": "<p>Você deixou a horda, mas ela não saiu totalmente de você</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!cDYtsQeu2ZJOlvJp": {
+    "_id": "cDYtsQeu2ZJOlvJp",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Scholar"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Estudioso",
+    "system": {
+      "description": "<p>Você sabe muito sobre história antiga e lendas</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!cy4Xtbwqi7AUzVSz": {
+    "_id": "cy4Xtbwqi7AUzVSz",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Witchborn"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Nascido da Bruxa",
+    "system": {
+      "description": "<p>Eles queimaram a sua mãe, mas lhe pouparam</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!eRi9oX0cqwQwV7tk": {
+    "_id": "eRi9oX0cqwQwV7tk",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Wanted"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Procurado",
+    "system": {
+      "description": "<p> Há um preço pela sua cabeça, mas você tem aliados</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!fKb9qljaHRlSkfQm": {
+    "_id": "fKb9qljaHRlSkfQm",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Haunted"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Assombrado",
+    "system": {
+      "description": "<p>Um espírito que não descansou quer algo de você</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!gSggHQgdLa8BDO5U": {
+    "_id": "gSggHQgdLa8BDO5U",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Woodborn"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Nascido da Madeira",
+    "system": {
+      "description": "<p>Eles encontraram você no buraco de um carvalho</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!gZV06HJiZrGHre14": {
+    "_id": "gZV06HJiZrGHre14",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crop Farmer"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Agricultor",
+    "system": {
+      "description": "<p>Você trabalha com a terra e conhece todas as plantas</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!jYVGhsymvvgZpLEI": {
+    "_id": "jYVGhsymvvgZpLEI",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Blacksmith"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Ferreiro",
+    "system": {
+      "description": "<p>Armas, armaduras, ferraduras: você faz de tudo</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!jkZbwzeer9YNCf29": {
+    "_id": "jkZbwzeer9YNCf29",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Urchin"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Garoto de Rua",
+    "system": {
+      "description": "<p> Você cresceu nas ruas impiedosas de uma cidade grande</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!kSpgj2YjbaX9Ucr3": {
+    "_id": "kSpgj2YjbaX9Ucr3",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Marooned"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Abandonado",
+    "system": {
+      "description": "<p>Eles te deixaram para trás, mas você se recusou a morrer</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!lFoVSBNURSvYTb4U": {
+    "_id": "lFoVSBNURSvYTb4U",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ranger"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Guardião",
+    "system": {
+      "description": "<p>As florestas e regiões selvagens são seu verdadeiro lar</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!n1JXyisxRuOLlqQd": {
+    "_id": "n1JXyisxRuOLlqQd",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Wizard's Apprentice"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Aprendiz de Mago",
+    "system": {
+      "description": "<p>Aprendiz de Mago</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!p76Dlv53bXSev2Vp": {
+    "_id": "p76Dlv53bXSev2Vp",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Freed"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Libertado",
+    "system": {
+      "description": "<p>Você era um escravo, mas escapou ou ganhou sua liberdade</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!qzrK4PvIPTaOCViF": {
+    "_id": "qzrK4PvIPTaOCViF",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Cult Initiate"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Iniciado do Culto",
+    "system": {
+      "description": "<p>Você conhece segredos e rituais blasfemos</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!rSsf27FzRRbqr5tW": {
+    "_id": "rSsf27FzRRbqr5tW",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Drawn"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Atraído",
+    "system": {
+      "description": "<p>Você ouve um sussurro chamando e o segue</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!sBbHjpCaF0iIoDNM": {
+    "_id": "sBbHjpCaF0iIoDNM",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Noble"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Nobre",
+    "system": {
+      "description": "<p>Carregar um nome famoso abriu muitas portas para você</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!sJiI2S5M2XjFB6D1": {
+    "_id": "sJiI2S5M2XjFB6D1",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Fallen"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Caído",
+    "system": {
+      "description": "<p>Você caiu em desgraça. Você irá aceitar ou se redimir?</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!ub0z2It70ZytMVzS": {
+    "_id": "ub0z2It70ZytMVzS",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Criminal"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Criminoso",
+    "system": {
+      "description": "<p>Você foi exilado do seu vilarejo por causa de um crime</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!vDOgJXmlBAZRXvnj": {
+    "_id": "vDOgJXmlBAZRXvnj",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Acolyte"
+      }
+    },
+    "folder": "InLbadov5GPzXI6c",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Acólito",
+    "system": {
+      "description": "<p>Você foi bem treinado em ritos religiosos e doutrinas.</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!vMAguyr7hTGKCcMi": {
+    "_id": "vMAguyr7hTGKCcMi",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Redeemer"
+      }
+    },
+    "folder": "Ow9U3BiGFKGjRrIn",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Redentor",
+    "system": {
+      "description": "<p>Você deve redimir o nome de seu povo</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!vWVStctij50sm35u": {
+    "_id": "vWVStctij50sm35u",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Trader"
+      }
+    },
+    "folder": "pl9dhvRO02wkiizP",
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Mercador",
+    "system": {
+      "description": "<p>Você tem conexões comerciais em todos os vilarejos</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Background",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  }
+}

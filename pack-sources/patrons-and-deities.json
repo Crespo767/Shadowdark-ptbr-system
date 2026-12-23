@@ -1,0 +1,678 @@
+{
+  "!folders!3aze8z3qds3mZZm9": {
+    "_id": "3aze8z3qds3mZZm9",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Patronos",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Patrons"
+      }
+    }
+  },
+  "!folders!DOr658CRB6xwzgeB": {
+    "_id": "DOr658CRB6xwzgeB",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Divindades",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Deities"
+      }
+    }
+  },
+  "!items!5fPrD7qhcNYXxmgD": {
+    "_id": "5fPrD7qhcNYXxmgD",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Almazzat"
+      }
+    },
+    "folder": "3aze8z3qds3mZZm9",
+    "img": "icons/magic/unholy/silhouette-light-fire-blue.webp",
+    "name": "Almazzat",
+    "system": {
+      "boonTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.hywroIYso1ANoq4N",
+      "description": "<p>Um arquidemônio com cabeça de lobo, seis olhos e seis chifres. Almazzat almeja tomar as Areias das Eras de seu pai, Kytheros.</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Patron",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!6qeBzYJUTgrMhUcW": {
+    "_id": "6qeBzYJUTgrMhUcW",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ramlaat"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Ramlaat",
+    "system": {
+      "alignment": "chaotic",
+      "description": "<p>Ramlaat é o Saqueador, o Bárbaro, a Horda. Muitos orcs adoram a ele e vivem de acordo com o Rito de Sangue, uma profecia que afirma que somente os mais fortes irão sobreviver à perdição que se aproxima.</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!7Ay6ImjgTQAMDc0M": {
+    "_id": "7Ay6ImjgTQAMDc0M",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "All Nord Gods"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Todos os Deuses Nórdicos",
+    "system": {
+      "alignment": "neutral",
+      "description": "<p>Os fiéis adoram a cada um dos Deuses Antigos em diferentes momentos, mas muitos se identificam com um deles em particular. Prestar homenagens a todos os deuses não é uma traição, e sim algo honroso.</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!EpJT45EeH6ZmqoFp": {
+    "_id": "EpJT45EeH6ZmqoFp",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Kytheros"
+      }
+    },
+    "folder": "3aze8z3qds3mZZm9",
+    "img": "icons/magic/unholy/silhouette-light-fire-blue.webp",
+    "name": "Kytheros",
+    "system": {
+      "boonTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.3pf5QyJjatNkylNv",
+      "description": "<p>O Lorde do Tempo, aquele que enxerga todos os futuros possíveis. Kytheros almeja o cumprimento de todos os destinos da maneira que eles devem ser.</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Patron",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!FhDBOHUircue27aV": {
+    "_id": "FhDBOHUircue27aV",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Gede"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Gede",
+    "system": {
+      "alignment": "neutral",
+      "description": "<p>A deusa dos banquetes, da alegria e das regiões selvagens. Gede normalmente é pacífica, mas tempestades primais irrompem quando ela está enraivecida. Muitos elfos e halflings a adoram.</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Kw1FhdDLUUjdqpLw": {
+    "_id": "Kw1FhdDLUUjdqpLw",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Mugdulblub"
+      }
+    },
+    "folder": "3aze8z3qds3mZZm9",
+    "img": "icons/magic/unholy/silhouette-light-fire-blue.webp",
+    "name": "Mugdulblub",
+    "system": {
+      "boonTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.uM6xHa4gqStMgONB",
+      "description": "<p>A Gosma Anciã que escorre entre as fendas da memória e a escuridão entre as estrelas. Mugdulblub almeja a dissolução de toda a forma física.</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Patron",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!R6m1FzSnuw5OnSpB": {
+    "_id": "R6m1FzSnuw5OnSpB",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Freya"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Freya",
+    "system": {
+      "alignment": "neutral",
+      "description": "<p>A deusa do amor e do ódio. A Rainha das Donzelas do Escudo, cujas valquírias carregam as almas dignas até o Grande Banquete. A Primeira Vidente, que põe seus presságios em ossos, sangue e entranhas. Freya inspira os poetas e depois os atormenta com sua ausência.</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!YiYcBAvmzIlXK53d": {
+    "_id": "YiYcBAvmzIlXK53d",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "The Willowman"
+      }
+    },
+    "folder": "3aze8z3qds3mZZm9",
+    "img": "icons/magic/unholy/silhouette-light-fire-blue.webp",
+    "name": "O Homem-Salgueiro",
+    "system": {
+      "boonTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.jeMMr372yditrKMj",
+      "description": "<p>Um ser alongado e fantasmagórico que vaga pelas florestas enevoadas e vigia tudo a partir do limiar dos pesadelos. O Homem-Salgueiro procura o medo.</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Patron",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!bRTH2GeVuEbWw2Dw": {
+    "_id": "bRTH2GeVuEbWw2Dw",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shune the Vile"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Shune, A Maléfica",
+    "system": {
+      "alignment": "chaotic",
+      "description": "<p>Shune, a Maléfica sussurra segredos arcanos para feiticeiros e bruxas que clamam por ela na escuridão da noite. Ela planeja substituir Ord para assumir o controle do grande fluxo de magia</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!cQGIVxXN6caEcOWt": {
+    "_id": "cQGIVxXN6caEcOWt",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shune the Vile"
+      }
+    },
+    "folder": "3aze8z3qds3mZZm9",
+    "img": "icons/magic/unholy/silhouette-light-fire-blue.webp",
+    "name": "Shune, A Maléfica",
+    "system": {
+      "boonTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.oKkk7o3Zhlab2vie",
+      "description": "<p>Shune, a Maléfica sussurra segredos arcanos para feiticeiros e bruxas que clamam por ela na escuridão da noite. Ela planeja substituir Ord para assumir o controle do grande fluxo de magia</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Patron",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!hNbUUJnD6HIda5tl": {
+    "_id": "hNbUUJnD6HIda5tl",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Saint Terragnis"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Santa Terragnis",
+    "system": {
+      "alignment": "lawful",
+      "description": "<p>Uma cavaleira lendária que é a padroeira da maioria dos humanos ordeiros. Ela ascendeu à divindade há muito tempo, e é a personificação da integridade e da justiça.</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!iblZelXFcIZFbPFH": {
+    "_id": "iblZelXFcIZFbPFH",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Odin"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Odin",
+    "system": {
+      "alignment": "lawful",
+      "description": "<p>O Pai de Todos. Odin, o Caolho valoriza a força e a inteligência. Seus corvos gêmeos voam através da noite, espionando sonhos e memórias. Guerreiros dignos são levados ao Grande Salão de Valhala quando morrem, para se banquetearem e lutarem ao lado de Odin por toda a eternidade.</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!lLaLJrEcGxU4Kc1W": {
+    "_id": "lLaLJrEcGxU4Kc1W",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Titania"
+      }
+    },
+    "folder": "3aze8z3qds3mZZm9",
+    "img": "icons/magic/unholy/silhouette-light-fire-blue.webp",
+    "name": "Titânia",
+    "system": {
+      "boonTable": "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.mi0QYvreMf9j512E",
+      "description": "<p>A volúvel Rainha das Fadas, que encara toda a existência como um sonho fantasioso com significados ocultos e dramas dolorosos. Titânia busca travessuras, beleza e arte.</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      }
+    },
+    "type": "Patron",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!oT5Urxeq9eAeXJZf": {
+    "_id": "oT5Urxeq9eAeXJZf",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Memnon"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Memnon",
+    "system": {
+      "alignment": "chaotic",
+      "description": "<p>Memnon foi a primeira manifestação do Caos. Ele é irmão gêmeo de Madeera, e é uma entidade com feições leoninas e uma juba vermelha. Sua principal ambição é rasgar as leis cósmicas do Pacto que estão inscritas na pele de sua irmã.</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!p91vJhT8FXvb2mLj": {
+    "_id": "p91vJhT8FXvb2mLj",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Madeera the Covenant"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Madeera, A Pactuadora",
+    "system": {
+      "alignment": "lawful",
+      "description": "<p>Madeera foi a primeira manifestação da Ordem. Ela carrega todas as leis da realidade, um decreto chamado de O Pacto, escritas em sua pele com símbolos detalhados.</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!r1j3fFsxwgxvIqxl": {
+    "_id": "r1j3fFsxwgxvIqxl",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "The Lost"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Os Perdidos",
+    "system": {
+      "alignment": "neutral",
+      "description": "<p>Dois dos Nove estão perdidos há muitas eras, e seus nomes foram expurgados da história e da memória. Ainda assim, vestígios de suas lendas sobrevivem em textos antigos e locais esquecidos...</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!rlrWLhbyaJZNrbND": {
+    "_id": "rlrWLhbyaJZNrbND",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Loki"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Loki",
+    "system": {
+      "alignment": "chaotic",
+      "description": "<p>O Trapaceiro que vence tudo com inteligência e astúcia. O lobo que se disfarça de ovelha. Loki é eloquente e provocador: suas palavras cortam como aço e sua risada ecoa como uma tempestade. Seus seguidores não buscam por Valhala, pois sabem que ela cairá quando o Ragnarok vier.</p>",
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!w9GdZSr5XYNjIeeR": {
+    "_id": "w9GdZSr5XYNjIeeR",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ord"
+      }
+    },
+    "folder": "DOr658CRB6xwzgeB",
+    "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+    "name": "Ord",
+    "system": {
+      "alignment": "neutral",
+      "description": "<p>Ord, o Inflexível, o Sábio, o Guardião dos Segredos. Ele é o deus da magia, conhecimento, segredos e equilíbrio.</p>",
+      "properties": [],
+      "source": {
+        "title": "core-rules"
+      }
+    },
+    "type": "Deity",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  }
+}

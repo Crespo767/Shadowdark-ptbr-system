@@ -1,0 +1,1132 @@
+{
+  "!folders!Agdcg0ystOpP8kcL": {
+    "_id": "Agdcg0ystOpP8kcL",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Ranger",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ranger"
+      }
+    }
+  },
+  "!folders!JecnLEQ8FwHnDCny": {
+    "_id": "JecnLEQ8FwHnDCny",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Cavaleiro de São Ydris",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Knight of St. Ydris"
+      }
+    }
+  },
+  "!folders!T3unZZ7ZOWn5snHV": {
+    "_id": "T3unZZ7ZOWn5snHV",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Cavaleiro do Deserto",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Desert Rider"
+      }
+    }
+  },
+  "!folders!b5OE7k6Q0rfydKZ6": {
+    "_id": "b5OE7k6Q0rfydKZ6",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Bruxa",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Witch"
+      }
+    }
+  },
+  "!folders!m4dDLdsMVfNF9LdP": {
+    "_id": "m4dDLdsMVfNF9LdP",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Vidente",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Seer"
+      }
+    }
+  },
+  "!folders!ntYpdY6HvWuXyrsm": {
+    "_id": "ntYpdY6HvWuXyrsm",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Lutador de Arena",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Pit Fighter"
+      }
+    }
+  },
+  "!folders!ouQFWSadiw9Jxy42": {
+    "_id": "ouQFWSadiw9Jxy42",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Bardo",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Bard"
+      }
+    }
+  },
+  "!folders!p6yXRQ2vgJxwQ8he": {
+    "_id": "p6yXRQ2vgJxwQ8he",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Combatente Basilisco",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Basilisk Warrior"
+      }
+    }
+  },
+  "!folders!q7zkgCiSTr8Xxshe": {
+    "_id": "q7zkgCiSTr8Xxshe",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Lobo do Mar",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Sea Wolf"
+      }
+    }
+  },
+  "!folders!y6T37zGPt9EZBlPO": {
+    "_id": "y6T37zGPt9EZBlPO",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Ras-Godai",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ras-Godai"
+      }
+    }
+  },
+  "!items!1hc2HGy3pZ89jvGM": {
+    "_id": "1hc2HGy3pZ89jvGM",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Walk on Sheer Surfaces"
+      }
+    },
+    "folder": "y6T37zGPt9EZBlPO",
+    "img": "icons/skills/movement/feet-winged-sandals-tan.webp",
+    "name": "Andar em Superfícies Íngremes",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p>1/dia, você pode andar em superfícies íngremes, como paredes, por [[/r 1d4]] rodadas</p>",
+      "group": "Lótus Negra",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 1,
+        "max": 1
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!3fck7HFRfDywsjQk": {
+    "_id": "3fck7HFRfDywsjQk",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Restorative"
+      }
+    },
+    "folder": "Agdcg0ystOpP8kcL",
+    "img": "icons/consumables/potions/bottle-round-label-cork-yellow.webp",
+    "name": "Restauradora",
+    "system": {
+      "ability": "int",
+      "dc": 14,
+      "description": "<p>@UUID[Compendium.shadowdark-ptbr-system.gear.Item.QV93CYmgcgJ3UCPf] Encerra um veneno ou doença.</p>",
+      "group": "Herbalismo",
+      "limitedUses": false,
+      "loseOnFailure": true,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "bard-and-ranger"
+      },
+      "uses": {
+        "available": 0,
+        "max": 0
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!6snDwCm38HjvO1uv": {
+    "_id": "6snDwCm38HjvO1uv",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flourish"
+      }
+    },
+    "folder": "ntYpdY6HvWuXyrsm",
+    "img": "icons/skills/melee/sword-twirl-orange.webp",
+    "name": "Floreio",
+    "system": {
+      "ability": "",
+      "dc": null,
+      "description": "<p><span>3/dia, recupere [[/roll 1d6]] pontos de vida quando atingir um inimigo com um ataque corpo a corpo.</span></p>",
+      "group": "Lutador de Arena",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 3,
+        "max": 3
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Ecajh7eY7lBEHuMv": {
+    "_id": "Ecajh7eY7lBEHuMv",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Charge"
+      }
+    },
+    "folder": "T3unZZ7ZOWn5snHV",
+    "img": "icons/skills/melee/strike-polearm-light-orange.webp",
+    "name": "Investida",
+    "system": {
+      "ability": "",
+      "dc": null,
+      "description": "<p>3/dia, você pode fazer uma investida durante o combate ao se mover, no mínimo, pela distância Perto antes de atacar. A cada vez que fizer isso, seus ataques corpo a corpo causam dano dobrado naquela rodada.</p>",
+      "group": "Cavaleiro do Deserto",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 3,
+        "max": 3
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!EhaA5tBROfrws1Kx": {
+    "_id": "EhaA5tBROfrws1Kx",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Stimulant"
+      }
+    },
+    "folder": "Agdcg0ystOpP8kcL",
+    "img": "icons/consumables/potions/potion-flask-corled-pink-red.webp",
+    "name": "Estimulante",
+    "system": {
+      "ability": "int",
+      "dc": 12,
+      "description": "<p>@UUID[Compendium.shadowdark-ptbr-system.gear.Item.dBQr9YPyhvwyPm0g] Você não pode ser surpreendido por 10 rodadas.</p>",
+      "group": "Herbalismo",
+      "limitedUses": false,
+      "loseOnFailure": true,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "bard-and-ranger"
+      },
+      "uses": {
+        "available": 0,
+        "max": 0
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Jkl9j4RZ2WYy0Gmd": {
+    "_id": "Jkl9j4RZ2WYy0Gmd",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Petrifying Gaze"
+      }
+    },
+    "folder": "p6yXRQ2vgJxwQ8he",
+    "img": "icons/creatures/eyes/lizard-single-slit-blue.webp",
+    "name": "Olhar Petrificante",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p>Uma criatura do seu nível ou inferior que encontre o seu olhar deve ter sucesso em um teste de [[check 15 con]] ou ficará petrificada por [[/r 1d4]] rodadas. Ela sofre dano normalmente enquanto está petrificada.</p><p>Você pode usar esse talento um número de vezes por dia igual ao seu modificador de CON (mínimo 1).</p>",
+      "group": "Combatente Basilisco",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-4"
+      },
+      "uses": {
+        "available": 1,
+        "max": 1
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!KfaSyGxX13IBVmKO": {
+    "_id": "KfaSyGxX13IBVmKO",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Hide from Creature"
+      }
+    },
+    "folder": "y6T37zGPt9EZBlPO",
+    "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
+    "name": "Esconder-se de Criatura",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p>1/dia, escolha uma criatura de NV 9 ou menor que você possa ver; ela deve ter sucesso em um teste de [[check 15 wis]] ou não poderá vê-lo nem ouvi-lo por [[/r 1d4]] rodadas</p>",
+      "group": "Lótus Negra",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 1,
+        "max": 1
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!MbC7YucyY4D9dYre": {
+    "_id": "MbC7YucyY4D9dYre",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ignore All Damage"
+      }
+    },
+    "folder": "ntYpdY6HvWuXyrsm",
+    "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+    "name": "Ignorar Todo o Dano",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p>1/dia, ignore todo o dano e efeitos causados por um ataque</p> <p>Efeito duplicado = +1 uso por dia </p>",
+      "group": "Lutador de Arena",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 1,
+        "max": 1
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!Ussun0GbRMiJZ8vP": {
+    "_id": "Ussun0GbRMiJZ8vP",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Curative"
+      }
+    },
+    "folder": "Agdcg0ystOpP8kcL",
+    "img": "icons/consumables/potions/bottle-round-corked-orante-red.webp",
+    "name": "Curativa",
+    "system": {
+      "ability": "int",
+      "dc": 15,
+      "description": "<p>Equivale a uma @UUID[Compendium.shadowdark-ptbr-system.magic-items.Item.jucTGEjsqJ1znHdf]</p>",
+      "group": "Herbalismo",
+      "limitedUses": false,
+      "loseOnFailure": true,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "bard-and-ranger"
+      },
+      "uses": {
+        "available": 0,
+        "max": 0
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!UzSmg3aLstFcNsUa": {
+    "_id": "UzSmg3aLstFcNsUa",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Salve"
+      }
+    },
+    "folder": "Agdcg0ystOpP8kcL",
+    "img": "icons/consumables/potions/potion-tube-corked-orange.webp",
+    "name": "Bálsamo",
+    "system": {
+      "ability": "int",
+      "dc": 11,
+      "description": "<p>@UUID[Compendium.shadowdark-ptbr-system.gear.Item.m857P6MI00wAONTp] Cura 1 PV.</p>",
+      "group": "Herbalismo",
+      "limitedUses": false,
+      "loseOnFailure": true,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "bard-and-ranger"
+      },
+      "uses": {
+        "available": 0,
+        "max": 0
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!cXyvO6H22jfOxcz4": {
+    "_id": "cXyvO6H22jfOxcz4",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Teleport to Familiar"
+      }
+    },
+    "folder": "b5OE7k6Q0rfydKZ6",
+    "img": "icons/magic/movement/trail-streak-zigzag-teal.webp",
+    "name": "Teleportar para o Familiar",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p>1/dia, teleporte-se para onde seu familiar está com o seu movimento</p> <p>Efeito duplicado = +1 uso por dia</p>",
+      "group": "Classe",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": ""
+      },
+      "uses": {
+        "available": 1,
+        "max": 1
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!dsFmHTTuERiQePky": {
+    "_id": "dsFmHTTuERiQePky",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Demonic Possession"
+      }
+    },
+    "folder": "JecnLEQ8FwHnDCny",
+    "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+    "name": "Possessão Demoníaca",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p><span style=\"font-family: Signika, sans-serif\">3/dia, ganhe um bônus de +1 em suas rolagens de dano por 3 rodadas.</span></p><p><span style=\"font-family: Signika, sans-serif\">Além disso, adicione metade do seu nível ao bônus de dano (arredondando para baixo).</span></p>",
+      "group": "Cavaleiro de São Ydris",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-1"
+      },
+      "uses": {
+        "available": 3,
+        "max": 3
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!i0IHFrEbhd0MOvkQ": {
+    "_id": "i0IHFrEbhd0MOvkQ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Sleep a Creature"
+      }
+    },
+    "folder": "y6T37zGPt9EZBlPO",
+    "img": "icons/magic/control/hypnosis-mesmerism-eye.webp",
+    "name": "Adormecer Criatura",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p>1/dia, escolha uma criatura viva de NV 5 ou menor que você possa ver e que esteja Perto; ela deve ter sucesso em um teste de [[check 15 con]] ou irá adormecer</p>",
+      "group": "Lótus Negra",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 1,
+        "max": 1
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!i8PZF77jaVDkCE6n": {
+    "_id": "i8PZF77jaVDkCE6n",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Foebane"
+      }
+    },
+    "folder": "Agdcg0ystOpP8kcL",
+    "img": "icons/consumables/potions/potion-bottle-skull-label-poison-teal.webp",
+    "name": "Inimigo Favorito",
+    "system": {
+      "ability": "int",
+      "dc": 13,
+      "description": "<p>@UUID[Compendium.shadowdark-ptbr-system.gear.Item.FeoRamUTz5jakMJ8]. Vantagem em ataques e dano contra um tipo de criatura de sua escolha por [[/r 1d6]] rodadas</p>",
+      "group": "Herbalismo",
+      "limitedUses": false,
+      "loseOnFailure": true,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "bard-and-ranger"
+      },
+      "uses": {
+        "available": 0,
+        "max": 0
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!jg2sUC3nIAI8sT18": {
+    "_id": "jg2sUC3nIAI8sT18",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Inspire"
+      }
+    },
+    "folder": "ouQFWSadiw9Jxy42",
+    "img": "icons/magic/symbols/star-solid-gold.webp",
+    "name": "Inspirar",
+    "system": {
+      "ability": "cha",
+      "dc": 12,
+      "description": "<p>Todos os dias, você pode doar um número de fichas de sorte igual ao seu modificador de Carisma (mín. 1).</p>",
+      "group": "Presença",
+      "limitedUses": false,
+      "loseOnFailure": true,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "bard-and-ranger"
+      },
+      "uses": {
+        "available": 0,
+        "max": 0
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!oCNpE6bnZjPIdOO1": {
+    "_id": "oCNpE6bnZjPIdOO1",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Fascinate"
+      }
+    },
+    "folder": "ouQFWSadiw9Jxy42",
+    "img": "icons/magic/control/hypnosis-mesmerism-swirl.webp",
+    "name": "Fascinar",
+    "system": {
+      "ability": "cha",
+      "dc": 12,
+      "description": "<p>(Concentração)</p> <p>Faça um teste de [[check 12 cha]].</p><p>Em caso de sucesso, você paralisa todos os alvos próximos cujo nível seja igual ou inferior a 1 + metade do seu nível (arredondado para baixo).</p><p>Se falhar (excluindo foco), você não pode usar esta magia novamente até descansar.</p>\n",
+      "group": "Presença",
+      "limitedUses": false,
+      "loseOnFailure": true,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "bard-and-ranger"
+      },
+      "uses": {
+        "available": 0,
+        "max": 0
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!pRO1kFMnFkkcYOgC": {
+    "_id": "pRO1kFMnFkkcYOgC",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Omen"
+      }
+    },
+    "folder": "m4dDLdsMVfNF9LdP",
+    "img": "icons/magic/perception/orb-eye-scrying.webp",
+    "name": "Presságio",
+    "system": {
+      "ability": "wis",
+      "dc": 9,
+      "description": "<p>3/dia, você pode fazer um teste de [[check 9 wis]]. Em um sucesso, ganhe uma ficha de sorte (você não pode ter mais de uma ficha de sorte por vez).</p>",
+      "group": "Vidente",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-3"
+      },
+      "uses": {
+        "available": 3,
+        "max": 3
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!so8ytbZuqmNvppI7": {
+    "_id": "so8ytbZuqmNvppI7",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Berserk"
+      }
+    },
+    "folder": "q7zkgCiSTr8Xxshe",
+    "img": "icons/skills/wounds/injury-eyes-blood-red-pink.webp",
+    "name": "Fúria",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p>1/dia, entre em fúria: imune a dano por 3 rodadas</p><p>Efeito duplicado = +1 uso/dia</p>",
+      "group": "Lobo do Mar",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 1,
+        "max": 1
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!vndvnruyp9aZ3f5l": {
+    "_id": "vndvnruyp9aZ3f5l",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Paralyze a Target"
+      }
+    },
+    "folder": "y6T37zGPt9EZBlPO",
+    "img": "icons/skills/melee/blade-tip-energy-green.webp",
+    "name": "Paralisar Alvo",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p>1/dia, paralise um alvo de NV 9 ou menor por [[/r 1d4]] rodadas quando causar dano a ele com uma arma</p>",
+      "group": "Lótus Negra",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 1,
+        "max": 1
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!xwE0DGzMTxMQWqRj": {
+    "_id": "xwE0DGzMTxMQWqRj",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Walk on Water"
+      }
+    },
+    "folder": "y6T37zGPt9EZBlPO",
+    "img": "icons/magic/water/wave-water-teal.webp",
+    "name": "Andar sobre a Água",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p>1/dia, você pode andar sobre a água por  [[/r 1d4]] rodadas como se fosse uma superfície sólida</p>",
+      "group": "Lótus Negra",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 1,
+        "max": 1
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!yDByoMchtApfpKcS": {
+    "_id": "yDByoMchtApfpKcS",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Smoke Step"
+      }
+    },
+    "folder": "y6T37zGPt9EZBlPO",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "name": "Passo de Fumaça",
+    "system": {
+      "ability": "",
+      "dc": 10,
+      "description": "<p><span>3/dia, teleporte para um local que você possa ver e que seja Perto. Isso não gasta a sua ação.</span></p>",
+      "group": "Ras-Godai",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 3,
+        "max": 3
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!z5uKTDf4wtkipQ4s": {
+    "_id": "z5uKTDf4wtkipQ4s",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Relentless"
+      }
+    },
+    "folder": "ntYpdY6HvWuXyrsm",
+    "img": "icons/skills/wounds/injury-face-impact-orange.webp",
+    "name": "Incansável",
+    "system": {
+      "ability": "con",
+      "dc": 18,
+      "description": "<p><span>3/dia, quando seus PV forem reduzidos a 0, faça um teste de [[check 18 con]] (o talento Implacável se aplica a essa rolagem). Em um sucesso, você fica com 1 PV.</span></p>",
+      "group": "Lutador de Arena",
+      "limitedUses": true,
+      "loseOnFailure": false,
+      "lost": false,
+      "properties": [],
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "uses": {
+        "available": 3,
+        "max": 3
+      }
+    },
+    "type": "Class Ability",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  }
+}

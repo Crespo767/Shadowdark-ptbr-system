@@ -1,0 +1,4254 @@
+{
+  "!folders!0ws7y8D3IktigkiB": {
+    "_id": "0ws7y8D3IktigkiB",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Equipamento Básico",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Basic Gear"
+      }
+    }
+  },
+  "!folders!LVzvIhYHieRT4O6q": {
+    "_id": "LVzvIhYHieRT4O6q",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Armas",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Weapons"
+      }
+    }
+  },
+  "!folders!aDuF91SrY1z6oZoL": {
+    "_id": "aDuF91SrY1z6oZoL",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Equipamento Inicial",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Starting Gear"
+      }
+    }
+  },
+  "!folders!iHOSxtXRWKd2vx1U": {
+    "_id": "iHOSxtXRWKd2vx1U",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Remédios à Base de Plantas",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Herbal Remedies"
+      }
+    }
+  },
+  "!folders!np4FRJ73NRBEQKnS": {
+    "_id": "np4FRJ73NRBEQKnS",
+    "color": "#22252b",
+    "description": "",
+    "folder": null,
+    "name": "Armaduras",
+    "sorting": "a",
+    "type": "Item",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Armor"
+      }
+    }
+  },
+  "!items!15X5GTX96y339EKY": {
+    "_id": "15X5GTX96y339EKY",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Pole"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/commodities/wood/wood-pole.webp",
+    "name": "Vara",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 5
+      },
+      "description": "<p>Madeira, 3 m de comprimento.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!1T8oUkfkBtYTLNF3": {
+    "_id": "1T8oUkfkBtYTLNF3",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Bastard Sword"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/swords/sword-hilt-steel-green.webp",
+    "name": "Espada Bastarda",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 10,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d8",
+        "twoHanded": "d10"
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.qEIYaQ9j2EUmSrx6"
+      ],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 2
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!3DxwBvjceq0FxcsC": {
+    "_id": "3DxwBvjceq0FxcsC",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Handaxe"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/axes/axe-broad-purple.webp",
+    "name": "Machadinha",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 2,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d6",
+        "twoHanded": ""
+      },
+      "description": "<p><strong>Acuidade (Ac)</strong>: Você pode usar FOR ou DES quando atacar com essa arma.</p><p><strong>Arremesso (Ar)</strong>: Você pode arremessar essa arma para realizar um ataque à distância, usando FOR ou DES.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.rqQwpoeWEqi0ZcYK",
+        "Compendium.shadowdark-ptbr-system.properties.Item.c35ROL1nXwC840kC"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-3"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!4nmzFv43ua8nZDS7": {
+    "_id": "4nmzFv43ua8nZDS7",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Pike"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/polearms/pike-flared-brown.webp",
+    "name": "Pique",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 10,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "",
+        "twoHanded": "d10"
+      },
+      "description": "<p><strong>Alcance:</strong> 2 Mãos</p><p>Ocupa 2 espaços.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.b6Gm2ULKj2qyy2xJ"
+      ],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 2
+      },
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!6ZRwVHFlh5QiyZWC": {
+    "_id": "6ZRwVHFlh5QiyZWC",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rope, 60'"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/sundries/survival/rope-wrapped-brown.webp",
+    "name": "Corda (18 m)",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 1,
+        "sp": 0
+      },
+      "description": "<p>Cânhamo, 18 m de comprimento.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!80bCpXdZcj0Cz1fE": {
+    "_id": "80bCpXdZcj0Cz1fE",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Oil, flask"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/consumables/potions/potion-bottle-corked-blue.webp",
+    "name": "Frasco de Óleo",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 5
+      },
+      "description": "<p>Abastece um lampião por uma hora de tempo real. Um frasco consegue cobrir uma área Adjacente e queima por 4 rodadas, causando 1d4 de dano a cada rodada.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": true,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "lantern"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!9Pnhl6SOsbf6qDmt": {
+    "_id": "9Pnhl6SOsbf6qDmt",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Greataxe"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/axes/axe-broad-engraved-chipped-blue.webp",
+    "name": "Machado Grande",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 10,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d8",
+        "twoHanded": "d10"
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.qEIYaQ9j2EUmSrx6"
+      ],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 2
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!9eTpsuEuzL3Vaxge": {
+    "_id": "9eTpsuEuzL3Vaxge",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Staff"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/staves/staff-ornate-purple.webp",
+    "name": "Cajado",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 5
+      },
+      "damage": {
+        "oneHanded": "",
+        "twoHanded": "d4"
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.b6Gm2ULKj2qyy2xJ"
+      ],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!B3ZPeUtbChN8lrDm": {
+    "_id": "B3ZPeUtbChN8lrDm",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Javelin"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/polearms/javelin.webp",
+    "name": "Azagaia",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 5
+      },
+      "damage": {
+        "oneHanded": "d4",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.c35ROL1nXwC840kC"
+      ],
+      "quantity": 1,
+      "range": "far",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!BAJQqFdkN9lGFAyZ": {
+    "_id": "BAJQqFdkN9lGFAyZ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Mithral Plate Mail"
+      }
+    },
+    "folder": "np4FRJ73NRBEQKnS",
+    "img": "icons/equipment/chest/breastplate-layered-steel-blue-gold.webp",
+    "name": "Armadura de Placas de Mitral",
+    "system": {
+      "ac": {
+        "attribute": "",
+        "base": 15,
+        "modifier": 0
+      },
+      "baseArmor": "plate-mail",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 520,
+        "sp": 0
+      },
+      "description": "Sem penalidades em furtividade e natação.",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 2
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false
+    },
+    "type": "Armor",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!BBDG7QpHOFXG6sKe": {
+    "_id": "BBDG7QpHOFXG6sKe",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Light Spell (Double Range)"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+    "name": "Magia Luz (Alcance Dobrado)",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "<p>Objeto fictício simulando uma fonte de luz com alcance dobrado, criada pela magia @UUID[Compendium.shadowdark-ptbr-system.spells.N4v17mtxJlVBbgpn].</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": true,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "lightSpellDouble"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 1,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!BThyJ1NC6JcRXxeX": {
+    "_id": "BThyJ1NC6JcRXxeX",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Morningstar"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/clubs/club-barbed-skull.webp",
+    "name": "Maça Estrela",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 5,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d6",
+        "twoHanded": "d8"
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.qEIYaQ9j2EUmSrx6"
+      ],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!C3mc5OlKPSJNMrng": {
+    "_id": "C3mc5OlKPSJNMrng",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Dagger"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/daggers/dagger-jeweled-purple.webp",
+    "name": "Adaga",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 1,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d4",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.rqQwpoeWEqi0ZcYK",
+        "Compendium.shadowdark-ptbr-system.properties.Item.c35ROL1nXwC840kC"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!DKBDkJ3LcRv8scLv": {
+    "_id": "DKBDkJ3LcRv8scLv",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Scimitar"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/swords/scimitar-guard-gold.webp",
+    "name": "Cimitarra",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 8,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d6",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.rqQwpoeWEqi0ZcYK"
+      ],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!DeqtKQQzI6HTYvV0": {
+    "_id": "DeqtKQQzI6HTYvV0",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Chainmail"
+      }
+    },
+    "folder": "np4FRJ73NRBEQKnS",
+    "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+    "name": "Cota de Malha",
+    "system": {
+      "ac": {
+        "attribute": "dex",
+        "base": 13,
+        "modifier": 0
+      },
+      "baseArmor": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 60,
+        "sp": 0
+      },
+      "description": "DESV em furtividade e natação.",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.WhfSBiji8VG1mMzV",
+        "Compendium.shadowdark-ptbr-system.properties.Item.F4wv0ycualMPaoco"
+      ],
+      "quantity": 1,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 2
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false
+    },
+    "type": "Armor",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!EPndk3DPOEOSvbga": {
+    "_id": "EPndk3DPOEOSvbga",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Iron Spikes"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/tools/fasteners/pin-spiked.webp",
+    "name": "Cravos de Ferro",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 1,
+        "sp": 0
+      },
+      "description": "<p>Cravos resistentes. Cada um deles tem um buraco para passar corda. Podem ser martelados com armas ou com outro cravo de ferro.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 10,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 10,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!ERprfuTIFRFEix9G": {
+    "_id": "ERprfuTIFRFEix9G",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flint and Steel"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/commodities/stone/paver-grey.webp",
+    "name": "Pederneira",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 5
+      },
+      "description": "<p>Um pequeno iniciador de fogo. Com ela, tentativas rotineiras de acender um fogo sempre são bem-sucedidas.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!EoTEHXApVDS7rHfw": {
+    "_id": "EoTEHXApVDS7rHfw",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Leather Armor"
+      }
+    },
+    "folder": "np4FRJ73NRBEQKnS",
+    "img": "icons/equipment/chest/breastplate-layered-leather-brown-silver.webp",
+    "name": "Armadura de Couro",
+    "system": {
+      "ac": {
+        "attribute": "dex",
+        "base": 11,
+        "modifier": 0
+      },
+      "baseArmor": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 10,
+        "sp": 0
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false
+    },
+    "type": "Armor",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!FWgFPQDKkBiTMYhd": {
+    "_id": "FWgFPQDKkBiTMYhd",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Sling"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/slings/slingshot-wood.webp",
+    "name": "Funda",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 5,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d4",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "range": "far",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "stashed": false,
+      "type": "ranged"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!FeoRamUTz5jakMJ8": {
+    "_id": "FeoRamUTz5jakMJ8",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Foebane"
+      }
+    },
+    "folder": "iHOSxtXRWKd2vx1U",
+    "img": "icons/creatures/invertebrates/tick-cross-glowing-purple.webp",
+    "name": "Flagelo dos Inimigos",
+    "system": {
+      "broken": false,
+      "class": [],
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "<p>Vantagem nas rolagens de ataque e dano contra um tipo de criatura escolhido por [[/r 1d6]] rodadas.</p>",
+      "duration": {
+        "type": "rounds",
+        "value": ""
+      },
+      "equipped": false,
+      "isAmmunition": false,
+      "lost": false,
+      "magicItem": true,
+      "properties": [],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "spellName": "",
+      "stashed": false
+    },
+    "type": "Potion",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!FkcwP4cmpdM5pcOm": {
+    "_id": "FkcwP4cmpdM5pcOm",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Blowgun"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/thrown/dart-feathered.webp",
+    "name": "Zarabatana",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 5,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "1",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.vobaPJfoZ1e50eab"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "stashed": false,
+      "type": "ranged"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!GUqtnSXkcytZnNiO": {
+    "_id": "GUqtnSXkcytZnNiO",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Mirror"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/sundries/survival/mirror-plain.webp",
+    "name": "Espelho",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 10,
+        "sp": 0
+      },
+      "description": "<p>Um pequeno espelho polido.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!GX6OmWQiE7MzTmjX": {
+    "_id": "GX6OmWQiE7MzTmjX",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rations"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/consumables/food/berries-ration-round-red.webp",
+    "name": "Rações",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 5
+      },
+      "description": "<p>Comida e água suficientes para uma pessoa, por um dia.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 3,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 3,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!GbO6CggW71qMkgrG": {
+    "_id": "GbO6CggW71qMkgrG",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crowbar"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/tools/hand/wrench-steel-grey.webp",
+    "name": "Pé de Cabra",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 5
+      },
+      "description": "<p>Concede Vantagem em testes para abrir objetos emperrados usando a física de alavanca.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!GgSheZNm2cOQYpZP": {
+    "_id": "GgSheZNm2cOQYpZP",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Whip"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/misc/whip-red-yellow.webp",
+    "name": "Chicote",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 10,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d4",
+        "twoHanded": ""
+      },
+      "description": "<p><strong>Tipo:</strong> Corpo a Corpo ou Combate à Distância.</p><p><strong>Alcance:</strong> Adjacente ou Perto</p><p><strong>Acuidade (Ac)</strong>: Você pode usar FOR ou DES quando atacar com essa arma.</p><p><strong>Chicote (Ch)</strong>: Quando você faz um ataque à distância com essa arma, ela não escapa da sua mão.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.K5d1agm6gzaTLr1k",
+        "Compendium.shadowdark-ptbr-system.properties.Item.rqQwpoeWEqi0ZcYK"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "stashed": false,
+      "type": "ranged"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!GzA5T0aewhouRsa3": {
+    "_id": "GzA5T0aewhouRsa3",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Longbow"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/bows/longbow-leather-green.webp",
+    "name": "Arco Longo",
+    "system": {
+      "ammoClass": "arrows",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 8,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "",
+        "twoHanded": "d8"
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.b6Gm2ULKj2qyy2xJ"
+      ],
+      "quantity": 1,
+      "range": "far",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "ranged"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!JM2XN855QYNhgtre": {
+    "_id": "JM2XN855QYNhgtre",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Club"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/clubs/club-banded-steel.webp",
+    "name": "Clava",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 5,
+        "gp": 0,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d4",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!KQTWQwznjK80gVEU": {
+    "_id": "KQTWQwznjK80gVEU",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shortsword"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/swords/shortsword-guard-worn.webp",
+    "name": "Espada Curta",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 7,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d6",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!LW3MgxeOaEPPaiY2": {
+    "_id": "LW3MgxeOaEPPaiY2",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Razor Chain"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/tools/fasteners/chain-hook-grey.webp",
+    "name": "Chicote de Lâminas",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 12,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d6",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.rqQwpoeWEqi0ZcYK",
+        "Compendium.shadowdark-ptbr-system.properties.Item.K5d1agm6gzaTLr1k"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!NaoAGwkshXqkDyoV": {
+    "_id": "NaoAGwkshXqkDyoV",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spear (Obsidian)"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/polearms/speartip-simple-stone.webp",
+    "name": "Lança (Obsidiana)",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "spear",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 4,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d8",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": true,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.e5RpI0crHweCVt8B",
+        "Compendium.shadowdark-ptbr-system.properties.Item.c35ROL1nXwC840kC"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-4"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!P4aAkDkgwR9zcATw": {
+    "_id": "P4aAkDkgwR9zcATw",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Stave"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/staves/staff-animal-bird.webp",
+    "name": "Bastão",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 2,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d6",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.Op1yKvM7uq5pdopr",
+        "Compendium.shadowdark-ptbr-system.properties.Item.b6Gm2ULKj2qyy2xJ"
+      ],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-3"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!PkQXG3AaHNMVwGTc": {
+    "_id": "PkQXG3AaHNMVwGTc",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Light Spell"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+    "name": "Magia Luz",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "<p>Objeto fictício simulando uma fonte de luz criada pela magia @UUID[Compendium.shadowdark-ptbr-system.spells.N4v17mtxJlVBbgpn].</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": true,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "lightSpellNear"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 1,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!QV93CYmgcgJ3UCPf": {
+    "_id": "QV93CYmgcgJ3UCPf",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Restorative"
+      }
+    },
+    "folder": "iHOSxtXRWKd2vx1U",
+    "img": "icons/consumables/drinks/alcohol-spirits-bottle-green.webp",
+    "name": "Restaurador",
+    "system": {
+      "broken": false,
+      "class": [],
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "<p>Cura um veneno ou doença.</p>",
+      "duration": {
+        "type": "rounds",
+        "value": ""
+      },
+      "equipped": false,
+      "isAmmunition": false,
+      "lost": false,
+      "magicItem": true,
+      "properties": [],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 1,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "spellName": "",
+      "stashed": false
+    },
+    "type": "Potion",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!RSNMsNqyV39N9C29": {
+    "_id": "RSNMsNqyV39N9C29",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Round Shield"
+      }
+    },
+    "folder": "np4FRJ73NRBEQKnS",
+    "img": "icons/equipment/shield/round-wooden-boss-steel-yellow-blue.webp",
+    "name": "Escudo Redondo",
+    "system": {
+      "ac": {
+        "attribute": "",
+        "base": null,
+        "modifier": 2
+      },
+      "baseArmor": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 15,
+        "sp": 0
+      },
+      "description": "Ocupa uma mão, ruptura.",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.bAzl6RH1PW95ZkFE"
+      ],
+      "quantity": 1,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-3"
+      },
+      "stashed": false
+    },
+    "type": "Armor",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!SzpjMuJrhF5nMJ7H": {
+    "_id": "SzpjMuJrhF5nMJ7H",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Caltrops"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/commodities/metal/fragments-steel-barbed.webp",
+    "name": "Estrepes",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 5
+      },
+      "description": "<p>Pequenos cravos de ferro em formato de triângulo. Criaturas vivas que pisarem nos estrepes sofrem 1 de dano e só podem se mover com metade de sua velocidade pelas próximas 10 rodadas.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!TQ0x7zmYfTCykZOh": {
+    "_id": "TQ0x7zmYfTCykZOh",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Dagger (Obsidian)"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/daggers/dagger-straight-stone.webp",
+    "name": "Adaga (Obsidiana)",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "dagger",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 3,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d6",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.e5RpI0crHweCVt8B",
+        "Compendium.shadowdark-ptbr-system.properties.Item.rqQwpoeWEqi0ZcYK",
+        "Compendium.shadowdark-ptbr-system.properties.Item.c35ROL1nXwC840kC"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-4"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!UDyHeJCreIFZ9y2I": {
+    "_id": "UDyHeJCreIFZ9y2I",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Mithral Chainmail"
+      }
+    },
+    "folder": "np4FRJ73NRBEQKnS",
+    "img": "icons/equipment/chest/breastplate-layered-leather-green.webp",
+    "name": "Cota de Malha de Mitral",
+    "system": {
+      "ac": {
+        "attribute": "dex",
+        "base": 13,
+        "modifier": 0
+      },
+      "baseArmor": "chainmail",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 240,
+        "sp": 0
+      },
+      "description": "Sem penalidades em furtividade e natação.",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false
+    },
+    "type": "Armor",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!UWp4WkkiaBMSXYPE": {
+    "_id": "UWp4WkkiaBMSXYPE",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shield"
+      }
+    },
+    "folder": "np4FRJ73NRBEQKnS",
+    "img": "icons/equipment/shield/shield-round-boss-wood-brown.webp",
+    "name": "Escudo",
+    "system": {
+      "ac": {
+        "attribute": "",
+        "base": 0,
+        "modifier": 2
+      },
+      "baseArmor": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 10,
+        "sp": 0
+      },
+      "description": "Ocupa uma mão.",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.jq0m0lGb7QOCSJXL",
+        "Compendium.shadowdark-ptbr-system.properties.Item.61gM0DuJQwLbIBwu"
+      ],
+      "quantity": 1,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false
+    },
+    "type": "Armor",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!UfHAWj5weH111Bea": {
+    "_id": "UfHAWj5weH111Bea",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shortbow"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/bows/shortbow-recurve-blue.webp",
+    "name": "Arco Curto",
+    "system": {
+      "ammoClass": "arrows",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 6,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "",
+        "twoHanded": "d4"
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.b6Gm2ULKj2qyy2xJ"
+      ],
+      "quantity": 1,
+      "range": "far",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "ranged"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!VjFsjhM6CZjZ04RT": {
+    "_id": "VjFsjhM6CZjZ04RT",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Curative"
+      }
+    },
+    "folder": "iHOSxtXRWKd2vx1U",
+    "img": "icons/commodities/flowers/lily-white.webp",
+    "name": "Curativo",
+    "system": {
+      "broken": false,
+      "class": [],
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "<p><strong>Benefício</strong>: A pessoa que consome esta erva recupera um número de pontos de vida dependendo de seu nível.</p><p><strong>LV 1-3</strong>: [[/r 1d6]] pontos de vida.</p><p><strong>LV 4-6</strong>: [[/r 2d8]] pontos de vida.</p><p><strong>LV 7-9</strong>: [[/r 3d10]] pontos de vida.</p><p><strong>LV 10+</strong>: [[/r 4d12]] pontos de vida.</p>",
+      "duration": {
+        "type": "rounds",
+        "value": ""
+      },
+      "equipped": false,
+      "isAmmunition": false,
+      "lost": false,
+      "magicItem": true,
+      "properties": [],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "spellName": "",
+      "stashed": false
+    },
+    "type": "Potion",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!W2fFimb0y85wmOMb": {
+    "_id": "W2fFimb0y85wmOMb",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flask"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/consumables/potions/bottle-corked-empty.webp",
+    "name": "Frasco ou Garrafa",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 3
+      },
+      "description": "<p>Recipientes de vidro que comportam uma quantidade específica de líquido.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!XXwA9ZWajYEDmcea": {
+    "_id": "XXwA9ZWajYEDmcea",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Arrows"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/weapons/ammunition/arrows-barbed-white.webp",
+    "name": "Flechas",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 1,
+        "sp": 0
+      },
+      "description": "<p>Munição para arcos curtos e arcos longos.</p>",
+      "equipped": false,
+      "isAmmunition": true,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 20,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 20,
+        "slots_used": 1
+      },
+      "source": {
+        "title": ""
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!YFoaXoW5JCM4z768": {
+    "_id": "YFoaXoW5JCM4z768",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spear-thrower"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/swords/swords-short.webp",
+    "name": "Propulsor",
+    "system": {
+      "ammoClass": "spear-(obsidian)",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 2,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d8",
+        "twoHanded": ""
+      },
+      "description": "<p>Quando usado para arremessar uma lança, aumenta seu alcance para Longe.</p>",
+      "equipped": true,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.c35ROL1nXwC840kC"
+      ],
+      "quantity": 1,
+      "range": "far",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-4"
+      },
+      "stashed": false,
+      "type": "ranged"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!ZAWTt3ORcrZRXgfQ": {
+    "_id": "ZAWTt3ORcrZRXgfQ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Club (Obsidian)"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/clubs/club-simple-stone-black.webp",
+    "name": "Clava (Obsidiana)",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "club",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 5,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d6",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.e5RpI0crHweCVt8B"
+      ],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-4"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!ZPUhNMmwXXrtbCXi": {
+    "_id": "ZPUhNMmwXXrtbCXi",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Longsword"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/swords/sword-guard.webp",
+    "name": "Espada Longa",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 9,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d8",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!bGrhQMkhE2qwjL4j": {
+    "_id": "bGrhQMkhE2qwjL4j",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Bottle"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/consumables/potions/bottle-bulb-empty-glass.webp",
+    "name": "Frasco ou Garrafa",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 3
+      },
+      "description": "<p>Recipientes de vidro que comportam uma quantidade específica de líquido.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!brIFMH0sOVmqX02N": {
+    "_id": "brIFMH0sOVmqX02N",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spear"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/polearms/spear-hooked-double.webp",
+    "name": "Lança",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 5
+      },
+      "damage": {
+        "oneHanded": "d6",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": true,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.c35ROL1nXwC840kC"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!dBQr9YPyhvwyPm0g": {
+    "_id": "dBQr9YPyhvwyPm0g",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Stimulant"
+      }
+    },
+    "folder": "iHOSxtXRWKd2vx1U",
+    "img": "icons/commodities/materials/powder-grey.webp",
+    "name": "Estimulante",
+    "system": {
+      "broken": false,
+      "class": [],
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "<p>Você não pode ser surpreendido por 10 rodadas.</p><p>@UUID[Compendium.shadowdark-ptbr-system.conditions.MUNwczWej0Bo8x4S]</p>",
+      "duration": {
+        "type": "rounds",
+        "value": ""
+      },
+      "equipped": false,
+      "isAmmunition": false,
+      "lost": false,
+      "magicItem": true,
+      "properties": [],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 1,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "spellName": "",
+      "stashed": false
+    },
+    "type": "Potion",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!dILnVh0uKk3lRjbH": {
+    "_id": "dILnVh0uKk3lRjbH",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Boomerang"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/swords/swords-short.webp",
+    "name": "Bumerangue",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 3,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d4",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.e5RpI0crHweCVt8B",
+        "Compendium.shadowdark-ptbr-system.properties.Item.R9rw4pKdIHfJJoyJ"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-4"
+      },
+      "stashed": false,
+      "type": "ranged"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!eeVEJexfirwWzOVu": {
+    "_id": "eeVEJexfirwWzOVu",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crossbow"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/crossbows/crossbow-purple.webp",
+    "name": "Besta",
+    "system": {
+      "ammoClass": "crossbow-bolts",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 8,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "",
+        "twoHanded": "d6"
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.HyqHR9AhIDkm4La9",
+        "Compendium.shadowdark-ptbr-system.properties.Item.b6Gm2ULKj2qyy2xJ"
+      ],
+      "quantity": 1,
+      "range": "far",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "ranged"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!eqUuf9OGupuGPsBM": {
+    "_id": "eqUuf9OGupuGPsBM",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Greatsword"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/swords/greatsword-crossguard-flanged-purple.webp",
+    "name": "Espada Grande",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 12,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "",
+        "twoHanded": "d12"
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.b6Gm2ULKj2qyy2xJ"
+      ],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 2
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!fJHwwn6TEfbdr8CM": {
+    "_id": "fJHwwn6TEfbdr8CM",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crawling Kit"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/containers/bags/satchel-worn-leather-brown.webp",
+    "name": "Kit de Exploração",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 7,
+        "sp": 0
+      },
+      "description": "<p>Um kit de exploração custa 7 PO. Ele ocupa 7 espaços de equipamento, e contém os itens a seguir.</p><ul><li><p>@UUID[Compendium.shadowdark-ptbr-system.gear.oSnfz4qcWlUL6cDZ]</p></li><li><p>@UUID[Compendium.shadowdark-ptbr-system.gear.ERprfuTIFRFEix9G]</p></li><li><p>@UUID[Compendium.shadowdark-ptbr-system.gear.z3xc7HGysC4ZCU8e]</p></li><li><p>@UUID[Compendium.shadowdark-ptbr-system.gear.z3xc7HGysC4ZCU8e]</p></li><li><p>@UUID[Compendium.shadowdark-ptbr-system.gear.EPndk3DPOEOSvbga]</p></li><li><p>@UUID[Compendium.shadowdark-ptbr-system.gear.GX6OmWQiE7MzTmjX]</p></li><li><p>@UUID[Compendium.shadowdark-ptbr-system.gear.fqsLWV46NWH0L53l]</p></li><li><p>@UUID[Compendium.shadowdark-ptbr-system.gear.6ZRwVHFlh5QiyZWC]</p></li></ul>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 7
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!fqsLWV46NWH0L53l": {
+    "_id": "fqsLWV46NWH0L53l",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grappling Hook"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/tools/fishing/hook-multi-steel-brown.webp",
+    "name": "Arpéu",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 1,
+        "sp": 0
+      },
+      "description": "<p>Uma âncora de corda com três pontas afiadas e recurvadas.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!iMu2tHuqGfJ7XjsS": {
+    "_id": "iMu2tHuqGfJ7XjsS",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Bolas"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/thrown/bolas-steel.webp",
+    "name": "Boleadeira",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 2,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.98zYioBHqik74KBV"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "stashed": false,
+      "type": "ranged"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!iv8fMPiRYfsN8ICy": {
+    "_id": "iv8fMPiRYfsN8ICy",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crossbow Bolts"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/weapons/ammunition/arrow-broadhead-white.webp",
+    "name": "Virotes de Besta",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 1,
+        "sp": 0
+      },
+      "description": "<p>Munição para bestas.</p>",
+      "equipped": false,
+      "isAmmunition": true,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 20,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 20,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!jGZyVuFJnW7QcBFX": {
+    "_id": "jGZyVuFJnW7QcBFX",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Mace"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/maces/mace-round-ornate-purple.webp",
+    "name": "Maça",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 5,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d6",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!krielHVQxel7Jjtm": {
+    "_id": "krielHVQxel7Jjtm",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Iron Spikes"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/tools/fasteners/pin-spiked.webp",
+    "name": "Cravos de Ferro",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 1,
+        "sp": 0
+      },
+      "description": "<p>Cravos resistentes. Cada um deles tem um buraco para passar corda. Podem ser martelados com armas ou com outro cravo de ferro.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 10,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 10,
+        "slots_used": 1
+      },
+      "source": {
+        "title": ""
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!lCWOUkVp4N1geMRt": {
+    "_id": "lCWOUkVp4N1geMRt",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Lantern"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/sundries/lights/lantern-iron-yellow.webp",
+    "name": "Lampião",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 5,
+        "sp": 0
+      },
+      "description": "<p>Ilumina até a distância Perto x2 (veja Fontes de Luz, pág. 86). Requer óleo. Possui uma tampa para ocultar a luz.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!m857P6MI00wAONTp": {
+    "_id": "m857P6MI00wAONTp",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Salve"
+      }
+    },
+    "folder": "iHOSxtXRWKd2vx1U",
+    "img": "icons/commodities/materials/bowl-liquid-white.webp",
+    "name": "Bálsamo",
+    "system": {
+      "broken": false,
+      "class": [],
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "<p>Cura 1 PV.</p>",
+      "duration": {
+        "type": "rounds",
+        "value": ""
+      },
+      "equipped": false,
+      "isAmmunition": false,
+      "lost": false,
+      "magicItem": true,
+      "properties": [],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 1,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "spellName": "",
+      "stashed": false
+    },
+    "type": "Potion",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!mSDuPGnQZA8ArsVP": {
+    "_id": "mSDuPGnQZA8ArsVP",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Thieves' Tools"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/tools/fasteners/nails-steel-brown.webp",
+    "name": "Ferramentas de Ladrão",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "<p>VAN em testes para Escalar, Esgueirar-se e esconder-se, Usar disfarces, Encontrar e desarmar armadilhas, Tarefas delicadas como roubar bolsos e abrir fechaduras.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 0
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!o0261gnDqGC5hQB1": {
+    "_id": "o0261gnDqGC5hQB1",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Plate Mail"
+      }
+    },
+    "folder": "np4FRJ73NRBEQKnS",
+    "img": "icons/equipment/chest/breastplate-layered-steel.webp",
+    "name": "Armadura de Placas",
+    "system": {
+      "ac": {
+        "attribute": "",
+        "base": 15,
+        "modifier": 0
+      },
+      "baseArmor": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 130,
+        "sp": 0
+      },
+      "description": "DESV em furtividade, não pode nadar.",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.WhfSBiji8VG1mMzV",
+        "Compendium.shadowdark-ptbr-system.properties.Item.kBLs47xhX1snaDGA"
+      ],
+      "quantity": 1,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 3
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false
+    },
+    "type": "Armor",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!oSnfz4qcWlUL6cDZ": {
+    "_id": "oSnfz4qcWlUL6cDZ",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backpack"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/containers/bags/pack-leather-red.webp",
+    "name": "Mochila",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 2,
+        "sp": 0
+      },
+      "description": "<p>Guarda todo o equipamento que você pode carregar. Não a perca.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 0
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!rjNBToTJCYLLdVcT": {
+    "_id": "rjNBToTJCYLLdVcT",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Light Spell (Double Time)"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+    "name": "Magia Luz (Duração Dobrada)",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "<p>Objeto fictício simulando uma fonte de luz com duração dobrada, criada pela magia @UUID[Compendium.shadowdark-ptbr-system.spells.N4v17mtxJlVBbgpn].</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": true,
+        "longevityMins": 120,
+        "remainingSecs": 7200,
+        "template": "lightSpellNear"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 1,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!sDHZZx1xaCRPmhXY": {
+    "_id": "sDHZZx1xaCRPmhXY",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shuriken"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/thrown/shuriken-blue.webp",
+    "name": "Shuriken",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 1,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "d4",
+        "twoHanded": ""
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.M5iKSTKd3UgtZT8K"
+      ],
+      "quantity": 1,
+      "range": "near",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-2"
+      },
+      "stashed": false,
+      "type": "ranged"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!tDNafhuDDdiVNUMy": {
+    "_id": "tDNafhuDDdiVNUMy",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Arrows"
+      }
+    },
+    "folder": "aDuF91SrY1z6oZoL",
+    "img": "icons/weapons/ammunition/arrows-barbed-white.webp",
+    "name": "Flechas",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 1,
+        "sp": 0
+      },
+      "description": "<p>Munição para arcos curtos e arcos longos.</p>",
+      "equipped": false,
+      "isAmmunition": true,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 5,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 20,
+        "slots_used": 1
+      },
+      "source": {
+        "title": ""
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!uS2iSw8NLx8V0jb7": {
+    "_id": "uS2iSw8NLx8V0jb7",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Holy Symbol"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/commodities/treasure/token-gold-cross.webp",
+    "name": "Símbolo Sagrado",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 0
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!z3xc7HGysC4ZCU8e": {
+    "_id": "z3xc7HGysC4ZCU8e",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Torch"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/sundries/lights/torch-purple.webp",
+    "name": "Tocha",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 5
+      },
+      "description": "<p>Ilumina até a distância Perto (veja Fontes de Luz, pág. 86). Queima por uma hora de tempo real. </p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": true,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!z98LNu4yOIe1B1eg": {
+    "_id": "z98LNu4yOIe1B1eg",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Warhammer"
+      }
+    },
+    "folder": "LVzvIhYHieRT4O6q",
+    "img": "icons/weapons/hammers/hammer-war-rounding.webp",
+    "name": "Martelo de Guerra",
+    "system": {
+      "ammoClass": "",
+      "baseWeapon": "",
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 10,
+        "sp": 0
+      },
+      "damage": {
+        "oneHanded": "",
+        "twoHanded": "d10"
+      },
+      "description": "",
+      "equipped": false,
+      "isAmmunition": false,
+      "magicItem": false,
+      "properties": [
+        "Compendium.shadowdark-ptbr-system.properties.Item.b6Gm2ULKj2qyy2xJ"
+      ],
+      "quantity": 1,
+      "range": "close",
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "core-rules"
+      },
+      "stashed": false,
+      "type": "melee"
+    },
+    "type": "Weapon",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!items!zU6dopKBk3pKS9F9": {
+    "_id": "zU6dopKBk3pKS9F9",
+    "effects": [],
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Basilisk Egg"
+      }
+    },
+    "folder": "0ws7y8D3IktigkiB",
+    "img": "icons/consumables/eggs/egg-spiked-brown.webp",
+    "name": "Ovo de Basilisco",
+    "system": {
+      "broken": false,
+      "cost": {
+        "cp": 0,
+        "gp": 0,
+        "sp": 0
+      },
+      "description": "<p>Um bebê leal nasce em [[/r 1d4]] dias.</p>",
+      "equipped": false,
+      "isAmmunition": false,
+      "light": {
+        "active": false,
+        "hasBeenUsed": false,
+        "isSource": false,
+        "longevityMins": 60,
+        "remainingSecs": 3600,
+        "template": "torch"
+      },
+      "magicItem": false,
+      "properties": [],
+      "quantity": 1,
+      "scroll": false,
+      "slots": {
+        "free_carry": 0,
+        "per_slot": 1,
+        "slots_used": 1
+      },
+      "source": {
+        "title": "cursed-scroll-4"
+      },
+      "stashed": false,
+      "treasure": false
+    },
+    "type": "Basic",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  }
+}

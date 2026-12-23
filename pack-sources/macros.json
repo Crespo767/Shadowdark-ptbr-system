@@ -1,0 +1,512 @@
+{
+  "!macros!15E8F4iZ24jq5uE9": {
+    "_id": "15E8F4iZ24jq5uE9",
+    "author": "kJP435n33glBI4iD",
+    "command": "/**\n ****************************************************************\n * Esta macro abre o importador de magias\n ***************************************************************/\n\nnew shadowdark.apps.SpellImporterSD().render(true);",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Open Spell Importer"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/symbols/runes-star-pentagon-blue.webp",
+    "name": "Importar Magias",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!4j286mEmWbt6maGk": {
+    "_id": "4j286mEmWbt6maGk",
+    "author": "kJP435n33glBI4iD",
+    "command": "// Macro para criar um nome de item mágico, enviado em sussurro aos MJs.\n\nconst pack = game.packs.get(\"shadowdark.rollable-tables\");\n\nconst firstTableID = pack.index.find(o => o.name === \"Item Mágico: Nome 1\")._id;\nconst firstTable = await pack.getDocument(firstTableID);\nconst firstResult = await firstTable.draw({displayChat: false});\nconst first = firstResult.results.pop().getChatText();\n\nconst secondTableID = pack.index.find(o => o.name === \"Item Mágico: Nome 2\")._id;\nconst secondTable = await pack.getDocument(secondTableID);\nconst secondResult = await secondTable.draw({displayChat: false});\nconst second = secondResult.results.pop().getChatText();\n\nconst thirdTableID = pack.index.find(o => o.name === \"Item Mágico: Nome 3\")._id;\nconst thirdTable = await pack.getDocument(thirdTableID);\nconst thirdResult = await thirdTable.draw({displayChat: false});\nconst third = thirdResult.results.pop().getChatText();\n\nconst message = `<p><b>${first} ${second} ${third}</b></p>`;\n\nconst chatData = {\n\tuser: game.user._id,\n\tspeaker: ChatMessage.getSpeaker(),\n\tcontent: message,\n\twhisper: game.users.filter(u => u.isGM).map(u => u._id),\n};\n\nChatMessage.create(chatData, {});",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Generate Random Magic Item Name"
+      }
+    },
+    "folder": null,
+    "img": "icons/equipment/neck/pendant-faceted-silver-green.webp",
+    "name": "Gerador de Ideias de Itens Mágicos",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!7uF6dXPvaJNKZAM6": {
+    "_id": "7uF6dXPvaJNKZAM6",
+    "author": "kJP435n33glBI4iD",
+    "command": "// Macro para criar um Rumor e exibi-lo apenas ao MJ.\n\nconst pack = game.packs.get(\"shadowdark.rollable-tables\");\n\nconst tableID = pack.index.find(o => o.name === \"Rumores\")._id;\nconst table = await pack.getDocument(tableID);\n\nawait table.draw({ rollMode: CONST.DICE_ROLL_MODES.PRIVATE });",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Draw Rumor"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/commoner.webp",
+    "name": "Gerar um Rumor",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!B4UwIKe2sBuhSHfs": {
+    "_id": "B4UwIKe2sBuhSHfs",
+    "author": "kJP435n33glBI4iD",
+    "command": "const pack = game.packs.get(\"shadowdark.rollable-tables\");\n\nconst trapTableID = pack.index.find(o => o.name === \"Armadilha: Armadilha\")._id;\nconst trapTable = await pack.getDocument(trapTableID);\nconst trapResult = await trapTable.draw({displayChat: false});\nconst trap = trapResult.results.pop().getChatText();\n\nconst triggerTableID = pack.index.find(o => o.name === \"Armadilha: Gatilho\")._id;\nconst triggerTable = await pack.getDocument(triggerTableID);\nconst triggerResult = await triggerTable.draw({displayChat: false});\nconst trigger = triggerResult.results.pop().getChatText();\n\nconst effectTableID = pack.index.find(o => o.name === \"Armadilha: Dano ou Efeito\")._id;\nconst effectTable = await pack.getDocument(effectTableID);\nconst effectResult = await effectTable.draw({displayChat: false});\nconst effect = effectResult.results.pop().getChatText();\n\nconst message = `\n<p>\n\tUma armadilha do tipo <b>${trap}</b> acionado por <b>${trigger}</b> e que causa <b>${effect}</b>\n</p>\n`;\n\nconst chatData = {\n\tuser: game.user._id,\n\tspeaker: ChatMessage.getSpeaker(),\n\tcontent: message,\n\twhisper: game.users.filter(u => u.isGM).map(u => u._id),\n};\n\nChatMessage.create(chatData, {});",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Draw Trap"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/traps/trap-jaw-green.webp",
+    "name": "Gerar uma Armadilha",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!FNPtH7pEbjesVQlL": {
+    "_id": "FNPtH7pEbjesVQlL",
+    "author": "kJP435n33glBI4iD",
+    "command": "// Macro para criar um encontro em ruina e exibi-lo apenas ao MJ.\n\nconst pack = game.packs.get(\"shadowdark.rollable-tables\");\n\nconst tableID = pack.index.find(o => o.name === \"Encontros em Ruínas\")._id;\nconst table = await pack.getDocument(tableID);\n\nawait table.draw({ rollMode: CONST.DICE_ROLL_MODES.PRIVATE });",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Draw Ruin Encounter"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/wilderness/wall-ruins.webp",
+    "name": "Gerar Encontro em Ruína",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!J3wuYxC7NYPBvowe": {
+    "_id": "J3wuYxC7NYPBvowe",
+    "author": "kJP435n33glBI4iD",
+    "command": "// Macro para criar um nome aleatório de local de aventura, visível apenas para o MJ.\n\nconst pack = game.packs.get(\"shadowdark.rollable-tables\");\n\nconst nameoneTableID = pack.index.find(o => o.name === \"Nome do local da aventura: Nome 1\")._id;\nconst nameoneTable = await pack.getDocument(nameoneTableID);\nconst nameoneResult = await nameoneTable.draw({displayChat: false});\nconst nameone = nameoneResult.results.pop().getChatText();\n\nconst nametwoTableID = pack.index.find(o => o.name === \"Nome do local da aventura: Nome 2\")._id;\nconst nametwoTable = await pack.getDocument(nametwoTableID);\nconst nametwoResult = await nametwoTable.draw({displayChat: false});\nconst nametwo = nametwoResult.results.pop().getChatText();\n\nconst namethreeTableID = pack.index.find(o => o.name === \"Nome do local da aventura: Nome 3\")._id;\nconst namethreeTable = await pack.getDocument(namethreeTableID);\nconst namethreeResult = await namethreeTable.draw({displayChat: false});\nconst namethree = namethreeResult.results.pop().getChatText();\n\nconst message = `<h3>${nameone} ${nametwo} ${namethree}</h3>`;\n\nconst chatData = {\n\tuser: game.user._id,\n\tspeaker: ChatMessage.getSpeaker(),\n\tcontent: message,\n\twhisper: game.users.filter(u => u.isGM).map(u => u._id),\n};\n\nChatMessage.create(chatData, {});",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Random Adventuring Site Name"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/wilderness/cave-entrance.webp",
+    "name": "Gerar: Nome do Local de Aventuras",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!R7UsZq7PRFHEJYjF": {
+    "_id": "R7UsZq7PRFHEJYjF",
+    "author": "kJP435n33glBI4iD",
+    "command": "// Macro para gerar um nome de masmorra aleatório para SoloDark, visível apenas para o(s) MJ(s).\n\nconst pack = game.packs.get(\"shadowdark.rollable-tables\");\n\nconst tableNames = [\n\t\"Nomes de masmorras: Nome 1\",\n\t\"Nomes de masmorras: Nome 2\",\n\t\"Nomes de masmorras: Nome 3\",\n];\n\nconst selected = [];\n\nfor (const name of tableNames) {\n\tconst tableId = pack.index.find(o => o.name === name)._id;\n\tconst table = await pack.getDocument(tableId);\n\tconst result = await table.draw({displayChat: false});\n\tselected.push(result.results.pop().getChatText());\n}\n\nconst message = `<h3>${selected.join(\" \")}</h3>`;\n\nconst chatData = {\n\tuser: game.user._id,\n\tspeaker: ChatMessage.getSpeaker(),\n\tcontent: message,\n\twhisper: game.users.filter(u => u.isGM).map(u => u._id),\n};\n\nChatMessage.create(chatData, {});",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "SoloDark: Generate Dungeon Name"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/wilderness/tomb-entrance.webp",
+    "name": "SoloDark: Gerar um Nome de Masmorra",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!UOyL6BA8rrpVGhgL": {
+    "_id": "UOyL6BA8rrpVGhgL",
+    "author": "kJP435n33glBI4iD",
+    "command": "// Macro para criar um evento \"Algo Acontece!\" e exibi-lo apenas para o MJ.\n\nconst pack = game.packs.get(\"shadowdark.rollable-tables\");\n\nconst tableID = pack.index.find(o => o.name === \"Algo Acontece!\")._id;\nconst table = await pack.getDocument(tableID);\n\nawait table.draw({ rollMode: CONST.DICE_ROLL_MODES.PRIVATE });",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Draw Something Happens!"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/wilderness/cave-entrance-dwarven-hill.webp",
+    "name": "Gerar um \"Algo Acontece!\"",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!VgfWt2xWzYJyVMbA": {
+    "_id": "VgfWt2xWzYJyVMbA",
+    "author": "kJP435n33glBI4iD",
+    "command": "/**\n ****************************************************************\n *Esta macro permite ativar ou desativar a interface do\n * monitor de luz.\n *\n* NOTA: Somente usuários com função de MJ podem\n * executar esta macro.\n ***************************************************************/\n\ngame.shadowdark.lightSourceTracker.toggleInterface();",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Light Tracker UI Toggle (GM Only)"
+      }
+    },
+    "folder": null,
+    "img": "icons/tools/navigation/hourglass-grey.webp",
+    "name": "[MJ] Ligar/Desligar Monitor de Luz",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!YOZcP9WGwie1dLIu": {
+    "_id": "YOZcP9WGwie1dLIu",
+    "author": "kJP435n33glBI4iD",
+    "command": "/**\n ************************************************\n * Esta macro abre a caixa de diálogo para solicitar uma rolagem em um teste de dificuldade\n ************************************************/\n\nnew shadowdark.apps.RequestCheckSD().render(true);",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Request a Check"
+      }
+    },
+    "folder": null,
+    "img": "icons/sundries/gaming/dice-runed-brown.webp",
+    "name": "Solicite um Teste de Dificuldade",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!ZHeVKaoftxDw9ikn": {
+    "_id": "ZHeVKaoftxDw9ikn",
+    "author": "kJP435n33glBI4iD",
+    "command": "/**\n ****************************************************************\n * Esta macro abre o gerador de personagens\n ***************************************************************/\n\nnew shadowdark.apps.CharacterGeneratorSD().render(true);",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Open Character Generator"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/group.webp",
+    "name": "Gerar um Personagem",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!iRgzhZVqJIWTuSsn": {
+    "_id": "iRgzhZVqJIWTuSsn",
+    "author": "kJP435n33glBI4iD",
+    "command": "/**\n ****************************************************************\n * Esta macro permite inicializar o valor de Sorte da\n * partida de cada personagem do jogador da seguinte forma:\n *\n * - Certifique-se de que cada personagem do jogador tenha uma ficha\n *   sorte.\n *\n * - Inicia o valor de chance inicial para um personagem,\n *   usado no modo Pulp.\n *\n * @parâmetro {string} [rollFormula] A fórmula usada para\n *                                                       sorte inicial no modo Pulp.\n *                                                       Padrão: \"1d4\"\n *\n * @exemplo\n * shadowdark.macro.initializeLuck();\n *\n * @exemplo\n * shadowdark.macro.initializeLuck(\"2d4\");\n *\n * NOTA: Somente usuários com o papel de MJ podem\n * executar esta macro. Somente personagens atualmente\n * selecionados por um jogador são afetados, estejam conectados\n * ou não.\n ***************************************************************/\n\nshadowdark.macro.initializeLuck();",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Initialize Luck (GM Only)"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/control/buff-luck-fortune-green.webp",
+    "name": "[MJ] Inicializar a Sorte",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!jS2NVcdDJraaMbDd": {
+    "_id": "jS2NVcdDJraaMbDd",
+    "author": "kJP435n33glBI4iD",
+    "command": "// Macro para criar aleatoriamente um perigo, enviada como sussurro para os MJs\n// no servidor\n\nconst pack = game.packs.get(\"shadowdark.rollable-tables\");\n\nconst movementTableID = pack.index.find(o => o.name === \"Perigo: Movimento\")._id;\nconst movementTable = await pack.getDocument(movementTableID);\nconst movementResult = await movementTable.draw({displayChat: false});\nconst movement = movementResult.results.pop().getChatText();\n\nconst damageTableID = pack.index.find(o => o.name === \"Perigo: Dano\")._id;\nconst damageTable = await pack.getDocument(damageTableID);\nconst damageResult = await damageTable.draw({displayChat: false});\nconst damage = damageResult.results.pop().getChatText();\n\nconst weakenTableID = pack.index.find(o => o.name === \"Perigo: Enfraquecimento\")._id;\nconst weakenTable = await pack.getDocument(weakenTableID);\nconst weakenResult = await weakenTable.draw({displayChat: false});\nconst weaken = weakenResult.results.pop().getChatText();\n\nconst message = `\n<p>\n\tUm lugar com <b>${movement}</b> o que enfraquece os personagens com\n\t<b>${weaken}</b> e causa dano via <b>${damage}</b>\n</p>\n`;\n\nconst chatData = {\n\tuser: game.user._id,\n\tspeaker: ChatMessage.getSpeaker(),\n\tcontent: message,\n\twhisper: game.users.filter(u => u.isGM).map(u => u._id),\n};\n\nChatMessage.create(chatData, {});",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Draw Hazard"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/wilderness/terrain-stone-stalagtite.webp",
+    "name": "Gerar um Perigo",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!phlDVz1PAQLxZU0O": {
+    "_id": "phlDVz1PAQLxZU0O",
+    "author": "kJP435n33glBI4iD",
+    "command": "// Macro para obter informações sobre um encontro aleatório\nconst pack = game.packs.get(\"shadowdark.rollable-tables\");\n\nif (!actor || (actor.type === \"PNJ\")) {\n\tui.notifications.warn(\"É impossível provocar uma reação sem um ator selecionado!\");\n}\n\n// Distância inicial\nconst distanceTableID = pack.index.find(o => o.name === \"Encontro Aleatório: Distância\")._id;\nconst distanceTable = await pack.getDocument(distanceTableID);\nconst distanceResult = await distanceTable.roll();\nconst distance = distanceResult.results[0].text;\n\n// Atividade\nconst activityTableID = pack.index.find(o => o.name === \"Encontro Aleatório: Atividade\")._id;\nconst activityTable = await pack.getDocument(activityTableID);\nconst activityResult = await activityTable.roll();\nconst activity = activityResult.results[0].text;\n\n// Reação\nconst reactionTableID = pack.index.find(o => o.name === \"Encontro Aleatório: Reação\")._id;\nconst reactionTable = await pack.getDocument(reactionTableID);\nconst actorCha = actor.system.abilities.cha.mod;\nconst reactionRoll = await new Roll(`2d6 + ${actorCha}`).evaluate({async: true});\nconst reaction = reactionTable.getResultsForRoll(reactionRoll._total)[0].text;\n\n// Tesouro\nconst treasureRoll = await new Roll(\"1d100\").evaluate({ async: true });\nconst treasure = (treasureRoll._total >= 50) ? \"tem tesouro\" : \"não tem tesouro\";\n\nconst chatHtml = `\n<div class=\"shadowdark chat-card item-card\">\n\t<header class=\"card-header flexrow\">\n\t\t<img src=\"icons/environment/people/charge.webp\" />\n\t\t<h3>Encontro Aleatório !</h3>\n\t</header>\n\n\t<div class=\"card-content\">\n\t\t<p>A(s) criatura(s) encontrada(s) por <em>${actor.name}</em> estão...</p>\n\t\t<p>A uma distância de : <b>${distance}</b></p>\n\t\t<p>Atualmente estão fazendo : <b>${activity}</b></p>\n\t\t<p>E a reação dele(s) é : <b>${reaction}</b></p>\n\t\t<p>Eles/elas <b>${treasure}</b></p>\n\t</div>\n</div>\n`;\n\nconst chatData = {\n\tuser: game.user._id,\n\tspeaker: ChatMessage.getSpeaker(),\n\tcontent: chatHtml,\n\twhisper: game.users.filter(u => u.isGM).map(u => u._id),\n};\n\nChatMessage.create(chatData, {});",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Random Encounter Info"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/charge.webp",
+    "name": "Informações sobre Encontros Aleatórios",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!q4lqJ88GbDk9HTlq": {
+    "_id": "q4lqJ88GbDk9HTlq",
+    "author": "kJP435n33glBI4iD",
+    "command": "/**\n ****************************************************************\n * Esta macro permite abrir o importador de equipamentos\n ***************************************************************/\n\nnew shadowdark.apps.ItemImporterSD().render(true);",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Open Item Importer"
+      }
+    },
+    "folder": null,
+    "img": "icons/containers/chest/chest-reinforced-steel-pink.webp",
+    "name": "Importar Itens",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!sJTtbWtWigzBHf6N": {
+    "_id": "sJTtbWtWigzBHf6N",
+    "author": "kJP435n33glBI4iD",
+    "command": "/**\n ****************************************************************\n * Esta macro abre o importador de monstros\n ***************************************************************/\n\nnew shadowdark.apps.MonsterImporterSD().render(true);",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Open Monster Importer"
+      }
+    },
+    "folder": null,
+    "img": "icons/magic/death/skull-energy-light-purple.webp",
+    "name": "Importar Monstros",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  "!macros!voMfAOHKkRnozC9J": {
+    "_id": "voMfAOHKkRnozC9J",
+    "author": "kJP435n33glBI4iD",
+    "command": "/************************************\n * Esta Macro Abre o Oráculo de SoloDark\n ************************************/\n\nnew shadowdark.apps.SoloDarkSD().render(true);",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "SoloDark: Open Oracle"
+      }
+    },
+    "folder": null,
+    "img": "icons/environment/people/cleric-orange.webp",
+    "name": "SoloDark: Abrir o Oráculo",
+    "scope": "global",
+    "type": "script",
+    "_stats": {
+      "coreVersion": "13.350",
+      "systemId": null,
+      "systemVersion": null,
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+    },
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  }
+}
