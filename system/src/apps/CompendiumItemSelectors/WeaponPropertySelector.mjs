@@ -1,4 +1,4 @@
-import CompendiumItemSelector from "../CompendiumItemSelector";
+import CompendiumItemSelector from "../CompendiumItemSelector.mjs";
 
 export default class WeaponPropertySelector extends CompendiumItemSelector {
 

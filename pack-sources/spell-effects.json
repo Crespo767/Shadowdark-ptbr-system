@@ -5317,9 +5317,13 @@
       "startTurn": null,
       "turns": null
     },
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "AC Bonus"
+      }
+    },
     "img": "icons/magic/defensive/shield-barrier-blue.webp",
-    "name": "AC Bonus",
+    "name": "Bônus de CA",
     "origin": null,
     "statuses": [],
     "system": {},

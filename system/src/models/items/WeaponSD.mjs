@@ -80,7 +80,7 @@ export default class WeaponSD extends PhysicalItemSD {
 		const oneHandedDie = CONFIG.SHADOWDARK.WEAPON_BASE_DAMAGE[this.damage.oneHanded];
 		const twoHandedDie = CONFIG.SHADOWDARK.WEAPON_BASE_DAMAGE[this.damage.twoHanded];
 		const damageDice = [oneHandedDie, twoHandedDie].filter(Boolean).join(", ");
-		const properties = this.propertyNames.filter(Boolean).map(p => p.titleCase()).join(", ");
+		const properties = this.propertyDisplayNames.filter(Boolean).join(", ");
 		return [type, range, damageDice, properties].filter(Boolean).join(" • ");
 	}
 }

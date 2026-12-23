@@ -51,6 +51,15 @@ export class BaseItemSD extends foundry.abstract.TypeDataModel {
 		});
 	}
 
+	get propertyDisplayNames() {
+		const propertyItems = [];
+		for (const uuid of this.properties ?? []) {
+			const item = fromUuidSync(uuid);
+			if (item) propertyItems.push(item);
+		}
+		return propertyItems.map(p => p.name);
+	}
+
 	hasProperty(property) {
 		const propertyItems = [];
 		for (const uuid of this.properties ?? []) {

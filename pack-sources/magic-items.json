@@ -7367,11 +7367,16 @@
       "turns": null
     },
     "icon": "icons/skills/melee/shield-block-gray-orange.webp",
-    "name": "AC Bonus",
+    "name": "Bônus de CA",
     "origin": null,
     "statuses": [],
     "tint": null,
-    "transfer": true
+    "transfer": true,
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "AC Bonus"
+      }
+    }
   },
   "!items.effects!3Wgj18VMKb0KmRHI.1WtVBmSCkzVeEdL7": {
     "_id": "1WtVBmSCkzVeEdL7",
@@ -9076,13 +9081,18 @@
       "turns": null
     },
     "img": "icons/skills/melee/strike-polearm-glowing-white.webp",
-    "name": "Attack Roll Bonus",
+    "name": "Bônus em Jogada de Ataque",
     "origin": null,
     "statuses": [],
     "system": {},
     "tint": "#ffffff",
     "transfer": false,
-    "type": "base"
+    "type": "base",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Attack Roll Bonus"
+      }
+    }
   },
   "!items.effects!Mb7OBENXa5XnClS9.Qj2rqAj7XeIsjzzs": {
     "_id": "Qj2rqAj7XeIsjzzs",
@@ -9106,13 +9116,18 @@
       "turns": null
     },
     "img": "icons/weapons/ammunition/arrow-head-war-flight.webp",
-    "name": "Attack Damage Bonus",
+    "name": "Bônus de Dano de Ataque",
     "origin": null,
     "statuses": [],
     "system": {},
     "tint": "#ffffff",
     "transfer": false,
-    "type": "base"
+    "type": "base",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Attack Damage Bonus"
+      }
+    }
   },
   "!items.effects!Mb7OBENXa5XnClS9.pOdV4x1mBsF4ZJmg": {
     "_id": "pOdV4x1mBsF4ZJmg",
@@ -9954,13 +9969,18 @@
       "turns": null
     },
     "img": "icons/weapons/ammunition/arrow-head-war-flight.webp",
-    "name": "Attack Damage Bonus",
+    "name": "Bônus de Dano de Ataque",
     "origin": null,
     "statuses": [],
     "system": {},
     "tint": "#ffffff",
     "transfer": false,
-    "type": "base"
+    "type": "base",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Attack Damage Bonus"
+      }
+    }
   },
   "!items.effects!X5FwZjvgzeSXvNDQ.OZskI153kjpkFy09": {
     "_id": "OZskI153kjpkFy09",
@@ -10034,13 +10054,18 @@
       "turns": null
     },
     "img": "icons/skills/melee/strike-polearm-glowing-white.webp",
-    "name": "Attack Roll Bonus",
+    "name": "Bônus em Jogada de Ataque",
     "origin": null,
     "statuses": [],
     "system": {},
     "tint": "#ffffff",
     "transfer": false,
-    "type": "base"
+    "type": "base",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Attack Roll Bonus"
+      }
+    }
   },
   "!items.effects!YITrYmzXxk6Yjxfc.eXpmyWBLi6CfFuTt": {
     "_id": "eXpmyWBLi6CfFuTt",
@@ -10961,13 +10986,18 @@
       "startTime": null
     },
     "img": "icons/skills/melee/strike-polearm-glowing-white.webp",
-    "name": "Melee Attack Roll Bonus",
+    "name": "Bônus em Ataque Corpo a Corpo",
     "origin": "Item.WQAnfvteIZallISc",
     "statuses": [],
     "system": {},
     "tint": "#ffffff",
     "transfer": true,
-    "type": "base"
+    "type": "base",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Melee Attack Roll Bonus"
+      }
+    }
   },
   "!items.effects!hcC1kuGgQ2VdnHmj.phVQo5ikKtoR4emZ": {
     "_id": "phVQo5ikKtoR4emZ",
@@ -11099,13 +11129,18 @@
       "turns": null
     },
     "img": "icons/skills/melee/strike-polearm-glowing-white.webp",
-    "name": "Attack Roll Bonus",
+    "name": "Bônus em Jogada de Ataque",
     "origin": null,
     "statuses": [],
     "system": {},
     "tint": "#ffffff",
     "transfer": false,
-    "type": "base"
+    "type": "base",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Attack Roll Bonus"
+      }
+    }
   },
   "!items.effects!iEbHLvRPWNXo32qm.pwG7d70XZD8JJL5p": {
     "_id": "pwG7d70XZD8JJL5p",
@@ -11129,13 +11164,18 @@
       "turns": null
     },
     "img": "icons/weapons/ammunition/arrow-head-war-flight.webp",
-    "name": "Attack Damage Bonus",
+    "name": "Bônus de Dano de Ataque",
     "origin": null,
     "statuses": [],
     "system": {},
     "tint": "#ffffff",
     "transfer": false,
-    "type": "base"
+    "type": "base",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Attack Damage Bonus"
+      }
+    }
   },
   "!items.effects!iEbHLvRPWNXo32qm.yMBdo0WUxtzRzji9": {
     "_id": "yMBdo0WUxtzRzji9",

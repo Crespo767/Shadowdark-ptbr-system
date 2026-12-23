@@ -64,6 +64,38 @@ async function readPackEntries(packDir) {
   }
 }
 
+function checkCoreVersion(obj, packName, key) {
+  if (Array.isArray(obj)) {
+    obj.forEach(x => checkCoreVersion(x, packName, key));
+  } else if (obj && typeof obj === 'object') {
+    if (typeof obj.coreVersion === 'string') {
+      const m = obj.coreVersion.match(/^(\d+)\.(\d+)/);
+      if (m) {
+        const maj = parseInt(m[1], 10);
+        const min = parseInt(m[2], 10);
+        if (maj > 13 || (maj === 13 && min > 350)) {
+          errors.push(`Pack ${packName} (${key}): coreVersion ${obj.coreVersion} > 13.350`);
+        }
+      }
+    }
+    for (const v of Object.values(obj)) checkCoreVersion(v, packName, key);
+  }
+}
+
+function collectNonMetaUuids(obj, out, keyName = '') {
+  if (keyName === 'compendiumSource' || keyName === 'sourceId') return;
+  if (typeof obj === 'string') {
+    const matches = obj.match(/Compendium\.shadowdark-ptbr-system\.[a-z0-9-]+\.[A-Za-z0-9.]+/g);
+    if (matches) {
+      for (const m of matches) out.push(m);
+    }
+  } else if (Array.isArray(obj)) {
+    for (const v of obj) collectNonMetaUuids(v, out, keyName);
+  } else if (obj && typeof obj === 'object') {
+    for (const [k, v] of Object.entries(obj)) collectNonMetaUuids(v, out, k);
+  }
+}
+
 async function main() {
   console.log('=== Verificação de Shadowdark-ptbr-system ===\n');
 
@@ -91,6 +123,8 @@ async function main() {
   if (systemJson) {
     check(systemJson.id === SYS_ID, `system.json id esperado '${SYS_ID}', obtido '${systemJson.id}'`);
     check(!systemJson.background, 'system.json ainda define campo background (arte proprietária?)');
+    check(systemJson.manifest !== '', 'system.json contém manifest vazio ""');
+    check(systemJson.download !== '', 'system.json contém download vazio ""');
     check(systemJson.packs.length === 21, `system.json deveria ter 21 packs, tem ${systemJson.packs.length}`);
     for (const p of systemJson.packs) {
       check(p.system === SYS_ID, `Pack ${p.name} usa system='${p.system}' em vez de '${SYS_ID}'`);
@@ -160,7 +194,6 @@ async function main() {
   let missingPaths = 0;
   for (const ref of referencedPaths) {
     const relPath = ref.replace(`systems/${SYS_ID}/`, '');
-    // Skip dynamic template literal trailing slashes if any
     if (relPath.endsWith('/') || relPath.includes('${')) continue;
     const diskPath = path.join(SYS_DIR, relPath);
     if (!fs.existsSync(diskPath)) {
@@ -170,9 +203,11 @@ async function main() {
   }
   console.log(`[3] Varredura de referências (${textFiles.length} arquivos, ${referencedPaths.size} paths verificados, ${missingPaths} ausentes).`);
 
-  // 4. Syntax check all .mjs and .js files with node --check
+  // 4. Syntax check all .mjs and .js files + strict ES-module relative import check
   const jsFiles = allSysFiles.filter(f => /\.(mjs|js)$/.test(f));
   let syntaxErrors = 0;
+  let importErrors = 0;
+  const importRx = /\b(?:import|export)\s+(?:[\s\S]*?\s+from\s+)?["'](\.[^"']+)["']/g;
   for (const f of jsFiles) {
     try {
       execFileSync(process.execPath, ['--check', f], { stdio: 'pipe' });
@@ -180,8 +215,23 @@ async function main() {
       errors.push(`Erro de sintaxe em ${path.relative(SYS_DIR, f)}: ${e.stderr?.toString() || e.message}`);
       syntaxErrors++;
     }
+    const txt = fs.readFileSync(f, 'utf8');
+    let m;
+    while ((m = importRx.exec(txt)) !== null) {
+      const spec = m[1];
+      if (!/\.(mjs|js)$/.test(spec)) {
+        errors.push(`Import relativo sem extensão .mjs/.js em ${path.relative(SYS_DIR, f)}: "${spec}"`);
+        importErrors++;
+        continue;
+      }
+      const target = path.resolve(path.dirname(f), spec);
+      if (!fs.existsSync(target)) {
+        errors.push(`Arquivo importado não existe em ${path.relative(SYS_DIR, f)}: "${spec}"`);
+        importErrors++;
+      }
+    }
   }
-  console.log(`[4] Checagem de sintaxe JS (${jsFiles.length} arquivos, ${syntaxErrors} erros).`);
+  console.log(`[4] Checagem JS (${jsFiles.length} arquivos, ${syntaxErrors} erros de sintaxe, ${importErrors} erros de import).`);
 
   // 5. Verify all 21 packs in system/packs AND deploy folder
   console.log('\n[5] Verificação dos 21 compêndios (system/packs vs fonte vs deploy):');
@@ -189,6 +239,12 @@ async function main() {
   console.log('    ------------------------+-------+-------+--------+-----------------------+--------------------');
 
   const packNames = systemJson ? systemJson.packs.map(p => p.name) : [];
+  const validUuids = new Set();
+  const validPackIds = new Set();
+  const buildCache = new Map();
+  const bareRx = /"shadowdark\.([a-z0-9-]+)"/g;
+  const packSet = new Set(packNames);
+
   for (const name of packNames) {
     const srcDir = path.join(SRC_PACKS_DIR, name);
     const buildDir = path.join(SYS_DIR, 'packs', name);
@@ -201,6 +257,7 @@ async function main() {
     const srcEntries = await readPackEntries(srcDir);
     const buildEntries = await readPackEntries(buildDir);
     const depEntries = fs.existsSync(depDir) ? await readPackEntries(depDir) : [];
+    buildCache.set(name, buildEntries);
 
     check(srcEntries.length === buildEntries.length, `Pack ${name}: contagem diverge da fonte (${buildEntries.length} vs ${srcEntries.length})`);
     if (fs.existsSync(depDir)) {
@@ -209,10 +266,35 @@ async function main() {
 
     let origFlagCount = 0;
     let badStrCount = 0;
-    for (const [, v] of buildEntries) {
+    for (const [k, v] of buildEntries) {
       if (v?.flags?.[SYS_ID]?.originalName) origFlagCount++;
+      const km = k.match(/^!([^!]+)!(.*)$/);
+      if (km) {
+        const [, col, id] = km;
+        if (col === 'items') validUuids.add(`Compendium.${SYS_ID}.${name}.Item.${id}`);
+        else if (col === 'actors') validUuids.add(`Compendium.${SYS_ID}.${name}.Actor.${id}`);
+        else if (col === 'tables') validUuids.add(`Compendium.${SYS_ID}.${name}.RollTable.${id}`);
+        else if (col === 'journal') validUuids.add(`Compendium.${SYS_ID}.${name}.JournalEntry.${id}`);
+        else if (col === 'macros') validUuids.add(`Compendium.${SYS_ID}.${name}.Macro.${id}`);
+        else if (col === 'adventures') validUuids.add(`Compendium.${SYS_ID}.${name}.Adventure.${id}`);
+        if (!col.includes('.') && col !== 'folders') {
+          validPackIds.add(`Compendium.${SYS_ID}.${name}.${id}`);
+        }
+      }
+
+      checkCoreVersion(v, name, k);
+
       const s = JSON.stringify(v);
+      let bareFound = false;
+      let bm;
+      while ((bm = bareRx.exec(s)) !== null) {
+        if (packSet.has(bm[1])) {
+          bareFound = true;
+          break;
+        }
+      }
       if (
+        bareFound ||
         s.includes('Compendium.shadowdark.') ||
         s.includes('systems/shadowdark/') ||
         s.includes('modules/shadowdark-rpg-fr') ||
@@ -225,7 +307,7 @@ async function main() {
       }
     }
     if (badStrCount > 0) {
-      errors.push(`Pack ${name} contém ${badStrCount} documento(s) com referência residual/restrita.`);
+      errors.push(`Pack ${name} contém ${badStrCount} documento(s) com referência residual/bare/restrita.`);
     }
 
     console.log(
@@ -233,7 +315,22 @@ async function main() {
     );
   }
 
-  // 6. Verify deploy folder matches system.json
+  // 6. Validate non-metadata UUIDs across all compiled packs
+  let brokenUuidCount = 0;
+  for (const [name, entries] of buildCache.entries()) {
+    for (const [k, v] of entries) {
+      const uuids = [];
+      collectNonMetaUuids(v, uuids);
+      for (const u of uuids) {
+        if (!validUuids.has(u) && !validPackIds.has(u)) {
+          errors.push(`UUID quebrado em ${name} (${k}): ${u}`);
+          brokenUuidCount++;
+        }
+      }
+    }
+  }
+  console.log(`\n[6] UUIDs internos (fora de _stats.compendiumSource / sourceId): ${brokenUuidCount} quebrados.`);
+
   check(fs.existsSync(path.join(DEPLOY_DIR, 'system.json')), 'system.json ausente no deploy do Foundry.');
 
   console.log('\n=== Resumo ===');

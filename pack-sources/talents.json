@@ -5081,9 +5081,13 @@
       "startTurn": null,
       "turns": null
     },
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Melee Attack Roll Bonus"
+      }
+    },
     "img": "icons/skills/melee/strike-polearm-glowing-white.webp",
-    "name": "Melee Attack Roll Bonus",
+    "name": "Bônus em Ataque Corpo a Corpo",
     "origin": null,
     "statuses": [],
     "system": {},
@@ -5345,10 +5349,14 @@
       "startTurn": null,
       "turns": null
     },
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Weapon Mastery"
+      }
+    },
     "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
-    "name": "Weapon Mastery",
-    "origin": "Compendium.shadowdark-ptbr-system.talents.eg8u9L4gcJAxBxVX",
+    "name": "Maestria em Armas",
+    "origin": "Compendium.shadowdark-ptbr-system.talents.Item.5bpWuaT0KTNzuzCu",
     "statuses": [],
     "system": {},
     "tint": "#ffffff",
@@ -5564,9 +5572,13 @@
       "startTurn": null,
       "turns": null
     },
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Melee Attack Roll Bonus"
+      }
+    },
     "img": "icons/skills/melee/strike-polearm-glowing-white.webp",
-    "name": "Melee Attack Roll Bonus",
+    "name": "Bônus em Ataque Corpo a Corpo",
     "origin": null,
     "statuses": [],
     "system": {},
@@ -6967,9 +6979,13 @@
       "startTurn": null,
       "turns": null
     },
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Melee Attack Roll Bonus"
+      }
+    },
     "img": "icons/skills/melee/strike-polearm-glowing-white.webp",
-    "name": "Melee Attack Roll Bonus",
+    "name": "Bônus em Ataque Corpo a Corpo",
     "origin": null,
     "statuses": [],
     "system": {},

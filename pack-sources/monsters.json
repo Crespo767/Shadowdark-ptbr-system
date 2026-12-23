@@ -46979,7 +46979,7 @@
     "effects": [],
     "folder": null,
     "img": "icons/svg/item-bag.svg",
-    "name": "Shortbow (Ambush)",
+    "name": "Arco Curto (Emboscada)",
     "system": {
       "attack": {
         "num": "1"
@@ -47009,7 +47009,12 @@
         "title": ""
       }
     },
-    "type": "NPC Attack"
+    "type": "NPC Attack",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shortbow (Ambush)"
+      }
+    }
   },
   "!actors.items!AMSI3MCLvpcZpJPO.MCM2UX1jwTiz6Af0": {
     "_id": "MCM2UX1jwTiz6Af0",
@@ -47037,7 +47042,7 @@
     "effects": [],
     "folder": null,
     "img": "icons/svg/item-bag.svg",
-    "name": "Club (Ambush)",
+    "name": "Clava (Emboscada)",
     "system": {
       "attack": {
         "num": "1"
@@ -47067,7 +47072,12 @@
         "title": ""
       }
     },
-    "type": "NPC Attack"
+    "type": "NPC Attack",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Club (Ambush)"
+      }
+    }
   },
   "!actors.items!AMSI3MCLvpcZpJPO.TGyIidAaaKzSKy4T": {
     "_id": "TGyIidAaaKzSKy4T",
@@ -48432,7 +48442,7 @@
     "effects": [],
     "folder": null,
     "img": "icons/svg/item-bag.svg",
-    "name": "Deathtouch (Spell)",
+    "name": "Toque da Morte (Magia)",
     "system": {
       "attack": {
         "num": "1"
@@ -48462,14 +48472,19 @@
         "title": ""
       }
     },
-    "type": "NPC Attack"
+    "type": "NPC Attack",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Deathtouch (Spell)"
+      }
+    }
   },
   "!actors.items!CpHttsoemSoZRiDe.decpoSp0qogWhTIt": {
     "_id": "decpoSp0qogWhTIt",
     "effects": [],
     "folder": null,
     "img": "icons/svg/item-bag.svg",
-    "name": "Deathtouch (WIS Spell)",
+    "name": "Toque da Morte (Magia de SAB)",
     "system": {
       "description": "<p>DC 12. 2d4 damage to one creature within close.</p>",
       "magicItem": false,
@@ -48478,7 +48493,12 @@
         "title": ""
       }
     },
-    "type": "NPC Feature"
+    "type": "NPC Feature",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Deathtouch (WIS Spell)"
+      }
+    }
   },
   "!actors.items!CpHttsoemSoZRiDe.jsODF6naHDkWY3BM": {
     "_id": "jsODF6naHDkWY3BM",
@@ -67760,7 +67780,7 @@
     "effects": [],
     "folder": null,
     "img": "icons/svg/item-bag.svg",
-    "name": "Healing Touch (WIS Spell)",
+    "name": "Toque Curativo (Magia de SAB)",
     "system": {
       "description": "<p>DC 11. Heal one creature within close for 1d4 HP.</p>",
       "magicItem": false,
@@ -67769,7 +67789,12 @@
         "title": ""
       }
     },
-    "type": "NPC Feature"
+    "type": "NPC Feature",
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Healing Touch (WIS Spell)"
+      }
+    }
   },
   "!actors.items!k2YdCMGiq3USE8oE.sBC1yrIen0iTFBFl": {
     "_id": "sBC1yrIen0iTFBFl",

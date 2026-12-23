@@ -20,7 +20,7 @@ export default class CharacterGeneratorSD extends foundry.appv1.api.FormApplicat
 				fixed: [],
 				selection: [],
 			},
-			armor: ["All armor"],
+			armor: ["Todas as armaduras"],
 			classDesc: "",
 			classHP: "0",
 			classTalents: {
@@ -232,7 +232,8 @@ export default class CharacterGeneratorSD extends foundry.appv1.api.FormApplicat
 			this.formData.patrons = await shadowdark.compendiums.patrons();
 
 			for (const deity of this.formData.deities) {
-				const alignment = deity.system.alignment === "" ? "?" : deity.system.alignment;
+				const alignmentKey = deity.system.alignment;
+				const alignment = alignmentKey === "" ? "?" : (CONFIG.SHADOWDARK.ALIGNMENTS[alignmentKey] ?? alignmentKey);
 				deity.displayName = `${deity.name} (${alignment})`;
 			}
 
@@ -617,7 +618,7 @@ export default class CharacterGeneratorSD extends foundry.appv1.api.FormApplicat
 		// get armor details
 		let armorData = [];
 		if (classObj?.system?.allArmor === true) {
-			armorData = ["All armor"];
+			armorData = ["Todas as armaduras"];
 		}
 		for (const armor of classObj?.system?.armor ?? []) {
 			const armorItem = await fromUuid(armor);
@@ -630,13 +631,13 @@ export default class CharacterGeneratorSD extends foundry.appv1.api.FormApplicat
 		switch (true) {
 			case classObj?.system?.allWeapons:
 			case (classObj?.system?.allMeleeWeapons && classObj?.system?.allRangedWeapons):
-				weaponData = ["All weapons"];
+				weaponData = ["Todas as armas"];
 				break;
 			case classObj?.system?.allMeleeWeapons:
-				weaponData = ["All Melee Weapons"];
+				weaponData = ["Todas as armas corpo a corpo"];
 				break;
 			case classObj?.system?.allRangedWeapons:
-				weaponData = ["All Ranged Weapons"];
+				weaponData = ["Todas as armas à distância"];
 				break;
 		}
 		for (const weapon of classObj?.system?.weapons ?? []) {

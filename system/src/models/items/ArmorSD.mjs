@@ -35,9 +35,9 @@ export default class ArmorSD extends PhysicalItemSD {
 	get subtext() {
 		const base = this.ac.base;
 		const mod = this.ac.modifier ? Number(this.ac.modifier).signedString() : "";
-		const ac = base || mod ? `AC ${base || ""}${mod}` : "";
+		const ac = base || mod ? `CA ${base || ""}${mod}` : "";
 		const attr = this.ac.attribute.titleCase();
-		const properties = this.propertyNames.filter(Boolean).map(p => p.titleCase()).join(", ");
+		const properties = this.propertyDisplayNames.filter(Boolean).join(", ");
 		return [ac, attr, properties].filter(Boolean).join(" • ");
 	}
 

@@ -20,6 +20,7 @@ const TR_DIR = 'C:/Users/heito/Documents/FoundryVTT/Data/modules/shadowdark-rpg-
 const OUT_SOURCES_DIR = path.join(ROOT, 'pack-sources');
 const OUT_PACKS_DIR = path.join(ROOT, 'system', 'packs');
 
+// Process rollable-tables LAST so document-linked table results resolve translated PT-BR names
 const PACKS = [
   'ancestries',
   'backgrounds',
@@ -37,15 +38,47 @@ const PACKS = [
   'quickstart-adventures',
   'quickstart-guides',
   'quickstart-pregens',
-  'rollable-tables',
   'solodark-journals',
   'spell-effects',
   'spells',
   'talents',
+  'rollable-tables',
 ];
 
+const PACK_SET = new Set(PACKS);
 const SYS_ID = 'shadowdark-ptbr-system';
 const MYSTERY_ICON = 'icons/svg/mystery-man.svg';
+
+const MONSTER_ITEM_FALLBACKS = {
+  'Shortbow (Ambush)': 'Arco Curto (Emboscada)',
+  'Club (Ambush)': 'Clava (Emboscada)',
+  'Deathtouch (Spell)': 'Toque da Morte (Magia)',
+  'Deathtouch (WIS Spell)': 'Toque da Morte (Magia de SAB)',
+  'Healing Touch (WIS Spell)': 'Toque Curativo (Magia de SAB)',
+};
+
+const EFFECT_NAME_FALLBACKS = {
+  'AC Bonus': 'Bônus de CA',
+  'Attack Roll Bonus': 'Bônus em Jogada de Ataque',
+  'Attack Damage Bonus': 'Bônus de Dano de Ataque',
+  'Melee Attack Roll Bonus': 'Bônus em Ataque Corpo a Corpo',
+  'Weapon Mastery': 'Maestria em Armas',
+};
+
+const TABLE_TEXT_FALLBACKS = {
+  'Choose 1': 'Escolha 1',
+  'or +2 points to distribute to stats': 'ou +2 pontos para distribuir entre atributos',
+  'Roll a Patron Boon from any patron; an unexplained gift': 'Role uma Dádiva Patronal de qualquer patrono; um presente inexplicável',
+};
+
+const COLLECTION_TO_DOC_TYPE = {
+  items: 'Item',
+  actors: 'Actor',
+  tables: 'RollTable',
+  journal: 'JournalEntry',
+  macros: 'Macro',
+  adventures: 'Adventure',
+};
 
 function setOriginalName(doc, origName) {
   if (!doc || typeof doc !== 'object' || !origName) return;
@@ -79,13 +112,33 @@ function shouldBlankInsteadOfIcon(fieldKey) {
 function sanitizeValue(val, fieldKey = '') {
   if (typeof val === 'string') {
     let s = val;
+
+    // Normalize bare documentCollection references like "shadowdark.talents"
+    if (s.startsWith('shadowdark.')) {
+      const rest = s.slice('shadowdark.'.length);
+      if (PACK_SET.has(rest)) {
+        return `${SYS_ID}.${rest}`;
+      }
+    }
+
+    // Normalize Foundry coreVersion >= 13.351 down to 13.350 so v13.350 won't fail migration
+    if (fieldKey === 'coreVersion') {
+      const m = s.match(/^(\d+)\.(\d+)/);
+      if (m) {
+        const maj = parseInt(m[1], 10);
+        const min = parseInt(m[2], 10);
+        if (maj > 13 || (maj === 13 && min > 350)) {
+          return '13.350';
+        }
+      }
+    }
+
     s = s.replaceAll('Compendium.shadowdark.', `Compendium.${SYS_ID}.`);
     s = s.replaceAll('"system.shadowdark"', `"system.${SYS_ID}"`);
 
     // Exact restricted asset replacements
     if (isRestrictedImagePath(s)) {
       if (s.trim().startsWith('<') || s.includes('src="') || s.includes("src='")) {
-        // HTML content: rewrite restricted img srcs cleanly
         s = s.replace(
           /(?:systems\/shadowdark\/assets\/(?:tokens|quickstart|logo|artwork|scenes)\/|modules\/shadowdark-rpg-(?:fr|br)\/)[^"'\s)]+/g,
           MYSTERY_ICON
@@ -95,7 +148,6 @@ function sanitizeValue(val, fieldKey = '') {
       }
     }
 
-    // Remaining systems/shadowdark/ references (e.g., mappings)
     s = s.replaceAll('systems/shadowdark/', `systems/${SYS_ID}/`);
     return s;
   }
@@ -107,7 +159,6 @@ function sanitizeValue(val, fieldKey = '') {
   if (val && typeof val === 'object') {
     const out = {};
     for (const [k, v] of Object.entries(val)) {
-      // Special handling for scene background.src
       if (k === 'background' && v && typeof v === 'object' && typeof v.src === 'string' && isRestrictedImagePath(v.src)) {
         out[k] = { ...v, src: '' };
       } else {
@@ -153,37 +204,72 @@ function loadTranslation(packName) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
 
-function applyResultTranslation(resultDoc, trResult) {
-  if (!trResult) return false;
-  const text = typeof trResult === 'string' ? trResult : trResult.description;
-  if (typeof text !== 'string') return false;
-  if ('description' in resultDoc) resultDoc.description = text;
-  if ('text' in resultDoc) resultDoc.text = text;
-  if (!('description' in resultDoc) && !('text' in resultDoc)) resultDoc.text = text;
-  return true;
+function applyResultTranslation(resultDoc, trResult, linkedPtName, isMultiDocSameRange) {
+  let changed = false;
+  const trText = typeof trResult === 'string' ? trResult : trResult?.description;
+  const hasDocLink =
+    resultDoc.type === 'document' ||
+    resultDoc.type === 2 ||
+    !!resultDoc.documentUuid ||
+    (!!resultDoc.documentCollection && !!resultDoc.documentId);
+
+  if (hasDocLink && linkedPtName) {
+    if ('name' in resultDoc) {
+      resultDoc.name = linkedPtName;
+      changed = true;
+    }
+    if ('text' in resultDoc) {
+      resultDoc.text = linkedPtName;
+      changed = true;
+    }
+    if (typeof trText === 'string' && 'description' in resultDoc) {
+      resultDoc.description = trText;
+      changed = true;
+    } else if (isMultiDocSameRange && 'description' in resultDoc) {
+      resultDoc.description = linkedPtName;
+      changed = true;
+    }
+    return changed;
+  }
+
+  if (typeof trText === 'string') {
+    if ('description' in resultDoc) resultDoc.description = trText;
+    if ('text' in resultDoc) resultDoc.text = trText;
+    if ('name' in resultDoc && !hasDocLink) resultDoc.name = trText;
+    if (!('description' in resultDoc) && !('text' in resultDoc) && !('name' in resultDoc)) {
+      resultDoc.text = trText;
+    }
+    return true;
+  }
+
+  // Fallback for recurring plain text strings in talent/boon tables
+  for (const field of ['description', 'text', 'name']) {
+    if (typeof resultDoc[field] === 'string' && TABLE_TEXT_FALLBACKS[resultDoc[field].trim()]) {
+      resultDoc[field] = TABLE_TEXT_FALLBACKS[resultDoc[field].trim()];
+      changed = true;
+    }
+  }
+  return changed;
 }
 
-function translateTableResultsObj(resultsObj, trResultsMap) {
-  if (!resultsObj || !trResultsMap) return 0;
+function translateTableResultsArr(resultsArr, trResultsMap) {
+  if (!Array.isArray(resultsArr) || !trResultsMap) return 0;
   let count = 0;
-  if (Array.isArray(resultsObj)) {
-    for (const r of resultsObj) {
-      const rangeKey = Array.isArray(r.range) ? `${r.range[0]}-${r.range[1]}` : null;
-      const tr = (rangeKey && trResultsMap[rangeKey]) || trResultsMap[r.text] || trResultsMap[r.description] || trResultsMap[r.name];
-      if (applyResultTranslation(r, tr)) count++;
-    }
+  for (const r of resultsArr) {
+    const rangeKey = Array.isArray(r.range) ? `${r.range[0]}-${r.range[1]}` : null;
+    const tr = (rangeKey && trResultsMap[rangeKey]) || trResultsMap[r.text] || trResultsMap[r.description] || trResultsMap[r.name];
+    if (applyResultTranslation(r, tr, null, false)) count++;
   }
   return count;
 }
 
 function translateAdventureDoc(adv, entry) {
-  if (!entry) return { translated: 0, total: 1 };
+  if (!entry) return;
   setOriginalName(adv, adv.name);
   if (entry.name) adv.name = entry.name;
   if (entry.description) adv.description = entry.description;
   if (entry.caption) adv.caption = entry.caption;
 
-  // Folders
   if (Array.isArray(adv.folders) && entry.folders) {
     for (const f of adv.folders) {
       if (entry.folders[f.name]) {
@@ -193,7 +279,6 @@ function translateAdventureDoc(adv, entry) {
     }
   }
 
-  // Scenes (never copy foreground/src from shadowdark-rpg-fr!)
   if (Array.isArray(adv.scenes) && entry.scenes) {
     for (const scene of adv.scenes) {
       const tr = entry.scenes[scene.name];
@@ -212,7 +297,6 @@ function translateAdventureDoc(adv, entry) {
           if (note.text && tr.notes[note.text]) note.text = tr.notes[note.text];
         }
       }
-      // Strip proprietary map artwork (will also be caught by sanitizeValue)
       if (scene.background && typeof scene.background.src === 'string' && isRestrictedImagePath(scene.background.src)) {
         scene.background.src = '';
       }
@@ -225,7 +309,6 @@ function translateAdventureDoc(adv, entry) {
     }
   }
 
-  // Actors (including embedded items)
   if (Array.isArray(adv.actors) && entry.actors) {
     for (const actor of adv.actors) {
       const tr = entry.actors[actor.name];
@@ -248,7 +331,6 @@ function translateAdventureDoc(adv, entry) {
     }
   }
 
-  // Items
   if (Array.isArray(adv.items) && entry.items) {
     for (const item of adv.items) {
       const tr = entry.items[item.name];
@@ -259,7 +341,6 @@ function translateAdventureDoc(adv, entry) {
     }
   }
 
-  // Tables
   if (Array.isArray(adv.tables) && entry.tables) {
     for (const table of adv.tables) {
       const tr = entry.tables[table.name];
@@ -267,11 +348,10 @@ function translateAdventureDoc(adv, entry) {
       setOriginalName(table, table.name);
       if (tr.name) table.name = tr.name;
       if (tr.description !== undefined) table.description = tr.description;
-      if (tr.results) translateTableResultsObj(table.results, tr.results);
+      if (tr.results) translateTableResultsArr(table.results, tr.results);
     }
   }
 
-  // Journals (Adventure stores them under `journal` in Foundry v13)
   const journalArr = Array.isArray(adv.journal) ? adv.journal : Array.isArray(adv.journals) ? adv.journals : null;
   if (journalArr && entry.journals) {
     for (const j of journalArr) {
@@ -294,7 +374,6 @@ function translateAdventureDoc(adv, entry) {
     }
   }
 
-  // Macros
   if (Array.isArray(adv.macros) && entry.macros) {
     for (const macro of adv.macros) {
       const tr = entry.macros[macro.name];
@@ -304,12 +383,9 @@ function translateAdventureDoc(adv, entry) {
       if (tr.command !== undefined) macro.command = tr.command;
     }
   }
-
-  return { translated: 1, total: 1 };
 }
 
 function getKeyParts(key) {
-  // e.g. !actors.items!<aid>.<iid> -> { collection: 'actors.items', idPart: '<aid>.<iid>', parentId: '<aid>', docId: '<iid>' }
   const m = key.match(/^!([^!]+)!(.*)$/);
   if (!m) return null;
   const collection = m[1];
@@ -323,18 +399,23 @@ function getKeyParts(key) {
   };
 }
 
-async function processPack(packName) {
+async function processPack(packName, uuidToPtName, colIdToPtName) {
   const srcDir = path.join(SRC_PACKS_DIR, packName);
   const rawEntries = await readAllEntries(srcDir);
   const tr = loadTranslation(packName);
 
-  // Map top-level parentId -> original doc name for sub-document lookup
   const parentOrigNames = new Map();
+  // Pre-count results per (parentId, rangeKey) for rollable-tables
+  const rangeCounts = new Map();
   for (const [k, v] of rawEntries) {
     const parts = getKeyParts(k);
     if (!parts) continue;
     if (!parts.collection.includes('.') && parts.collection !== 'folders') {
       parentOrigNames.set(parts.parentId, v?.name);
+    }
+    if (parts.collection === 'tables.results' && Array.isArray(v?.range)) {
+      const rk = `${parts.parentId}:${v.range[0]}-${v.range[1]}`;
+      rangeCounts.set(rk, (rangeCounts.get(rk) || 0) + 1);
     }
   }
 
@@ -407,6 +488,10 @@ async function processPack(packName) {
           if (itemTr.description !== undefined && doc.system) doc.system.description = itemTr.description;
           if (itemTr.special !== undefined && doc.system?.damage) doc.system.damage.special = itemTr.special;
           subTranslated++;
+        } else if (MONSTER_ITEM_FALLBACKS[doc.name]) {
+          setOriginalName(doc, doc.name);
+          doc.name = MONSTER_ITEM_FALLBACKS[doc.name];
+          subTranslated++;
         }
       } else if (col === 'items.effects') {
         subTotal++;
@@ -419,21 +504,35 @@ async function processPack(packName) {
             doc[ek] = structuredClone(ev);
           }
           subTranslated++;
+        } else if (EFFECT_NAME_FALLBACKS[doc.name]) {
+          setOriginalName(doc, doc.name);
+          doc.name = EFFECT_NAME_FALLBACKS[doc.name];
+          subTranslated++;
         }
       } else if (col === 'tables.results') {
         subTotal++;
         const parentName = parentOrigNames.get(parts.parentId);
         const parentEntry = parentName ? tr.entries?.[parentName] : null;
         const resMap = parentEntry?.results;
-        if (resMap) {
-          const rangeKey = Array.isArray(doc.range) ? `${doc.range[0]}-${doc.range[1]}` : null;
-          const rTr =
-            (rangeKey && resMap[rangeKey]) ||
-            resMap[doc.text] ||
-            resMap[doc.description] ||
-            resMap[doc.name];
-          if (applyResultTranslation(doc, rTr)) subTranslated++;
+        const rangeKey = Array.isArray(doc.range) ? `${doc.range[0]}-${doc.range[1]}` : null;
+        const isMultiDocSameRange = rangeKey ? (rangeCounts.get(`${parts.parentId}:${rangeKey}`) || 0) > 1 : false;
+        const rTr = resMap
+          ? ((rangeKey && resMap[rangeKey]) || resMap[doc.text] || resMap[doc.description] || resMap[doc.name])
+          : null;
+
+        // Sanitize doc link temporarily to look up translated PT-BR name in global maps
+        let linkedPtName = null;
+        if (typeof doc.documentUuid === 'string') {
+          const normUuid = doc.documentUuid.replaceAll('Compendium.shadowdark.', `Compendium.${SYS_ID}.`);
+          linkedPtName = uuidToPtName.get(normUuid) || null;
+        } else if (typeof doc.documentCollection === 'string' && typeof doc.documentId === 'string') {
+          const normCol = doc.documentCollection.startsWith('shadowdark.')
+            ? `${SYS_ID}.${doc.documentCollection.slice('shadowdark.'.length)}`
+            : doc.documentCollection;
+          linkedPtName = colIdToPtName.get(`${normCol}:${doc.documentId}`) || null;
         }
+
+        if (applyResultTranslation(doc, rTr, linkedPtName, isMultiDocSameRange)) subTranslated++;
       } else if (col === 'journal.pages') {
         subTotal++;
         const parentName = parentOrigNames.get(parts.parentId);
@@ -457,11 +556,30 @@ async function processPack(packName) {
       subTotal++;
     }
 
+    // Global fix for stale upstream Weapon Mastery effect origin (found in talents and quickstart-pregens)
+    if (doc && (doc.origin === 'Compendium.shadowdark.talents.eg8u9L4gcJAxBxVX' ||
+        doc.origin === `Compendium.${SYS_ID}.talents.eg8u9L4gcJAxBxVX`)) {
+      doc.origin = `Compendium.${SYS_ID}.talents.Item.5bpWuaT0KTNzuzCu`;
+    }
+    if (packName === 'talents' && key === '!items.effects!5bpWuaT0KTNzuzCu.E7SwrOhzSAyMZ1Ec') {
+      if (doc.name === 'Weapon Mastery') {
+        setOriginalName(doc, 'Weapon Mastery');
+        doc.name = 'Maestria em Armas';
+      }
+    }
+
     const sanitized = sanitizeValue(doc);
     processed.push([key, sanitized]);
+
+    // Register top-level translated names for rollable-tables resolution
+    if (parts && COLLECTION_TO_DOC_TYPE[parts.collection] && sanitized?.name) {
+      const docType = COLLECTION_TO_DOC_TYPE[parts.collection];
+      uuidToPtName.set(`Compendium.${SYS_ID}.${packName}.${docType}.${parts.parentId}`, sanitized.name);
+      colIdToPtName.set(`${SYS_ID}.${packName}:${parts.parentId}`, sanitized.name);
+    }
   }
 
-  // Save readable snapshot JSON in pack-sources/<pack>.json
+  // Save readable snapshot JSON
   fs.mkdirSync(OUT_SOURCES_DIR, { recursive: true });
   const snapshotObj = {};
   for (const [k, v] of processed) snapshotObj[k] = v;
@@ -502,11 +620,12 @@ async function main() {
   fs.mkdirSync(OUT_SOURCES_DIR, { recursive: true });
   fs.mkdirSync(OUT_PACKS_DIR, { recursive: true });
 
-  console.log(`Building ${PACKS.length} native PT-BR compendiums...`);
-  const summary = [];
+  const uuidToPtName = new Map();
+  const colIdToPtName = new Map();
+
+  console.log(`Building ${PACKS.length} native PT-BR compendiums (two-pass for rollable-tables)...`);
   for (const packName of PACKS) {
-    const res = await processPack(packName);
-    summary.push(res);
+    const res = await processPack(packName, uuidToPtName, colIdToPtName);
     const pct = res.topTotal ? Math.round((res.topTranslated / res.topTotal) * 100) : 100;
     const subInfo = res.subTotal ? ` | sub: ${res.subTranslated}/${res.subTotal}` : '';
     const fInfo = res.foldersTotal ? ` | folders: ${res.foldersTranslated}/${res.foldersTotal}` : '';
@@ -514,7 +633,7 @@ async function main() {
       `  [${res.hasTr ? 'PT-BR' : 'ORIG '}] ${res.packName.padEnd(22)} total=${String(res.entries).padStart(4)} | docs: ${res.topTranslated}/${res.topTotal} (${pct}%)${subInfo}${fInfo}`
     );
   }
-  console.log('Done building all compendiums.');
+  console.log(`Indexed ${uuidToPtName.size} translated document UUIDs. Done!`);
 }
 
 main().catch(err => {

@@ -61,12 +61,18 @@ export default class ChatMessageSD extends ChatMessage {
 			html.querySelectorAll('[data-action="reroll"]').forEach(btn => btn.remove());
 		}
 		if (game.user.isGM) {
-			const damageType = this.rollConfig?.cast?.damageType === "healing" ? "healing" : "damage";
+			const damageTypeKey = this.rollConfig?.cast?.damageType === "healing"
+				? "SHADOWDARK.chat_card.context.healing"
+				: "SHADOWDARK.chat_card.context.damage";
+			const damageType = game.i18n.localize(damageTypeKey);
 			html.querySelectorAll(".apply-damage").forEach(async a => {
 				const context = {};
 				context.healing = (this.rollConfig?.cast?.damageType === "healing");
 				context.target = a.dataset.target === "target";
-				const selectedType = context.target ? "targets" : "tokens";
+				const selectedTypeKey = context.target
+					? "SHADOWDARK.chat_card.context.targets"
+					: "SHADOWDARK.chat_card.context.tokens";
+				const selectedType = game.i18n.localize(selectedTypeKey);
 				a.dataset.tooltip = game.i18n.format(
 					"SHADOWDARK.chat_card.context.apply_damageType_to_selectedType",
 					{ damageType, selectedType }
