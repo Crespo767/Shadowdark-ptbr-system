@@ -2,6 +2,25 @@
 
 Sistema **Shadowdark RPG** para **Foundry VTT (v13+, verificado em v14)** com interface e compêndios traduzidos **nativamente em Português do Brasil (PT-BR)** — sem necessidade de Babele ou módulo externo de tradução.
 
+## Instalação no Foundry VTT
+
+### Via URL do Manifesto (Recomendado)
+
+```text
+https://github.com/Crespo767/Shadowdark-ptbr-system/releases/latest/download/system.json
+```
+
+1. No Foundry VTT, abra **Sistemas de Jogo** e clique em **Instalar Sistema**.
+2. Cole a URL acima no campo **URL do Manifesto**.
+3. Clique em **Instalar**.
+
+### Download direto (`.zip`)
+
+- [Baixar shadowdark-ptbr-system.zip (última versão)](https://github.com/Crespo767/Shadowdark-ptbr-system/releases/latest/download/shadowdark-ptbr-system.zip)
+- [Ver todos os Releases](https://github.com/Crespo767/Shadowdark-ptbr-system/releases)
+
+Para instalação manual, extraia o conteúdo do `.zip` em `Data/systems/shadowdark-ptbr-system/`.
+
 ## Destaques
 
 - **PT-BR nativo:** interface completa traduzida (incluindo *Jogo Pausado*, menus, fichas e avisos) e 21 compêndios prontos para uso.

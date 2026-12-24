@@ -8,6 +8,8 @@
     "verified": "14"
   },
   "url": "https://github.com/Crespo767/Shadowdark-ptbr-system",
+  "manifest": "https://github.com/Crespo767/Shadowdark-ptbr-system/releases/latest/download/system.json",
+  "download": "https://github.com/Crespo767/Shadowdark-ptbr-system/releases/download/v1.0.0/shadowdark-ptbr-system.zip",
   "authors": [
     {
       "name": "Shadowdark-ptbr-system"
