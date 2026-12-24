@@ -332,5 +332,6 @@
   },
   "socket": true,
   "initiative": "@initiative",
-  "primaryTokenAttribute": "attributes.hp"
+  "primaryTokenAttribute": "attributes.hp",
+  "background": "systems/shadowdark-ptbr-system/assets/ui/setup-background.webp"
 }

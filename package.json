@@ -5,6 +5,7 @@
   "description": "Sistema Shadowdark RPG em Português do Brasil (PT-BR) nativo para Foundry VTT",
   "type": "module",
   "scripts": {
+    "compile:packs": "node ./scripts/compile-packs.mjs",
     "build:packs": "node ./scripts/build-packs.mjs",
     "deploy": "node ./scripts/deploy.mjs",
     "verify": "node ./scripts/verify.mjs",

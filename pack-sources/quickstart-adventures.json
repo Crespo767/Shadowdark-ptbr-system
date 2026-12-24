@@ -1994,7 +1994,7 @@
           },
           "move": "near",
           "moveNote": "Climb",
-          "notes": "<p><span class=\"fontstyle0\"><em>Créature arachnéenne bipède à huit yeux, aux jambes grêles et au pelage violet.</em></span></p><p><span class=\"fontstyle2\"><strong>CA</strong> </span><span class=\"fontstyle3\">12, </span><span class=\"fontstyle2\"><strong>PV</strong> </span><span class=\"fontstyle3\">14, </span><span class=\"fontstyle2\"><strong>ATT</strong> </span><span class=\"fontstyle3\">2 x morsures +2 (1d6) ou 1 x toile venimeuse (intermédiaire) +2, </span><span class=\"fontstyle2\"><strong>DP</strong> </span><span class=\"fontstyle3\">intermédiaire (escalade), </span><span class=\"fontstyle2\"><strong>F</strong> </span><span class=\"fontstyle3\">+0, </span><span class=\"fontstyle2\"><strong>D</strong> </span><span class=\"fontstyle3\">+2, </span><span class=\"fontstyle2\"><strong>C</strong> </span><span class=\"fontstyle3\">+1, </span><span class=\"fontstyle2\"><strong>I</strong> </span><span class=\"fontstyle3\">+0, </span><span class=\"fontstyle2\"><strong>S</strong> </span><span class=\"fontstyle3\">+0, </span><span class=\"fontstyle2\"><strong>Ch</strong> </span><span class=\"fontstyle3\">-1, </span><span class=\"fontstyle2\"><strong>AL</strong> </span><span class=\"fontstyle3\">C, </span><span class=\"fontstyle2\"><strong>NV</strong> </span><span class=\"fontstyle3\">3</span></p><p><span class=\"fontstyle2\"><strong>Toile venimeuse.</strong> </span><span class=\"fontstyle3\">Une cible immobilisée et 1d4 dégâts/round. [[check 12 dex]] à son tour pour se libérer.</span> <br style=\" font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; \"></p>",
+          "notes": "<p><em>Criatura aracnídea bípede de oito olhos, pernas esguias e pelagem violeta.</em></p><p><strong>CA</strong> 12, <strong>PV</strong> 14, <strong>ATQ</strong> 2 mordidas +2 (1d6) ou 1 teia venenosa (próximo) +2, <strong>MV</strong> próximo (escalada), <strong>FOR</strong> +0, <strong>DES</strong> +2, <strong>CON</strong> +1, <strong>INT</strong> +0, <strong>SAB</strong> +0, <strong>CAR</strong> -1, <strong>AL</strong> C, <strong>NV</strong> 3</p><p><strong>Teia Venenosa.</strong> Um alvo fica imobilizado e sofre 1d4 de dano por rodada. [[check 12 dex]] no seu turno para se libertar.</p>",
           "spellcasting": {
             "ability": "",
             "attacks": 0,
@@ -4811,7 +4811,7 @@
           }
         },
         "folder": "IybXZJ2wVuOa5OAx",
-        "img": "icons/svg/mystery-man.svg",
+        "img": "systems/shadowdark-ptbr-system/assets/monsters/escaravelhos-enxame-de-portrait.webp",
         "items": [
           {
             "_id": "85Q2R6Yq41pn5iqr",
@@ -4950,7 +4950,7 @@
             "rotation": 0,
             "scaleX": 1,
             "scaleY": 1,
-            "src": "",
+            "src": "systems/shadowdark-ptbr-system/assets/monsters/escaravelhos-enxame-de-token.webp",
             "tint": "#ffffff"
           },
           "turnMarker": {
@@ -5030,7 +5030,7 @@
           }
         },
         "folder": "IybXZJ2wVuOa5OAx",
-        "img": "icons/svg/mystery-man.svg",
+        "img": "systems/shadowdark-ptbr-system/assets/monsters/esqueleto-portrait.webp",
         "items": [
           {
             "_id": "fJL9lcfORjpzaBCe",
@@ -5247,7 +5247,7 @@
             "rotation": 0,
             "scaleX": 1,
             "scaleY": 1,
-            "src": "",
+            "src": "systems/shadowdark-ptbr-system/assets/monsters/esqueleto-token.webp",
             "tint": "#ffffff"
           },
           "turnMarker": {
@@ -5327,7 +5327,7 @@
           }
         },
         "folder": "IybXZJ2wVuOa5OAx",
-        "img": "icons/svg/mystery-man.svg",
+        "img": "systems/shadowdark-ptbr-system/assets/monsters/homem-fera-portrait.webp",
         "items": [
           {
             "_id": "4vlFF9RY0RInh7uU",
@@ -5496,7 +5496,7 @@
             "rotation": 0,
             "scaleX": 1,
             "scaleY": 1,
-            "src": "",
+            "src": "systems/shadowdark-ptbr-system/assets/monsters/homem-fera-token.webp",
             "tint": "#ffffff"
           },
           "turnMarker": {
@@ -5576,7 +5576,7 @@
           }
         },
         "folder": "IybXZJ2wVuOa5OAx",
-        "img": "icons/svg/mystery-man.svg",
+        "img": "systems/shadowdark-ptbr-system/assets/monsters/armadura-animada-portrait.webp",
         "items": [
           {
             "_id": "KiuWCB6C6OcmOl0g",
@@ -5744,7 +5744,7 @@
             "rotation": 0,
             "scaleX": 1,
             "scaleY": 1,
-            "src": "",
+            "src": "systems/shadowdark-ptbr-system/assets/monsters/armadura-animada-token.webp",
             "tint": "#ffffff"
           },
           "turnMarker": {
@@ -5824,7 +5824,7 @@
           }
         },
         "folder": "IybXZJ2wVuOa5OAx",
-        "img": "icons/svg/mystery-man.svg",
+        "img": "systems/shadowdark-ptbr-system/assets/monsters/geleia-ocre-portrait.webp",
         "items": [
           {
             "_id": "RdRiN1ZsfjQf8leu",
@@ -5992,7 +5992,7 @@
             "rotation": 0,
             "scaleX": 1,
             "scaleY": 1,
-            "src": "",
+            "src": "systems/shadowdark-ptbr-system/assets/monsters/geleia-ocre-token.webp",
             "tint": "#ffffff"
           },
           "turnMarker": {

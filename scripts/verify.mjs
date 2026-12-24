@@ -122,7 +122,10 @@ async function main() {
   }
   if (systemJson) {
     check(systemJson.id === SYS_ID, `system.json id esperado '${SYS_ID}', obtido '${systemJson.id}'`);
-    check(!systemJson.background, 'system.json ainda define campo background (arte proprietária?)');
+    check(
+      !systemJson.background || systemJson.background === `systems/${SYS_ID}/assets/ui/setup-background.webp`,
+      `system.json background inesperado: ${systemJson.background}`
+    );
     check(systemJson.manifest !== '', 'system.json contém manifest vazio ""');
     check(systemJson.download !== '', 'system.json contém download vazio ""');
     check(systemJson.packs.length === 21, `system.json deveria ter 21 packs, tem ${systemJson.packs.length}`);
@@ -329,6 +332,14 @@ async function main() {
       errors.push(`Pack ${name} contém ${badStrCount} documento(s) com referência residual/bare/restrita.`);
     }
 
+    const minOrigCounts = { monsters: 200, spells: 100, talents: 100 };
+    if (minOrigCounts[name] !== undefined) {
+      check(
+        origFlagCount >= minOrigCounts[name],
+        `Regressão de tradução detectada em ${name}: origName=${origFlagCount} (< ${minOrigCounts[name]})`
+      );
+    }
+
     console.log(
       `    ${name.padEnd(23)} | ${String(srcEntries.length).padStart(5)} | ${String(buildEntries.length).padStart(5)} | ${String(depEntries.length).padStart(6)} | ${String(origFlagCount).padStart(21)} | ${badStrCount}`
     );
@@ -349,6 +360,36 @@ async function main() {
     }
   }
   console.log(`\n[6] UUIDs internos (fora de _stats.compendiumSource / sourceId): ${brokenUuidCount} quebrados.`);
+
+  // 7. Verify monster art map integrity (if present)
+  const artMapPath = path.join(ROOT, 'scripts', 'monster-art-map.json');
+  if (fs.existsSync(artMapPath)) {
+    const artList = JSON.parse(fs.readFileSync(artMapPath, 'utf8'));
+    const monsterMap = new Map(
+      (buildCache.get('monsters') || [])
+        .filter(([k]) => k.startsWith('!actors!') && !k.includes('.items!'))
+        .map(([k, v]) => [k.slice('!actors!'.length), v])
+    );
+    let artOk = 0;
+    for (const entry of artList) {
+      for (const field of ['portrait', 'token']) {
+        const ref = entry[field];
+        const rel = typeof ref === 'string' ? ref.replace(`systems/${SYS_ID}/`, '') : '';
+        const disk = path.join(SYS_DIR, rel);
+        check(!!ref && fs.existsSync(disk), `Arte de monstro ausente em disco (${entry.ptName} ${field}): ${ref}`);
+      }
+      const actorDoc = monsterMap.get(entry.id);
+      check(!!actorDoc, `Monstro do monster-art-map não encontrado no pack monsters: ${entry.id} (${entry.ptName})`);
+      if (actorDoc) {
+        const imgOk = actorDoc.img === entry.portrait;
+        const tokOk = actorDoc.prototypeToken?.texture?.src === entry.token;
+        check(imgOk, `Retrato divergente no pack monsters para ${entry.ptName}: ${actorDoc.img} != ${entry.portrait}`);
+        check(tokOk, `Token divergente no pack monsters para ${entry.ptName}: ${actorDoc.prototypeToken?.texture?.src} != ${entry.token}`);
+        if (imgOk && tokOk) artOk++;
+      }
+    }
+    console.log(`[7] Arte de monstros verificada: ${artOk}/${artList.length} pares mapeados corretamente.`);
+  }
 
   check(fs.existsSync(path.join(DEPLOY_DIR, 'system.json')), 'system.json ausente no deploy do Foundry.');
 

@@ -1311,11 +1311,12 @@ body.theme-light .import-errors {
 }
 
 #pause > img {
-  width: 200px;
-  height: 200px;
-  top: -56px;
-  left: calc(50% - 100px);
-  opacity: 0.8;
+  content: url("../assets/ui/system-emblem.webp");
+  width: 140px;
+  height: 140px;
+  top: -26px;
+  left: calc(50% - 70px);
+  opacity: 0.9;
   --fa-animation-duration: 30s;
 }
 

@@ -71,6 +71,20 @@ const PACK_SET = new Set(PACKS);
 const SYS_ID = 'shadowdark-ptbr-system';
 const MYSTERY_ICON = 'icons/svg/mystery-man.svg';
 
+const MONSTER_ART_MAP_PATH = path.join(ROOT, 'scripts', 'monster-art-map.json');
+const MONSTER_ART_LIST = fs.existsSync(MONSTER_ART_MAP_PATH)
+  ? JSON.parse(fs.readFileSync(MONSTER_ART_MAP_PATH, 'utf8'))
+  : [];
+const MONSTER_ART_BY_ID = new Map(MONSTER_ART_LIST.map(a => [a.id, a]));
+const MONSTER_ART_BY_EN = new Map(MONSTER_ART_LIST.map(a => [a.enName, a]));
+
+const ULISS_NOTES_PTBR =
+  '<p><em>Criatura aracnídea bípede de oito olhos, pernas esguias e pelagem violeta.</em></p>' +
+  '<p><strong>CA</strong> 12, <strong>PV</strong> 14, <strong>ATQ</strong> 2 mordidas +2 (1d6) ou 1 teia venenosa (próximo) +2, ' +
+  '<strong>MV</strong> próximo (escalada), <strong>FOR</strong> +0, <strong>DES</strong> +2, <strong>CON</strong> +1, ' +
+  '<strong>INT</strong> +0, <strong>SAB</strong> +0, <strong>CAR</strong> -1, <strong>AL</strong> C, <strong>NV</strong> 3</p>' +
+  '<p><strong>Teia Venenosa.</strong> Um alvo fica imobilizado e sofre 1d4 de dano por rodada. [[check 12 dex]] no seu turno para se libertar.</p>';
+
 const MONSTER_ITEM_FALLBACKS = {
   'Shortbow (Ambush)': 'Arco Curto (Emboscada)',
   'Club (Ambush)': 'Clava (Emboscada)',
@@ -342,22 +356,34 @@ function translateAdventureDoc(adv, entry) {
 
   if (Array.isArray(adv.actors) && entry.actors) {
     for (const actor of adv.actors) {
-      const tr = entry.actors[actor.name];
-      if (!tr) continue;
-      setOriginalName(actor, actor.name);
-      if (tr.name) actor.name = tr.name;
-      if (tr.tokenName && actor.prototypeToken) actor.prototypeToken.name = tr.tokenName;
-      if (tr.notes !== undefined && actor.system) actor.system.notes = tr.notes;
-      if (tr.moveNote !== undefined && actor.system) actor.system.moveNote = tr.moveNote;
-      if (tr.items && Array.isArray(actor.items)) {
-        for (const item of actor.items) {
-          const itemTr = tr.items[item.name];
-          if (!itemTr) continue;
-          setOriginalName(item, item.name);
-          if (itemTr.name) item.name = itemTr.name;
-          if (itemTr.description !== undefined && item.system) item.system.description = itemTr.description;
-          if (itemTr.special !== undefined && item.system?.damage) item.system.damage.special = itemTr.special;
+      const origActorName = actor.name;
+      const tr = entry.actors[origActorName];
+      if (tr) {
+        setOriginalName(actor, origActorName);
+        if (tr.name) actor.name = tr.name;
+        if (tr.tokenName && actor.prototypeToken) actor.prototypeToken.name = tr.tokenName;
+        if (tr.notes !== undefined && actor.system) actor.system.notes = tr.notes;
+        if (tr.moveNote !== undefined && actor.system) actor.system.moveNote = tr.moveNote;
+        if (tr.items && Array.isArray(actor.items)) {
+          for (const item of actor.items) {
+            const itemTr = tr.items[item.name];
+            if (!itemTr) continue;
+            setOriginalName(item, item.name);
+            if (itemTr.name) item.name = itemTr.name;
+            if (itemTr.description !== undefined && item.system) item.system.description = itemTr.description;
+            if (itemTr.special !== undefined && item.system?.damage) item.system.damage.special = itemTr.special;
+          }
         }
+      }
+      if (origActorName === 'Uliss' && actor.system) {
+        actor.system.notes = ULISS_NOTES_PTBR;
+      }
+      const art = MONSTER_ART_BY_EN.get(origActorName);
+      if (art) {
+        actor.img = art.portrait;
+        actor.prototypeToken = actor.prototypeToken || {};
+        actor.prototypeToken.texture = actor.prototypeToken.texture || {};
+        actor.prototypeToken.texture.src = art.token;
       }
     }
   }
@@ -695,6 +721,15 @@ async function processPack(packName, uuidToPtName, colIdToPtName, talentMetaById
       doc.name = GEAR_NAME_OVERRIDES[parts.parentId];
     }
 
+    // Apply approved monster portrait & circular token art
+    if (packName === 'monsters' && parts?.collection === 'actors' && MONSTER_ART_BY_ID.has(parts.parentId)) {
+      const art = MONSTER_ART_BY_ID.get(parts.parentId);
+      doc.img = art.portrait;
+      doc.prototypeToken = doc.prototypeToken || {};
+      doc.prototypeToken.texture = doc.prototypeToken.texture || {};
+      doc.prototypeToken.texture.src = art.token;
+    }
+
     const sanitized = sanitizeValue(doc, '', spellIdRemap);
     processed.push([key, sanitized]);
 
@@ -829,6 +864,12 @@ async function processPack(packName, uuidToPtName, colIdToPtName, talentMetaById
 }
 
 async function main() {
+  if (!fs.existsSync(TR_DIR)) {
+    console.error(
+      `ERRO: Pasta de tradução não encontrada: ${TR_DIR}. Use scripts/compile-packs.mjs para compilar a partir de pack-sources/*.json.`
+    );
+    process.exit(1);
+  }
   fs.mkdirSync(OUT_SOURCES_DIR, { recursive: true });
   fs.mkdirSync(OUT_PACKS_DIR, { recursive: true });
 
