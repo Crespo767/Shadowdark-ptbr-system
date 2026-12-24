@@ -7472,9 +7472,13 @@
       "startTurn": null,
       "turns": null
     },
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Armor Mastery"
+      }
+    },
     "img": "icons/magic/defensive/shield-barrier-deflect-teal.webp",
-    "name": "Armor Mastery",
+    "name": "Maestria em Armaduras",
     "origin": null,
     "statuses": [],
     "system": {},
@@ -7828,9 +7832,13 @@
       "startTurn": null,
       "turns": null
     },
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spellcasting Advantage on Spell"
+      }
+    },
     "img": "icons/magic/air/air-smoke-casting.webp",
-    "name": "Spellcasting Advantage on Spell",
+    "name": "Vantagem em Conjuração",
     "origin": null,
     "statuses": [],
     "system": {},
@@ -8587,9 +8595,13 @@
       "startTurn": null,
       "turns": null
     },
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spellcasting Advantage on Spell"
+      }
+    },
     "img": "icons/magic/air/air-smoke-casting.webp",
-    "name": "Spellcasting Advantage on Spell",
+    "name": "Vantagem em Conjuração",
     "origin": null,
     "statuses": [],
     "system": {},

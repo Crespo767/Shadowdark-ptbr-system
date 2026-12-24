@@ -992,5 +992,12 @@
   "TYPES.Item.Spell": "Magia",
   "TYPES.Item.Talent": "Talento",
   "TYPES.Item.Wand": "Varinha",
-  "TYPES.Item.Weapon": "Arma"
+  "TYPES.Item.Weapon": "Arma",
+  "SHADOWDARK.ac.unarmored": "Sem Armadura",
+  "SHADOWDARK.dialog.hp_re_roll.confirm": "Tem certeza de que deseja re-rolar os pontos de vida?",
+  "SHADOWDARK.apps.level-up.errors.missing_spells_known_table": "Classe sem tabela de Magias Conhecidas",
+  "SHADOWDARK.chat.luck_token.none_available": "Nenhum ponto de sorte disponível",
+  "SHADOWDARK.macro.roll": "Rolar",
+  "SHADOWDARK.macro.display": "Exibir",
+  "SHADOWDARK.apps.shadowdarkling-importer.error.no_json": "JSON não encontrado na área de transferência"
 }

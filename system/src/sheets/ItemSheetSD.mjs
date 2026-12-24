@@ -429,12 +429,14 @@ export default class ItemSheetSD extends foundry.appv1.sheets.ItemSheet {
 		context.propertyItems = await context.item.getPropertyItems();
 
 		const mySlug = context.item.name.slugify();
+		const myOrigSlug = (context.item.flags?.["shadowdark-ptbr-system"]?.originalName || "").slugify();
 
 		context.baseArmor = await shadowdark.utils.getSlugifiedItemList(
 			await shadowdark.compendiums.baseArmor()
 		);
 
 		delete context.baseArmor[mySlug];
+		if (myOrigSlug) delete context.baseArmor[myOrigSlug];
 	}
 
 
@@ -497,7 +499,7 @@ export default class ItemSheetSD extends foundry.appv1.sheets.ItemSheet {
 
 		for (const patronBoonTable of patronBoonTables) {
 			context.patronBoonTables[patronBoonTable.uuid] =
-				patronBoonTable.name.replace(/^Patron\s+Boons:\s/, "");
+				patronBoonTable.name.replace(/^(?:Patron\s+Boons|D[aá]divas\s+Patronais):\s*/i, "");
 		}
 	}
 
@@ -585,6 +587,7 @@ export default class ItemSheetSD extends foundry.appv1.sheets.ItemSheet {
 		context.propertyItems = await context.item.getPropertyItems();
 
 		const mySlug = context.item.name.slugify();
+		const myOrigSlug = (context.item.flags?.["shadowdark-ptbr-system"]?.originalName || "").slugify();
 
 		context.ammunition = await shadowdark.utils.getSlugifiedItemList(
 			await shadowdark.compendiums.ammunition()
@@ -595,6 +598,7 @@ export default class ItemSheetSD extends foundry.appv1.sheets.ItemSheet {
 		);
 
 		delete context.baseWeapons[mySlug];
+		if (myOrigSlug) delete context.baseWeapons[myOrigSlug];
 	}
 
 

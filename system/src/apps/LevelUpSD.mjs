@@ -17,7 +17,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 
 		for (let i = 1; i <= 5; i++) {
 			this.data.spells[i] = {
-				name: "Tier ".concat(i),
+				name: `${game.i18n.localize("SHADOWDARK.sheet.player.spells_tier")} ${i}`,
 				max: 0,
 				objects: [],
 			};
@@ -153,7 +153,9 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 					});
 				}
 				else {
-					ui.notifications.warn("Class missing Spells Known Table");
+					ui.notifications.warn(
+						game.i18n.localize("SHADOWDARK.apps.level-up.errors.missing_spells_known_table")
+					);
 				}
 
 			}
@@ -229,8 +231,8 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 
 	async _onReRollHP() {
 		Dialog.confirm({
-			title: "Re-Roll HP",
-			content: "Are you sure you want to re-roll hit points?",
+			title: game.i18n.localize("SHADOWDARK.dialog.hp_re_roll.title"),
+			content: game.i18n.localize("SHADOWDARK.dialog.hp_re_roll.confirm"),
 			yes: () => this._onRollHP({isReroll: true}),
 			no: () => null,
 			defaultYes: false,

@@ -40,7 +40,7 @@ export default class CharacterGeneratorSD extends foundry.appv1.api.FormApplicat
 				required: false,
 			},
 			startingSpells: [],
-			weapons: ["All weapons"],
+			weapons: ["Todas as armas"],
 		};
 
 		// Setup a default actor template
@@ -161,7 +161,7 @@ export default class CharacterGeneratorSD extends foundry.appv1.api.FormApplicat
 
 		if (!newActor) {
 			return ui.notifications.error(
-				game.i18n.format("SHADOWDARK.apps.character-generator.error.create", {error: error})
+				game.i18n.format("SHADOWDARK.apps.character-generator.error.create", {error: ""})
 			);
 		}
 
@@ -263,7 +263,12 @@ export default class CharacterGeneratorSD extends foundry.appv1.api.FormApplicat
 
 			// find the level 0 class
 			this.formData.classes.forEach( classObj => {
-				if (classObj.name.toLocaleLowerCase().includes("level 0")) {
+				const normName = (classObj.name || "")
+					.normalize("NFD")
+					.replace(/[\u0300-\u036f]/g, "")
+					.toLowerCase();
+				const origName = (classObj.flags?.["shadowdark-ptbr-system"]?.originalName || "").toLowerCase();
+				if (normName.includes("nivel 0") || normName.includes("level 0") || origName.includes("level 0")) {
 					this.formData.level0Class = classObj;
 					this.formData.actor.system.class = classObj.uuid;
 					this.formData.classes.delete(classObj._id);
@@ -271,7 +276,7 @@ export default class CharacterGeneratorSD extends foundry.appv1.api.FormApplicat
 			});
 
 			// load level 0 class talents
-			if (this.formData.level0) {
+			if (this.formData.level0 && this.formData.level0Class?.uuid) {
 				await this._loadClass(this.formData.level0Class.uuid);
 			}
 
@@ -876,7 +881,7 @@ export default class CharacterGeneratorSD extends foundry.appv1.api.FormApplicat
 			this.formData.actor.name = result.results[0].name;
 		}
 		else {
-			this.formData.actor.name = `Unnamed ${this.ancestry.name}`;
+			this.formData.actor.name = `${this.ancestry.name} Sem Nome`;
 		}
 	}
 

@@ -9,14 +9,17 @@ const { ClassicLevel } = loadClassicLevel();
 function loadClassicLevel() {
   try {
     return require('classic-level');
-  } catch {
-    return require('C:/Users/heito/Documents/Cursed/build/cos-shadowdark/toolchain/node_modules/classic-level');
+  } catch (err) {
+    if (process.env.CLASSIC_LEVEL_PATH) {
+      return require(process.env.CLASSIC_LEVEL_PATH);
+    }
+    throw new Error(`Não foi possível carregar classic-level. Execute "npm install" na raiz do projeto. (${err.message})`);
   }
 }
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
-const SRC_PACKS_DIR = 'C:/Users/heito/Documents/FoundryVTT/Data/systems/shadowdark/packs';
-const TR_DIR = 'C:/Users/heito/Documents/FoundryVTT/Data/modules/shadowdark-rpg-br/compendium/pt-BR';
+const SRC_PACKS_DIR = process.env.SHADOWDARK_SRC_PACKS_DIR || '';
+const TR_DIR = process.env.SHADOWDARK_TR_DIR || '';
 const OUT_SOURCES_DIR = path.join(ROOT, 'pack-sources');
 const OUT_PACKS_DIR = path.join(ROOT, 'system', 'packs');
 

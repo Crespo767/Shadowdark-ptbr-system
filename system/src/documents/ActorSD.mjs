@@ -98,15 +98,16 @@ export default class ActorSD extends foundry.documents.Actor {
 
 
 	ammunitionItems(key) {
+		const validSlugs = key ? new Set(shadowdark.utils.getSlugAliases(key)) : null;
 		return this.system.getPhysicalItems().filter(i => {
-			if (key) {
-				return i.system.isAmmunition
-					&& i.system.quantity > 0
-					&& i.name.slugify() === key;
-			}
-			else {
-				return i.system.isAmmunition && i.system.quantity > 0;
-			}
+			if (!i.system.isAmmunition || i.system.quantity <= 0) return false;
+			if (!validSlugs) return true;
+			const nameSlug = i.name.slugify();
+			const strippedSlug = i.name.replace(/\s*\(\d+\)\s*$/, "").slugify();
+			const origSlug = (i.flags?.["shadowdark-ptbr-system"]?.originalName || "").slugify();
+			return validSlugs.has(nameSlug)
+				|| validSlugs.has(strippedSlug)
+				|| (origSlug && validSlugs.has(origSlug));
 		});
 	}
 
@@ -191,11 +192,11 @@ export default class ActorSD extends foundry.documents.Actor {
 	}
 
 	async hasActiveLightSources() {
-		return this.getActiveLightSources.length > 0;
+		return (await this.getActiveLightSources()).length > 0;
 	}
 
 	async hasNoActiveLightSources() {
-		return this.getActiveLightSources.length <= 0;
+		return (await this.getActiveLightSources()).length <= 0;
 	}
 
 	/**

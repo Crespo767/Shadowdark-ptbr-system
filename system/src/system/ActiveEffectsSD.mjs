@@ -188,7 +188,12 @@ export default class ActiveEffectsSD {
 	 * @returns {Object}
 	 */
 	static async handlePredefinedEffect(effectName, value, name=null) {
-		if (effectName === "Armor Mastery") {
+		if ([
+			"Armor Mastery",
+			"armorMastery",
+			"Maestria em Armaduras",
+			"Maestria de Armadura",
+		].includes(effectName)) {
 			const type = "armor";
 
 			const options = await shadowdark.utils.getSlugifiedItemList(
@@ -217,7 +222,9 @@ export default class ActiveEffectsSD {
 		}
 		else if ([
 			"Spellcasting Advantage on Spell",
+			"spellAdvantage",
 			"Vantagem em Conjuração",
+			"Vantagem na Conjuração da Magia",
 		].includes(effectName)) {
 			const type = "spell";
 
@@ -230,8 +237,11 @@ export default class ActiveEffectsSD {
 		}
 		else if ([
 			"Weapon Mastery",
+			"weaponMastery",
+			"weaponDamageDieD12",
 			"Increased Weapon Damage Die",
 			"Maestria em Armas",
+			"Maestria com Arma",
 			"Dado de Dano de Arma Aumentado",
 		].includes(effectName)) {
 			const type = "weapon";

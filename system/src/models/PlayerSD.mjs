@@ -208,7 +208,11 @@ export default class PlayerSD extends ActorBaseSD {
 		if (unarmored) {
 			const unarmoredBonues = this._getActiveEffectKeys("attributes.ac.unarmored", baseAC);
 			totalArmorAC = unarmoredBonues.value;
-			tooltips.push(shadowdark.dice.createToolTip("Unarmored", baseAC, ""));
+			tooltips.push(shadowdark.dice.createToolTip(
+				game.i18n.localize("SHADOWDARK.ac.unarmored"),
+				baseAC,
+				""
+			));
 			tooltips.push(unarmoredBonues.tooltips);
 		}
 		else {
@@ -889,7 +893,7 @@ export default class PlayerSD extends ActorBaseSD {
 		const correctSpellClass = spellClass.includes(this.class);
 
 		if (!correctSpellClass) {
-			renderTemplate(
+			foundry.applications.handlebars.renderTemplate(
 				"systems/shadowdark-ptbr-system/templates/dialog/confirm-learn-spell.hbs",
 				{
 					name: item.name,
@@ -1067,7 +1071,7 @@ export default class PlayerSD extends ActorBaseSD {
 	}
 
 	async sellAllTreasure() {
-		const items = this.parent.items.filter(item => item.type === "Treasure");
+		const items = this.parent.items.filter(item => item.system?.treasure === true);
 		return this.sellAllItems(items);
 	}
 

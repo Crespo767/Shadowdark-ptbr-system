@@ -161,7 +161,7 @@ export default class CompendiumsSD {
 
 		return this._collectionFromArray(
 			documents.filter(
-				document => document.name.match(/class\s+talents/i)
+				document => document.name.match(/class\s+talents|talentos\s+de\s+classe/i)
 			)
 		);
 	}
@@ -230,7 +230,7 @@ export default class CompendiumsSD {
 	}
 
 	static async npcFeatures(filterSources=true) {
-		return CompendiumsSD._documents("Item", "NPC Features", filterSources);
+		return CompendiumsSD._documents("Item", "NPC Feature", filterSources);
 	}
 
 	static async patrons(filterSources=true) {
@@ -244,7 +244,7 @@ export default class CompendiumsSD {
 
 		return this._collectionFromArray(
 			documents.filter(
-				document => document.name.match(/patron\s+boons/i)
+				document => document.name.match(/patron\s+boons|d[aá]divas\s+patronais/i)
 			)
 		);
 	}

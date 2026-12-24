@@ -8,8 +8,11 @@ const { ClassicLevel } = loadClassicLevel();
 function loadClassicLevel() {
   try {
     return require('classic-level');
-  } catch {
-    return require('C:/Users/heito/Documents/Cursed/build/cos-shadowdark/toolchain/node_modules/classic-level');
+  } catch (err) {
+    if (process.env.CLASSIC_LEVEL_PATH) {
+      return require(process.env.CLASSIC_LEVEL_PATH);
+    }
+    throw new Error(`Não foi possível carregar classic-level. Execute "npm install" na raiz do projeto. (${err.message})`);
   }
 }
 
@@ -27,6 +30,19 @@ const ULISS_NOTES_PTBR =
   '<strong>INT</strong> +0, <strong>SAB</strong> +0, <strong>CAR</strong> -1, <strong>AL</strong> C, <strong>NV</strong> 3</p>' +
   '<p><strong>Teia Venenosa.</strong> Um alvo fica imobilizado e sofre 1d4 de dano por rodada. [[check 12 dex]] no seu turno para se libertar.</p>';
 
+const PREGEN_MANUAL_ITEM_NAMES = {
+  'Basic|Glass Bottle': 'Garrafa de Vidro',
+  'Basic|Bottle': 'Garrafa',
+  'Basic|Holy Symbol': 'Símbolo Sagrado',
+  'Basic|Caltrops': 'Estrepes',
+  'Talent|Backstab +1 Damage Dice': 'Ataque Furtivo (+1 Dado de Dano)',
+  'Talent|Learn Spell': 'Aprender Magia',
+  'Talent|Spellcasting': 'Conjuração',
+  'Talent|Weapon Mastery': 'Maestria em Armas',
+  'Talent|Farsight (Ranged)': 'Visão Aguçada (Armas à Distância)',
+  'Talent|Grit (Strength)': 'Bravura (Força)',
+};
+
 function loadMonsterArtMaps() {
   if (!fs.existsSync(ART_MAP_PATH)) return { byId: new Map(), byEn: new Map() };
   const list = JSON.parse(fs.readFileSync(ART_MAP_PATH, 'utf8'));
@@ -34,6 +50,135 @@ function loadMonsterArtMaps() {
     byId: new Map(list.map(a => [a.id, a])),
     byEn: new Map(list.map(a => [a.enName, a])),
   };
+}
+
+function buildPregenTranslationLookup() {
+  const sourcePacks = [
+    'gear',
+    'spells',
+    'talents',
+    'class-abilities',
+    'conditions',
+    'spell-effects',
+    'classes',
+  ];
+  const byTypeAndOrig = new Map();
+  const byOrig = new Map();
+
+  for (const packName of sourcePacks) {
+    const file = path.join(SOURCES_DIR, `${packName}.json`);
+    if (!fs.existsSync(file)) continue;
+    const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+    for (const [k, doc] of Object.entries(data)) {
+      if (!k.startsWith('!items!') || !doc?.name) continue;
+      const orig = doc.flags?.[SYS_ID]?.originalName || '';
+      if (!orig) continue;
+      const normType = (doc.type || '').toLowerCase();
+      const normOrig = orig.trim().toLowerCase();
+      const typedKey = `${normType}|${normOrig}`;
+      // Prefer core-rules or shorter exact entry when duplicates exist
+      const existing = byTypeAndOrig.get(typedKey);
+      if (!existing || (existing.system?.source?.title !== 'core-rules' && doc.system?.source?.title === 'core-rules')) {
+        byTypeAndOrig.set(typedKey, doc);
+      }
+      if (!byOrig.has(normOrig)) {
+        byOrig.set(normOrig, doc);
+      }
+    }
+  }
+  return { byTypeAndOrig, byOrig };
+}
+
+function resolvePregenTranslation(item, lookup) {
+  const origName = item.flags?.[SYS_ID]?.originalName || item.name || '';
+  const type = item.type || '';
+  const normType = type.toLowerCase();
+  const normOrig = origName.trim().toLowerCase();
+
+  // 1. Direct lookup by (type, originalName)
+  const direct = lookup.byTypeAndOrig.get(`${normType}|${normOrig}`);
+  if (direct) {
+    return { name: direct.name, description: direct.system?.description, origName };
+  }
+
+  // 2. Manual exact fallback
+  const manualKey = `${type}|${origName.trim()}`;
+  if (PREGEN_MANUAL_ITEM_NAMES[manualKey]) {
+    return { name: PREGEN_MANUAL_ITEM_NAMES[manualKey], description: undefined, origName };
+  }
+
+  // 3. Parameterized format: "Base Name (Param)"
+  const m = origName.trim().match(/^(.+?)\s*\(([^()]+)\)$/);
+  if (m) {
+    const baseOrig = m[1].trim();
+    const paramOrig = m[2].trim();
+
+    const baseDoc =
+      lookup.byTypeAndOrig.get(`${normType}|${baseOrig.toLowerCase()}`)
+      || lookup.byOrig.get(baseOrig.toLowerCase());
+    const basePt = baseDoc?.name || PREGEN_MANUAL_ITEM_NAMES[`${type}|${baseOrig}`];
+
+    const paramDoc = lookup.byOrig.get(paramOrig.toLowerCase());
+    const paramPt = paramDoc?.name || paramOrig;
+
+    if (basePt) {
+      return {
+        name: `${basePt} (${paramPt})`,
+        description: baseDoc?.system?.description,
+        origName,
+      };
+    }
+  }
+
+  // 4. Fallback untyped lookup
+  const untyped = lookup.byOrig.get(normOrig);
+  if (untyped) {
+    return { name: untyped.name, description: untyped.system?.description, origName };
+  }
+
+  return null;
+}
+
+function patchQuickstartPregensSource() {
+  const file = path.join(SOURCES_DIR, 'quickstart-pregens.json');
+  if (!fs.existsSync(file)) return;
+  const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const lookup = buildPregenTranslationLookup();
+
+  let translated = 0;
+  let alreadyDone = 0;
+  let unmatched = [];
+
+  for (const [k, doc] of Object.entries(data)) {
+    if (!k.startsWith('!actors.items!')) continue;
+    if (doc.flags?.[SYS_ID]?.originalName) {
+      alreadyDone++;
+      continue;
+    }
+    const tr = resolvePregenTranslation(doc, lookup);
+    if (!tr) {
+      unmatched.push(`${doc.type}|${doc.name}`);
+      continue;
+    }
+    doc.flags = doc.flags || {};
+    doc.flags[SYS_ID] = doc.flags[SYS_ID] || {};
+    doc.flags[SYS_ID].originalName = tr.origName;
+    doc.name = tr.name;
+    if (typeof tr.description === 'string' && tr.description.trim() !== '') {
+      doc.system = doc.system || {};
+      doc.system.description = tr.description;
+    }
+    translated++;
+  }
+
+  fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n', 'utf8');
+  console.log(
+    `[patch] quickstart-pregens.json: ${translated} item(ns) traduzido(s), ${alreadyDone} já traduzido(s), ${unmatched.length} sem correspondência.`
+  );
+  if (unmatched.length > 0) {
+    const uniq = [...new Set(unmatched)].sort();
+    console.log(`        Não traduzidos: ${uniq.join(', ')}`);
+  }
 }
 
 function patchMonstersSource(byId) {
@@ -130,6 +275,7 @@ async function main() {
 
   patchMonstersSource(byId);
   patchQuickstartAdventuresSource(byEn);
+  patchQuickstartPregensSource();
 
   console.log(`\nCompilando ${packNames.length} compêndios autônomos a partir de pack-sources/*.json...`);
   for (const name of packNames) {

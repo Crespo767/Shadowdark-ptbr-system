@@ -10,16 +10,36 @@ const { ClassicLevel } = loadClassicLevel();
 function loadClassicLevel() {
   try {
     return require('classic-level');
-  } catch {
-    return require('C:/Users/heito/Documents/Cursed/build/cos-shadowdark/toolchain/node_modules/classic-level');
+  } catch (err) {
+    if (process.env.CLASSIC_LEVEL_PATH) {
+      return require(process.env.CLASSIC_LEVEL_PATH);
+    }
+    throw new Error(`Não foi possível carregar classic-level. Execute "npm install" na raiz do projeto. (${err.message})`);
   }
 }
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 const SYS_DIR = path.join(ROOT, 'system');
-const DEPLOY_DIR = 'C:/Users/heito/Documents/FoundryVTT/Data/systems/shadowdark-ptbr-system';
-const SRC_PACKS_DIR = 'C:/Users/heito/Documents/FoundryVTT/Data/systems/shadowdark/packs';
+const SOURCES_DIR = path.join(ROOT, 'pack-sources');
 const SYS_ID = 'shadowdark-ptbr-system';
+
+function resolveDeployDir() {
+  if (process.env.FOUNDRY_DATA_DIR) {
+    const p = path.join(path.resolve(process.env.FOUNDRY_DATA_DIR), 'systems', SYS_ID);
+    return fs.existsSync(p) ? p : null;
+  }
+  const candidates = [];
+  if (process.env.LOCALAPPDATA) {
+    candidates.push(path.join(process.env.LOCALAPPDATA, 'FoundryVTT', 'Data', 'systems', SYS_ID));
+  }
+  candidates.push(path.join(os.homedir(), 'Documents', 'FoundryVTT', 'Data', 'systems', SYS_ID));
+  for (const c of candidates) {
+    if (fs.existsSync(c)) return c;
+  }
+  return null;
+}
+
+const DEPLOY_DIR = resolveDeployDir();
 
 const errors = [];
 const warnings = [];
@@ -236,9 +256,14 @@ async function main() {
   }
   console.log(`[4] Checagem JS (${jsFiles.length} arquivos, ${syntaxErrors} erros de sintaxe, ${importErrors} erros de import).`);
 
-  // 5. Verify all 21 packs in system/packs AND deploy folder
-  console.log('\n[5] Verificação dos 21 compêndios (system/packs vs fonte vs deploy):');
-  console.log('    Pack                    | Fonte | Build | Deploy | Traduzidos (origName) | Restritos/Residuais');
+  // 5. Verify all 21 packs in system/packs vs pack-sources/*.json (and deploy folder if present)
+  console.log('\n[5] Verificação dos 21 compêndios (system/packs vs pack-sources vs deploy):');
+  if (DEPLOY_DIR) {
+    console.log(`    Deploy local detectado em: ${DEPLOY_DIR}`);
+  } else {
+    console.log('    Deploy local: não encontrado (verificação local de deploy ignorada).');
+  }
+  console.log('    Pack                    | JSON  | Build | Deploy | Traduzidos (origName) | Restritos/Residuais');
   console.log('    ------------------------+-------+-------+--------+-----------------------+--------------------');
 
   const packNames = systemJson ? systemJson.packs.map(p => p.name) : [];
@@ -249,28 +274,26 @@ async function main() {
   const packSet = new Set(packNames);
 
   for (const name of packNames) {
-    const srcDir = path.join(SRC_PACKS_DIR, name);
+    const srcJsonPath = path.join(SOURCES_DIR, `${name}.json`);
     const buildDir = path.join(SYS_DIR, 'packs', name);
-    const depDir = path.join(DEPLOY_DIR, 'packs', name);
+    const depDir = DEPLOY_DIR ? path.join(DEPLOY_DIR, 'packs', name) : null;
 
+    check(fs.existsSync(srcJsonPath), `Fonte JSON ausente em pack-sources/: ${name}.json`);
     check(fs.existsSync(buildDir), `Pack ausente em system/packs: ${name}`);
-    check(fs.existsSync(depDir), `Pack ausente no deploy: ${name}`);
-    if (!fs.existsSync(buildDir)) continue;
+    if (!fs.existsSync(buildDir) || !fs.existsSync(srcJsonPath)) continue;
 
-    const srcEntries = await readPackEntries(srcDir);
+    const srcJson = JSON.parse(fs.readFileSync(srcJsonPath, 'utf8'));
+    const srcCount = Object.keys(srcJson).length;
     const buildEntries = await readPackEntries(buildDir);
-    const depEntries = fs.existsSync(depDir) ? await readPackEntries(depDir) : [];
-    buildCache.set(name, buildEntries);
-
-    const expectedDeltas = {
-      gear: -1, // Removed orphan duplicate Cravos de Ferro (krielHVQxel7Jjtm)
-      spells: -14, // Merged 15 duplicate shared spells + added 1 "Compartilhadas" folder
-    };
-    const expectedBuildCount = srcEntries.length + (expectedDeltas[name] || 0);
-    check(buildEntries.length === expectedBuildCount, `Pack ${name}: contagem diverge do esperado (${buildEntries.length} vs ${expectedBuildCount}, fonte=${srcEntries.length})`);
-    if (fs.existsSync(depDir)) {
+    let depCountStr = '  N/A ';
+    if (depDir && fs.existsSync(depDir)) {
+      const depEntries = await readPackEntries(depDir);
+      depCountStr = String(depEntries.length).padStart(6);
       check(buildEntries.length === depEntries.length, `Pack ${name}: contagem do deploy diverge do build (${depEntries.length} vs ${buildEntries.length})`);
     }
+    buildCache.set(name, buildEntries);
+
+    check(buildEntries.length === srcCount, `Pack ${name}: contagem do build diverge do JSON (${buildEntries.length} vs ${srcCount})`);
 
     // Ensure 0 duplicate item names within gear and spells
     if (name === 'gear' || name === 'spells') {
@@ -341,7 +364,7 @@ async function main() {
     }
 
     console.log(
-      `    ${name.padEnd(23)} | ${String(srcEntries.length).padStart(5)} | ${String(buildEntries.length).padStart(5)} | ${String(depEntries.length).padStart(6)} | ${String(origFlagCount).padStart(21)} | ${badStrCount}`
+      `    ${name.padEnd(23)} | ${String(srcCount).padStart(5)} | ${String(buildEntries.length).padStart(5)} | ${depCountStr} | ${String(origFlagCount).padStart(21)} | ${badStrCount}`
     );
   }
 
@@ -390,8 +413,6 @@ async function main() {
     }
     console.log(`[7] Arte de monstros verificada: ${artOk}/${artList.length} pares mapeados corretamente.`);
   }
-
-  check(fs.existsSync(path.join(DEPLOY_DIR, 'system.json')), 'system.json ausente no deploy do Foundry.');
 
   console.log('\n=== Resumo ===');
   if (warnings.length > 0) {

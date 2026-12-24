@@ -269,7 +269,7 @@ export async function rerollFromMessage(msg, rollType) {
 			await actor.system.useLuckToken(true);
 		}
 		else {
-			ui.notifications.warn("No luck token available");
+			ui.notifications.warn(game.i18n.localize("SHADOWDARK.chat.luck_token.none_available"));
 			return;
 		}
 	}

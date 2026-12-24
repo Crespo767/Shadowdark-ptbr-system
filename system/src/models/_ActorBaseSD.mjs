@@ -189,21 +189,34 @@ export class ActorBaseSD extends foundry.abstract.TypeDataModel {
 
 			// keys that relate to items can have multiple selectors
 			if (item) {
-				const selectors = [];
-				selectors.push("all");
+				const rawSelectors = new Set(["all"]);
 				// Does item have properties?
 				const properties = item.system.propertyNames;
-				if (properties.length > 0) selectors.push(...properties);
+				if (properties.length > 0) properties.forEach(p => rawSelectors.add(p));
 				// is item armor?
-				if (item.system?.baseArmor) selectors.push(item.system.baseArmor);
+				if (item.system?.baseArmor) rawSelectors.add(item.system.baseArmor);
 				// is item a weapon?
-				if (item.system?.baseWeapon) selectors.push(item.system.baseWeapon);
-				// add name of item
-				selectors.push(item.name.slugify());
+				if (item.system?.baseWeapon) rawSelectors.add(item.system.baseWeapon);
+				// add name and originalName of item
+				rawSelectors.add(item.name.slugify());
+				const origName = item.flags?.["shadowdark-ptbr-system"]?.originalName;
+				if (origName) rawSelectors.add(origName.slugify());
+
+				// expand EN <-> PT-BR slug aliases and dedupe
+				const selectors = new Set();
+				for (const s of rawSelectors) {
+					if (!s) continue;
+					selectors.add(s.slugify());
+					if (shadowdark.utils?.getSlugAliases) {
+						for (const alias of shadowdark.utils.getSlugAliases(s)) {
+							selectors.add(alias);
+						}
+					}
+				}
 
 				// generate full keys list
 				selectors.forEach(s => {
-					keys.push(`${base}.${s.slugify()}`);
+					keys.push(`${base}.${s}`);
 				});
 			}
 		}

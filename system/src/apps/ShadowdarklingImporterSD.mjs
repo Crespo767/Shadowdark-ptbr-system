@@ -94,7 +94,9 @@ export default class ShadowdarklingImporterSD extends foundry.appv1.api.FormAppl
 			postedJson = JSON.parse(event.originalEvent.clipboardData.getData("text/plain"));
 		}
 		catch(error) {
-			ui.notifications.error("JSON not found in clipboard");
+			ui.notifications.error(
+				game.i18n.localize("SHADOWDARK.apps.shadowdarkling-importer.error.no_json")
+			);
 		}
 
 		if (postedJson) {
@@ -134,10 +136,15 @@ export default class ShadowdarklingImporterSD extends foundry.appv1.api.FormAppl
 		for (let pack of game.packs) {
 			if (pack.metadata.type !== "Item") continue;
 
-			const itemIndex = pack.index.find( i => (
-				(i.name.toLowerCase() === itemName.toLowerCase())
-				&& (i.type.toLowerCase() === type.toLowerCase())
-			));
+			const index = await pack.getIndex({fields: ["flags", "system"]});
+			const targetName = itemName.toLowerCase();
+			const targetType = type.toLowerCase();
+			const itemIndex = index.find(i => {
+				if ((i.type || "").toLowerCase() !== targetType) return false;
+				const origName = (i.flags?.["shadowdark-ptbr-system"]?.originalName || "").toLowerCase();
+				return (i.name || "").toLowerCase() === targetName
+					|| (origName && origName === targetName);
+			});
 			if (itemIndex) {
 				return pack.getDocument(itemIndex._id);
 			}
@@ -159,15 +166,22 @@ export default class ShadowdarklingImporterSD extends foundry.appv1.api.FormAppl
 			if (pack.metadata.type !== "Item") continue;
 
 			// get class id
-			const classObj = this.classList.find(c =>
-				c.name.toLowerCase() === spell.sourceName.toLowerCase()
-			);
+			const targetClass = spell.sourceName.toLowerCase();
+			const classObj = this.classList.find(c => {
+				const origClass = (c.flags?.["shadowdark-ptbr-system"]?.originalName || "").toLowerCase();
+				return (c.name || "").toLowerCase() === targetClass
+					|| (origClass && origClass === targetClass);
+			});
 
-			const itemIndex = pack.index.find(s => (
-				(s.name.toLowerCase() === spell.bonusName.toLowerCase())
-				&& (s.type === "Spell")
-				&& (s.system.class.includes(classObj?.uuid))
-			));
+			const index = await pack.getIndex({fields: ["flags", "system"]});
+			const targetSpell = spell.bonusName.toLowerCase();
+			const itemIndex = index.find(s => {
+				if (s.type !== "Spell") return false;
+				const origName = (s.flags?.["shadowdark-ptbr-system"]?.originalName || "").toLowerCase();
+				const nameMatch = (s.name || "").toLowerCase() === targetSpell
+					|| (origName && origName === targetSpell);
+				return nameMatch && (s.system?.class?.includes(classObj?.uuid));
+			});
 			if (itemIndex) {
 				return pack.getDocument(itemIndex._id);
 			}
@@ -260,12 +274,15 @@ export default class ShadowdarklingImporterSD extends foundry.appv1.api.FormAppl
 
 		if (!spellName || !spellClass) return;
 
-		const classUuid = (await shadowdark.compendiums.classes()).find(
-			i => i.name === spellClass
-		).uuid;
+		const classUuid = (await shadowdark.compendiums.classes()).find(i => {
+			const origName = i.flags?.["shadowdark-ptbr-system"]?.originalName;
+			return i.name === spellClass || origName === spellClass;
+		})?.uuid;
 
 		const spell = (await shadowdark.compendiums.spells()).find(spell => {
-			return spellName.slugify() === spell.name.slugify()
+			const origName = (spell.flags?.["shadowdark-ptbr-system"]?.originalName || "").slugify();
+			const spellSlug = spellName.slugify();
+			return (spellSlug === spell.name.slugify() || (origName && spellSlug === origName))
 				&& spell.system.class.includes(classUuid);
 		});
 
@@ -510,7 +527,10 @@ export default class ShadowdarklingImporterSD extends foundry.appv1.api.FormAppl
 				let talentToRemove = "";
 				if (bonus.bonusName === "Plus1ToCastingSpells") talentToRemove = "Farsight (Ranged)";
 				if (bonus.bonusName === "AttackBonus") talentToRemove = "Farsight (Spell)";
-				let index = this.talents.find(x => x.name === talentToRemove);
+				let index = this.talents.find(x =>
+					x.name === talentToRemove
+					|| x.flags?.["shadowdark-ptbr-system"]?.originalName === talentToRemove
+				);
 				if (index) this.talents.splice(this.talents.indexOf(index), 1);
 				continue;
 			}
@@ -519,7 +539,10 @@ export default class ShadowdarklingImporterSD extends foundry.appv1.api.FormAppl
 				let talentToRemove = "";
 				if (bonus.bonusName === "LuckTokenAtStartOfSession") talentToRemove = "Knack (Spellcasting)";
 				if (bonus.bonusName === "Plus1ToCastingSpells") talentToRemove = "Knack (Luck)";
-				let index = this.talents.find(x => x.name === talentToRemove);
+				let index = this.talents.find(x =>
+					x.name === talentToRemove
+					|| x.flags?.["shadowdark-ptbr-system"]?.originalName === talentToRemove
+				);
 				if (index) this.talents.splice(this.talents.indexOf(index), 1);
 				continue;
 			}

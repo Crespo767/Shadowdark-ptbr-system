@@ -1579,12 +1579,16 @@
     "effects": [
       "77tO52QJur73L7hI"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Hauler"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/containers/bags/sack-leather-tan.webp",
-    "name": "Hauler",
+    "name": "Carregador",
     "system": {
-      "description": "<p>Add your Constitution modifier, if positive, to your gear slots.</p>",
+      "description": "<p> Adicione seu modificador de Constituição, se for positivo, aos seus espaços de equipamento.</p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -1614,12 +1618,16 @@
     "effects": [
       "FsU1ksQKReU7BU3n"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grit (Strength)"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/environment/people/infantry.webp",
-    "name": "Grit (Strength)",
+    "name": "Bravura (Força)",
     "system": {
-      "description": "<p>Choose Strength or Dexterity. You have advantage on checks of that type to overcome an opposing force, such as kicking open a stuck door (Strength) or slipping free of rusty chains (Dexterity).</p>",
+      "description": "<p><span class=\"fontstyle0\">Escolha Força ou Destreza. Você tem Vantagem nos testes deste tipo para superar uma força oposta, como chutar para abrir uma porta emperrada (Força) ou escapar de correntes enferrujadas (Destreza).</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -1647,10 +1655,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.1vAVQJDhfaaVbhyp": {
     "_id": "1vAVQJDhfaaVbhyp",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backpack"
+      }
+    },
     "folder": null,
     "img": "icons/containers/bags/pack-leather-red.webp",
-    "name": "Backpack",
+    "name": "Mochila",
     "system": {
       "broken": false,
       "cost": {
@@ -1658,7 +1670,7 @@
         "gp": 2,
         "sp": 0
       },
-      "description": "<p>Holds all the gear you can carry. Don't lose it.</p>",
+      "description": "<p>Guarda todo o equipamento que você pode carregar. Não a perca.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -1704,10 +1716,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.CQZJTP6wf96cvTyG": {
     "_id": "CQZJTP6wf96cvTyG",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Chainmail"
+      }
+    },
     "folder": null,
     "img": "icons/equipment/chest/breastplate-scale-grey.webp",
-    "name": "Chainmail",
+    "name": "Cota de Malha",
     "system": {
       "ac": {
         "attribute": "dex",
@@ -1721,7 +1737,7 @@
         "gp": 60,
         "sp": 0
       },
-      "description": "",
+      "description": "DESV em furtividade e natação.",
       "equipped": true,
       "isAmmunition": false,
       "magicItem": false,
@@ -1762,12 +1778,16 @@
     "effects": [
       "p0eEwLNQh9oSEtEj"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Farsight (Ranged)"
+      }
+    },
     "folder": "MFeFmA2ubOJxaTwm",
     "img": "icons/creatures/eyes/humanoid-single-blind.webp",
-    "name": "Farsight (Ranged)",
+    "name": "Visão Aguçada (Armas à Distância)",
     "system": {
-      "description": "<p>You get a +1 bonus to attack rolls with ranged weapons <strong>or</strong> a +1 bonus to spellcasting checks.</p>",
+      "description": "<p>Você recebe um bônus de +1 em jogadas de ataque com armas à distância, ou um bônus de +1 em testes de conjuração.</p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -1795,10 +1815,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.JdRGcsO8jifzrNWO": {
     "_id": "JdRGcsO8jifzrNWO",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Torch"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/lights/torch-purple.webp",
-    "name": "Torch",
+    "name": "Tocha",
     "system": {
       "broken": false,
       "cost": {
@@ -1806,7 +1830,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Sheds light to a near distance (see Light Sources, pg. 46). Burns for one hour of real time.</p>",
+      "description": "<p>Ilumina até a distância Perto (veja Fontes de Luz, pág. 86). Queima por uma hora de tempo real. </p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -1852,10 +1876,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.KweJlGZEOMRpfA6B": {
     "_id": "KweJlGZEOMRpfA6B",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rations"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/food/berries-ration-round-red.webp",
-    "name": "Rations",
+    "name": "Rações",
     "system": {
       "broken": false,
       "cost": {
@@ -1863,7 +1891,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>One day of food and water supply for one person.</p>",
+      "description": "<p>Comida e água suficientes para uma pessoa, por um dia.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -1911,10 +1939,14 @@
     "effects": [
       "ygqLWnUUdCfuOvQp"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "+2 to Strength"
+      }
+    },
     "folder": "Z4zDnZoxthjHXo5V",
     "img": "icons/skills/melee/hand-grip-staff-yellow-brown.webp",
-    "name": "+2 to Strength",
+    "name": "+2 de Força",
     "system": {
       "description": "",
       "level": 1,
@@ -1944,10 +1976,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.O27wAuWdSUBKghgb": {
     "_id": "O27wAuWdSUBKghgb",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grappling Hook"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fishing/hook-multi-steel-brown.webp",
-    "name": "Grappling Hook",
+    "name": "Arpéu",
     "system": {
       "broken": false,
       "cost": {
@@ -1955,7 +1991,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>A rope anchor with three, curved tines.</p>",
+      "description": "<p>Uma âncora de corda com três pontas afiadas e recurvadas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -2001,10 +2037,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.S3Rl0alx007H2ARI": {
     "_id": "S3Rl0alx007H2ARI",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Pole"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/wood/wood-pole.webp",
-    "name": "Pole",
+    "name": "Vara",
     "system": {
       "broken": false,
       "cost": {
@@ -2012,7 +2052,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Wooden, 10' long.</p>",
+      "description": "<p>Madeira, 3 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -2058,10 +2098,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.VpTCdbqTR9E598YZ": {
     "_id": "VpTCdbqTR9E598YZ",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Arrows"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/ammunition/arrows-barbed-white.webp",
-    "name": "Arrows",
+    "name": "Flechas",
     "system": {
       "broken": false,
       "cost": {
@@ -2069,7 +2113,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Ammunition for shortbows or longbows.</p>",
+      "description": "<p>Munição para arcos curtos e arcos longos.</p>",
       "equipped": false,
       "isAmmunition": true,
       "light": {
@@ -2115,10 +2159,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.XuHeCgLGZN6TxQON": {
     "_id": "XuHeCgLGZN6TxQON",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flint and Steel"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/stone/paver-grey.webp",
-    "name": "Flint and Steel",
+    "name": "Pederneira",
     "system": {
       "broken": false,
       "cost": {
@@ -2126,7 +2174,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>A small fire starter. With it, routine attempts to light a fire always succeed.</p>",
+      "description": "<p>Um pequeno iniciador de fogo. Com ela, tentativas rotineiras de acender um fogo sempre são bem-sucedidas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -2172,10 +2220,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.bKa5QTkhswSY7Aun": {
     "_id": "bKa5QTkhswSY7Aun",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Longbow"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/bows/longbow-leather-green.webp",
-    "name": "Longbow",
+    "name": "Arco Longo",
     "system": {
       "ammoClass": "arrows",
       "baseWeapon": "",
@@ -2229,10 +2281,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.eZenY58xIvu8hp2e": {
     "_id": "eZenY58xIvu8hp2e",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Bastard Sword"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/swords/sword-hilt-steel-green.webp",
-    "name": "Bastard Sword",
+    "name": "Espada Bastarda",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -2286,10 +2342,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.ptIYLALpv3fp7eU2": {
     "_id": "ptIYLALpv3fp7eU2",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Iron Spikes"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fasteners/pin-spiked.webp",
-    "name": "Iron Spikes",
+    "name": "Cravos de Ferro",
     "system": {
       "broken": false,
       "cost": {
@@ -2297,7 +2357,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Strong spikes. Each has a hole for threading</p><p>rope. Can be hammered in with weapons or other iron spikes.</p>",
+      "description": "<p>Cravos resistentes. Cada um deles tem um buraco para passar corda. Podem ser martelados com armas ou com outro cravo de ferro.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -2345,12 +2405,16 @@
     "effects": [
       "XmlEQByLpzXULngp"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Weapon Mastery (Bastard Sword)"
+      }
+    },
     "folder": null,
     "img": "icons/skills/melee/strike-axe-energy-pink.webp",
-    "name": "Weapon Mastery (Bastard Sword)",
+    "name": "Maestria em Armas (Espada Bastarda)",
     "system": {
-      "description": "<p>Choose one type of weapon, such as longswords. You gain +1 to attack and damage with that weapon type. In addition, add half your level to these rolls (round down).</p>",
+      "description": "<p>Escolha um tipo de arma, como espada longa, por exemplo. Você recebe +1 em jogadas de ataque e dano com o tipo de arma escolhido. Além disso, adicione metade do seu nível a essas rolagens (arredondando para baixo).</p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -2378,10 +2442,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.w43og0dpp1JlvYzm": {
     "_id": "w43og0dpp1JlvYzm",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Torch"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/lights/torch-purple.webp",
-    "name": "Torch",
+    "name": "Tocha",
     "system": {
       "broken": false,
       "cost": {
@@ -2389,7 +2457,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Sheds light to a near distance (see Light Sources, pg. 46). Burns for one hour of real time.</p>",
+      "description": "<p>Ilumina até a distância Perto (veja Fontes de Luz, pág. 86). Queima por uma hora de tempo real. </p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -2435,10 +2503,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.w5zb0vxH53Twdfe8": {
     "_id": "w5zb0vxH53Twdfe8",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rope, 60'"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/survival/rope-wrapped-brown.webp",
-    "name": "Rope, 60'",
+    "name": "Corda (18 m)",
     "system": {
       "broken": false,
       "cost": {
@@ -2446,7 +2518,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Hemp, 60’ long.</p>",
+      "description": "<p>Cânhamo, 18 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -2492,10 +2564,14 @@
   "!actors.items!4gxXdPgUd0ofz89A.xGRGAFd9S45a8hh3": {
     "_id": "xGRGAFd9S45a8hh3",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shield"
+      }
+    },
     "folder": null,
     "img": "icons/equipment/shield/shield-round-boss-wood-brown.webp",
-    "name": "Shield",
+    "name": "Escudo",
     "system": {
       "ac": {
         "attribute": "dex",
@@ -2509,7 +2585,7 @@
         "gp": 10,
         "sp": 0
       },
-      "description": "",
+      "description": "Ocupa uma mão.",
       "equipped": true,
       "isAmmunition": false,
       "magicItem": false,
@@ -2548,16 +2624,20 @@
   "!actors.items!CVFznZtBMmHG2w4a.3ZsTgW8A6BUQbBdc": {
     "_id": "3ZsTgW8A6BUQbBdc",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Turn Undead"
+      }
+    },
     "folder": null,
     "img": "icons/creatures/magical/spirit-undead-ghost-tan-teal.webp",
-    "name": "Turn Undead",
+    "name": "Expulsar Mortos-Vivos",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "none",
-      "description": "<p>You rebuke undead creatures, forcing them to flee. You must present a holy symbol to cast this spell.</p><p>Undead creatures within near of you must make a CHA check opposed by your spellcasting check. If a creature fails by 10+ points and is equal to or less than your level, it is destroyed. Otherwise, on a fail, it flees from you for 5 rounds.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Item.T4LUCIffieQPMGsN]{Spell Effect: Turn Undead}</p>",
+      "description": "<p>Você repele mortos-vivos, forçando-os a fugir. Você deve apresentar um símbolo sagrado para conjurar essa magia.</p><p> Mortos-vivos que estiverem Perto de você devem fazer um teste de Carisma contra seu teste de conjuração. Caso falhe por 10+ pontos, e for de nível igual ou menor que o seu, a criatura será destruída. Se falhar por menos que 10 pontos, ela fugirá de você por 5 rodadas.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Item.T4LUCIffieQPMGsN]</p>",
       "duration": {
         "type": "instant",
         "value": "1"
@@ -2591,10 +2671,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.8rVULJROdeWjmT9T": {
     "_id": "8rVULJROdeWjmT9T",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rope, 60'"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/survival/rope-wrapped-brown.webp",
-    "name": "Rope, 60'",
+    "name": "Corda (18 m)",
     "system": {
       "broken": false,
       "cost": {
@@ -2602,7 +2686,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Hemp, 60’ long.</p>",
+      "description": "<p>Cânhamo, 18 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -2648,10 +2732,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.Drkn5HCuzmZ4lXeQ": {
     "_id": "Drkn5HCuzmZ4lXeQ",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Torch"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/lights/torch-purple.webp",
-    "name": "Torch",
+    "name": "Tocha",
     "system": {
       "broken": false,
       "cost": {
@@ -2659,7 +2747,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Sheds light to a near distance (see Light Sources, pg. 46). Burns for one hour of real time.</p>",
+      "description": "<p>Ilumina até a distância Perto (veja Fontes de Luz, pág. 86). Queima por uma hora de tempo real. </p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -2705,10 +2793,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.F3qpt5jMsuQeCbGR": {
     "_id": "F3qpt5jMsuQeCbGR",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flint and Steel"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/stone/paver-grey.webp",
-    "name": "Flint and Steel",
+    "name": "Pederneira",
     "system": {
       "broken": false,
       "cost": {
@@ -2716,7 +2808,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>A small fire starter. With it, routine attempts to light a fire always succeed.</p>",
+      "description": "<p>Um pequeno iniciador de fogo. Com ela, tentativas rotineiras de acender um fogo sempre são bem-sucedidas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -2762,12 +2854,16 @@
   "!actors.items!CVFznZtBMmHG2w4a.HrBISy7YSm5fCE8g": {
     "_id": "HrBISy7YSm5fCE8g",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Turn Undead"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/creatures/magical/spirit-undead-ghost-tan-teal.webp",
-    "name": "Turn Undead",
+    "name": "Expulsar Mortos-Vivos",
     "system": {
-      "description": "<p>You know the turn undead spell. It doesn’t count toward your number of known spells.</p>",
+      "description": "<p><span class=\"fontstyle0\">Você conhece a magia </span><span class=\"fontstyle2\">expulsar mortos-vivos</span><span class=\"fontstyle0\">. Essa magia não é contabilizada no seu número de magias conhecidas.</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -2795,16 +2891,20 @@
   "!actors.items!CVFznZtBMmHG2w4a.WZliJsaRzttyWAdD": {
     "_id": "WZliJsaRzttyWAdD",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Cure Wounds"
+      }
+    },
     "folder": null,
     "img": "icons/magic/life/cross-explosion-burst-green.webp",
-    "name": "Cure Wounds",
+    "name": "Curar Ferimentos",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "healing",
-      "description": "<p>Your touch restores ebbing life.</p><p>Roll a number of d6s equal to [[/roll (1 + (floor(@level.value/2)))d6]]{1 + half your level (rounded down)}.</p><p>One target you touch regains that many hit points.</p>",
+      "description": "<p>Seu toque restaura uma vida que foi reduzida.</p><p>Role uma quantidade de d6 igual a [[/roll (1 + (floor(@level.value/2)))d6]]{1 + metade do seu nível (arredondando\npara baixo)}.</p><p> Um alvo que você tocar recupera essa quantidade de pontos\nde vida.</p>",
       "duration": {
         "type": "instant",
         "value": "1"
@@ -2838,10 +2938,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.Y45CLxN8XbfaUuNo": {
     "_id": "Y45CLxN8XbfaUuNo",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shield"
+      }
+    },
     "folder": null,
     "img": "icons/equipment/shield/shield-round-boss-wood-brown.webp",
-    "name": "Shield",
+    "name": "Escudo",
     "system": {
       "ac": {
         "attribute": "dex",
@@ -2855,7 +2959,7 @@
         "gp": 10,
         "sp": 0
       },
-      "description": "",
+      "description": "Ocupa uma mão.",
       "equipped": true,
       "isAmmunition": false,
       "magicItem": false,
@@ -2894,10 +2998,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.c2NFgYJeOE8jrnKd": {
     "_id": "c2NFgYJeOE8jrnKd",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crossbow Bolts"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/ammunition/arrow-broadhead-white.webp",
-    "name": "Crossbow Bolts",
+    "name": "Virotes de Besta",
     "system": {
       "broken": false,
       "cost": {
@@ -2905,7 +3013,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Ammunition for crossbows.</p>",
+      "description": "<p>Munição para bestas.</p>",
       "equipped": false,
       "isAmmunition": true,
       "light": {
@@ -2951,10 +3059,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.dnuYDVd7SgqrfKY9": {
     "_id": "dnuYDVd7SgqrfKY9",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Longsword"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/swords/sword-guard.webp",
-    "name": "Longsword",
+    "name": "Espada Longa",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -3006,10 +3118,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.e04loDnEXhVPS9uK": {
     "_id": "e04loDnEXhVPS9uK",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crossbow"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/crossbows/crossbow-purple.webp",
-    "name": "Crossbow",
+    "name": "Besta",
     "system": {
       "ammoClass": "crossbow-bolts",
       "baseWeapon": "",
@@ -3064,10 +3180,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.g7Wl2Ad0bsJuSmVo": {
     "_id": "g7Wl2Ad0bsJuSmVo",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Chainmail"
+      }
+    },
     "folder": null,
     "img": "icons/equipment/chest/breastplate-scale-grey.webp",
-    "name": "Chainmail",
+    "name": "Cota de Malha",
     "system": {
       "ac": {
         "attribute": "dex",
@@ -3081,7 +3201,7 @@
         "gp": 60,
         "sp": 0
       },
-      "description": "",
+      "description": "DESV em furtividade e natação.",
       "equipped": true,
       "isAmmunition": false,
       "magicItem": false,
@@ -3120,10 +3240,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.gQyQO1Hr0IYH5YRy": {
     "_id": "gQyQO1Hr0IYH5YRy",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grappling Hook"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fishing/hook-multi-steel-brown.webp",
-    "name": "Grappling Hook",
+    "name": "Arpéu",
     "system": {
       "broken": false,
       "cost": {
@@ -3131,7 +3255,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>A rope anchor with three, curved tines.</p>",
+      "description": "<p>Uma âncora de corda com três pontas afiadas e recurvadas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -3179,12 +3303,16 @@
     "effects": [
       "A9g8ZeATepsz2xvP"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Mighty"
+      }
+    },
     "folder": "MFeFmA2ubOJxaTwm",
     "img": "icons/skills/melee/strike-axe-blood-red.webp",
-    "name": "Mighty",
+    "name": "Poderoso",
     "system": {
-      "description": "<p>You have a +1 bonus to attack and damage rolls with melee weapons.</p>",
+      "description": "<p>Você recebe um bônus de +1 em jogadas de ataque e dano com armas corpo a corpo.</p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -3214,10 +3342,14 @@
     "effects": [
       "GcxwjrjvoJiowh8R"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "+1 on Spellcasting Checks"
+      }
+    },
     "folder": "Z4zDnZoxthjHXo5V",
     "img": "icons/magic/fire/flame-burning-fist-strike.webp",
-    "name": "+1 on Spellcasting Checks",
+    "name": "+1 em Testes de Conjuração de Magia",
     "system": {
       "description": "",
       "level": 1,
@@ -3247,10 +3379,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.jKlLzwcXrOndiaiw": {
     "_id": "jKlLzwcXrOndiaiw",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backpack"
+      }
+    },
     "folder": null,
     "img": "icons/containers/bags/pack-leather-red.webp",
-    "name": "Backpack",
+    "name": "Mochila",
     "system": {
       "broken": false,
       "cost": {
@@ -3258,7 +3394,7 @@
         "gp": 2,
         "sp": 0
       },
-      "description": "<p>Holds all the gear you can carry. Don't lose it.</p>",
+      "description": "<p>Guarda todo o equipamento que você pode carregar. Não a perca.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -3306,12 +3442,16 @@
     "effects": [
       "yH9XuEiek6ICjA87"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spellcasting (Priest)"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/magic/symbols/runes-star-pentagon-blue.webp",
-    "name": "Spellcasting (Priest)",
+    "name": "Conjuração (Sacerdote)",
     "system": {
-      "description": "<p><strong>Spellcasting.</strong> You can cast priest spells you know.</p><p>You know two tier 1 spells of your choice from the priest spell list on pg. 57.</p><p>Each time you gain a level, you choose new priest spells to learn according to the Priest Spells Known table.</p><p>For casting priest spells, see Spellcasting on pg. 52.</p>",
+      "description": "<p><span class=\"fontstyle0\"><strong>Conjuração.</strong></span><span class=\"fontstyle2\"> Você pode conjurar as magias de sacerdote que você conhece.</span></p><p><span class=\"fontstyle2\"> Você conhece duas magias de grau 1, à sua escolha, da lista de magias de sacerdote da pág. 51.</span></p><p><span class=\"fontstyle2\"> A cada nível que você ganhar, escolha novas magias de sacerdote para aprender, de acordo com a tabela de Magias de Sacerdote Conhecidas.</span></p><p><span class=\"fontstyle2\"> Para conjurar magias de sacerdote, veja Conjuração, na pág. 44.</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -3339,10 +3479,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.p9QyPSnhyYOLRsCU": {
     "_id": "p9QyPSnhyYOLRsCU",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rations"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/food/berries-ration-round-red.webp",
-    "name": "Rations",
+    "name": "Rações",
     "system": {
       "broken": false,
       "cost": {
@@ -3350,7 +3494,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>One day of food and water supply for one person.</p>",
+      "description": "<p>Comida e água suficientes para uma pessoa, por um dia.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -3396,10 +3540,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.poJXwr7Ub9hjc7wL": {
     "_id": "poJXwr7Ub9hjc7wL",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Iron Spikes"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fasteners/pin-spiked.webp",
-    "name": "Iron Spikes",
+    "name": "Cravos de Ferro",
     "system": {
       "broken": false,
       "cost": {
@@ -3407,7 +3555,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Strong spikes. Each has a hole for threading</p><p>rope. Can be hammered in with weapons or other iron spikes.</p>",
+      "description": "<p>Cravos resistentes. Cada um deles tem um buraco para passar corda. Podem ser martelados com armas ou com outro cravo de ferro.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -3453,10 +3601,14 @@
   "!actors.items!CVFznZtBMmHG2w4a.q4JHCDu0psd87ur1": {
     "_id": "q4JHCDu0psd87ur1",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Holy Symbol"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/treasure/token-gold-cross.webp",
-    "name": "Holy Symbol",
+    "name": "Símbolo Sagrado",
     "system": {
       "broken": false,
       "cost": {
@@ -3510,12 +3662,16 @@
   "!actors.items!CVFznZtBMmHG2w4a.rpZWsv15XAvnsky1": {
     "_id": "rpZWsv15XAvnsky1",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Deity"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
-    "name": "Deity",
+    "name": "Divindade",
     "system": {
-      "description": "<p>Choose a god to serve who matches your alignment (see Deities, pg. 30). You have a holy symbol for your god (it takes up no gear slots).</p>",
+      "description": "<p>Escolha um deus com o mesmo alinhamento que você para seguir (veja Divindades, pág. 28). Você possui um símbolo sagrado do seu deus (que não ocupa nenhum espaço de equipamento).</p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -3543,16 +3699,20 @@
   "!actors.items!CVFznZtBMmHG2w4a.zIGnwQlVSE5I2Toe": {
     "_id": "zIGnwQlVSE5I2Toe",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Holy Weapon"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/swords/sword-gold-holy.webp",
-    "name": "Holy Weapon",
+    "name": "Arma Sagrada",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "none",
-      "description": "<p>One weapon you touch is imbued with a sacred blessing.</p><p>The weapon becomes magical and has +1 to attack and damage rolls for the duration.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.r2JNgS2474vuq9oy]{Spell Effect: Holy Weapon}</p>",
+      "description": "<p>Uma arma que você toca é imbuída com uma bênção sagrada. A arma se torna mágica, e passa a ter +1 em jogadas de ataque e dano ao longo da duração.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.r2JNgS2474vuq9oy]</p>",
       "duration": {
         "type": "rounds",
         "value": "5"
@@ -3586,10 +3746,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.2Gzbipgoj6Z7tV0d": {
     "_id": "2Gzbipgoj6Z7tV0d",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Oil, Flask"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/potions/potion-bottle-corked-blue.webp",
-    "name": "Oil, Flask",
+    "name": "Frasco de Óleo",
     "system": {
       "broken": false,
       "cost": {
@@ -3597,7 +3761,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Fuels a lantern for one hour of real time. One flask covers a close area and burns for 4 rounds, dealing 1d4 damage each round.</p>",
+      "description": "<p>Abastece um lampião por uma hora de tempo real. Um frasco consegue cobrir uma área Adjacente e queima por 4 rodadas, causando 1d4 de dano a cada rodada.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -3643,10 +3807,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.2Nlz8gpgw8GQBIQo": {
     "_id": "2Nlz8gpgw8GQBIQo",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rations"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/food/berries-ration-round-red.webp",
-    "name": "Rations",
+    "name": "Rações",
     "system": {
       "broken": false,
       "cost": {
@@ -3654,7 +3822,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>One day of food and water supply for one person.</p>",
+      "description": "<p>Comida e água suficientes para uma pessoa, por um dia.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -3702,12 +3870,16 @@
     "effects": [
       "ffN05Weod4ltDD6G"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Magic Missile Advantage"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/magic/light/projectiles-trio-pink.webp",
-    "name": "Magic Missile Advantage",
+    "name": "Vantagem em Míssil Mágico",
     "system": {
-      "description": "<p>Wizards always have advantage on casting Magic Missile.</p>",
+      "description": "<p>Os magos sempre têm uma vantagem ao conjurar Míssil Mágico.</p>",
       "level": null,
       "properties": [],
       "source": {
@@ -3735,10 +3907,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.AwSIYqqvkOthL8y6": {
     "_id": "AwSIYqqvkOthL8y6",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Dagger"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/daggers/dagger-jeweled-purple.webp",
-    "name": "Dagger",
+    "name": "Adaga",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -3793,10 +3969,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.BDHZe8ldaFBgWHyX": {
     "_id": "BDHZe8ldaFBgWHyX",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Pole"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/wood/wood-pole.webp",
-    "name": "Pole",
+    "name": "Vara",
     "system": {
       "broken": false,
       "cost": {
@@ -3804,7 +3984,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Wooden, 10' long.</p>",
+      "description": "<p>Madeira, 3 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -3852,12 +4032,16 @@
     "effects": [
       "SpCl8zRm2NwVxKd3"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spellcasting (Wizard)"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
-    "name": "Spellcasting (Wizard)",
+    "name": "Conjuração (Mago)",
     "system": {
-      "description": "<p><strong>Spellcasting.</strong> You can cast wizard spells you know.</p><p>You know three tier 1 spells of your choice from the wizard spell list (see pg. 57).</p><p>Each time you gain a level, you choose new wizard spells to learn according to the Wizard Spells Known table.</p><p>For casting wizard spells, see Spellcasting on pg. 52.</p>",
+      "description": "<p><span class=\"fontstyle0\"><strong>Conjuração.</strong></span><span class=\"fontstyle2\">Você pode conjurar as magias de mago que você conhece.</span></p><p><span class=\"fontstyle2\"> Você conhece três magias de grau 1, à sua escolha, da lista de magias de mago da pág. 52. </span></p><p><span class=\"fontstyle2\">A cada nível que você ganhar, escolha novas magias de mago para aprender, de acordo com a tabela de Magias de Mago Conhecidas.</span></p><p><span class=\"fontstyle2\"> Para conjurar magias de mago, veja Conjuração, na pág. 44.</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -3885,10 +4069,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.NviSbJMXs6ybogWA": {
     "_id": "NviSbJMXs6ybogWA",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Glass Bottle"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/potions/bottle-bulb-empty-glass.webp",
-    "name": "Glass Bottle",
+    "name": "Garrafa de Vidro",
     "system": {
       "broken": false,
       "cost": {
@@ -3942,10 +4130,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.PjXR94ictUmCN2G4": {
     "_id": "PjXR94ictUmCN2G4",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rope, 60'"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/survival/rope-wrapped-brown.webp",
-    "name": "Rope, 60'",
+    "name": "Corda (18 m)",
     "system": {
       "broken": false,
       "cost": {
@@ -3953,7 +4145,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Hemp, 60’ long.</p>",
+      "description": "<p>Cânhamo, 18 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -3999,10 +4191,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.QeITEulJNBuNFS7X": {
     "_id": "QeITEulJNBuNFS7X",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backpack"
+      }
+    },
     "folder": null,
     "img": "icons/containers/bags/pack-leather-red.webp",
-    "name": "Backpack",
+    "name": "Mochila",
     "system": {
       "broken": false,
       "cost": {
@@ -4010,7 +4206,7 @@
         "gp": 2,
         "sp": 0
       },
-      "description": "<p>Holds all the gear you can carry. Don't lose it.</p>",
+      "description": "<p>Guarda todo o equipamento que você pode carregar. Não a perca.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -4058,10 +4254,14 @@
     "effects": [
       "uv5XTUzRoKwf4g9E"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "+1 on Spellcasting Checks"
+      }
+    },
     "folder": "Z4zDnZoxthjHXo5V",
     "img": "icons/magic/fire/flame-burning-fist-strike.webp",
-    "name": "+1 on Spellcasting Checks",
+    "name": "+1 em Testes de Conjuração de Magia",
     "system": {
       "description": "",
       "level": 1,
@@ -4091,16 +4291,20 @@
   "!actors.items!Jnb0sFKKKrAfowY0.ULGt6UxOyy9TS7vr": {
     "_id": "ULGt6UxOyy9TS7vr",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Magic Missile"
+      }
+    },
     "folder": null,
     "img": "icons/magic/light/projectiles-trio-pink.webp",
-    "name": "Magic Missile",
+    "name": "Míssil Mágico",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
       ],
       "damageType": "damage",
-      "description": "<p>You have advantage on your check to cast this spell.</p><p>A glowing bolt of force streaks from your open hand, dealing [[/r 1d4]] damage to one target.</p>",
+      "description": "<p>Você tem Vantagem no teste de conjuração dessa magia.</p><p> Um raio de força brilhante se projeta de sua mão aberta, causando [[/r 1d4]] de dano a um alvo.</p>",
       "duration": {
         "type": "instant",
         "value": "-1"
@@ -4134,10 +4338,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.gG12BJNIBzy8yAlL": {
     "_id": "gG12BJNIBzy8yAlL",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Oil, Flask"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/potions/potion-bottle-corked-blue.webp",
-    "name": "Oil, Flask",
+    "name": "Frasco de Óleo",
     "system": {
       "broken": false,
       "cost": {
@@ -4145,7 +4353,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Fuels a lantern for one hour of real time. One flask covers a close area and burns for 4 rounds, dealing 1d4 damage each round.</p>",
+      "description": "<p>Abastece um lampião por uma hora de tempo real. Um frasco consegue cobrir uma área Adjacente e queima por 4 rodadas, causando 1d4 de dano a cada rodada.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -4191,16 +4399,20 @@
   "!actors.items!Jnb0sFKKKrAfowY0.iB8jzzz9vYyy680H": {
     "_id": "iB8jzzz9vYyy680H",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Burning Hands"
+      }
+    },
     "folder": null,
     "img": "icons/magic/fire/flame-burning-hand-white.webp",
-    "name": "Burning Hands",
+    "name": "Mãos Flamejantes",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
       ],
       "damageType": "damage",
-      "description": "<p>You spread your fingers with thumbs touching, unleashing a circle of flame that fills a close area around where you stand.</p><p>Creatures within the area of effect take [[/r 1d6]] damage.</p><p>Unattended flammable objects ignite.</p>",
+      "description": "<p>Você abre suas mãos enquanto seus polegares se tocam, liberando um círculo de chamas que se estende pela área Adjacente ao redor de onde você está.</p><p> Criaturas dentro da área de efeito sofrem [[/r 1d6]] de dano, e objetos inflamáveis se incendeiam.</p>",
       "duration": {
         "type": "instant",
         "value": ""
@@ -4234,16 +4446,20 @@
   "!actors.items!Jnb0sFKKKrAfowY0.jNUs34pMyNSjQdP4": {
     "_id": "jNUs34pMyNSjQdP4",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Charm Person"
+      }
+    },
     "folder": null,
     "img": "icons/magic/life/heart-shadow-red.webp",
-    "name": "Charm Person",
+    "name": "Encantar Pessoa",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
       ],
       "damageType": "none",
-      "description": "<p>You magically beguile one humanoid of LV 2 or less within near range, who regards you as a friend for the duration.</p><p>The spell ends if you or your allies do anything harmful to the target.</p><p>The target knows it was magically charmed after the spell ends.</p><p>Roll [[/r 1d8]] to determine amount of days effective</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Z0YwWUGs3WYC6OGn]{Spell Effect: Charm Person}</p>",
+      "description": "<p>Você encanta magicamente um humanoide de nível 2 ou menor e que esteja Perto de você. Ele passa a considerá-lo um amigo enquanto a magia durar.</p><p>A magia se encerra caso ele perceba que você ou seus aliados fizeram qualquer coisa para machucá-lo.</p><p>O alvo saberá que você o encantou magicamente depois que a magia for encerrada.</p>\n<p>Role [[/r 1d8]] para determinar quantos dias durará o efeito.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Z0YwWUGs3WYC6OGn]</p>",
       "duration": {
         "type": "days",
         "value": "1d8"
@@ -4277,10 +4493,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.n56KlB5bbj6MeA2N": {
     "_id": "n56KlB5bbj6MeA2N",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Torch"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/lights/torch-purple.webp",
-    "name": "Torch",
+    "name": "Tocha",
     "system": {
       "broken": false,
       "cost": {
@@ -4288,7 +4508,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Sheds light to a near distance (see Light Sources, pg. 46). Burns for one hour of real time.</p>",
+      "description": "<p>Ilumina até a distância Perto (veja Fontes de Luz, pág. 86). Queima por uma hora de tempo real. </p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -4334,10 +4554,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.pYzxdDoL9B71fwXi": {
     "_id": "pYzxdDoL9B71fwXi",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grappling Hook"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fishing/hook-multi-steel-brown.webp",
-    "name": "Grappling Hook",
+    "name": "Arpéu",
     "system": {
       "broken": false,
       "cost": {
@@ -4345,7 +4569,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>A rope anchor with three, curved tines.</p>",
+      "description": "<p>Uma âncora de corda com três pontas afiadas e recurvadas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -4391,12 +4615,16 @@
   "!actors.items!Jnb0sFKKKrAfowY0.soIUoa9xiWruYqIZ": {
     "_id": "soIUoa9xiWruYqIZ",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Keen Senses"
+      }
+    },
     "folder": "MFeFmA2ubOJxaTwm",
     "img": "icons/environment/people/group.webp",
-    "name": "Keen Senses",
+    "name": "Sentidos Apurados",
     "system": {
-      "description": "<p>You can't be surprised.</p>",
+      "description": "<p><span class=\"fontstyle0\">Você não pode ser surpreendido</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -4424,10 +4652,14 @@
   "!actors.items!Jnb0sFKKKrAfowY0.zXEWYqUZdmA7DgkF": {
     "_id": "zXEWYqUZdmA7DgkF",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flint and Steel"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/stone/paver-grey.webp",
-    "name": "Flint and Steel",
+    "name": "Pederneira",
     "system": {
       "broken": false,
       "cost": {
@@ -4435,7 +4667,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>A small fire starter. With it, routine attempts to light a fire always succeed.</p>",
+      "description": "<p>Um pequeno iniciador de fogo. Com ela, tentativas rotineiras de acender um fogo sempre são bem-sucedidas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -4481,10 +4713,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.5xUXFKSnVONHeZ4N": {
     "_id": "5xUXFKSnVONHeZ4N",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Staff"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/staves/staff-ornate-purple.webp",
-    "name": "Staff",
+    "name": "Cajado",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -4538,10 +4774,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.8ZpTsEeOlSwVXych": {
     "_id": "8ZpTsEeOlSwVXych",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rope, 60'"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/survival/rope-wrapped-brown.webp",
-    "name": "Rope, 60'",
+    "name": "Corda (18 m)",
     "system": {
       "broken": false,
       "cost": {
@@ -4549,7 +4789,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Hemp, 60’ long.</p>",
+      "description": "<p>Cânhamo, 18 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -4595,10 +4835,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.8e9zdenZBp76oo5p": {
     "_id": "8e9zdenZBp76oo5p",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Mirror"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/survival/mirror-plain.webp",
-    "name": "Mirror",
+    "name": "Espelho",
     "system": {
       "broken": false,
       "cost": {
@@ -4606,7 +4850,7 @@
         "gp": 10,
         "sp": 0
       },
-      "description": "<p>A small, polished mirror.</p>",
+      "description": "<p>Um pequeno espelho polido.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -4652,16 +4896,20 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.B9L3dgwKFfsfHWYL": {
     "_id": "B9L3dgwKFfsfHWYL",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Detect Magic"
+      }
+    },
     "folder": null,
     "img": "icons/magic/perception/eye-slit-pink.webp",
-    "name": "Detect Magic",
+    "name": "Detectar Magia",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
       ],
       "damageType": "none",
-      "description": "<p>You can sense the presence of magic within near range for the spell's duration. If you focus for two rounds, you discern its general properties. Full barriers block this spell.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.74WjFjHmUmLAiNGC]{Spell Effect: Detect Magic}</p>",
+      "description": "<p>Você pode sentir a presença de magia dentro do alcance Perto, enquanto a magia durar. Se você se concentrar por duas rodadas, poderá identificar suas propriedades gerais. Barreiras completas bloqueiam esta magia.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.74WjFjHmUmLAiNGC]</p>",
       "duration": {
         "type": "focus",
         "value": "-1"
@@ -4695,10 +4943,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.GtncgMsIBndkotOc": {
     "_id": "GtncgMsIBndkotOc",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Caltrops"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/metal/fragments-steel-barbed.webp",
-    "name": "Caltrops",
+    "name": "Estrepes",
     "system": {
       "broken": false,
       "cost": {
@@ -4706,7 +4958,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Tiny, triangle-shaped iron spikes. Living creatures who step on caltrops take 1 damage and can only move at half speed for 10 rounds.</p>",
+      "description": "<p>Pequenos cravos de ferro em formato de triângulo. Criaturas vivas que pisarem nos estrepes sofrem 1 de dano e só podem se mover com metade de sua velocidade pelas próximas 10 rodadas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -4752,10 +5004,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.HfM0MiY94jVNSgvc": {
     "_id": "HfM0MiY94jVNSgvc",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rations"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/food/berries-ration-round-red.webp",
-    "name": "Rations",
+    "name": "Rações",
     "system": {
       "broken": false,
       "cost": {
@@ -4763,7 +5019,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>One day of food and water supply for one person.</p>",
+      "description": "<p>Comida e água suficientes para uma pessoa, por um dia.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -4809,12 +5065,16 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.OOQtqUt37w9UMxrD": {
     "_id": "OOQtqUt37w9UMxrD",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ambitious"
+      }
+    },
     "folder": "MFeFmA2ubOJxaTwm",
     "img": "icons/environment/people/group.webp",
-    "name": "Ambitious",
+    "name": "Ambicioso",
     "system": {
-      "description": "<p>You gain one additional talent roll at 1st level.</p>",
+      "description": "<p><span class=\"fontstyle0\">Você ganha uma rolagem de talento adicional no nível 1.</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -4842,10 +5102,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.SNXENbquwIjutUJb": {
     "_id": "SNXENbquwIjutUJb",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Oil, Flask"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/potions/potion-bottle-corked-blue.webp",
-    "name": "Oil, Flask",
+    "name": "Frasco de Óleo",
     "system": {
       "broken": false,
       "cost": {
@@ -4853,7 +5117,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Fuels a lantern for one hour of real time. One flask covers a close area and burns for 4 rounds, dealing 1d4 damage each round.</p>",
+      "description": "<p>Abastece um lampião por uma hora de tempo real. Um frasco consegue cobrir uma área Adjacente e queima por 4 rodadas, causando 1d4 de dano a cada rodada.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -4901,12 +5165,16 @@
     "effects": [
       "zi1nJjmtxnx0lJaZ"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spellcasting (Wizard)"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
-    "name": "Spellcasting (Wizard)",
+    "name": "Conjuração (Mago)",
     "system": {
-      "description": "<p><strong>Spellcasting.</strong> You can cast wizard spells you know.</p><p>You know three tier 1 spells of your choice from the wizard spell list (see pg. 57).</p><p>Each time you gain a level, you choose new wizard spells to learn according to the Wizard Spells Known table.</p><p>For casting wizard spells, see Spellcasting on pg. 52.</p>",
+      "description": "<p><span class=\"fontstyle0\"><strong>Conjuração.</strong></span><span class=\"fontstyle2\">Você pode conjurar as magias de mago que você conhece.</span></p><p><span class=\"fontstyle2\"> Você conhece três magias de grau 1, à sua escolha, da lista de magias de mago da pág. 52. </span></p><p><span class=\"fontstyle2\">A cada nível que você ganhar, escolha novas magias de mago para aprender, de acordo com a tabela de Magias de Mago Conhecidas.</span></p><p><span class=\"fontstyle2\"> Para conjurar magias de mago, veja Conjuração, na pág. 44.</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -4934,10 +5202,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.WTy4zczgHGERH7zP": {
     "_id": "WTy4zczgHGERH7zP",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Learn Spell (Mage Armor)"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/books/book-embossed-clasp-gold-brown.webp",
-    "name": "Learn Spell (Mage Armor)",
+    "name": "Aprender Magia (Armadura Arcana)",
     "system": {
       "description": "<p>Learn one additional wizard spell of any tier you know.</p>",
       "level": 1,
@@ -4969,10 +5241,14 @@
     "effects": [
       "lSaJHBE00pEuwfOx"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "+2 to Intelligence"
+      }
+    },
     "folder": "Z4zDnZoxthjHXo5V",
     "img": "icons/skills/melee/hand-grip-staff-yellow-brown.webp",
-    "name": "+2 to Intelligence",
+    "name": "+2 de Inteligência",
     "system": {
       "description": "",
       "level": 1,
@@ -5002,16 +5278,20 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.aU0KJPOsU8ioO9id": {
     "_id": "aU0KJPOsU8ioO9id",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Mage Armor"
+      }
+    },
     "folder": null,
     "img": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
-    "name": "Mage Armor",
+    "name": "Armadura Arcana",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
       ],
       "damageType": "none",
-      "description": "<p>An invisible layer of magical force protects your vitals. Your armor class becomes 14 (18 on a critical spellcasting check) for the spell’s duration.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.h9MTxzrrPmyhEmRL]{Spell Effect: Mage Armor}</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Gyol5I0ZdApO8MPe]{Spell Effect: Mage Armor (Critical)}</p>",
+      "description": "<p>Uma camada invisível de força mágica protege seus órgãos vitais. Sua CA se torna 14 (ou 18, em caso de sucesso crítico no teste de conjuração) enquanto a magia durar.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.h9MTxzrrPmyhEmRL]</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Gyol5I0ZdApO8MPe]</p>",
       "duration": {
         "type": "rounds",
         "value": "10"
@@ -5045,10 +5325,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.nNrwojodUMPDNzcv": {
     "_id": "nNrwojodUMPDNzcv",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backpack"
+      }
+    },
     "folder": null,
     "img": "icons/containers/bags/pack-leather-red.webp",
-    "name": "Backpack",
+    "name": "Mochila",
     "system": {
       "broken": false,
       "cost": {
@@ -5056,7 +5340,7 @@
         "gp": 2,
         "sp": 0
       },
-      "description": "<p>Holds all the gear you can carry. Don't lose it.</p>",
+      "description": "<p>Guarda todo o equipamento que você pode carregar. Não a perca.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -5102,10 +5386,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.oGqS5PguQp3WZZQy": {
     "_id": "oGqS5PguQp3WZZQy",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grappling Hook"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fishing/hook-multi-steel-brown.webp",
-    "name": "Grappling Hook",
+    "name": "Arpéu",
     "system": {
       "broken": false,
       "cost": {
@@ -5113,7 +5401,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>A rope anchor with three, curved tines.</p>",
+      "description": "<p>Uma âncora de corda com três pontas afiadas e recurvadas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -5159,16 +5447,20 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.oyJqz7mu7vZ9bfTH": {
     "_id": "oyJqz7mu7vZ9bfTH",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Sleep"
+      }
+    },
     "folder": null,
     "img": "icons/magic/control/sleep-bubble-purple.webp",
-    "name": "Sleep",
+    "name": "Sono",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
       ],
       "damageType": "none",
-      "description": "<p>This spell fills a near-sized cube extending from you. Choose a number of living creatures in the area up to your level. Those creatures fall into a deep sleep if they are LV 2 or less. Injury or vigorous shaking wakes them.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.FrFilluk4S5VaWut]{Spell Effect: Sleep}</p>",
+      "description": "<p>Você tece uma magia relaxante que preenche um cubo de tamanho Perto que se estende a partir de você. Criaturas vivas e que estejam dentro da área de efeito caem em um sono profundo, caso sejam de nível 2 ou menor.</p><p>Sacudi-las vigorosamente ou causar dano a elas irá despertá-las.</p>",
       "duration": {
         "type": "instant",
         "value": "-1"
@@ -5202,16 +5494,20 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.qVtTmQObYWWaInEl": {
     "_id": "qVtTmQObYWWaInEl",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Magic Missile"
+      }
+    },
     "folder": null,
     "img": "icons/magic/light/projectiles-trio-pink.webp",
-    "name": "Magic Missile",
+    "name": "Míssil Mágico",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.035nuVkU9q2wtMPs"
       ],
       "damageType": "damage",
-      "description": "<p>You have advantage on your check to cast this spell.</p><p>A glowing bolt of force streaks from your open hand, dealing [[/r 1d4]] damage to one target.</p>",
+      "description": "<p>Você tem Vantagem no teste de conjuração dessa magia.</p><p> Um raio de força brilhante se projeta de sua mão aberta, causando [[/r 1d4]] de dano a um alvo.</p>",
       "duration": {
         "type": "instant",
         "value": "1"
@@ -5245,10 +5541,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.sz1Gs3iY5MUWxYpi": {
     "_id": "sz1Gs3iY5MUWxYpi",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flint and Steel"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/stone/paver-grey.webp",
-    "name": "Flint and Steel",
+    "name": "Pederneira",
     "system": {
       "broken": false,
       "cost": {
@@ -5256,7 +5556,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>A small fire starter. With it, routine attempts to light a fire always succeed.</p>",
+      "description": "<p>Um pequeno iniciador de fogo. Com ela, tentativas rotineiras de acender um fogo sempre são bem-sucedidas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -5304,12 +5604,16 @@
     "effects": [
       "ZjpQVS9L1baZZ2PF"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Magic Missile Advantage"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/magic/light/projectiles-trio-pink.webp",
-    "name": "Magic Missile Advantage",
+    "name": "Vantagem em Míssil Mágico",
     "system": {
-      "description": "<p>Wizards always have advantage on casting Magic Missile.</p>",
+      "description": "<p>Os magos sempre têm uma vantagem ao conjurar Míssil Mágico.</p>",
       "level": null,
       "properties": [],
       "source": {
@@ -5337,10 +5641,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.x3r2C2HW9zycqkJf": {
     "_id": "x3r2C2HW9zycqkJf",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Dagger"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/daggers/dagger-jeweled-purple.webp",
-    "name": "Dagger",
+    "name": "Adaga",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -5395,10 +5703,14 @@
   "!actors.items!PTFsYZ8ni3MbSdw8.zKAsEsIkGqHapmLH": {
     "_id": "zKAsEsIkGqHapmLH",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Torch"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/lights/torch-purple.webp",
-    "name": "Torch",
+    "name": "Tocha",
     "system": {
       "broken": false,
       "cost": {
@@ -5406,7 +5718,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Sheds light to a near distance (see Light Sources, pg. 46). Burns for one hour of real time.</p>",
+      "description": "<p>Ilumina até a distância Perto (veja Fontes de Luz, pág. 86). Queima por uma hora de tempo real. </p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -5452,16 +5764,20 @@
   "!actors.items!RfFy5Nq3izy5oVD6.3LgBOXugwE3Ufxjy": {
     "_id": "3LgBOXugwE3Ufxjy",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Cure Wounds"
+      }
+    },
     "folder": null,
     "img": "icons/magic/life/cross-explosion-burst-green.webp",
-    "name": "Cure Wounds",
+    "name": "Curar Ferimentos",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "healing",
-      "description": "<p>Your touch restores ebbing life.</p><p>Roll a number of d6s equal to [[/roll (1 + (floor(@level.value/2)))d6]]{1 + half your level (rounded down)}.</p><p>One target you touch regains that many hit points.</p>",
+      "description": "<p>Seu toque restaura uma vida que foi reduzida.</p><p>Role uma quantidade de d6 igual a [[/roll (1 + (floor(@level.value/2)))d6]]{1 + metade do seu nível (arredondando\npara baixo)}.</p><p> Um alvo que você tocar recupera essa quantidade de pontos\nde vida.</p>",
       "duration": {
         "type": "instant",
         "value": "1"
@@ -5495,10 +5811,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.5wPOo8V5whIcnh53": {
     "_id": "5wPOo8V5whIcnh53",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flint and Steel"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/stone/paver-grey.webp",
-    "name": "Flint and Steel",
+    "name": "Pederneira",
     "system": {
       "broken": false,
       "cost": {
@@ -5506,7 +5826,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>A small fire starter. With it, routine attempts to light a fire always succeed.</p>",
+      "description": "<p>Um pequeno iniciador de fogo. Com ela, tentativas rotineiras de acender um fogo sempre são bem-sucedidas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -5555,12 +5875,16 @@
       "Sxn8KnQqGKkTqsIk",
       "hvLuN26zTSThya3K"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Stout"
+      }
+    },
     "folder": "MFeFmA2ubOJxaTwm",
     "img": "icons/environment/people/group.webp",
-    "name": "Stout",
+    "name": "Robusto",
     "system": {
-      "description": "<p>Start with +2 HP. Roll your hit point gains with advantage.</p>",
+      "description": "<p>Inicia com +2 PV. Role os pontos de vida a cada nível com Vantagem.</p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -5588,10 +5912,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.DCoYkIeAIqHhwPSf": {
     "_id": "DCoYkIeAIqHhwPSf",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Holy Symbol"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/treasure/token-gold-cross.webp",
-    "name": "Holy Symbol",
+    "name": "Símbolo Sagrado",
     "system": {
       "broken": false,
       "cost": {
@@ -5647,12 +5975,16 @@
     "effects": [
       "dejbAcycqE6ujmcJ"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spellcasting (Priest)"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/magic/symbols/runes-star-pentagon-blue.webp",
-    "name": "Spellcasting (Priest)",
+    "name": "Conjuração (Sacerdote)",
     "system": {
-      "description": "<p><strong>Spellcasting.</strong> You can cast priest spells you know.</p><p>You know two tier 1 spells of your choice from the priest spell list on pg. 57.</p><p>Each time you gain a level, you choose new priest spells to learn according to the Priest Spells Known table.</p><p>For casting priest spells, see Spellcasting on pg. 52.</p>",
+      "description": "<p><span class=\"fontstyle0\"><strong>Conjuração.</strong></span><span class=\"fontstyle2\"> Você pode conjurar as magias de sacerdote que você conhece.</span></p><p><span class=\"fontstyle2\"> Você conhece duas magias de grau 1, à sua escolha, da lista de magias de sacerdote da pág. 51.</span></p><p><span class=\"fontstyle2\"> A cada nível que você ganhar, escolha novas magias de sacerdote para aprender, de acordo com a tabela de Magias de Sacerdote Conhecidas.</span></p><p><span class=\"fontstyle2\"> Para conjurar magias de sacerdote, veja Conjuração, na pág. 44.</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -5680,10 +6012,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.M4jvL3R1rk8IOdbm": {
     "_id": "M4jvL3R1rk8IOdbm",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grappling Hook"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fishing/hook-multi-steel-brown.webp",
-    "name": "Grappling Hook",
+    "name": "Arpéu",
     "system": {
       "broken": false,
       "cost": {
@@ -5691,7 +6027,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>A rope anchor with three, curved tines.</p>",
+      "description": "<p>Uma âncora de corda com três pontas afiadas e recurvadas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -5737,10 +6073,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.RE57glfjQDWmUPvb": {
     "_id": "RE57glfjQDWmUPvb",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rations"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/food/berries-ration-round-red.webp",
-    "name": "Rations",
+    "name": "Rações",
     "system": {
       "broken": false,
       "cost": {
@@ -5748,7 +6088,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>One day of food and water supply for one person.</p>",
+      "description": "<p>Comida e água suficientes para uma pessoa, por um dia.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -5794,10 +6134,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.T077p9NE16dhlFTS": {
     "_id": "T077p9NE16dhlFTS",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backpack"
+      }
+    },
     "folder": null,
     "img": "icons/containers/bags/pack-leather-red.webp",
-    "name": "Backpack",
+    "name": "Mochila",
     "system": {
       "broken": false,
       "cost": {
@@ -5805,7 +6149,7 @@
         "gp": 2,
         "sp": 0
       },
-      "description": "<p>Holds all the gear you can carry. Don't lose it.</p>",
+      "description": "<p>Guarda todo o equipamento que você pode carregar. Não a perca.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -5851,10 +6195,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.WisBTz98q7sjJRkd": {
     "_id": "WisBTz98q7sjJRkd",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Chainmail"
+      }
+    },
     "folder": null,
     "img": "icons/equipment/chest/breastplate-scale-grey.webp",
-    "name": "Chainmail",
+    "name": "Cota de Malha",
     "system": {
       "ac": {
         "attribute": "dex",
@@ -5868,7 +6216,7 @@
         "gp": 60,
         "sp": 0
       },
-      "description": "",
+      "description": "DESV em furtividade e natação.",
       "equipped": true,
       "isAmmunition": false,
       "magicItem": false,
@@ -5907,10 +6255,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.YRADimUOmLtgLGrM": {
     "_id": "YRADimUOmLtgLGrM",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Iron Spikes"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fasteners/pin-spiked.webp",
-    "name": "Iron Spikes",
+    "name": "Cravos de Ferro",
     "system": {
       "broken": false,
       "cost": {
@@ -5918,7 +6270,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Strong spikes. Each has a hole for threading</p><p>rope. Can be hammered in with weapons or other iron spikes.</p>",
+      "description": "<p>Cravos resistentes. Cada um deles tem um buraco para passar corda. Podem ser martelados com armas ou com outro cravo de ferro.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -5964,10 +6316,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.cHZjYo5oMf0HxWTy": {
     "_id": "cHZjYo5oMf0HxWTy",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Mace"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/maces/mace-round-ornate-purple.webp",
-    "name": "Mace",
+    "name": "Maça",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -6019,12 +6375,16 @@
   "!actors.items!RfFy5Nq3izy5oVD6.h7XimcSeX88FwuPK": {
     "_id": "h7XimcSeX88FwuPK",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Deity"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
-    "name": "Deity",
+    "name": "Divindade",
     "system": {
-      "description": "<p>Choose a god to serve who matches your alignment (see Deities, pg. 30). You have a holy symbol for your god (it takes up no gear slots).</p>",
+      "description": "<p>Escolha um deus com o mesmo alinhamento que você para seguir (veja Divindades, pág. 28). Você possui um símbolo sagrado do seu deus (que não ocupa nenhum espaço de equipamento).</p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -6052,10 +6412,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.ladhlMWemkIksXHk": {
     "_id": "ladhlMWemkIksXHk",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shield"
+      }
+    },
     "folder": null,
     "img": "icons/equipment/shield/shield-round-boss-wood-brown.webp",
-    "name": "Shield",
+    "name": "Escudo",
     "system": {
       "ac": {
         "attribute": "",
@@ -6069,7 +6433,7 @@
         "gp": 10,
         "sp": 0
       },
-      "description": "",
+      "description": "Ocupa uma mão.",
       "equipped": true,
       "isAmmunition": false,
       "magicItem": false,
@@ -6108,10 +6472,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.mtW8WkUwBnpqlZ4h": {
     "_id": "mtW8WkUwBnpqlZ4h",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crossbow"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/crossbows/crossbow-purple.webp",
-    "name": "Crossbow",
+    "name": "Besta",
     "system": {
       "ammoClass": "crossbow-bolts",
       "baseWeapon": "",
@@ -6166,16 +6534,20 @@
   "!actors.items!RfFy5Nq3izy5oVD6.pdCL2elKH5ufXMAA": {
     "_id": "pdCL2elKH5ufXMAA",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Turn Undead"
+      }
+    },
     "folder": null,
     "img": "icons/creatures/magical/spirit-undead-ghost-tan-teal.webp",
-    "name": "Turn Undead",
+    "name": "Expulsar Mortos-Vivos",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "none",
-      "description": "<p>You rebuke undead creatures, forcing them to flee. You must present a holy symbol to cast this spell.</p><p>Undead creatures within near of you must make a CHA check opposed by your spellcasting check. If a creature fails by 10+ points and is equal to or less than your level, it is destroyed. Otherwise, on a fail, it flees from you for 5 rounds.</p>",
+      "description": "<p>Você repele mortos-vivos, forçando-os a fugir. Você deve apresentar um símbolo sagrado para conjurar essa magia.</p><p> Mortos-vivos que estiverem Perto de você devem fazer um teste de Carisma contra seu teste de conjuração. Caso falhe por 10+ pontos, e for de nível igual ou menor que o seu, a criatura será destruída. Se falhar por menos que 10 pontos, ela fugirá de você por 5 rodadas.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.Item.T4LUCIffieQPMGsN]</p>",
       "duration": {
         "type": "instant",
         "value": "1"
@@ -6209,10 +6581,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.sJM0Y7earrkzzpKo": {
     "_id": "sJM0Y7earrkzzpKo",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rope, 60'"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/survival/rope-wrapped-brown.webp",
-    "name": "Rope, 60'",
+    "name": "Corda (18 m)",
     "system": {
       "broken": false,
       "cost": {
@@ -6220,7 +6596,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Hemp, 60’ long.</p>",
+      "description": "<p>Cânhamo, 18 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -6266,16 +6642,20 @@
   "!actors.items!RfFy5Nq3izy5oVD6.uGylTowCiu0J2nW1": {
     "_id": "uGylTowCiu0J2nW1",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shield of Faith"
+      }
+    },
     "folder": null,
     "img": "icons/magic/defensive/shield-barrier-blue.webp",
-    "name": "Shield of Faith",
+    "name": "Escudo da Fé",
     "system": {
       "class": [
         "Compendium.shadowdark-ptbr-system.classes.Item.oZWzXx1WRLg286zD"
       ],
       "damageType": "none",
-      "description": "<p>A protective force wrought of your holy conviction surrounds you. You gain a +2 bonus to your armor class for the duration.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.4dCcpPeyRKWt9XkC]{Spell Effect: Shield of Faith}</p>",
+      "description": "<p>Uma força protetora, forjada pela sua crença divina, circunda você. Você ganha um bônus de +2 em sua classe de armadura ao longo da duração.</p><p>@UUID[Compendium.shadowdark-ptbr-system.spell-effects.4dCcpPeyRKWt9XkC]</p>",
       "duration": {
         "type": "rounds",
         "value": "5"
@@ -6309,12 +6689,16 @@
   "!actors.items!RfFy5Nq3izy5oVD6.vidlqyrxrKYxHAdm": {
     "_id": "vidlqyrxrKYxHAdm",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Turn Undead"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/creatures/magical/spirit-undead-ghost-tan-teal.webp",
-    "name": "Turn Undead",
+    "name": "Expulsar Mortos-Vivos",
     "system": {
-      "description": "<p>You know the turn undead spell. It doesn’t count toward your number of known spells.</p>",
+      "description": "<p><span class=\"fontstyle0\">Você conhece a magia </span><span class=\"fontstyle2\">expulsar mortos-vivos</span><span class=\"fontstyle0\">. Essa magia não é contabilizada no seu número de magias conhecidas.</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -6342,10 +6726,14 @@
   "!actors.items!RfFy5Nq3izy5oVD6.xHdgeKNZwX1CZGQE": {
     "_id": "xHdgeKNZwX1CZGQE",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crossbow Bolts"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/ammunition/arrow-broadhead-white.webp",
-    "name": "Crossbow Bolts",
+    "name": "Virotes de Besta",
     "system": {
       "broken": false,
       "cost": {
@@ -6353,7 +6741,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Ammunition for crossbows.</p>",
+      "description": "<p>Munição para bestas.</p>",
       "equipped": false,
       "isAmmunition": true,
       "light": {
@@ -6401,10 +6789,14 @@
     "effects": [
       "QBX0EGnKmDfPJ8gQ"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "+1 on Spellcasting Checks"
+      }
+    },
     "folder": "Z4zDnZoxthjHXo5V",
     "img": "icons/magic/fire/flame-burning-fist-strike.webp",
-    "name": "+1 on Spellcasting Checks",
+    "name": "+1 em Testes de Conjuração de Magia",
     "system": {
       "description": "",
       "level": 1,
@@ -6436,12 +6828,16 @@
     "effects": [
       "AmcPerJgnykmMwVA"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backstab +1 Damage Dice"
+      }
+    },
     "folder": "Z4zDnZoxthjHXo5V",
     "img": "icons/skills/melee/sword-stuck-glowing-pink.webp",
-    "name": "Backstab +1 Damage Dice",
+    "name": "Apunhalada pelas Costas: +1 Dado de Dano",
     "system": {
-      "description": "<p>Your Backstab deals +1 dice of damage.</p>",
+      "description": "<p><span class=\"fontstyle0\">Suas apunhaladas pelas costas causam +1 dado de dano.</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -6469,10 +6865,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.15j8vdCGXCjRSxFw": {
     "_id": "15j8vdCGXCjRSxFw",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Dagger"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/daggers/dagger-jeweled-purple.webp",
-    "name": "Dagger",
+    "name": "Adaga",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -6527,10 +6927,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.CGJ4zxmqFilgRBIZ": {
     "_id": "CGJ4zxmqFilgRBIZ",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grappling Hook"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fishing/hook-multi-steel-brown.webp",
-    "name": "Grappling Hook",
+    "name": "Arpéu",
     "system": {
       "broken": false,
       "cost": {
@@ -6538,7 +6942,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>A rope anchor with three, curved tines.</p>",
+      "description": "<p>Uma âncora de corda com três pontas afiadas e recurvadas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -6584,10 +6988,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.DdpVSB1lae5GxHPL": {
     "_id": "DdpVSB1lae5GxHPL",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Leather Armor"
+      }
+    },
     "folder": null,
     "img": "icons/equipment/chest/breastplate-layered-leather-brown-silver.webp",
-    "name": "Leather Armor",
+    "name": "Armadura de Couro",
     "system": {
       "ac": {
         "attribute": "dex",
@@ -6637,10 +7045,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.HsowE8JPDwcXugdG": {
     "_id": "HsowE8JPDwcXugdG",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Dagger"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/daggers/dagger-jeweled-purple.webp",
-    "name": "Dagger",
+    "name": "Adaga",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -6697,12 +7109,16 @@
     "effects": [
       "oYUB9Dl9Foo5EvjI"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backstab"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/skills/melee/sword-stuck-glowing-pink.webp",
-    "name": "Backstab",
+    "name": "Apunhalada pelas Costas",
     "system": {
-      "description": "<p>If you hit a creature who is unaware of your attack, you deal an extra weapon die of damage. Add additional weapon dice of damage equal to half your level (round down).</p>",
+      "description": "<p><span class=\"fontstyle0\">Se acertar uma criatura que não esteja ciente do seu ataque, você causa dano extra com o dado da arma. Adicione dados de arma adicionais equivalentes à metade do seu nível (arredondando para baixo).</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -6730,12 +7146,16 @@
   "!actors.items!uXk56wpEwdiTfAQN.Ns4v7zveq3uXaegt": {
     "_id": "Ns4v7zveq3uXaegt",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Ambitious"
+      }
+    },
     "folder": "MFeFmA2ubOJxaTwm",
     "img": "icons/environment/people/group.webp",
-    "name": "Ambitious",
+    "name": "Ambicioso",
     "system": {
-      "description": "<p>You gain one additional talent roll at 1st level.</p>",
+      "description": "<p><span class=\"fontstyle0\">Você ganha uma rolagem de talento adicional no nível 1.</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -6763,10 +7183,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.P6Oxhve94ZplRNWo": {
     "_id": "P6Oxhve94ZplRNWo",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Torch"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/lights/torch-purple.webp",
-    "name": "Torch",
+    "name": "Tocha",
     "system": {
       "broken": false,
       "cost": {
@@ -6774,7 +7198,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Sheds light to a near distance (see Light Sources, pg. 46). Burns for one hour of real time.</p>",
+      "description": "<p>Ilumina até a distância Perto (veja Fontes de Luz, pág. 86). Queima por uma hora de tempo real. </p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -6820,10 +7244,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.VDwq1t7Rc307JOYN": {
     "_id": "VDwq1t7Rc307JOYN",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rations"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/food/berries-ration-round-red.webp",
-    "name": "Rations",
+    "name": "Rações",
     "system": {
       "broken": false,
       "cost": {
@@ -6831,7 +7259,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>One day of food and water supply for one person.</p>",
+      "description": "<p>Comida e água suficientes para uma pessoa, por um dia.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -6879,12 +7307,16 @@
     "effects": [
       "eHwRNMOVvAvjEYIW"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Thievery"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/skills/social/theft-pickpocket-bribery-brown.webp",
-    "name": "Thievery",
+    "name": "Ladroagem",
     "system": {
-      "description": "<p>You are adept at thieving skills and have the necessary tools of the trade secreted on your person (they take up no gear slots).</p><p>You are trained in the following tasks and have advantage on any associated checks:</p><ul><li><p>Climbing</p></li><li><p>Sneaking and hiding</p></li><li><p>Applying disguises</p></li><li><p>Finding and disabling traps</p></li><li><p>Delicate tasks such as picking pockets and opening locks</p></li></ul>",
+      "description": "<p><span class=\"fontstyle0\">Você tem proficiência em habilidades de roubo e possui as ferramentas necessárias para isso escondidas com você (elas não ocupam espaços de equipamento).</span></p><p><span class=\"fontstyle0\"> Você é treinado nas habilidades a seguir e tem Vantagem em qualquer teste associado a elas:</span></p><ul><li><p><span class=\"fontstyle0\">Escalar</span></p></li><li><p><span class=\"fontstyle0\">Esgueirar-se e esconder-se.</span></p></li><li><p><span class=\"fontstyle0\">Usar disfarces.</span></p></li><li><p><span class=\"fontstyle0\">Encontrar e desarmar armadilhas.</span></p></li><li><p><span class=\"fontstyle0\">Tarefas delicadas como roubar bolsos e abrir fechaduras.</span></p></li></ul>",
       "level": 1,
       "properties": [],
       "source": {
@@ -6912,10 +7344,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.aLySFO7PG7ShIhCL": {
     "_id": "aLySFO7PG7ShIhCL",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Iron Spikes"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fasteners/pin-spiked.webp",
-    "name": "Iron Spikes",
+    "name": "Cravos de Ferro",
     "system": {
       "broken": false,
       "cost": {
@@ -6923,7 +7359,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Strong spikes. Each has a hole for threading</p><p>rope. Can be hammered in with weapons or other iron spikes.</p>",
+      "description": "<p>Cravos resistentes. Cada um deles tem um buraco para passar corda. Podem ser martelados com armas ou com outro cravo de ferro.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -6969,10 +7405,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.e2IRtPXtNiowfjLA": {
     "_id": "e2IRtPXtNiowfjLA",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rope, 60'"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/survival/rope-wrapped-brown.webp",
-    "name": "Rope, 60'",
+    "name": "Corda (18 m)",
     "system": {
       "broken": false,
       "cost": {
@@ -6980,7 +7420,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Hemp, 60’ long.</p>",
+      "description": "<p>Cânhamo, 18 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7026,10 +7466,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.hTVvmfiM8ieOdh7G": {
     "_id": "hTVvmfiM8ieOdh7G",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flint and Steel"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/stone/paver-grey.webp",
-    "name": "Flint and Steel",
+    "name": "Pederneira",
     "system": {
       "broken": false,
       "cost": {
@@ -7037,7 +7481,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>A small fire starter. With it, routine attempts to light a fire always succeed.</p>",
+      "description": "<p>Um pequeno iniciador de fogo. Com ela, tentativas rotineiras de acender um fogo sempre são bem-sucedidas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7083,10 +7527,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.iM40sRNKUdden6Ec": {
     "_id": "iM40sRNKUdden6Ec",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Thieves' Tools"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fasteners/nails-steel-brown.webp",
-    "name": "Thieves' Tools",
+    "name": "Ferramentas de Ladrão",
     "system": {
       "broken": false,
       "cost": {
@@ -7094,7 +7542,7 @@
         "gp": 0,
         "sp": 0
       },
-      "description": "<p>ADV on checks to climb, sneak, hide, apply disguises, find and disable traps, and perform delicate tasks.</p>",
+      "description": "<p>VAN em testes para Escalar, Esgueirar-se e esconder-se, Usar disfarces, Encontrar e desarmar armadilhas, Tarefas delicadas como roubar bolsos e abrir fechaduras.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7142,10 +7590,14 @@
     "effects": [
       "sx2uVw9MzQNA7mnd"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "+2 to Dexterity"
+      }
+    },
     "folder": "Z4zDnZoxthjHXo5V",
     "img": "icons/skills/melee/hand-grip-staff-yellow-brown.webp",
-    "name": "+2 to Dexterity",
+    "name": "+2 de Destreza",
     "system": {
       "description": "",
       "level": 1,
@@ -7175,10 +7627,14 @@
   "!actors.items!uXk56wpEwdiTfAQN.yGk32Oj2kUDw6hVj": {
     "_id": "yGk32Oj2kUDw6hVj",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backpack"
+      }
+    },
     "folder": null,
     "img": "icons/containers/bags/pack-leather-red.webp",
-    "name": "Backpack",
+    "name": "Mochila",
     "system": {
       "broken": false,
       "cost": {
@@ -7186,7 +7642,7 @@
         "gp": 2,
         "sp": 0
       },
-      "description": "<p>Holds all the gear you can carry. Don't lose it.</p>",
+      "description": "<p>Guarda todo o equipamento que você pode carregar. Não a perca.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7232,10 +7688,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.6f2SlF0mXnQ51TED": {
     "_id": "6f2SlF0mXnQ51TED",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Iron Spikes"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fasteners/pin-spiked.webp",
-    "name": "Iron Spikes",
+    "name": "Cravos de Ferro",
     "system": {
       "broken": false,
       "cost": {
@@ -7243,7 +7703,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Strong spikes. Each has a hole for threading</p><p>rope. Can be hammered in with weapons or other iron spikes.</p>",
+      "description": "<p>Cravos resistentes. Cada um deles tem um buraco para passar corda. Podem ser martelados com armas ou com outro cravo de ferro.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7291,10 +7751,14 @@
     "effects": [
       "peAz8xVvIeZ6SLHd"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "+2 to Strength"
+      }
+    },
     "folder": "Z4zDnZoxthjHXo5V",
     "img": "icons/skills/melee/hand-grip-staff-yellow-brown.webp",
-    "name": "+2 to Strength",
+    "name": "+2 de Força",
     "system": {
       "description": "",
       "level": 1,
@@ -7324,10 +7788,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.BQhCxvXqYDTbtakk": {
     "_id": "BQhCxvXqYDTbtakk",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Pole"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/wood/wood-pole.webp",
-    "name": "Pole",
+    "name": "Vara",
     "system": {
       "broken": false,
       "cost": {
@@ -7335,7 +7803,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Wooden, 10' long.</p>",
+      "description": "<p>Madeira, 3 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7381,10 +7849,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.Cr7qzqzaDWhilQkk": {
     "_id": "Cr7qzqzaDWhilQkk",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grappling Hook"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fishing/hook-multi-steel-brown.webp",
-    "name": "Grappling Hook",
+    "name": "Arpéu",
     "system": {
       "broken": false,
       "cost": {
@@ -7392,7 +7864,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>A rope anchor with three, curved tines.</p>",
+      "description": "<p>Uma âncora de corda com três pontas afiadas e recurvadas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7438,10 +7910,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.JHVaQhNjxYJMNH78": {
     "_id": "JHVaQhNjxYJMNH78",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spear"
+      }
+    },
     "folder": "LVzvIhYHieRT4O6q",
     "img": "icons/weapons/polearms/spear-hooked-double.webp",
-    "name": "Spear",
+    "name": "Lança",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -7495,10 +7971,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.Q656geesxoWkZ84o": {
     "_id": "Q656geesxoWkZ84o",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Spear"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/polearms/spear-hooked-double.webp",
-    "name": "Spear",
+    "name": "Lança",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -7552,10 +8032,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.TAct2bpnAxoqzTwy": {
     "_id": "TAct2bpnAxoqzTwy",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Greataxe"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/axes/axe-broad-engraved-chipped-blue.webp",
-    "name": "Greataxe",
+    "name": "Machado Grande",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -7609,10 +8093,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.Thp4uasF5BQqWebW": {
     "_id": "Thp4uasF5BQqWebW",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flint and Steel"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/stone/paver-grey.webp",
-    "name": "Flint and Steel",
+    "name": "Pederneira",
     "system": {
       "broken": false,
       "cost": {
@@ -7620,7 +8108,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>A small fire starter. With it, routine attempts to light a fire always succeed.</p>",
+      "description": "<p>Um pequeno iniciador de fogo. Com ela, tentativas rotineiras de acender um fogo sempre são bem-sucedidas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7668,12 +8156,16 @@
     "effects": [
       "kLhJi9CIdP5waTkT"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grit (Strength)"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/environment/people/infantry.webp",
-    "name": "Grit (Strength)",
+    "name": "Bravura (Força)",
     "system": {
-      "description": "<p>Choose Strength or Dexterity. You have advantage on checks of that type to overcome an opposing force, such as kicking open a stuck door (Strength) or slipping free of rusty chains (Dexterity).</p>",
+      "description": "<p><span class=\"fontstyle0\">Escolha Força ou Destreza. Você tem Vantagem nos testes deste tipo para superar uma força oposta, como chutar para abrir uma porta emperrada (Força) ou escapar de correntes enferrujadas (Destreza).</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -7701,10 +8193,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.V5sHlwgAFiLTc8jy": {
     "_id": "V5sHlwgAFiLTc8jy",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Shield"
+      }
+    },
     "folder": null,
     "img": "icons/equipment/shield/shield-round-boss-wood-brown.webp",
-    "name": "Shield",
+    "name": "Escudo",
     "system": {
       "ac": {
         "attribute": "dex",
@@ -7718,7 +8214,7 @@
         "gp": 10,
         "sp": 0
       },
-      "description": "",
+      "description": "Ocupa uma mão.",
       "equipped": true,
       "isAmmunition": false,
       "magicItem": false,
@@ -7757,10 +8253,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.afq1X2Gkjm0jcH2f": {
     "_id": "afq1X2Gkjm0jcH2f",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rope, 60'"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/survival/rope-wrapped-brown.webp",
-    "name": "Rope, 60'",
+    "name": "Corda (18 m)",
     "system": {
       "broken": false,
       "cost": {
@@ -7768,7 +8268,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Hemp, 60’ long.</p>",
+      "description": "<p>Cânhamo, 18 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7814,10 +8314,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.eHjjMhwUh3ARPpmL": {
     "_id": "eHjjMhwUh3ARPpmL",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backpack"
+      }
+    },
     "folder": null,
     "img": "icons/containers/bags/pack-leather-red.webp",
-    "name": "Backpack",
+    "name": "Mochila",
     "system": {
       "broken": false,
       "cost": {
@@ -7825,7 +8329,7 @@
         "gp": 2,
         "sp": 0
       },
-      "description": "<p>Holds all the gear you can carry. Don't lose it.</p>",
+      "description": "<p>Guarda todo o equipamento que você pode carregar. Não a perca.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7873,12 +8377,16 @@
     "effects": [
       "rqplFhIShnvmV0U4"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Hauler"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/containers/bags/sack-leather-tan.webp",
-    "name": "Hauler",
+    "name": "Carregador",
     "system": {
-      "description": "<p>Add your Constitution modifier, if positive, to your gear slots.</p>",
+      "description": "<p> Adicione seu modificador de Constituição, se for positivo, aos seus espaços de equipamento.</p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -7906,10 +8414,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.lkntck7at9tHx5Qh": {
     "_id": "lkntck7at9tHx5Qh",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rations"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/food/berries-ration-round-red.webp",
-    "name": "Rations",
+    "name": "Rações",
     "system": {
       "broken": false,
       "cost": {
@@ -7917,7 +8429,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>One day of food and water supply for one person.</p>",
+      "description": "<p>Comida e água suficientes para uma pessoa, por um dia.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -7963,10 +8475,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.nIlTwpCCTFzsBYGR": {
     "_id": "nIlTwpCCTFzsBYGR",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Torch"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/lights/torch-purple.webp",
-    "name": "Torch",
+    "name": "Tocha",
     "system": {
       "broken": false,
       "cost": {
@@ -7974,7 +8490,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Sheds light to a near distance (see Light Sources, pg. 46). Burns for one hour of real time.</p>",
+      "description": "<p>Ilumina até a distância Perto (veja Fontes de Luz, pág. 86). Queima por uma hora de tempo real. </p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -8020,10 +8536,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.nLo8dmIQPbQUk3Dz": {
     "_id": "nLo8dmIQPbQUk3Dz",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Chainmail"
+      }
+    },
     "folder": null,
     "img": "icons/equipment/chest/breastplate-scale-grey.webp",
-    "name": "Chainmail",
+    "name": "Cota de Malha",
     "system": {
       "ac": {
         "attribute": "dex",
@@ -8037,7 +8557,7 @@
         "gp": 60,
         "sp": 0
       },
-      "description": "",
+      "description": "DESV em furtividade e natação.",
       "equipped": true,
       "isAmmunition": false,
       "magicItem": false,
@@ -8079,12 +8599,16 @@
       "qIFVq4PAB70lPkf9",
       "0rcSjPSjHdvGwtOu"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Stout"
+      }
+    },
     "folder": "MFeFmA2ubOJxaTwm",
     "img": "icons/environment/people/group.webp",
-    "name": "Stout",
+    "name": "Robusto",
     "system": {
-      "description": "<p>Start with +2 HP. Roll your hit point gains with advantage.</p>",
+      "description": "<p>Inicia com +2 PV. Role os pontos de vida a cada nível com Vantagem.</p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -8114,12 +8638,16 @@
     "effects": [
       "E7SwrOhzSAyMZ1Ec"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Weapon Mastery (Greataxe)"
+      }
+    },
     "folder": null,
     "img": "icons/skills/melee/strike-axe-energy-pink.webp",
-    "name": "Weapon Mastery (Greataxe)",
+    "name": "Maestria em Armas (Machado Grande)",
     "system": {
-      "description": "<p>Choose one type of weapon, such as longswords. You gain +1 to attack and damage with that weapon type. In addition, add half your level to these rolls (round down).</p>",
+      "description": "<p>Escolha um tipo de arma, como espada longa, por exemplo. Você recebe +1 em jogadas de ataque e dano com o tipo de arma escolhido. Além disso, adicione metade do seu nível a essas rolagens (arredondando para baixo).</p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -8147,10 +8675,14 @@
   "!actors.items!wnjtoBC4k5dIiG8X.yweKz9055Wr2X6KT": {
     "_id": "yweKz9055Wr2X6KT",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Torch"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/lights/torch-purple.webp",
-    "name": "Torch",
+    "name": "Tocha",
     "system": {
       "broken": false,
       "cost": {
@@ -8158,7 +8690,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Sheds light to a near distance (see Light Sources, pg. 46). Burns for one hour of real time.</p>",
+      "description": "<p>Ilumina até a distância Perto (veja Fontes de Luz, pág. 86). Queima por uma hora de tempo real. </p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -8204,10 +8736,14 @@
   "!actors.items!x3L0onniGSB97CU7.7PV3EnXdLwsYnEKn": {
     "_id": "7PV3EnXdLwsYnEKn",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Thieves' Tools"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fasteners/nails-steel-brown.webp",
-    "name": "Thieves' Tools",
+    "name": "Ferramentas de Ladrão",
     "system": {
       "broken": false,
       "cost": {
@@ -8215,7 +8751,7 @@
         "gp": 0,
         "sp": 0
       },
-      "description": "<p>ADV on checks to climb, sneak, hide, apply disguises, find and disable traps, and perform delicate tasks.</p>",
+      "description": "<p>VAN em testes para Escalar, Esgueirar-se e esconder-se, Usar disfarces, Encontrar e desarmar armadilhas, Tarefas delicadas como roubar bolsos e abrir fechaduras.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -8261,10 +8797,14 @@
   "!actors.items!x3L0onniGSB97CU7.9Vye8t1cVC0DsXwC": {
     "_id": "9Vye8t1cVC0DsXwC",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crossbow Bolts"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/ammunition/arrow-broadhead-white.webp",
-    "name": "Crossbow Bolts",
+    "name": "Virotes de Besta",
     "system": {
       "broken": false,
       "cost": {
@@ -8272,7 +8812,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Ammunition for crossbows.</p>",
+      "description": "<p>Munição para bestas.</p>",
       "equipped": false,
       "isAmmunition": true,
       "light": {
@@ -8320,12 +8860,16 @@
     "effects": [
       "aGa3IciSFPQKDtkc"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Thievery"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/skills/social/theft-pickpocket-bribery-brown.webp",
-    "name": "Thievery",
+    "name": "Ladroagem",
     "system": {
-      "description": "<p>You are adept at thieving skills and have the necessary tools of the trade secreted on your person (they take up no gear slots).</p><p>You are trained in the following tasks and have advantage on any associated checks:</p><ul><li><p>Climbing</p></li><li><p>Sneaking and hiding</p></li><li><p>Applying disguises</p></li><li><p>Finding and disabling traps</p></li><li><p>Delicate tasks such as picking pockets and opening locks</p></li></ul>",
+      "description": "<p><span class=\"fontstyle0\">Você tem proficiência em habilidades de roubo e possui as ferramentas necessárias para isso escondidas com você (elas não ocupam espaços de equipamento).</span></p><p><span class=\"fontstyle0\"> Você é treinado nas habilidades a seguir e tem Vantagem em qualquer teste associado a elas:</span></p><ul><li><p><span class=\"fontstyle0\">Escalar</span></p></li><li><p><span class=\"fontstyle0\">Esgueirar-se e esconder-se.</span></p></li><li><p><span class=\"fontstyle0\">Usar disfarces.</span></p></li><li><p><span class=\"fontstyle0\">Encontrar e desarmar armadilhas.</span></p></li><li><p><span class=\"fontstyle0\">Tarefas delicadas como roubar bolsos e abrir fechaduras.</span></p></li></ul>",
       "level": 1,
       "properties": [],
       "source": {
@@ -8355,12 +8899,16 @@
     "effects": [
       "71GTV8nPjnyTdFjT"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Initiative Advantage"
+      }
+    },
     "folder": "Z4zDnZoxthjHXo5V",
     "img": "icons/skills/movement/feet-winged-boots-glowing-yellow.webp",
-    "name": "Initiative Advantage",
+    "name": "Vantagem na Iniciativa",
     "system": {
-      "description": "<p>Gain advantage on initiative rolls (reroll if duplicate)</p>",
+      "description": "<p>Você tem Vantagem nas jogadas de iniciativa (role novamente em caso de duplicado)</p>",
       "level": null,
       "properties": [],
       "source": {
@@ -8388,10 +8936,14 @@
   "!actors.items!x3L0onniGSB97CU7.CxsgtxPTvKncLCss": {
     "_id": "CxsgtxPTvKncLCss",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Iron Spikes"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fasteners/pin-spiked.webp",
-    "name": "Iron Spikes",
+    "name": "Cravos de Ferro",
     "system": {
       "broken": false,
       "cost": {
@@ -8399,7 +8951,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Strong spikes. Each has a hole for threading</p><p>rope. Can be hammered in with weapons or other iron spikes.</p>",
+      "description": "<p>Cravos resistentes. Cada um deles tem um buraco para passar corda. Podem ser martelados com armas ou com outro cravo de ferro.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -8445,10 +8997,14 @@
   "!actors.items!x3L0onniGSB97CU7.GeGJd2KX1K5znhFO": {
     "_id": "GeGJd2KX1K5znhFO",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backpack"
+      }
+    },
     "folder": null,
     "img": "icons/containers/bags/pack-leather-red.webp",
-    "name": "Backpack",
+    "name": "Mochila",
     "system": {
       "broken": false,
       "cost": {
@@ -8456,7 +9012,7 @@
         "gp": 2,
         "sp": 0
       },
-      "description": "<p>Holds all the gear you can carry. Don't lose it.</p>",
+      "description": "<p>Guarda todo o equipamento que você pode carregar. Não a perca.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -8502,10 +9058,14 @@
   "!actors.items!x3L0onniGSB97CU7.LRXImQ7OWk4vOjrl": {
     "_id": "LRXImQ7OWk4vOjrl",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Dagger"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/daggers/dagger-jeweled-purple.webp",
-    "name": "Dagger",
+    "name": "Adaga",
     "system": {
       "ammoClass": "",
       "baseWeapon": "",
@@ -8560,10 +9120,14 @@
   "!actors.items!x3L0onniGSB97CU7.VcucOtwS5c5RLK4Y": {
     "_id": "VcucOtwS5c5RLK4Y",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Flint and Steel"
+      }
+    },
     "folder": null,
     "img": "icons/commodities/stone/paver-grey.webp",
-    "name": "Flint and Steel",
+    "name": "Pederneira",
     "system": {
       "broken": false,
       "cost": {
@@ -8571,7 +9135,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>A small fire starter. With it, routine attempts to light a fire always succeed.</p>",
+      "description": "<p>Um pequeno iniciador de fogo. Com ela, tentativas rotineiras de acender um fogo sempre são bem-sucedidas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -8617,12 +9181,16 @@
   "!actors.items!x3L0onniGSB97CU7.WRSkYHsDyw23tZRT": {
     "_id": "WRSkYHsDyw23tZRT",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Stealthy"
+      }
+    },
     "folder": "MFeFmA2ubOJxaTwm",
     "img": "icons/environment/people/group.webp",
-    "name": "Stealthy",
+    "name": "Furtivo",
     "system": {
-      "description": "<p>Once per day, you can become invisible for 3 rounds.</p><p>@UUID[Compendium.shadowdark-ptbr-system.conditions.Item.piycdXLudXTFLG0k]{Condition: Invisible (Stealthy)}</p>",
+      "description": "<p><span class=\"fontstyle0\">Uma vez por dia, você pode ficar invisível por 3 rodadas.</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -8652,12 +9220,16 @@
     "effects": [
       "fsh7dPOotCEuj2ic"
     ],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Backstab"
+      }
+    },
     "folder": "8t1Gmpgn1Q6HXJAz",
     "img": "icons/skills/melee/sword-stuck-glowing-pink.webp",
-    "name": "Backstab",
+    "name": "Apunhalada pelas Costas",
     "system": {
-      "description": "<p>If you hit a creature who is unaware of your attack, you deal an extra weapon die of damage. Add additional weapon dice of damage equal to half your level (round down).</p>",
+      "description": "<p><span class=\"fontstyle0\">Se acertar uma criatura que não esteja ciente do seu ataque, você causa dano extra com o dado da arma. Adicione dados de arma adicionais equivalentes à metade do seu nível (arredondando para baixo).</span></p>",
       "level": 1,
       "properties": [],
       "source": {
@@ -8685,10 +9257,14 @@
   "!actors.items!x3L0onniGSB97CU7.iW34N2oI9HFtVH7H": {
     "_id": "iW34N2oI9HFtVH7H",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Leather Armor"
+      }
+    },
     "folder": null,
     "img": "icons/equipment/chest/breastplate-layered-leather-brown-silver.webp",
-    "name": "Leather Armor",
+    "name": "Armadura de Couro",
     "system": {
       "ac": {
         "attribute": "dex",
@@ -8738,10 +9314,14 @@
   "!actors.items!x3L0onniGSB97CU7.kJbjoRI9rKem1LGC": {
     "_id": "kJbjoRI9rKem1LGC",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Crossbow"
+      }
+    },
     "folder": null,
     "img": "icons/weapons/crossbows/crossbow-purple.webp",
-    "name": "Crossbow",
+    "name": "Besta",
     "system": {
       "ammoClass": "crossbow-bolts",
       "baseWeapon": "",
@@ -8796,10 +9376,14 @@
   "!actors.items!x3L0onniGSB97CU7.lQI9KwjnfIND3nma": {
     "_id": "lQI9KwjnfIND3nma",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rope, 60'"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/survival/rope-wrapped-brown.webp",
-    "name": "Rope, 60'",
+    "name": "Corda (18 m)",
     "system": {
       "broken": false,
       "cost": {
@@ -8807,7 +9391,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>Hemp, 60’ long.</p>",
+      "description": "<p>Cânhamo, 18 m de comprimento.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -8853,10 +9437,14 @@
   "!actors.items!x3L0onniGSB97CU7.n1MVBH6jyMdWE328": {
     "_id": "n1MVBH6jyMdWE328",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Grappling Hook"
+      }
+    },
     "folder": null,
     "img": "icons/tools/fishing/hook-multi-steel-brown.webp",
-    "name": "Grappling Hook",
+    "name": "Arpéu",
     "system": {
       "broken": false,
       "cost": {
@@ -8864,7 +9452,7 @@
         "gp": 1,
         "sp": 0
       },
-      "description": "<p>A rope anchor with three, curved tines.</p>",
+      "description": "<p>Uma âncora de corda com três pontas afiadas e recurvadas.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -8910,10 +9498,14 @@
   "!actors.items!x3L0onniGSB97CU7.oUmSAHtdK7AORBd8": {
     "_id": "oUmSAHtdK7AORBd8",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Rations"
+      }
+    },
     "folder": null,
     "img": "icons/consumables/food/berries-ration-round-red.webp",
-    "name": "Rations",
+    "name": "Rações",
     "system": {
       "broken": false,
       "cost": {
@@ -8921,7 +9513,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>One day of food and water supply for one person.</p>",
+      "description": "<p>Comida e água suficientes para uma pessoa, por um dia.</p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {
@@ -8967,10 +9559,14 @@
   "!actors.items!x3L0onniGSB97CU7.vBLkpFZRLX18CAKF": {
     "_id": "vBLkpFZRLX18CAKF",
     "effects": [],
-    "flags": {},
+    "flags": {
+      "shadowdark-ptbr-system": {
+        "originalName": "Torch"
+      }
+    },
     "folder": null,
     "img": "icons/sundries/lights/torch-purple.webp",
-    "name": "Torch",
+    "name": "Tocha",
     "system": {
       "broken": false,
       "cost": {
@@ -8978,7 +9574,7 @@
         "gp": 0,
         "sp": 5
       },
-      "description": "<p>Sheds light to a near distance (see Light Sources, pg. 46). Burns for one hour of real time.</p>",
+      "description": "<p>Ilumina até a distância Perto (veja Fontes de Luz, pág. 86). Queima por uma hora de tempo real. </p>",
       "equipped": false,
       "isAmmunition": false,
       "light": {

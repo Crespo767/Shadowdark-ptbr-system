@@ -1,4 +1,63 @@
+const SLUG_PAIRS = [
+	["arrows", "flechas"],
+	["crossbow-bolts", "virotes-de-besta"],
+	["spear-(obsidian)", "lanca-(obsidiana)"],
+	["spear", "lanca"],
+	["bastard-sword", "espada-bastarda"],
+	["longsword", "espada-longa"],
+	["shortsword", "espada-curta"],
+	["greatsword", "espada-grande"],
+	["greataxe", "machado-grande"],
+	["handaxe", "machadinha"],
+	["dagger", "adaga"],
+	["club", "clava"],
+	["staff", "cajado"],
+	["stave", "bastao"],
+	["mace", "maca"],
+	["morningstar", "maca-estrela"],
+	["warhammer", "martelo-de-guerra"],
+	["javelin", "azagaia"],
+	["pike", "pique"],
+	["scimitar", "cimitarra"],
+	["sling", "funda"],
+	["shortbow", "arco-curto"],
+	["longbow", "arco-longo"],
+	["crossbow", "besta"],
+	["whip", "chicote"],
+	["razor-chain", "chicote-de-laminas"],
+	["blowgun", "zarabatana"],
+	["bolas", "boleadeira"],
+	["boomerang", "bumerangue"],
+	["shuriken", "shuriken"],
+	["spear-thrower", "propulsor"],
+	["leather-armor", "armadura-de-couro"],
+	["chainmail", "cota-de-malha"],
+	["plate-mail", "armadura-de-placas"],
+	["shield", "escudo"],
+	["round-shield", "escudo-redondo"],
+	["magic-missile", "missil-magico"],
+];
+
+const SLUG_ALIAS_MAP = new Map();
+for (const [en, pt] of SLUG_PAIRS) {
+	if (!SLUG_ALIAS_MAP.has(en)) SLUG_ALIAS_MAP.set(en, new Set([en]));
+	if (!SLUG_ALIAS_MAP.has(pt)) SLUG_ALIAS_MAP.set(pt, new Set([pt]));
+	SLUG_ALIAS_MAP.get(en).add(pt);
+	SLUG_ALIAS_MAP.get(pt).add(en);
+}
+
 export default class UtilitySD {
+
+	static getSlugAliases(slug) {
+		const norm = (slug || "").slugify();
+		if (!norm) return [];
+		const out = new Set([norm]);
+		const direct = SLUG_ALIAS_MAP.get(norm);
+		if (direct) {
+			for (const alias of direct) out.add(alias);
+		}
+		return Array.from(out);
+	}
 
 	// Checks that the current user has permissions to create Actors
 	//
@@ -44,10 +103,10 @@ export default class UtilitySD {
 		if (itemData.system.isRollable) {
 			command = `shadowdark.macro.rollItemMacro("${itemData.name}")`;
 			flags = {"shadowdark.itemMacro": true};
-			name = `${game.i18n.localize("Roll")} ${name}`;
+			name = `${game.i18n.localize("SHADOWDARK.macro.roll")} ${name}`;
 		}
 		else {
-			name = `${game.i18n.localize("Display")} ${name}`;
+			name = `${game.i18n.localize("SHADOWDARK.macro.display")} ${name}`;
 		}
 
 		const macroData = {
@@ -219,7 +278,18 @@ export default class UtilitySD {
 
 	static async getSlugifiedItemList(items) {
 		const itemList = {};
-		items.map(i => itemList[i.name.slugify()] = i.name );
+		const sorted = Array.from(items).sort((a, b) => a.name.length - b.name.length);
+		for (const i of sorted) {
+			const origSlug = (i.flags?.["shadowdark-ptbr-system"]?.originalName || "").slugify();
+			const nameSlug = i.name.slugify();
+			const key = origSlug && !(origSlug in itemList) ? origSlug : nameSlug;
+			if (!(key in itemList)) {
+				itemList[key] = i.name;
+			}
+			else if (!(nameSlug in itemList)) {
+				itemList[nameSlug] = i.name;
+			}
+		}
 		return itemList;
 	}
 
