@@ -1,13 +1,12 @@
-<div class="SD-box">
+<div class="SD-box sd-section-box sd-inv-side-box sd-gems-box">
 	<div class="header">
 		<label>{{localize 'SHADOWDARK.inventory.gems'}}</label>
-		<span></span>
 	</div>
-	<div class="content centered">
-		<div class="larger">{{gems.totalGems}}</div>
-		<a data-action="open-gem-bag" data-tooltip="Open Gem Bag">
-			<i class="fa-solid fa-sack"></i>
-			{{localize 'SHADOWDARK.app.gem_bag.title'}}
-		</a>
+	<div class="content">
+		<a
+			class="sd-gems-trigger"
+			data-action="open-gem-bag"
+			data-tooltip="{{localize 'SHADOWDARK.app.gem_bag.title'}}"
+		>{{gems.totalGems}}</a>
 	</div>
 </div>

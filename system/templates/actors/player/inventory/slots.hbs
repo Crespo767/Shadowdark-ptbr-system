@@ -1,26 +1,25 @@
-<div class="SD-box">
+<div class="SD-box sd-section-box sd-inv-side-box sd-slots-box">
 	<div class="header">
 		<label>{{localize 'SHADOWDARK.inventory.slots'}}</label>
-		<span></span>
 	</div>
 	<div class="content">
-		<div class="value-grid larger">
-			<div {{#ifCond slots.total '>' gearSlots}}style="color: red;"{{/ifCond}}>
+		<div class="sd-slots-total">
+			<span {{#ifCond slots.total '>' gearSlots}}style="color: #b91c1c;"{{/ifCond}}>
 				{{slots.total}}
-			</div>
-			<div>/</div>
-			<div>{{gearSlots}}</div>
+			</span>
+			<span class="sd-slots-sep">/</span>
+			<span>{{gearSlots}}</span>
 		</div>
-		<hr>
-		<div class="SD-grid left small">
-			<div style="text-align: right">{{slots.gear}}</div>
-			{{localize "SHADOWDARK.inventory.gear"}}
-			<div style="text-align: right">{{slots.treasure}}</div>
-			{{localize "SHADOWDARK.inventory.section.treasure"}}
-			<div style="text-align: right">{{slots.coins}}</div>
-			{{localize "SHADOWDARK.inventory.coins"}}
-			<div style="text-align: right">{{slots.gems}}</div>
-			{{localize "SHADOWDARK.inventory.gems"}}
+		<hr class="sd-side-hr">
+		<div class="sd-slots-breakdown">
+			<span class="sd-slot-num">{{slots.gear}}</span>
+			<span>{{localize "SHADOWDARK.inventory.gear"}}</span>
+			<span class="sd-slot-num">{{slots.treasure}}</span>
+			<span>{{localize "SHADOWDARK.inventory.section.treasure"}}</span>
+			<span class="sd-slot-num">{{slots.coins}}</span>
+			<span>{{localize "SHADOWDARK.inventory.coins"}}</span>
+			<span class="sd-slot-num">{{slots.gems}}</span>
+			<span>{{localize "SHADOWDARK.inventory.gems"}}</span>
 		</div>
 	</div>
 </div>

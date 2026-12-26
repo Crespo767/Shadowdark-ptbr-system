@@ -1,38 +1,58 @@
-{{#> ui/sd-hideable-section
-	sectionId="activeEffects"
-	sectionTitle=(localize "SHADOWDARK.app.active_effects.title")
-}}
-	{{> _partials/predefined-effects-selector}}
-
-	<ol class="SD-list">
-		<li class="header">
+<div class="SD-box sd-section-box sd-effects-box">
+	<div
+		class="header sd-section-toggle"
+		data-action="hide-section"
+		data-section-to-hide="activeEffects"
+		{{#if (lookup hiddenSections "activeEffects")}}
+			data-tooltip="{{localize 'SHADOWDARK.sheet.general.section.toggle_show'}}"
+		{{else}}
+			data-tooltip="{{localize 'SHADOWDARK.sheet.general.section.toggle_hide'}}"
+		{{/if}}
+	>
+		{{#if (lookup hiddenSections "activeEffects")}}
+			<i class="fa-solid fa-caret-right sd-section-caret"></i>
+		{{else}}
+			<i class="fa-solid fa-caret-down sd-section-caret"></i>
+		{{/if}}
+		<label>{{localize "SHADOWDARK.app.active_effects.title"}}</label>
+		{{#if owner}}
 			<a
-				class="effect-control"
+				class="fa-solid fa-square-plus effect-control sd-section-action"
 				data-action="create"
-				style="padding:4px; width: 24px;"
-			>
-				<i class="fa-solid fa-square-plus"></i>
-			</a>
+				data-tooltip="{{localize 'SHADOWDARK.sheet.general.active_effects.create_effect.title'}}"
+			></a>
+		{{/if}}
+	</div>
+	<div
+		class="content"
+		data-hideable-section-id="activeEffects"
+		{{#if (lookup hiddenSections "activeEffects")}}
+			style="display: none;"
+		{{/if}}
+	>
+		<div class="sd-predefined-bar">
+			{{> _partials/predefined-effects-selector}}
+		</div>
 
-			<h3 class="effect-name">
-				{{localize "SHADOWDARK.item.effect.category.effect"}}
-			</h3>
+		<ol class="sd-effects-list sd-effects-active-list">
+			<li class="sd-effects-header">
+				<div class="sd-effect-head-name">
+					{{localize "SHADOWDARK.item.effect.category.effect"}}
+				</div>
+				<div class="sd-effect-col">
+					{{localize "SHADOWDARK.sheet.general.active_effects.source.title"}}
+				</div>
+				<div class="sd-effect-col">
+					{{localize "SHADOWDARK.sheet.general.active_effects.duration.title"}}
+				</div>
+				<div class="sd-effect-actions"></div>
+			</li>
 
-			<h3 class="effect-name">
-				{{localize "SHADOWDARK.sheet.general.active_effects.source.title"}}
-			</h3>
-
-			<h3 class="effect-duration">
-				{{localize "SHADOWDARK.sheet.general.active_effects.duration.title"}}
-			</h3>
-
-			<div class="actions"></div>
-		</li>
-
-		{{#each activeEffects as |effect|}}
-			{{> actors/_partials/effects-tab/active-effect
-				effect=effect
-			}}
-		{{/each}}
-	</ol>
-{{/ui/sd-hideable-section}}
+			{{#each activeEffects as |effect|}}
+				{{> actors/_partials/effects-tab/active-effect
+					effect=effect
+				}}
+			{{/each}}
+		</ol>
+	</div>
+</div>

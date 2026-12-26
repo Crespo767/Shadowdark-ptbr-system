@@ -1,36 +1,36 @@
-{{#> ui/sd-hideable-section
-	sectionId=""
-	sectionTitle=(localize "SHADOWDARK.inventory.carried_gear")
-}}
-	<ol class="SD-list item-list">
-		<li class="header">
-			<div class="item-name">
-				<a
-					class="fa-solid fa-square-plus"
-					data-action="create-item"
-					style="margin:0px 8px 0px 4px"
-				></a>
-				{{localize "SHADOWDARK.sheet.player.inventory.items.label"}}
-			</div>
-			<div class="quantity">
-				{{localize "SHADOWDARK.sheet.player.inventory.quantity_short.label"}}
-			</div>
-			<div class="slots">
-				{{localize "SHADOWDARK.sheet.player.inventory.slots.label"}}
-			</div>
-			<div class="actions"></div>
-		</li>
+<div class="SD-box sd-section-box sd-inv-box">
+	<div class="header">
+		<label>{{localize "SHADOWDARK.inventory.carried_gear"}}</label>
+	</div>
+	<div class="content">
+		<ol class="sd-inv-list item-list">
+			<li class="sd-inv-header">
+				<div class="sd-inv-head-name">
+					{{#if owner}}
+						<a
+							class="fa-solid fa-square-plus sd-inv-add"
+							data-action="create-item"
+						></a>
+					{{/if}}
+					<span>{{localize "SHADOWDARK.sheet.player.inventory.items.label"}}</span>
+				</div>
+				<div class="sd-inv-col">
+					{{localize "SHADOWDARK.sheet.player.inventory.quantity_short.label"}}
+				</div>
+				<div class="sd-inv-col">
+					{{localize "SHADOWDARK.sheet.player.inventory.slots.label"}}
+				</div>
+				<div class="sd-inv-actions"></div>
+			</li>
 
-		{{#each inventory.carried as |item|}}
-			{{> actors/player/inventory/item
-				item=item
-				owner=../owner
-			}}
-		{{/each}}
-	</ol>
+			{{#each inventory.carried as |item|}}
+				{{> actors/player/inventory/item
+					item=item
+					owner=../owner
+				}}
+			{{/each}}
+		</ol>
 
-	{{> actors/player/inventory/treasure }}
-
-{{/ui/sd-hideable-section}}
-
-<br>
+		{{> actors/player/inventory/treasure }}
+	</div>
+</div>

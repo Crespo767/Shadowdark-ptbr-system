@@ -1554,6 +1554,595 @@ body.theme-light .import-errors {
   justify-content: center;
   padding: 6px 10px;
 }
+.shadowdark .SD-box.sd-section-box.sd-boons-box .content {
+  padding: 0;
+  min-height: 30px;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boons-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boons-list > li {
+  display: grid;
+  grid-template-columns: 28px minmax(140px, 1.8fr) minmax(120px, 1fr) minmax(115px, 0.9fr);
+  column-gap: 8px;
+  align-items: center;
+  padding: 5px 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+  font-size: 13.5px;
+  transition: background-color 120ms ease;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boons-list > li:last-child {
+  border-bottom: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boons-list > li.sd-boons-header {
+  padding: 4px 10px;
+  background: rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+  font-family: "Montserrat-Bold";
+  font-size: 12px;
+  color: #111;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boons-list > li.sd-boons-header .sd-boon-head-name {
+  grid-column: 1 / 3;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boons-list > li.item:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boon-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  text-decoration: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boon-icon i {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-size: 11px;
+  color: white;
+  background: rgba(0, 0, 0, 0.65);
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boons-list > li.item:hover .sd-boon-icon i {
+  opacity: 1;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boons-list > li .item-name {
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boon-col {
+  text-align: center;
+  white-space: nowrap;
+  color: #222;
+}
+.shadowdark .SD-box.sd-section-box.sd-boons-box .sd-boons-list > li .item-details {
+  grid-column: 1 / -1;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(0, 0, 0, 0.2);
+  font-size: 12px;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box {
+  grid-template-rows: 24px auto;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .header.sd-section-toggle {
+  cursor: pointer;
+  gap: 6px;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .header .sd-section-caret {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 12px;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .content {
+  padding: 0;
+  min-height: 26px;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-sublist {
+  border-top: 1px solid rgba(0, 0, 0, 0.35);
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-list > li {
+  display: grid;
+  grid-template-columns: 26px minmax(110px, 1fr) 74px 62px 56px;
+  column-gap: 6px;
+  align-items: center;
+  padding: 4px 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+  font-size: 13.5px;
+  transition: background-color 120ms ease;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-list > li:last-child {
+  border-bottom: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-list > li.sd-inv-header {
+  padding: 4px 10px;
+  background: rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+  font-family: "Montserrat-Bold";
+  font-size: 12px;
+  color: #111;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-list > li.sd-inv-header .sd-inv-head-name {
+  grid-column: 1 / 3;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-add {
+  font-size: 13px;
+  color: #111;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-add:hover {
+  color: var(--primary);
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-list > li.item:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  text-decoration: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-icon i {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-size: 11px;
+  color: white;
+  background: rgba(0, 0, 0, 0.65);
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-list > li.item:hover .sd-inv-icon i {
+  opacity: 1;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-list > li .item-name {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #111;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-name-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-light-tag,
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-light-progress {
+  flex: 0 0 auto;
+  font-size: 11px;
+  color: #555;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-col {
+  text-align: center;
+  white-space: nowrap;
+  font-size: 13px;
+  color: #222;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-qty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-actions a {
+  color: var(--inactive-control);
+  font-size: 13px;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-actions a:hover {
+  color: var(--primary);
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-box .sd-inv-list > li .item-details {
+  grid-column: 1 / -1;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(0, 0, 0, 0.2);
+  font-size: 12px;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-side-box {
+  grid-template-rows: 24px auto;
+}
+.shadowdark .SD-box.sd-section-box.sd-inv-side-box .content {
+  padding: 6px 8px;
+  min-height: 28px;
+}
+.shadowdark .SD-box.sd-section-box.sd-slots-box .sd-slots-total {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.shadowdark .SD-box.sd-section-box.sd-slots-box .sd-slots-sep {
+  opacity: 0.7;
+  font-size: 16px;
+}
+.shadowdark .SD-box.sd-section-box.sd-slots-box .sd-side-hr {
+  margin: 5px 0;
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.35);
+}
+.shadowdark .SD-box.sd-section-box.sd-slots-box .sd-slots-breakdown {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 6px;
+  row-gap: 2px;
+  align-items: center;
+  font-size: 12px;
+  line-height: 1.3;
+}
+.shadowdark .SD-box.sd-section-box.sd-slots-box .sd-slot-num {
+  text-align: right;
+  font-weight: 600;
+  min-width: 14px;
+}
+.shadowdark .SD-box.sd-section-box.sd-coins-box .sd-coins-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 6px;
+  row-gap: 5px;
+  align-items: center;
+}
+.shadowdark .SD-box.sd-section-box.sd-coins-box .sd-coin-input {
+  width: 100%;
+  height: 24px;
+  padding: 0 4px;
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: black;
+  background: rgba(0, 0, 0, 0.06);
+  border: 1px solid transparent;
+  border-radius: 2px;
+}
+.shadowdark .SD-box.sd-section-box.sd-coins-box .sd-coin-input:focus {
+  outline: none;
+  box-shadow: none;
+  background: rgba(255, 255, 255, 0.85);
+  border-color: #222;
+}
+.shadowdark .SD-box.sd-section-box.sd-coins-box .sd-coin-label {
+  font-family: var(--font-header);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #111;
+  min-width: 22px;
+}
+.shadowdark .SD-box.sd-section-box.sd-gems-box .content {
+  padding: 0;
+  min-height: 36px;
+  display: flex;
+  align-items: stretch;
+}
+.shadowdark .SD-box.sd-section-box.sd-gems-box .sd-gems-trigger {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  font-weight: 600;
+  color: #111;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+.shadowdark .SD-box.sd-section-box.sd-gems-box .sd-gems-trigger:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box {
+  grid-template-rows: 24px auto;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .content {
+  padding: 0;
+  min-height: 28px;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talents-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talents-list > li {
+  display: grid;
+  grid-template-columns: 28px minmax(160px, 1fr) 135px;
+  column-gap: 8px;
+  align-items: center;
+  padding: 5px 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+  font-size: 13.5px;
+  transition: background-color 120ms ease;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talents-list > li:last-child {
+  border-bottom: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talents-list > li.sd-talents-header {
+  padding: 4px 10px;
+  background: rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+  font-family: "Montserrat-Bold";
+  font-size: 12px;
+  color: #111;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talents-list > li.sd-talents-header .sd-talent-head-name {
+  grid-column: 1 / 3;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talents-list > li.item:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talent-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  text-decoration: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talent-icon i {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-size: 11px;
+  color: white;
+  background: rgba(0, 0, 0, 0.65);
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talents-list > li.item:hover .sd-talent-icon i {
+  opacity: 1;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talents-list > li .item-name {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talent-name-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talent-boon-badge {
+  flex: 0 0 auto;
+  font-size: 12px;
+  color: #444;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talent-col {
+  text-align: center;
+  white-space: nowrap;
+  color: #222;
+}
+.shadowdark .SD-box.sd-section-box.sd-talents-box .sd-talents-list > li .item-details {
+  grid-column: 1 / -1;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(0, 0, 0, 0.2);
+  font-size: 12px;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box {
+  grid-template-rows: 24px auto;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .header.sd-section-toggle {
+  cursor: pointer;
+  gap: 6px;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .header .sd-section-caret {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 12px;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .content {
+  padding: 0;
+  min-height: 28px;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-predefined-bar > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 !important;
+  padding: 6px 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.22);
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-predefined-bar h3 {
+  margin: 0;
+  font-size: 12.5px;
+  font-family: "Montserrat-Bold";
+  white-space: nowrap;
+  color: #111;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-predefined-bar input {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: auto !important;
+  height: 26px;
+  padding: 2px 8px;
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(0, 0, 0, 0.28);
+  border-radius: 3px;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-list + .sd-effects-list {
+  border-top: 1px solid rgba(0, 0, 0, 0.35);
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-list > li {
+  display: grid;
+  column-gap: 8px;
+  align-items: center;
+  padding: 5px 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+  font-size: 13.5px;
+  transition: background-color 120ms ease;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-cond-list > li {
+  grid-template-columns: 28px minmax(160px, 1fr) 90px;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-active-list > li {
+  grid-template-columns: 28px minmax(110px, 1.3fr) minmax(95px, 1fr) 76px 86px;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-list > li:last-child {
+  border-bottom: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-list > li.sd-effects-header {
+  padding: 4px 10px;
+  background: rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+  font-family: "Montserrat-Bold";
+  font-size: 12px;
+  color: #111;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-list > li.sd-effects-header .sd-effect-head-name {
+  grid-column: 1 / 3;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-list > li.effect:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effect-icon,
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effect-img-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  text-decoration: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effect-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effect-icon i {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-size: 11px;
+  color: white;
+  background: rgba(0, 0, 0, 0.65);
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-list > li.effect:hover .sd-effect-icon i {
+  opacity: 1;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-list > li .item-name,
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effect-name {
+  min-width: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #111;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effect-col {
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #222;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effect-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effect-actions a {
+  color: var(--inactive-control);
+  font-size: 13px;
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effect-actions a:hover {
+  color: var(--primary);
+}
+.shadowdark .SD-box.sd-section-box.sd-effects-box .sd-effects-list > li .item-details {
+  grid-column: 1 / -1;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(0, 0, 0, 0.2);
+  font-size: 12px;
+}
 .shadowdark .SD-banner {
   font-family: "Montserrat-SemiBold";
   font-size: 16px;

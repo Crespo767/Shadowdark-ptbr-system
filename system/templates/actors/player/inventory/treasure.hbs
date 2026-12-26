@@ -1,22 +1,23 @@
 
 <!-- Treasure list -->
-<ol class="SD-list item-list" style="margin-top:8px">
-	<li class="header">
-		<div class="item-name">
-			<a
-				class="fa-solid fa-square-plus"
-				data-action="create-treasure"
-				style="margin:0px 8px 0px 4px"
-			></a>
-			{{localize "SHADOWDARK.sheet.player.inventory.treasure.label"}}
+<ol class="sd-inv-list item-list sd-inv-sublist">
+	<li class="sd-inv-header">
+		<div class="sd-inv-head-name">
+			{{#if owner}}
+				<a
+					class="fa-solid fa-square-plus sd-inv-add"
+					data-action="create-treasure"
+				></a>
+			{{/if}}
+			<span>{{localize "SHADOWDARK.sheet.player.inventory.treasure.label"}}</span>
 		</div>
-		<div class="quantity">
+		<div class="sd-inv-col">
 			{{localize "SHADOWDARK.sheet.player.inventory.value.label"}}
 		</div>
-		<div class="slots">
+		<div class="sd-inv-col">
 			{{localize "SHADOWDARK.sheet.player.inventory.slots.label"}}
 		</div>
-		<div class="actions"></div>
+		<div class="sd-inv-actions"></div>
 	</li>
 
 	{{#each inventory.treasure as |item|}}
@@ -25,22 +26,27 @@
 			data-item-id="{{item._id}}"
 			data-uuid="{{item.uuid}}"
 		>
-			<div class="item-image" style="background-image: url({{item.img}})">
-				<i class="fas fa-comment fa-lg"></i>
-			</div>
+			<a
+				class="sd-inv-icon"
+				data-action="item-chat"
+				data-item-id="{{item._id}}"
+				style="background-image: url('{{item.img}}')"
+			>
+				<i class="fas fa-comment"></i>
+			</a>
 			<a class="item-name" data-action="show-details">
 				{{item.name}}
 			</a>
 
-			<div class="quantity">
+			<div class="sd-inv-col">
 				{{displayCost item}}
 			</div>
 
-			<div class="slots">
-				{{item.slotsUsed}}
+			<div class="sd-inv-col">
+				{{item.system.slotsUsed}}
 			</div>
 
-			<div class="actions">
+			<div class="sd-inv-actions">
 				<a
 					data-action="sell-treasure"
 					data-item-id="{{item._id}}"

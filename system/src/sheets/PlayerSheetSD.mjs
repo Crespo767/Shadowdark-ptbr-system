@@ -42,10 +42,6 @@ export default class PlayerSheetSD extends ActorSheetSD {
 			event => this._onItemChatClick(event)
 		);
 
-		html.find("[data-action='item-chat']").click(
-			event => this._onItemChatClick(event)
-		);
-
 		html.find("[data-action='ability-decrement']").click(
 			event => this._onAbilityUsesDecrement(event)
 		);
@@ -515,19 +511,6 @@ export default class PlayerSheetSD extends ActorSheetSD {
 			},
 			default: "create",
 		}).render(true);
-	}
-
-	async _onItemChatClick(event) {
-		event.preventDefault();
-		const el = event.target.closest("[data-item-id]");
-		if (el?.dataset?.spellId) {
-			shadowdark.chat.showItemCard(el.dataset.spellId);
-		}
-		else {
-			const item = this.actor.getEmbeddedDocument("Item", el?.dataset?.itemId);
-			if (!item) return;
-			shadowdark.chat.showItemCard(item.uuid);
-		}
 	}
 
 	async _onItemQuantityDecrement(event) {

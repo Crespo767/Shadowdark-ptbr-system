@@ -312,18 +312,19 @@ export default class ActiveEffectsSD {
 	*/
 	static async onManageActiveEffect(event, owner) {
 		event.preventDefault();
+		event.stopPropagation();
 
 		const a = event.currentTarget;
 		const li = a.closest("li");
 
-		const effect = li.dataset.effectUuid
+		const effect = li?.dataset?.effectUuid
 			? await fromUuid(li.dataset.effectUuid)
 			: null;
 
 		switch (a.dataset.action) {
 			case "create":
 				const docs = await owner.createEmbeddedDocuments("ActiveEffect", [{
-					disabled: li.dataset.effectType === "inactive",
+					disabled: li?.dataset?.effectType === "inactive",
 					img: "icons/commodities/tech/cog-steel-grey.webp",
 					label: game.i18n.localize("SHADOWDARK.effect.new"),
 					name: game.i18n.localize("SHADOWDARK.effect.new"),

@@ -157,18 +157,14 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Nível Clicável (0→10) e Correções na Automação de Level-Up`;
+  const releaseTitle = `${tag} — Quadros Padronizados em Dádivas, Inventário, Talentos e Efeitos`;
   const releaseBody = [
     `## Novidades e Melhorias (\`${tag}\`)`,
     '',
-    '- **Nível sempre visível e clicável (sem seta):** `NÍVEL:` exibe o número (`0`, `1`, `2`, ..., `10`) clicável para abrir a subida de nível seguinte (`0→1`, `1→2`, ..., até o nível `10`), com sublinhado discreto quando o XP está completo.',
-    '- **Correções na automação de Level-Up (`LevelUpSD` e `PlayerSheetSD`):**',
-    '  - Validação de classe ausente, nível máximo (`10`) e detecção de `"Nível 0"` em PT-BR.',
-    '  - Substituído `ui.sidebar.activateTab` (v12) por `ui.sidebar?.changeTab?.("chat", "primary")` (Foundry v13) nas rolagens de Talento e Dádiva.',
-    '  - XP nunca fica negativo em subidas manuais (`Math.max(0, ...)`).',
-    '  - PV máximo calculado sobre `_source` para eliminar duplicação de Active Effects (ex.: Anão `Robusto` `+2 PV`) e iniciar nível 1 com PV cheio.',
-    '  - Detecção de conjuradores via `class.system.isCastingClass`, proteção da tabela `spellsknown`, abertura direta do livro de magias da classe e concessão automática (sem duplicatas) de talentos/habilidades fixos no nível 1.',
-    '  - Corrigida tag HTML quebrada (`<div>...</span>` → `</div>`) em `level-up/hp.hbs`.',
+    '- **Dádivas (Detalhes — Jogador):** convertido em quadro com borda completa (`.sd-boons-box`), botão `+` na barra preta centralizada e grade equilibrada de 3 colunas (`Dádiva` | `Tipo de Dádiva` | `Nível Adquirido`) com ícones `22×22`.',
+    '- **Inventário (Jogador):** **Equipamento Usado**, **Equipamento Carregado** (`Itens` + `Tesouro`) e **Equipamento Armazenado** (recolhível) convertidos em quadros com borda completa e grade alinhada de 5 colunas; coluna `Qtd` exibindo sempre apenas o número `X` (ou `0`) sem `−`/`+` ou `/X`; barra lateral **`ESPAÇOS`**, **`MOEDAS`** e **`GEMAS`** com cabeçalhos centralizados e **`GEMAS`** exibindo apenas o número clicável para abrir a Bolsa de Gemas. Corrigidos `item.system.slotsUsed`, `item.lightSourceTimeRemaining` e tradução de tipo em itens armazenados.',
+    '- **Talentos (Jogador):** **Ancestralidade & Classe** e **Nível** convertidos em quadros com borda completa, espaçamento de `8px` e colunas `Tipo` / `Nível Adquirido` alinhadas em linha única.',
+    '- **Efeitos (Jogador e NPC):** **Efeitos e Condições** e **Efeitos Ativos** convertidos em quadros com borda completa, botão `+` seguro no cabeçalho recolhível (`stopPropagation` + optional chaining), clique nos ícones compartilhado via `ActorSheetSD` e remoção de `class` duplicada em `active-effect.hbs`.',
   ].join('\n');
 
   let release;

@@ -2,19 +2,19 @@
 	class="effect"
 	data-effect-uuid="{{effect.uuid}}"
 >
-	<div class="effect-image">
+	<div class="sd-effect-img-box">
 		<img src="{{effect.img}}" />
 	</div>
 
-	<div class="effect-name">
+	<div class="sd-effect-name">
 		{{effect.name}}
 	</div>
 
-	<div class="effect-name">
+	<div class="sd-effect-col sd-effect-source">
 		{{effect.parent.name}}
 	</div>
 
-	<div class="effect-duration">
+	<div class="sd-effect-col">
 		{{#ifEq effect.durationLabel "None" }}
 			<i class="fas fa-infinity"></i>
 		{{else}}
@@ -22,7 +22,7 @@
 		{{/ifEq}}
 	</div>
 
-	<div class="actions">
+	<div class="sd-effect-actions">
 		<a
 			class="effect-control"
 			data-action="toggle"
@@ -35,15 +35,13 @@
 					class="fas fa-circle-check"
 					style="color:var(--primary);"
 				{{/if}}
-				class="fas fa-edit"
 			></i>
-
 		</a>
 
 		<a
 			class="effect-control"
 			data-action="toggle-situational"
-			data-tooltip="{{localize "SHADOWDARK.sheet.general.active_effects.toggle_situational.tooltip"}}"
+			data-tooltip="{{localize 'SHADOWDARK.sheet.general.active_effects.toggle_situational.tooltip'}}"
 		>
 			{{#if effect.isSituational}}
 				<i

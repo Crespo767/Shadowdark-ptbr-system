@@ -1,23 +1,25 @@
 <!-- Boons -->
-<div>
-	{{#> ui/sd-hideable-section
-		sectionId=""
-		sectionTitle=(localize "SHADOWDARK.sheet.player.boons.label")
-	}}
-		<ol class="SD-list">
-			<li class="header">
-				<div class="item-name">
-					<a
-						class="fa-solid fa-square-plus"
-						data-action="create-boon"
-						style="margin:0px 8px 0px 4px"
-					></a>
+<div class="SD-box sd-section-box sd-boons-box">
+	<div class="header">
+		<label>{{localize "SHADOWDARK.sheet.player.boons.label"}}</label>
+		{{#if owner}}
+			<a
+				class="fa-solid fa-square-plus sd-section-action"
+				data-action="create-boon"
+				data-tooltip="{{localize 'SHADOWDARK.sheet.general.item_create.tooltip' type=(localize 'SHADOWDARK.sheet.player.boon.label')}}"
+			></a>
+		{{/if}}
+	</div>
+	<div class="content">
+		<ol class="sd-boons-list">
+			<li class="sd-boons-header">
+				<div class="sd-boon-head-name">
 					{{localize "SHADOWDARK.sheet.player.boon.label"}}
 				</div>
-				<div class="flex-100-px">
+				<div class="sd-boon-col">
 					{{localize "SHADOWDARK.boon.type.label"}}
 				</div>
-				<div class="flex-100-px">
+				<div class="sd-boon-col">
 					{{localize "SHADOWDARK.talent.level_gained"}}
 				</div>
 			</li>
@@ -29,12 +31,14 @@
 						data-item-id="{{boon._id}}"
 						data-uuid="Actor.{{../../actor._id}}.Item.{{boon._id}}"
 					>
-						<div
-							class="item-image"
-							style="background-image: url({{boon.img}})"
+						<a
+							class="sd-boon-icon"
+							data-action="item-chat"
+							data-item-id="{{boon._id}}"
+							style="background-image: url('{{boon.img}}')"
 						>
-							<i class="fas fa-comment fa-lg"></i>
-						</div>
+							<i class="fas fa-comment"></i>
+						</a>
 
 						<a
 							class="item-name"
@@ -43,18 +47,20 @@
 							{{boon.name}}
 						</a>
 
-						<div class="flex-100-px">
+						<div class="sd-boon-col">
 							{{boonType.label}}
 						</div>
 
-						<div class="flex-100-px">
+						<div class="sd-boon-col">
 							{{#ifCond boon.system.level ">" 0}}
 								{{boon.system.level}}
+							{{else}}
+								—
 							{{/ifCond}}
 						</div>
 					</li>
 				{{/each}}
 			{{/each}}
 		</ol>
-	{{/ui/sd-hideable-section}}
+	</div>
 </div>

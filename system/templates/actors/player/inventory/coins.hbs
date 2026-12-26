@@ -1,33 +1,32 @@
-<div class="SD-box">
+<div class="SD-box sd-section-box sd-inv-side-box sd-coins-box">
 	<div class="header">
 		<label>{{localize 'SHADOWDARK.inventory.coins'}}</label>
-		<span></span>
 	</div>
 	<div class="content">
-		<div class="SD-grid center centered">
+		<div class="sd-coins-grid">
 			{{numberInput
 				actor.system.coins.gp
 				name="system.coins.gp"
-				class="coin-value"
+				class="coin-value sd-coin-input"
 				placeholder="0"
 			}}
-			<h3>{{localize 'SHADOWDARK.coins.gp'}}</h3>
+			<span class="sd-coin-label">{{localize 'SHADOWDARK.coins.gp'}}</span>
 
 			{{numberInput
 				actor.system.coins.sp
 				name="system.coins.sp"
-				class="coin-value"
+				class="coin-value sd-coin-input"
 				placeholder="0"
 			}}
-			<h3>{{localize 'SHADOWDARK.coins.sp'}}</h3>
+			<span class="sd-coin-label">{{localize 'SHADOWDARK.coins.sp'}}</span>
 
 			{{numberInput
 				actor.system.coins.cp
 				name="system.coins.cp"
-				class="coin-value"
+				class="coin-value sd-coin-input"
 				placeholder="0"
 			}}
-			<h3>{{localize 'SHADOWDARK.coins.cp'}}</h3>
+			<span class="sd-coin-label">{{localize 'SHADOWDARK.coins.cp'}}</span>
 		</div>
 	</div>
 </div>

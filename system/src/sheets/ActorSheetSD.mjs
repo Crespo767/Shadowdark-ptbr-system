@@ -65,6 +65,10 @@ export default class ActorSheetSD extends foundry.appv1.sheets.ActorSheet {
 			event => this._onItemSelection(event)
 		);
 
+		html.find("[data-action='item-chat']").click(
+			event => this._onItemChatClick(event)
+		);
+
 		html.find("[data-action='show-details']").click(
 			event => shadowdark.utils.toggleItemDetails(event.currentTarget)
 		);
@@ -282,6 +286,19 @@ export default class ActorSheetSD extends foundry.appv1.sheets.ActorSheet {
 				default: "Yes",
 			}).render(true);
 		});
+	}
+
+	async _onItemChatClick(event) {
+		event.preventDefault();
+		const el = event.target.closest("[data-item-id]");
+		if (el?.dataset?.spellId) {
+			shadowdark.chat.showItemCard(el.dataset.spellId);
+		}
+		else {
+			const item = this.actor.getEmbeddedDocument("Item", el?.dataset?.itemId);
+			if (!item) return;
+			shadowdark.chat.showItemCard(item.uuid);
+		}
 	}
 
 	_onItemSelection(event) {
