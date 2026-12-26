@@ -157,20 +157,13 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Cabeçalho Editorial Compacto, Trava de Subida de Nível e Voltar Nível`;
+  const releaseTitle = `${tag} — Campo de Nome Transparente no Cabeçalho Editorial`;
   const releaseBody = [
-    `## Novidades e Correções (\`${tag}\`)`,
+    `## Correções (\`${tag}\`)`,
     '',
     '- **Cabeçalho Clara Editorial (Fichas de Jogador e NPC):**',
-    '  - Novo cabeçalho minimalista e compacto sobre o fundo de pergaminho, com retrato `48×48` com borda preta, nome editável alinhado à esquerda e linha divisória preta de `2px`.',
-    '  - Subtítulo discreto (`11px`, peso normal, sem caixa alta) exibindo `Ancestralidade · Classe · Nível X` no Jogador e `Nível X · Alinhamento` no NPC.',
-    '- **Modal Subindo de Nível (`LevelUpSD.mjs` e `level-up.hbs`):**',
-    '  - Corrigida a corrida de renderização para que o botão **Rolar Talento** / **Rolar Dádiva** desapareça imediatamente após confirmar o talento.',
-    '  - O botão **SUBIR DE NÍVEL!** agora permanece bloqueado (`disabled`) até que todas as etapas obrigatórias (PV, Talento/Dádiva e Magias) sejam concluídas.',
-    '  - Registro automático de histórico por nível (`levelHistory`) para reversão exata de PV, XP e itens criados.',
-    '- **Novo Modal Voltar Nível (`LevelDownDialogSD.mjs` e `level-down.hbs`):**',
-    '  - Clique com o botão direito no campo **Nível** da ficha de Jogador para reverter para qualquer nível inferior (`0` até `nível atual - 1`).',
-    '  - Exibe prévia da alteração de PV máximo base e lista dos itens que serão removidos, com suporte tanto ao histórico exato quanto ao fallback legado (talentos com nível superior e magias excedentes por grau).',
+    '  - Removido o fundo cinza (`--input-background-color` / `background`), bordas, sombra, `margin` e `padding` padrão do Foundry v13 no campo de nome do cabeçalho.',
+    '  - O texto agora fica diretamente sobre o fundo de pergaminho da ficha (incluindo nos estados `:hover` e `:focus`, mantendo apenas uma linha inferior sutil).',
   ].join('\n');
 
   let release;

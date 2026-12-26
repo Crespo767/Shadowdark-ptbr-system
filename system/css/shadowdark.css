@@ -3505,16 +3505,25 @@ body.theme-light .import-errors {
   color: #111111;
   text-align: left;
 }
-.shadowdark.sheet.player .SD-title input,
-.shadowdark.sheet.npc .SD-title input {
+.shadowdark.sheet.player .SD-header .SD-title input,
+.shadowdark.sheet.player .SD-header .SD-title input[type="text"],
+.shadowdark.sheet.npc .SD-header .SD-title input,
+.shadowdark.sheet.npc .SD-header .SD-title input[type="text"] {
+  --input-background-color: transparent;
+  --input-border-color: transparent;
+  --input-focus-outline-color: transparent;
   width: 100%;
   height: auto;
   min-height: 26px;
-  padding: 0 0 1px 0;
-  background: transparent;
-  border: none;
-  border-bottom: 1px solid transparent;
-  border-radius: 0;
+  padding: 0 0 1px 0 !important;
+  margin: 0;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid transparent !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
   font-family: inherit;
   font-size: inherit;
   font-weight: 700;
@@ -3523,21 +3532,28 @@ body.theme-light .import-errors {
   text-align: left;
   color: #111111;
   text-overflow: ellipsis;
-  transition: border-color 120ms ease, background-color 120ms ease;
+  transition: border-color 120ms ease;
 }
-.shadowdark.sheet.player .SD-title input:hover,
-.shadowdark.sheet.npc .SD-title input:hover {
-  border-bottom-color: rgba(0, 0, 0, 0.25);
+.shadowdark.sheet.player .SD-header .SD-title input:hover,
+.shadowdark.sheet.player .SD-header .SD-title input[type="text"]:hover,
+.shadowdark.sheet.npc .SD-header .SD-title input:hover,
+.shadowdark.sheet.npc .SD-header .SD-title input[type="text"]:hover {
+  border-bottom-color: rgba(0, 0, 0, 0.25) !important;
+  background: transparent !important;
 }
-.shadowdark.sheet.player .SD-title input:focus,
-.shadowdark.sheet.npc .SD-title input:focus {
-  outline: none;
-  box-shadow: none;
-  border-bottom-color: #000000;
-  background-color: rgba(255, 255, 255, 0.35);
+.shadowdark.sheet.player .SD-header .SD-title input:focus,
+.shadowdark.sheet.player .SD-header .SD-title input[type="text"]:focus,
+.shadowdark.sheet.npc .SD-header .SD-title input:focus,
+.shadowdark.sheet.npc .SD-header .SD-title input[type="text"]:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border-bottom-color: #000000 !important;
+  background: transparent !important;
 }
-.shadowdark.sheet.player .SD-title input::placeholder,
-.shadowdark.sheet.npc .SD-title input::placeholder {
+.shadowdark.sheet.player .SD-header .SD-title input::placeholder,
+.shadowdark.sheet.player .SD-header .SD-title input[type="text"]::placeholder,
+.shadowdark.sheet.npc .SD-header .SD-title input::placeholder,
+.shadowdark.sheet.npc .SD-header .SD-title input[type="text"]::placeholder {
   color: rgba(17, 17, 17, 0.4);
 }
 .shadowdark.sheet.player .sd-header-subtitle,
