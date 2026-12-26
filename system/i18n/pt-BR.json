@@ -353,6 +353,7 @@
   "SHADOWDARK.dialog.spell_choice.heading": "Magias — Nível {tier}",
   "SHADOWDARK.dialog.spell_choice.hint": "Escolha 1 magia para adicionar:",
   "SHADOWDARK.dialog.spell_choice.known": "Conhecida",
+  "SHADOWDARK.dialog.spell_choice.no_results": "Nenhuma magia encontrada para a busca.",
   "SHADOWDARK.dialog.spell_choice.search_placeholder": "Buscar magia...",
   "SHADOWDARK.dialog.spell_choice.title": "Escolher Magia",
   "SHADOWDARK.dialog.talent_result.title_boon": "Dádiva Obtida",

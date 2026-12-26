@@ -9,7 +9,12 @@ export default function registerHandlebarsHelpers() {
 	});
 
 	Handlebars.registerHelper("addEmptySlots", (objects, max) => {
-		const newOjects = objects.map(a => ({...a}));
+		const newOjects = objects.map(a => ({
+			...a,
+			uuid: a.uuid,
+			name: a.name,
+			img: a.img,
+		}));
 		for (let j = 0; j < max - objects.length; j++) {
 			newOjects.push(null);
 		}

@@ -57,6 +57,19 @@ export default class ActiveEffectsSD {
 				},
 			},
 			close: () => false,
+			render: html => {
+				const appEl = html?.[0]?.closest?.(".app");
+				const appId = appEl?.dataset?.appid;
+				const win = appId ? ui.windows?.[appId] : null;
+				setTimeout(() => {
+					win?.bringToTop?.();
+					if (appEl) {
+						const maxZ = Array.from(document.querySelectorAll(".app, .application"))
+							.reduce((m, el) => Math.max(m, parseInt(getComputedStyle(el).zIndex, 10) || 0), 100);
+						appEl.style.zIndex = String(maxZ + 2);
+					}
+				}, 0);
+			},
 		};
 
 		const result = await Dialog.wait(data);

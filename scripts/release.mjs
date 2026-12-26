@@ -157,12 +157,17 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Ícone à Esquerda e Remover à Direita em Magias e Talentos`;
+  const releaseTitle = `${tag} — Correções da Auditoria de Level-Up (Talentos, Magias e Resultado 12)`;
   const releaseBody = [
-    `## Melhorias (\`${tag}\`)`,
+    `## Correções (\`${tag}\`)`,
     '',
-    '- **Modal Subindo de Nível (`spells.hbs` e `talents.hbs`):**',
-    '  - Slots preenchidos de **Magias** e **Talentos** agora exibem **`[Ícone 22×22] Nome [✕]`**: ícone real do item à esquerda, nome clicável limpo no centro (sem o pill cinza padrão do Foundry e sem ícone duplicado) e botão de remover (`fa-times`) à direita.',
+    '- **Resultado `12` (`Distribuir entre Atributos`):** detecta corretamente o texto achatado do Foundry (`"ou +2 pontos para distribuir entre atributos"`) ativando `pickRule = "one-or-two-plus1"` (1 talento normal ou 2 bônus `+1` diferentes).',
+    '- **`TALENTOS` ao cancelar ou remover:** `_resetTalentRollFlags()` restaura o botão **Rolar Talento** / **Rolar Dádiva** ao fechar o modal pelo `X`, cancelar *Parâmetros do Efeito* ou remover o talento do slot (`✕`).',
+    '- **Link da magia no slot (`data-uuid`):** `addEmptySlots` agora preserva `uuid`, `name` e `img` dos getters de `ItemSD`.',
+    '- **`Parâmetros do Efeito` atrás do Level-Up:** `ActiveEffectsSD.askEffectInput` traz o diálogo automaticamente para a frente (`bringToTop()` + `z-index`).',
+    '- **Overflow de nomes longos em Magias:** `minmax(0, 1fr)` e `min-width: 0; overflow: hidden;` em `fieldset.sd-lu-dropzone` impedem que nomes longos empurrem o botão `✕` para fora do modal.',
+    '- **Janela única de `Subindo de nível`:** `_openLevelUp()` reutiliza e foca a janela existente para o mesmo ator.',
+    '- **Acessibilidade e texto:** removido `aria-disabled="true"` do cartão único em `talent-result.hbs`, limpeza de `@UUID[...]` e espaços após tags HTML nas descrições, e mensagem própria `"Nenhuma magia encontrada para a busca."` na busca sem resultados.',
   ].join('\n');
 
   let release;

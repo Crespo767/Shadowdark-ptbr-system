@@ -289,9 +289,25 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 			isBoon,
 		});
 
-		for (const item of (selectedItems ?? [])) {
-			await this._onDropTalent(item);
+		if (selectedItems === null) {
+			return { cancelled: true, addedCount: 0, hasOptions: true };
 		}
+
+		let addedCount = 0;
+		for (const item of selectedItems) {
+			const added = await this._onDropTalent(item);
+			if (added) addedCount += 1;
+		}
+		return {
+			cancelled: false,
+			addedCount,
+			hasOptions: selectedItems.length > 0,
+		};
+	}
+
+	_resetTalentRollFlags() {
+		this.data.rolls.talent = false;
+		this.data.rolls.boon = false;
 	}
 
 	async _onRollBoon() {
@@ -310,7 +326,11 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 			this.data.rolls.boon = true;
 			this.render();
 
-			await this._drawAndPromptTalent(this.data.boonTable, { isBoon: true });
+			const outcome = await this._drawAndPromptTalent(this.data.boonTable, { isBoon: true });
+			if ((outcome.cancelled || (outcome.hasOptions && outcome.addedCount === 0))
+				&& this.data.talents.length === 0) {
+				this._resetTalentRollFlags();
+			}
 		}
 		finally {
 			this._rollingTalent = false;
@@ -334,7 +354,12 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 			this.data.rolls.talent = true;
 			this.render();
 
-			await this._drawAndPromptTalent(this.data.talentTable);
+			const outcome = await this._drawAndPromptTalent(this.data.talentTable);
+			if ((outcome.cancelled || (outcome.hasOptions && outcome.addedCount === 0))
+				&& this.data.talents.length === 0) {
+				this._resetTalentRollFlags();
+				return;
+			}
 
 			// Humans get extra talent at level 1 with the ambitious talent
 			if (this.data.targetLevel === 1) {
@@ -359,19 +384,23 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 	}
 
 	async _onDropTalent(talentItem) {
-		if (this.data.talentGained) {
+		if (!this.data.talentGained || !talentItem) return false;
 
-			// checks for effects on talent and prompts if needed
-			let talentObj = await shadowdark.effects.createItemWithEffect(talentItem);
-			talentObj.system.level = this.data.targetLevel;
-			talentObj.uuid = talentItem.uuid;
-			this.data.talents.push(talentObj);
-			this.render();
-		}
+		// checks for effects on talent and prompts if needed
+		let talentObj = await shadowdark.effects.createItemWithEffect(talentItem);
+		if (!talentObj || !talentObj.system) return false;
+		talentObj.system.level = this.data.targetLevel;
+		talentObj.uuid = talentItem.uuid;
+		this.data.talents.push(talentObj);
+		this.render();
+		return true;
 	}
 
 	_onDeleteTalent(event) {
 		this.data.talents.splice(event.currentTarget.dataset.index, 1);
+		if (this.data.talents.length === 0) {
+			this._resetTalentRollFlags();
+		}
 		this.render();
 	}
 

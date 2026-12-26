@@ -595,9 +595,12 @@ section.effect-panel .effect-item .effect-info .tags .talent {
 }
 .level-up .sd-lu-spell-row {
   display: grid;
-  grid-template-columns: 68px 1fr;
+  grid-template-columns: 68px minmax(0, 1fr);
   column-gap: 8px;
   align-items: center;
+}
+.level-up .sd-lu-spell-row > * {
+  min-width: 0;
 }
 .level-up .sd-lu-spell-row + .sd-lu-spell-row {
   margin-top: 6px;
@@ -619,6 +622,11 @@ section.effect-panel .effect-item .effect-info .tags .talent {
   margin: 0;
   padding: 4px 8px;
   min-height: 34px;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
   border: 1.5px dashed rgba(0, 0, 0, 0.35);
   border-radius: 2px;
   background: rgba(255, 255, 255, 0.35);

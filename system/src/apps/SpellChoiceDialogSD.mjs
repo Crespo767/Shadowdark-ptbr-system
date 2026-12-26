@@ -73,9 +73,16 @@ export default class SpellChoiceDialogSD extends foundry.applications.api.Handle
 			.sort((a, b) => String(a.name ?? "").localeCompare(String(b.name ?? ""), "pt-BR"))
 			.map(spell => {
 				const descHtml = spell.system?.description ?? "";
-				const description = shadowdark.utils?.removeHTML
-					? shadowdark.utils.removeHTML(descHtml).trim()
-					: descHtml;
+				let description = String(descHtml)
+					.replace(/<\/(p|div|li|h[1-6])>/gi, " ")
+					.replace(/<br\s*\/?>/gi, " ")
+					.replace(/@UUID\[[^\]]+\]\{([^}]+)\}/gi, "$1")
+					.replace(/@UUID\[[^\]]+\]/gi, "");
+				description = (shadowdark.utils?.removeHTML
+					? shadowdark.utils.removeHTML(description)
+					: description.replace(/<[^>]+>/g, " "))
+					.replace(/\s+/g, " ")
+					.trim();
 				const known = knownUuids.has(spell.uuid)
 					|| knownNames.has(String(spell.name ?? "").trim().toLowerCase());
 				return {
@@ -114,6 +121,7 @@ export default class SpellChoiceDialogSD extends foundry.applications.api.Handle
 		context.hint = game.i18n.localize("SHADOWDARK.dialog.spell_choice.hint");
 		context.searchPlaceholder = game.i18n.localize("SHADOWDARK.dialog.spell_choice.search_placeholder");
 		context.emptyMessage = game.i18n.localize("SHADOWDARK.dialog.spell_choice.empty");
+		context.noResultsMessage = game.i18n.localize("SHADOWDARK.dialog.spell_choice.no_results");
 		context.knownLabel = game.i18n.localize("SHADOWDARK.dialog.spell_choice.known");
 		context.canContinue = Boolean(this.selectedUuid);
 
@@ -155,7 +163,15 @@ export default class SpellChoiceDialogSD extends foundry.applications.api.Handle
 		});
 		const emptyEl = this.element.querySelector(".sd-spell-empty");
 		if (emptyEl) {
-			emptyEl.style.display = visibleCount === 0 ? "" : "none";
+			if (visibleCount === 0) {
+				emptyEl.textContent = term
+					? game.i18n.localize("SHADOWDARK.dialog.spell_choice.no_results")
+					: game.i18n.localize("SHADOWDARK.dialog.spell_choice.empty");
+				emptyEl.style.display = "";
+			}
+			else {
+				emptyEl.style.display = "none";
+			}
 		}
 	}
 

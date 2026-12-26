@@ -177,7 +177,7 @@ export default class PlayerSheetSD extends ActorSheetSD {
 
 		if (this.actor.getFlag("shadowdark-ptbr-system", "showLevelUp")) {
 			this.actor.setFlag("shadowdark-ptbr-system", "showLevelUp", false);
-			new shadowdark.apps.LevelUpSD(this.actor.id).render(true);
+			this._openLevelUp();
 		}
 	}
 
@@ -605,8 +605,21 @@ export default class PlayerSheetSD extends ActorSheetSD {
 			this.close();
 		}
 		else {
-			new shadowdark.apps.LevelUpSD(this.actor._id).render(true);
+			this._openLevelUp();
 		}
+	}
+
+	_openLevelUp() {
+		const actorId = this.actor.id ?? this.actor._id;
+		const existing = Object.values(ui.windows ?? {}).find(
+			w => w instanceof shadowdark.apps.LevelUpSD && w.data?.actor?.id === actorId
+		);
+		if (existing) {
+			existing.bringToTop?.();
+			existing.render(true);
+			return;
+		}
+		new shadowdark.apps.LevelUpSD(actorId).render(true);
 	}
 
 	async _onOpenGemBag(event) {

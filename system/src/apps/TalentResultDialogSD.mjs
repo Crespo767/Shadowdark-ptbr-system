@@ -8,7 +8,23 @@ const IGNORED_CHOICE_TEXTS = [
 ];
 
 const TWO_STATS_TEXT_RE = /(two\s+stats|dois\s+atributos|2\s+atributos|\+1\s+point\s+to\s+two)/i;
+const STAT_DISTRIBUTION_TEXT_RE = /(distribuir\s+entre\s+atributos|distribute\s+to\s+stats|\+2\s+pontos?\s+para\s+distribuir|\+2\s+points?\s+to\s+distribute)/i;
 const PLUS_ONE_STAT_RE = /^\+1\s+(de|to)\s+/i;
+
+function cleanPlainDescription(html) {
+	let text = String(html ?? "")
+		.replace(/<\/(p|div|li|h[1-6])>/gi, " ")
+		.replace(/<br\s*\/?>/gi, " ")
+		.replace(/@UUID\[[^\]]+\]\{([^}]+)\}/gi, "$1")
+		.replace(/@UUID\[[^\]]+\]/gi, "");
+	if (shadowdark.utils?.removeHTML) {
+		text = shadowdark.utils.removeHTML(text);
+	}
+	else {
+		text = text.replace(/<[^>]+>/g, " ");
+	}
+	return text.replace(/\s+/g, " ").trim();
+}
 
 export default class TalentResultDialogSD extends foundry.applications.api.HandlebarsApplicationMixin(
 	foundry.applications.api.ApplicationV2
@@ -121,12 +137,13 @@ export default class TalentResultDialogSD extends foundry.applications.api.Handl
 
 				if (isTextResult) {
 					if (!rawText) continue;
-					const cleanText = shadowdark.utils?.removeHTML
-						? shadowdark.utils.removeHTML(rawText).trim()
-						: rawText;
+					const cleanText = cleanPlainDescription(rawText);
 					if (!cleanText) continue;
 					if (TWO_STATS_TEXT_RE.test(cleanText)) {
 						requiresTwoStats = true;
+					}
+					if (STAT_DISTRIBUTION_TEXT_RE.test(cleanText)) {
+						hasStatDistribution = true;
 					}
 					const isBoilerplate = IGNORED_CHOICE_TEXTS.some(re => re.test(cleanText));
 					if (!isBoilerplate && !textNotes.includes(cleanText)) {
@@ -158,9 +175,7 @@ export default class TalentResultDialogSD extends foundry.applications.api.Handl
 
 				if (doc.documentName === "Item" && !optionsByUuid.has(doc.uuid)) {
 					const descHtml = doc.system?.description ?? "";
-					const description = shadowdark.utils?.removeHTML
-						? shadowdark.utils.removeHTML(descHtml).trim()
-						: descHtml;
+					const description = cleanPlainDescription(descHtml);
 					optionsByUuid.set(doc.uuid, {
 						uuid: doc.uuid,
 						item: doc,
@@ -192,7 +207,7 @@ export default class TalentResultDialogSD extends foundry.applications.api.Handl
 			if (requiresTwoStats && regularCount === 0 && plusOneCount >= 2) {
 				pickRule = "two";
 			}
-			else if ((hasStatDistribution || requiresTwoStats) && plusOneCount > 0 && regularCount > 0) {
+			else if ((hasStatDistribution || requiresTwoStats || plusOneCount >= 2) && plusOneCount > 0 && regularCount > 0) {
 				pickRule = "one-or-two-plus1";
 			}
 			else {
