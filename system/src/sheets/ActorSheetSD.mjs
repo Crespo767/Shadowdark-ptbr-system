@@ -1,6 +1,10 @@
 import * as select from "../apps/CompendiumItemSelectors/_module.mjs";
 
 export default class ActorSheetSD extends foundry.appv1.sheets.ActorSheet {
+	editingHp = false;
+	_hpFocusField = "value";
+	_committingHp = false;
+
 	_hiddenSectionsLut = {
 		activeEffects: true,
 	};
@@ -15,9 +19,47 @@ export default class ActorSheetSD extends foundry.appv1.sheets.ActorSheet {
 			event => this._onRollAbilityCheck(event)
 		);
 
-		html.find("[data-action='roll-hp']").click(
-			event => this._onRollHP(event)
-		);
+		html.find("[data-action='roll-hp']")
+			.click(event => {
+				event.stopPropagation();
+				this._onRollHP(event);
+			})
+			.on("dblclick", event => event.stopPropagation());
+
+		if (this.isEditable) {
+			html.find("[data-action='edit-hp']").on(
+				"dblclick",
+				event => this._onStartEditHp(event)
+			);
+		}
+
+		if (this.editingHp) {
+			const targetInput =
+				html.find(`.sd-hp-box input[data-hp-field='${this._hpFocusField}']`)[0]
+				|| html.find(".sd-hp-box input[data-hp-field='value']")[0];
+			if (targetInput) {
+				targetInput.focus();
+				targetInput.select();
+			}
+
+			html.find(".sd-hp-box input[data-hp-field]").on("keydown", event => {
+				if (event.key === "Enter") {
+					event.preventDefault();
+					this._commitEditHp(html);
+				}
+				else if (event.key === "Escape") {
+					event.preventDefault();
+					this._cancelEditHp();
+				}
+			});
+
+			html.find(".sd-hp-box").on("focusout", event => {
+				if (event.relatedTarget && event.currentTarget.contains(event.relatedTarget)) {
+					return;
+				}
+				this._commitEditHp(html);
+			});
+		}
 
 		html.find(".item-selector").click(
 			event => this._onItemSelection(event)
@@ -63,8 +105,10 @@ export default class ActorSheetSD extends foundry.appv1.sheets.ActorSheet {
 			config: CONFIG.SHADOWDARK,
 			cssClass: this.actor.isOwner ? "editable" : "locked",
 			editable: this.isEditable,
+			editingHp: this.editingHp,
 			hiddenSections: this._hiddenSectionsLut,
 			items: this.actor.items,
+			maxHp: this.actor.system.attributes?.hp?.max ?? 0,
 			owner: this.actor.isOwner,
 			predefinedEffects: await shadowdark.effects.getPredefinedEffectsList(),
 			system: this.actor.system,
@@ -340,6 +384,48 @@ export default class ActorSheetSD extends foundry.appv1.sheets.ActorSheet {
 
 		const [newItem] = await this.actor.createEmbeddedDocuments("Item", [itemData]);
 		newItem.sheet.render(true);
+	}
+
+	_onStartEditHp(event) {
+		if (!this.isEditable || this.editingHp) return;
+		if (event.target.closest("[data-action='roll-hp']")) return;
+		this._hpFocusField = event.target.closest("[data-hp-field]")?.dataset.hpField || "value";
+		this.editingHp = true;
+		this.render();
+	}
+
+	_cancelEditHp() {
+		if (!this.editingHp) return;
+		this.editingHp = false;
+		this.render();
+	}
+
+	async _commitEditHp(html) {
+		if (!this.editingHp || this._committingHp) return;
+		this._committingHp = true;
+		try {
+			const curVal = Number(this.actor.system.attributes?.hp?.value ?? 0);
+			const curMax = Number(this.actor.system.attributes?.hp?.max ?? 0);
+			const valRaw = html.find(".sd-hp-box input[data-hp-field='value']").val();
+			const maxRaw = html.find(".sd-hp-box input[data-hp-field='max']").val();
+			const parsedVal = parseInt(valRaw, 10);
+			const parsedMax = parseInt(maxRaw, 10);
+			const newVal = Number.isNaN(parsedVal) ? curVal : Math.max(0, parsedVal);
+			const newMax = Number.isNaN(parsedMax) ? curMax : Math.max(0, parsedMax);
+			this.editingHp = false;
+			if (newVal !== curVal || newMax !== curMax) {
+				await this.actor.update({
+					"system.attributes.hp.value": newVal,
+					"system.attributes.hp.max": newMax,
+				});
+			}
+			else {
+				this.render();
+			}
+		}
+		finally {
+			this._committingHp = false;
+		}
 	}
 
 	_sortAllItems(context) {

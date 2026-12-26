@@ -999,5 +999,7 @@
   "SHADOWDARK.chat.luck_token.none_available": "Nenhum ponto de sorte disponível",
   "SHADOWDARK.macro.roll": "Rolar",
   "SHADOWDARK.macro.display": "Exibir",
-  "SHADOWDARK.apps.shadowdarkling-importer.error.no_json": "JSON não encontrado na área de transferência"
+  "SHADOWDARK.apps.shadowdarkling-importer.error.no_json": "JSON não encontrado na área de transferência",
+  "SHADOWDARK.sheet.actor.hp_dblclick_tooltip": "Duplo clique para editar PV",
+  "SHADOWDARK.sheet.npc.roll_hp": "Rolar PV"
 }

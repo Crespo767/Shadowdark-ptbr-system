@@ -1,13 +1,14 @@
-<div class="SD-box">
-	<div class="header">
-		<label>{{localize 'SHADOWDARK.sheet.actor.level'}}</label>
-		<span></span>
-	</div>
-	<div class="content centered larger">
-			{{numberInput
-				actor.system.level.value
-				name="system.level.value"
-				placeholder="0"
-			}}
+<div class="SD-box sd-inline-box sd-level-box is-editable">
+	<label class="sd-inline-label">{{localize 'SHADOWDARK.sheet.actor.level'}}:</label>
+	<div class="sd-inline-value">
+		<input
+			type="number"
+			class="sd-inline-input"
+			name="system.level.value"
+			value="{{actor.system.level.value}}"
+			min="0"
+			step="1"
+			placeholder="0"
+		/>
 	</div>
 </div>

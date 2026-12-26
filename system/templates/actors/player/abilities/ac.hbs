@@ -1,9 +1,7 @@
-<div class="SD-box">
-	<div class="header">
-		<label>{{localize 'SHADOWDARK.sheet.actor.ac'}}</label>
-		<span></span>
-	</div>
-	<div class="content centered larger" data-tooltip="{{system.attributes.ac.tooltips}}">
-			{{system.attributes.ac.value}}
-	</div>
+<div
+	class="SD-box sd-ac-box"
+	data-tooltip="{{system.attributes.ac.tooltips}}"
+>
+	<label class="sd-ac-label">{{localize 'SHADOWDARK.sheet.actor.ac'}}:</label>
+	<div class="sd-ac-value">{{system.attributes.ac.value}}</div>
 </div>

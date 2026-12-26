@@ -157,13 +157,16 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Ícone padrão do Foundry em fichas e pulsação mais suave`;
+  const releaseTitle = `${tag} — Polimento Visual das Fichas (Cabeçalho, PV por Duplo Clique, CA, Sorte e Nível)`;
   const releaseBody = [
-    `## Novidades (${tag})`,
+    `## Novidades e Melhorias (\`${tag}\`)`,
     '',
-    '### Interface e Fichas',
-    '- **Ícones padrão de Personagem e NPC:** removidos os tokens customizados (`default-player-token.webp` e `default-npc-token.webp`) em `config.mjs` e `MonsterImporterSD.mjs`; novos atores voltam a usar o ícone padrão do Foundry (`icons/svg/mystery-man.svg`).',
-    '- **Ícone de pausa:** reduzida a velocidade da animação pulsante de `2.4s` para `4s` em `system/css/shadowdark.css`.',
+    'Alterações aplicadas simultaneamente nas fichas de **Jogador** e de **NPC**:',
+    '',
+    '- **Cabeçalho limpo:** removido o texto `ShadowDark` acima do nome, retrato ajustado para `96×96` (`object-fit: cover`) e nome centralizado em `32px` com foco/hover sutis.',
+    '- **Bloco `PV: XX / XX` compacto (`36px`):** removido o botão de lápis; agora a edição é feita dando **duplo clique** no valor (`Tab` alterna entre atual e máximo, `Enter` ou clique fora salva e `Esc` cancela). No NPC, o dado discreto à direita foi mantido para rolar PV sem conflitar com o duplo clique.',
+    '- **Bloco `CA: XX` compacto (`36px`):** alinhado em linha única (`align-self: start`), mantendo tooltip de cálculo na ficha de Jogador e edição direta limpa na ficha de NPC.',
+    '- **Blocos `SORTE:` e `NÍVEL:` compactos (`36px`):** `SORTE:` (checkbox padrão e numérico no modo Pulp) na ficha de Jogador e `NÍVEL:` na ficha de NPC alinhados ao `CA:`, com largura mínima da coluna esquerda ajustada para `minmax(195px, 1fr)`.',
   ].join('\n');
 
   let release;

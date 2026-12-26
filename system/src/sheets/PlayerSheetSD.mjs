@@ -5,7 +5,6 @@ export default class PlayerSheetSD extends ActorSheetSD {
 	constructor(object, options) {
 		super(object, options);
 
-		this.editingHp = false;
 		this.editingStats = false;
 		this.gemBag = new shadowdark.apps.GemBagSD(this.actor);
 	}
@@ -99,10 +98,6 @@ export default class PlayerSheetSD extends ActorSheetSD {
 
 		html.find("[data-action='sell-treasure']").click(
 			event => this._onSellTreasure(event)
-		);
-
-		html.find("[data-action='toggle-edit-hp']").click(
-			event => this._onToggleEditHp(event)
 		);
 
 		html.find("[data-action='toggle-edit-stats']").click(
@@ -217,7 +212,6 @@ export default class PlayerSheetSD extends ActorSheetSD {
 
 		context.usePulpMode = game.settings.get("shadowdark-ptbr-system", "usePulpMode");
 
-		context.editingHp = this.editingHp;
 		context.editingStats = this.editingStats;
 
 		// Update the Gem Bag, but don't render it unless it's already showing
@@ -556,11 +550,6 @@ export default class PlayerSheetSD extends ActorSheetSD {
 				},
 			]);
 		}
-	}
-
-	async _onToggleEditHp(event) {
-		this.editingHp = !this.editingHp;
-		this.render();
 	}
 
 	async _onToggleEditStats(event) {

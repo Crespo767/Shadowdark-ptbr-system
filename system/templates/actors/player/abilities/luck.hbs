@@ -1,22 +1,23 @@
-<div class="SD-box">
-	<div class="header">
-		<label>{{localize 'SHADOWDARK.sheet.player.luck'}}</label>
-		<span></span>
-	</div>
-	<div class="content centered large" style="display:flex">
+<div class="SD-box sd-inline-box sd-luck-box{{#if usePulpMode}} is-editable{{/if}}">
+	<label class="sd-inline-label">{{localize 'SHADOWDARK.sheet.player.luck'}}:</label>
+	<div class="sd-inline-value">
 		{{#if usePulpMode}}
-			{{numberInput
-				actor.system.luck.remaining
+			<input
+				type="number"
+				class="sd-inline-input"
 				name="system.luck.remaining"
+				value="{{actor.system.luck.remaining}}"
+				min="0"
+				step="1"
 				placeholder="0"
-				min=0
-			}}
+			/>
 		{{else}}
 			<input
 				type="checkbox"
+				class="sd-luck-checkbox"
 				name="system.luck.available"
 				{{checked actor.system.luck.available}}
-			>
+			/>
 		{{/if}}
 	</div>
 </div>

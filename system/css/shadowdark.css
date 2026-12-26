@@ -1068,6 +1068,159 @@ body.theme-light .import-errors {
 .shadowdark .SD-box .content {
   padding: 5px;
 }
+.shadowdark .SD-box.sd-hp-box {
+  display: flex;
+  align-items: stretch;
+  grid-template-rows: none;
+  min-height: 36px;
+  user-select: none;
+}
+.shadowdark .SD-box.sd-hp-box.is-editable:not(.is-editing):hover .sd-hp-values {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.shadowdark .SD-box.sd-hp-box .sd-hp-label {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  padding: 0 8px;
+  background: black;
+  color: white;
+  font-family: var(--font-display);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.shadowdark .SD-box.sd-hp-box .sd-hp-values {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 2px 6px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  transition: background-color 120ms ease;
+}
+.shadowdark .SD-box.sd-hp-box.is-editable .sd-hp-values {
+  cursor: pointer;
+}
+.shadowdark .SD-box.sd-hp-box .sd-hp-num {
+  padding: 1px 2px;
+}
+.shadowdark .SD-box.sd-hp-box .sd-hp-sep {
+  opacity: 0.75;
+}
+.shadowdark .SD-box.sd-hp-box .sd-hp-input {
+  width: 42px;
+  height: 26px;
+  padding: 0 2px;
+  margin: 0;
+  text-align: center;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  color: black;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #222;
+  border-radius: 2px;
+  -moz-appearance: textfield;
+}
+.shadowdark .SD-box.sd-hp-box .sd-hp-input::-webkit-outer-spin-button,
+.shadowdark .SD-box.sd-hp-box .sd-hp-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.shadowdark .SD-box.sd-hp-box .sd-hp-roll {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  padding: 0 8px;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+}
+.shadowdark .SD-box.sd-hp-box .sd-hp-roll:hover {
+  color: black;
+}
+.shadowdark .SD-box.sd-ac-box,
+.shadowdark .SD-box.sd-inline-box {
+  display: flex;
+  align-items: stretch;
+  align-self: start;
+  grid-template-rows: none;
+  height: 36px;
+  min-height: 36px;
+}
+.shadowdark .SD-box.sd-ac-box .sd-ac-label,
+.shadowdark .SD-box.sd-inline-box .sd-inline-label {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  padding: 0 6px;
+  background: black;
+  color: white;
+  font-family: var(--font-display);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-ac-box .sd-ac-value,
+.shadowdark .SD-box.sd-inline-box .sd-inline-value {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 4px;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.shadowdark .SD-box.sd-ac-box.is-editable:hover .sd-ac-value,
+.shadowdark .SD-box.sd-inline-box.is-editable:hover .sd-inline-value {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.shadowdark .SD-box.sd-ac-box .sd-ac-input,
+.shadowdark .SD-box.sd-inline-box .sd-inline-input {
+  width: 100%;
+  height: 26px;
+  padding: 0 2px;
+  margin: 0;
+  text-align: center;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 600;
+  color: black;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  -moz-appearance: textfield;
+}
+.shadowdark .SD-box.sd-ac-box .sd-ac-input:focus,
+.shadowdark .SD-box.sd-inline-box .sd-inline-input:focus {
+  outline: none;
+  box-shadow: none;
+  background: rgba(255, 255, 255, 0.85);
+  border-color: #222;
+}
+.shadowdark .SD-box.sd-ac-box .sd-ac-input::-webkit-outer-spin-button,
+.shadowdark .SD-box.sd-ac-box .sd-ac-input::-webkit-inner-spin-button,
+.shadowdark .SD-box.sd-inline-box .sd-inline-input::-webkit-outer-spin-button,
+.shadowdark .SD-box.sd-inline-box .sd-inline-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.shadowdark .SD-box.sd-inline-box .sd-luck-checkbox {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: black;
+}
 .shadowdark .SD-banner {
   font-family: "Montserrat-SemiBold";
   font-size: 16px;
@@ -1506,7 +1659,7 @@ body.theme-light .import-errors {
 
 .shadowdark.sheet.player .abilities-grid {
   display: grid;
-  grid-template-columns: minmax(165px, 1fr) 2.5fr;
+  grid-template-columns: minmax(195px, 1fr) 2.5fr;
   column-gap: 8px;
   align-items: start;
 }
@@ -1557,7 +1710,7 @@ body.theme-light .import-errors {
 
 .shadowdark.sheet.npc .abilities-grid {
   display: grid;
-  grid-template-columns: minmax(175px, 1fr) 3fr;
+  grid-template-columns: minmax(195px, 1fr) 3fr;
   column-gap: 8px;
   align-items: start;
 }
@@ -1649,9 +1802,66 @@ body.theme-light .import-errors {
 .shadowdark.sheet.npc .effect-image i {
   cursor: pointer;
 }
+.shadowdark.sheet.player .SD-header,
+.shadowdark.sheet.npc .SD-header {
+  padding: 6px 14px 6px 6px;
+  column-gap: 12px;
+  align-items: center;
+}
 .shadowdark.sheet.player .portrait,
 .shadowdark.sheet.npc .portrait {
-  grid-row: span 2;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  display: block;
+  border: none;
+}
+.shadowdark.sheet.player .SD-title,
+.shadowdark.sheet.npc .SD-title {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-header);
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  color: white;
+}
+.shadowdark.sheet.player .SD-title input,
+.shadowdark.sheet.npc .SD-title input {
+  width: 100%;
+  height: auto;
+  min-height: 48px;
+  padding: 4px 10px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid transparent;
+  border-radius: 0;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  line-height: inherit;
+  letter-spacing: inherit;
+  text-align: center;
+  color: white;
+  text-overflow: ellipsis;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+.shadowdark.sheet.player .SD-title input:hover,
+.shadowdark.sheet.npc .SD-title input:hover {
+  border-bottom-color: rgba(255, 255, 255, 0.3);
+}
+.shadowdark.sheet.player .SD-title input:focus,
+.shadowdark.sheet.npc .SD-title input:focus {
+  outline: none;
+  box-shadow: none;
+  border-bottom-color: rgba(255, 255, 255, 0.85);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+.shadowdark.sheet.player .SD-title input::placeholder,
+.shadowdark.sheet.npc .SD-title input::placeholder {
+  color: rgba(255, 255, 255, 0.45);
 }
 .shadowdark.sheet.player .rollable i,
 .shadowdark.sheet.npc .rollable i {
@@ -1661,18 +1871,6 @@ body.theme-light .import-errors {
 .shadowdark.sheet.player .rollable:hover i,
 .shadowdark.sheet.npc .rollable:hover i {
   visibility: visible;
-}
-.shadowdark.sheet.player .shadowdark-logo,
-.shadowdark.sheet.npc .shadowdark-logo {
-  font-family: var(--font-header);
-  font-size: 1.75rem;
-  color: white;
-  text-align: center;
-}
-.shadowdark.sheet.player .shadowdark-logo span,
-.shadowdark.sheet.npc .shadowdark-logo span {
-  border-bottom: solid 1px white;
-  padding: 0px 10px 0px 10px;
 }
 .shadowdark.sheet.player .uuid-link,
 .shadowdark.sheet.npc .uuid-link {

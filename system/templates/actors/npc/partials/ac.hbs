@@ -1,13 +1,14 @@
-<div class="SD-box">
-	<div class="header">
-		<label>{{localize 'SHADOWDARK.sheet.actor.ac'}}</label>
-		<span></span>
-	</div>
-	<div class="content centered larger">
-			{{numberInput
-				actor.system.attributes.ac.value
-				name="system.attributes.ac.value"
-				placeholder="0"
-			}}
+<div class="SD-box sd-ac-box is-editable">
+	<label class="sd-ac-label">{{localize 'SHADOWDARK.sheet.actor.ac'}}:</label>
+	<div class="sd-ac-value">
+		<input
+			type="number"
+			class="sd-ac-input"
+			name="system.attributes.ac.value"
+			value="{{actor.system.attributes.ac.value}}"
+			min="0"
+			step="1"
+			placeholder="0"
+		/>
 	</div>
 </div>
