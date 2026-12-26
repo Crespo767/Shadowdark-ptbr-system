@@ -636,24 +636,53 @@ section.effect-panel .effect-item .effect-info .tags .talent {
 .level-up .sd-lu-item-row {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   min-width: 0;
   white-space: nowrap;
 }
+.level-up .sd-lu-item-img {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  object-fit: cover;
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  border-radius: 2px;
+  background: #111111;
+  display: block;
+}
+.level-up .sd-lu-item-row .content-link.sd-lu-item-link {
+  flex: 1 1 auto;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-family: "Montserrat-SemiBold", sans-serif;
+  font-size: 13px;
+  color: #111111;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-decoration: none;
+  line-height: 1.3;
+}
+.level-up .sd-lu-item-row .content-link.sd-lu-item-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-shadow: none;
+}
+.level-up .sd-lu-item-row .content-link.sd-lu-item-link i {
+  display: none;
+}
 .level-up .sd-lu-item-row .remove-item {
   flex: 0 0 auto;
+  margin-left: auto;
   color: #7f1d1d;
   font-size: 13px;
+  padding: 2px 4px;
   cursor: pointer;
 }
 .level-up .sd-lu-item-row .remove-item:hover {
   color: #b91c1c;
-}
-.level-up .sd-lu-item-row .content-link {
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  line-height: 1.4;
 }
 .level-up .talents {
   overflow: hidden;

@@ -23,20 +23,25 @@
 								{{#if this}}
 									<fieldset class="items sd-lu-dropzone">
 										<div class="sd-lu-item-row">
+											<img
+												class="sd-lu-item-img"
+												src="{{this.img}}"
+												alt="{{this.name}}"
+											/>
 											<a
-												class="remove-item fas fa-delete-right"
-												data-action="delete-spell"
-												data-index="{{@index}}"
-												data-tier="{{@../key}}"
-											></a>
-											<a
-												class="content-link"
+												class="content-link sd-lu-item-link"
 												data-link
 												data-tooltip="{{this.name}}"
 												data-uuid="{{this.uuid}}"
 											>
 												{{this.name}}
 											</a>
+											<a
+												class="remove-item fas fa-times"
+												data-action="delete-spell"
+												data-index="{{@index}}"
+												data-tier="{{@../key}}"
+											></a>
 										</div>
 									</fieldset>
 								{{/if}}

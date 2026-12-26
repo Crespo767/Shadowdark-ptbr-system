@@ -47,19 +47,24 @@
 					{{/unless}}
 					{{#each talents}}
 						<div class="sd-lu-item-row">
+							<img
+								class="sd-lu-item-img"
+								src="{{this.img}}"
+								alt="{{this.name}}"
+							/>
 							<a
-								class="remove-item fas fa-delete-right"
-								data-action="delete-talent"
-								data-index="{{@index}}"
-							></a>
-							<a
-								class="content-link"
+								class="content-link sd-lu-item-link"
 								data-link
 								data-tooltip="{{this.name}}"
 								data-uuid="{{this.uuid}}"
 							>
 								{{this.name}}
 							</a>
+							<a
+								class="remove-item fas fa-times"
+								data-action="delete-talent"
+								data-index="{{@index}}"
+							></a>
 						</div>
 					{{/each}}
 				</fieldset>

@@ -157,13 +157,12 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Correção ao Abrir Detalhes (Ícone / "Ver mais") em Magias e Talentos`;
+  const releaseTitle = `${tag} — Ícone à Esquerda e Remover à Direita em Magias e Talentos`;
   const releaseBody = [
-    `## Correções (\`${tag}\`)`,
+    `## Melhorias (\`${tag}\`)`,
     '',
-    '- **Modais Escolher Magia e Talento Obtido (`SpellChoiceDialogSD` e `TalentResultDialogSD`):**',
-    '  - Corrigida a resolução de documentos quando `classSpellBook()` retorna objetos de índice planos (sem `.sheet`): o clique no **ícone** ou em **`Ver mais`** agora busca o documento real via `await fromUuid(uuid)` antes de chamar `.sheet.render(true)`.',
-    '  - Ao confirmar uma magia com **Continuar**, o documento completo também é garantido via `fromUuid(chosen.uuid)` caso `toObject` não esteja presente no objeto de índice.',
+    '- **Modal Subindo de Nível (`spells.hbs` e `talents.hbs`):**',
+    '  - Slots preenchidos de **Magias** e **Talentos** agora exibem **`[Ícone 22×22] Nome [✕]`**: ícone real do item à esquerda, nome clicável limpo no centro (sem o pill cinza padrão do Foundry e sem ícone duplicado) e botão de remover (`fa-times`) à direita.',
   ].join('\n');
 
   let release;
