@@ -157,13 +157,18 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Aba Detalhes Compacta e Alinhada (Jogador e NPC)`;
+  const releaseTitle = `${tag} — Nível Clicável (0→10) e Correções na Automação de Level-Up`;
   const releaseBody = [
     `## Novidades e Melhorias (\`${tag}\`)`,
     '',
-    '- **Aba Detalhes em formato compacto `36px` (Jogador):** `NÍVEL:`, `TÍTULO:`, `CLASSE:`, `XP:`, `ANCESTRALIDADE:`, `ANTECEDENTE:`, `RENOME:`, `ALINHAMENTO:` e `DIVINDADE:` padronizados no formato horizontal `LABEL: valor`, com proporções ajustadas e espaçamento uniforme de `8px`.',
-    '- **Idiomas e Patrono centralizados (Jogador):** `IDIOMAS` (e `PATRONO`) no padrão `.sd-section-box` com barra preta centralizada, tags centralizadas e botão de edição fixado à direita.',
-    '- **Paridade na ficha de NPC:** `ALINHAMENTO:` convertido para o mesmo bloco compacto `36px` na aba Habilidades do NPC.',
+    '- **Nível sempre visível e clicável (sem seta):** `NÍVEL:` exibe o número (`0`, `1`, `2`, ..., `10`) clicável para abrir a subida de nível seguinte (`0→1`, `1→2`, ..., até o nível `10`), com sublinhado discreto quando o XP está completo.',
+    '- **Correções na automação de Level-Up (`LevelUpSD` e `PlayerSheetSD`):**',
+    '  - Validação de classe ausente, nível máximo (`10`) e detecção de `"Nível 0"` em PT-BR.',
+    '  - Substituído `ui.sidebar.activateTab` (v12) por `ui.sidebar?.changeTab?.("chat", "primary")` (Foundry v13) nas rolagens de Talento e Dádiva.',
+    '  - XP nunca fica negativo em subidas manuais (`Math.max(0, ...)`).',
+    '  - PV máximo calculado sobre `_source` para eliminar duplicação de Active Effects (ex.: Anão `Robusto` `+2 PV`) e iniciar nível 1 com PV cheio.',
+    '  - Detecção de conjuradores via `class.system.isCastingClass`, proteção da tabela `spellsknown`, abertura direta do livro de magias da classe e concessão automática (sem duplicatas) de talentos/habilidades fixos no nível 1.',
+    '  - Corrigida tag HTML quebrada (`<div>...</span>` → `</div>`) em `level-up/hp.hbs`.',
   ].join('\n');
 
   let release;

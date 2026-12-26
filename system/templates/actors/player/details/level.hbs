@@ -1,12 +1,15 @@
 <!-- Level -->
-<div class="SD-box sd-inline-box sd-level-box">
+<div class="SD-box sd-inline-box sd-level-box {{#if canLevelUp}}is-editable{{/if}} {{#if levelUp}}is-level-ready{{/if}}">
 	<label class="sd-inline-label">{{localize 'SHADOWDARK.sheet.actor.level'}}:</label>
 	<div class="sd-inline-value">
-		{{#unless levelUp}}
+		{{#if canLevelUp}}
+			<a
+				class="sd-level-trigger"
+				data-action="level-up"
+				data-tooltip="{{levelUpTooltip}}"
+			>{{system.level.value}}</a>
+		{{else}}
 			<span>{{system.level.value}}</span>
-		{{/unless}}
-		{{#if levelUp}}
-			<a class="fa-solid fa-arrow-up fa-beat" data-action="level-up"></a>
 		{{/if}}
 	</div>
 </div>

@@ -102,54 +102,63 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 	async getData(options) {
 		if (this.firstrun) {
 			this.firstrun = false;
-			this.data.class = await fromUuid(this.data.actor.system.class);
-			this.data.talentTable = await fromUuid(this.data.class.system.classTalentTable);
-			this.data.currentLevel = this.data.actor.system.level.value;
-			this.data.targetLevel =  this.data.currentLevel + 1;
+			this.data.class = this.data.actor.system.class
+				? await fromUuid(this.data.actor.system.class)
+				: null;
+			this.data.talentTable = this.data.class?.system?.classTalentTable
+				? await fromUuid(this.data.class.system.classTalentTable)
+				: null;
+			this.data.currentLevel = Number(this.data.actor.system.level.value ?? 0);
+			this.data.targetLevel = this.data.currentLevel + 1;
 			this.data.talentGained = (this.data.targetLevel % 2 !== 0);
 			this.data.totalSpellsToChoose = 0;
 
-			this.data.patron = await fromUuid(this.data.actor.system.patron);
+			this.data.patron = this.data.actor.system.patron
+				? await fromUuid(this.data.actor.system.patron)
+				: null;
 
-			this.data.boonTable = this.data.patron
+			this.data.boonTable = this.data.patron?.system?.boonTable
 				? await fromUuid(this.data.patron.system.boonTable)
 				: undefined;
 
 			this.data.startingBoons = 0;
-			const classData = this.data.class.system;
-			this.data.canRollBoons = classData.patron.required;
+			const classData = this.data.class?.system;
+			this.data.canRollBoons = classData?.patron?.required ?? false;
 
-			const needsStartingBoons = classData.patron.required
-				&& classData.patron.startingBoons > 0;
+			const needsStartingBoons = this.data.canRollBoons
+				&& (classData?.patron?.startingBoons ?? 0) > 0;
 
 			if (this.data.targetLevel === 1 && needsStartingBoons) {
 				this.data.startingBoons = classData.patron.startingBoons;
 			}
 
-			if (this.data.actor.system.isSpellCaster) {
+			if (this.data.actor.system.isSpellCaster || this.data.class?.system?.isCastingClass) {
 				this.data.spellcastingClass =
-					this.data.class.system.spellcasting.class === ""
+					this.data.class?.system?.spellcasting?.class === ""
 						? this.data.actor.system.class
-						: this.data.class.system.spellcasting.class;
+						: (this.data.class?.system?.spellcasting?.class || this.data.actor.system.class);
 
 				// calculate the spells gained for the target level from the spells known table
-				if (this.data.class.system.spellcasting.spellsknown) {
+				if (this.data.class?.system?.spellcasting?.spellsknown) {
 					// setup known spells for this level
-					let currentSpells = {1: null, 2: null, 3: null, 4: null, 5: null};
-					let targetSpells = {1: null, 2: null, 3: null, 4: null, 5: null};
+					let currentSpells = {1: 0, 2: 0, 3: 0, 4: 0, 5: 0};
+					let targetSpells = {1: 0, 2: 0, 3: 0, 4: 0, 5: 0};
 
 					if (1 <= this.data.currentLevel && this.data.currentLevel <= 10) {
 						currentSpells =
-						this.data.class.system.spellcasting.spellsknown[this.data.currentLevel];
+							this.data.class.system.spellcasting.spellsknown[this.data.currentLevel] ?? currentSpells;
 					}
 					if (1 <= this.data.targetLevel && this.data.targetLevel <= 10) {
 						targetSpells =
-						this.data.class.system.spellcasting.spellsknown[this.data.targetLevel];
+							this.data.class.system.spellcasting.spellsknown[this.data.targetLevel] ?? targetSpells;
 					}
 
 					Object.keys(targetSpells).forEach(k => {
-						this.data.spells[k].max = targetSpells[k] - currentSpells[k];
-						this.data.totalSpellsToChoose += this.data.spells[k].max;
+						const curVal = Number(currentSpells?.[k]) || 0;
+						const tgtVal = Number(targetSpells?.[k]) || 0;
+						const gained = Math.max(0, tgtVal - curVal);
+						this.data.spells[k].max = gained;
+						this.data.totalSpellsToChoose += gained;
 					});
 				}
 				else {
@@ -196,18 +205,25 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 	}
 
 	async _viewBoonTable() {
-		this.data.boonTable.sheet.render(true);
+		if (this.data.boonTable) this.data.boonTable.sheet.render(true);
 	}
 
 	async _viewTalentTable() {
-		this.data.talentTable.sheet.render(true);
+		if (this.data.talentTable) this.data.talentTable.sheet.render(true);
 	}
 
 	async _openSpellBook() {
-		this.data.actor.system.openSpellBook();
+		if (this.data.spellcastingClass) {
+			new shadowdark.apps.SpellBookSD(this.data.spellcastingClass).render(true);
+		}
+		else {
+			this.data.actor.system.openSpellBook();
+		}
 	}
 
-	async _onRollHP({isReroll = false}) {
+	async _onRollHP({isReroll = false} = {}) {
+		if (!this.data.class?.system?.hitPoints) return;
+
 		const label = isReroll
 			? game.i18n.localize("SHADOWDARK.dialog.hp_re_roll.title")
 			: game.i18n.localize("SHADOWDARK.dialog.hp_roll.title");
@@ -223,9 +239,10 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 			actorUuid: this.data.actor.uuid,
 		};
 		const result = await shadowdark.dice.rollFromConfig(config);
+		if (!result) return;
 		this.data.rolls.hp = result.total;
 		// result.toMessage();
-		ui.sidebar.changeTab("chat", "primary");
+		ui.sidebar?.changeTab?.("chat", "primary");
 		this.render();
 	}
 
@@ -247,7 +264,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		}
 
 		await this.data.boonTable.draw();
-		ui.sidebar.activateTab("chat");
+		ui.sidebar?.changeTab?.("chat", "primary");
 
 		if (this.data.targetLevel > 1) {
 			this.data.rolls.talent = true;
@@ -258,8 +275,14 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 	}
 
 	async _onRollTalent() {
+		if (!this.data.talentTable) {
+			return ui.notifications.warn(
+				game.i18n.localize("SHADOWDARK.apps.level-up.errors.missing_talent_table")
+			);
+		}
+
 		await this.data.talentTable.draw();
-		ui.sidebar.activateTab("chat");
+		ui.sidebar?.changeTab?.("chat", "primary");
 
 		// Humans get extra talent at level 1 with the ambitious talent
 		if (this.data.targetLevel === 1) {
@@ -355,47 +378,100 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 	}
 
 	async _finalizeLevelUp() {
-		// update actor XP and level
+		// update actor XP and level (never negative on manual level-up)
 		let newXP = 0;
 
 		// carry over XP for all levels except level 0
 		if (this.data.currentLevel > 0) {
-			newXP = this.data.actor.system.level.xp - (this.data.actor.system.level.value * 10);
+			newXP = Math.max(0, (this.data.actor.system.level.xp ?? 0) - (this.data.currentLevel * 10));
 		}
 
+		// capture pre-item AE bonus on hp.max to avoid double-counting ActiveEffects
+		const aeBonusBefore = (this.data.actor.system.attributes.hp.max ?? 0)
+			- (this.data.actor._source.system.attributes.hp.max ?? 0);
+
 		// Add items first as they may include HP / Con bonuses
-		let allItems = [
-			...this.data.talents,
+		const allItems = [
+			...this.data.talents.map(item => (item?.toObject ? item.toObject() : item)),
 		];
 
 		// load all spells into allItems
 		for (let i = 1; i <= 5; i++) {
-			allItems = [
-				...allItems,
-				...this.data.spells[i].objects,
-			];
+			for (const spell of this.data.spells[i].objects) {
+				allItems.push(spell?.toObject ? spell.toObject() : spell);
+			}
 		}
 
-		// add talents and spells to actor
-		await this.data.actor.createEmbeddedDocuments("Item", allItems);
+		// at level 1, ensure fixed class talents, fixed class abilities and single fixed ancestry talent are present
+		if (this.data.targetLevel === 1) {
+			const hasMatchingItem = candidate => {
+				const candName = (candidate.name || "").toLowerCase();
+				const candOrig = (candidate.flags?.["shadowdark-ptbr-system"]?.originalName || "").toLowerCase();
+				const matchFn = existing => {
+					const exName = (existing.name || "").toLowerCase();
+					const exOrig = (existing.flags?.["shadowdark-ptbr-system"]?.originalName || "").toLowerCase();
+					return (candName && exName === candName)
+						|| (candOrig && exOrig === candOrig);
+				};
+				return this.data.actor.items.some(matchFn) || allItems.some(matchFn);
+			};
 
-		// calculate new HP base
-		let newMaxHP = this.data.actor.system.attributes.hp.max + this.data.rolls.hp;
-		let newValueHP = this.data.actor.system.attributes.hp.value + this.data.rolls.hp;
+			for (const uuid of (this.data.class?.system?.talents ?? [])) {
+				const talentObj = await fromUuid(uuid);
+				if (talentObj && !hasMatchingItem(talentObj)) {
+					const prepared = await shadowdark.effects.createItemWithEffect(talentObj);
+					if (prepared) allItems.push(prepared.toObject ? prepared.toObject() : prepared);
+				}
+			}
+
+			for (const uuid of (this.data.class?.system?.classAbilities ?? [])) {
+				const abilityObj = await fromUuid(uuid);
+				if (abilityObj && !hasMatchingItem(abilityObj)) {
+					allItems.push(abilityObj.toObject());
+				}
+			}
+
+			if (this.data.actor.system.ancestry) {
+				const ancestry = await fromUuid(this.data.actor.system.ancestry);
+				const ancestryTalents = ancestry?.system?.talents ?? [];
+				// Only auto-add when ancestry grants exactly 1 fixed talent (skip choice-based ancestries like Elf/Kobold)
+				if (ancestryTalents.length === 1) {
+					const ancTalentObj = await fromUuid(ancestryTalents[0]);
+					if (ancTalentObj && !hasMatchingItem(ancTalentObj)) {
+						const prepared = await shadowdark.effects.createItemWithEffect(ancTalentObj);
+						if (prepared) allItems.push(prepared.toObject ? prepared.toObject() : prepared);
+					}
+				}
+			}
+		}
+
+		// add talents, abilities and spells to actor
+		if (allItems.length > 0) {
+			await this.data.actor.createEmbeddedDocuments("Item", allItems);
+		}
+
+		// calculate new base HP from _source (prevents AE double-counting like Dwarf Stout +2 HP)
+		const baseMaxHP = Number(this.data.actor._source.system.attributes.hp.max ?? 0);
+		const currentHP = Number(this.data.actor.system.attributes.hp.value ?? 0);
+		const aeBonusAfter = (this.data.actor.system.attributes.hp.max ?? 0) - baseMaxHP;
+		const aeDelta = Math.max(0, aeBonusAfter - aeBonusBefore);
+		const rolledHP = Number(this.data.rolls.hp ?? 0);
+
+		let newBaseMaxHP = baseMaxHP + rolledHP;
+		let newValueHP = Math.min(currentHP + rolledHP + aeDelta, newBaseMaxHP + aeBonusAfter);
 
 		if (this.data.targetLevel === 1) {
-			let hpConMod = this.data.actor.system.abilities.con.mod;
-			let startingHP = this.data.rolls.hp + hpConMod;
-			// apply con mod to a set minimum 1 HP
-			newMaxHP = Math.max(startingHP, 1);
-			newValueHP = Math.max(startingHP, 1);
+			const hpConMod = Number(this.data.actor.system.abilities.con.mod ?? 0);
+			const startingHP = Math.max(rolledHP + hpConMod, 1);
+			newBaseMaxHP = startingHP;
+			newValueHP = Math.max(startingHP + aeBonusAfter, 1);
 		}
 
 		// TODO implement audit log entry
 
 		// update values on actor
 		await this.data.actor.update({
-			"system.attributes.hp.max": newMaxHP,
+			"system.attributes.hp.max": newBaseMaxHP,
 			"system.attributes.hp.value": newValueHP,
 			"system.level.value": this.data.targetLevel,
 			"system.level.xp": newXP,

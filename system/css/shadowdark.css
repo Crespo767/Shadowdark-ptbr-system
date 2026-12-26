@@ -1293,6 +1293,20 @@ body.theme-light .import-errors {
   outline: none;
   box-shadow: none;
 }
+.shadowdark .SD-box.sd-inline-box .sd-level-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.shadowdark .SD-box.sd-inline-box.is-level-ready .sd-level-trigger {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .shadowdark .SD-box.sd-stats-box {
   box-sizing: border-box;
   grid-template-rows: 22px 1fr;

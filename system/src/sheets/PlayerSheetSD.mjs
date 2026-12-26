@@ -192,8 +192,14 @@ export default class PlayerSheetSD extends ActorSheetSD {
 		context.abilities = this.actor.system.abilities;
 		context.gearSlots = this.actor.system.slots;
 
-		context.xpNextLevel = this.actor.system.level.value * 10;
-		context.levelUp = (this.actor.system.level.xp >= context.xpNextLevel);
+		const currentLevel = Number(this.actor.system.level.value ?? 0);
+		context.xpNextLevel = currentLevel * 10;
+		context.levelUp = (currentLevel > 0 && this.actor.system.level.xp >= context.xpNextLevel);
+		context.canLevelUp = (this.actor.isOwner && currentLevel < 10);
+		context.levelUpTooltip = game.i18n.format(
+			"SHADOWDARK.apps.level-up.level_click_tooltip",
+			{ nextLevel: currentLevel + 1 }
+		);
 
 		context.isSpellCaster = this.actor.system.isSpellCaster;
 		context.canUseMagicItems = this.actor.system.canUseMagicItems;
@@ -591,8 +597,27 @@ export default class PlayerSheetSD extends ActorSheetSD {
 	async _onlevelUp(event) {
 		event.preventDefault();
 
-		let actorClass = await this.actor.system.getClass();
-		if (this.actor.system.level.value === 0 && actorClass.name.includes("Level 0")) {
+		const currentLevel = Number(this.actor.system.level.value ?? 0);
+		if (currentLevel >= 10) {
+			ui.notifications.info(
+				game.i18n.localize("SHADOWDARK.apps.level-up.errors.max_level")
+			);
+			return;
+		}
+
+		const actorClass = await this.actor.system.getClass();
+		if (!actorClass) {
+			ui.notifications.warn(
+				game.i18n.localize("SHADOWDARK.apps.level-up.errors.no_class")
+			);
+			return;
+		}
+
+		const isLevel0Class = actorClass.name.includes("Level 0")
+			|| actorClass.name.includes("Nível 0")
+			|| actorClass.flags?.["shadowdark-ptbr-system"]?.originalName === "Level 0";
+
+		if (currentLevel === 0 && isLevel0Class) {
 			new shadowdark.apps.CharacterGeneratorSD(this.actor._id).render(true);
 			this.close();
 		}
