@@ -181,7 +181,9 @@ export default class SpellChoiceDialogSD extends foundry.applications.api.Handle
 				event.stopPropagation();
 				const uuid = el.dataset.openUuid;
 				const match = this.data.spells.find(s => s.uuid === uuid);
-				const doc = match?.item ?? (uuid ? await fromUuid(uuid) : null);
+				const doc = match?.item?.sheet
+					? match.item
+					: (uuid ? await fromUuid(uuid) : null);
 				doc?.sheet?.render(true);
 			});
 		});
@@ -204,14 +206,16 @@ export default class SpellChoiceDialogSD extends foundry.applications.api.Handle
 			});
 		});
 
-		this.element.addEventListener("submit", event => {
+		this.element.addEventListener("submit", async event => {
 			event.preventDefault();
 			if (!this.selectedUuid) return;
 
 			const chosen = this.data.spells.find(s => s.uuid === this.selectedUuid);
 			if (!chosen || chosen.known) return;
 
-			this.selectedSpell = chosen.item;
+			this.selectedSpell = chosen.item?.toObject
+				? chosen.item
+				: ((await fromUuid(chosen.uuid)) ?? chosen.item);
 			this.submitted = true;
 			this.close();
 		});

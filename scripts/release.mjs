@@ -157,14 +157,13 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Abertura de Detalhes (Ícone e "Ver mais") em Magias e Talentos`;
+  const releaseTitle = `${tag} — Correção ao Abrir Detalhes (Ícone / "Ver mais") em Magias e Talentos`;
   const releaseBody = [
-    `## Novidades (\`${tag}\`)`,
+    `## Correções (\`${tag}\`)`,
     '',
     '- **Modais Escolher Magia e Talento Obtido (`SpellChoiceDialogSD` e `TalentResultDialogSD`):**',
-    '  - Clicar no **ícone** ou no link **`Ver mais`** (logo abaixo da descrição) abre a ficha completa da magia/talento/dádiva para leitura, sem alterar a seleção do cartão (funciona inclusive em magias **Conhecida** ou talento único).',
-    '  - Cartões convertidos de `<button>` para `<div role="button">` com suporte a teclado (`Enter` / `Space`).',
-    '  - Adicionadas as chaves `SHADOWDARK.dialog.option_open_tooltip` (`"Abrir detalhes"`) e `SHADOWDARK.dialog.option_see_more` (`"Ver mais"`) em `pt-BR.json`.',
+    '  - Corrigida a resolução de documentos quando `classSpellBook()` retorna objetos de índice planos (sem `.sheet`): o clique no **ícone** ou em **`Ver mais`** agora busca o documento real via `await fromUuid(uuid)` antes de chamar `.sheet.render(true)`.',
+    '  - Ao confirmar uma magia com **Continuar**, o documento completo também é garantido via `fromUuid(chosen.uuid)` caso `toObject` não esteja presente no objeto de índice.',
   ].join('\n');
 
   let release;

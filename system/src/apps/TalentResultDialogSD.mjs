@@ -372,7 +372,9 @@ export default class TalentResultDialogSD extends foundry.applications.api.Handl
 				event.stopPropagation();
 				const uuid = el.dataset.openUuid;
 				const match = this.data.options.find(o => o.uuid === uuid);
-				const doc = match?.item ?? (uuid ? await fromUuid(uuid) : null);
+				const doc = match?.item?.sheet
+					? match.item
+					: (uuid ? await fromUuid(uuid) : null);
 				doc?.sheet?.render(true);
 			});
 		});
