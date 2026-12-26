@@ -15,24 +15,35 @@
 	{{#if options.length}}
 		<div class="sd-talent-options {{#if isChoice}}is-choice{{/if}}">
 			{{#each options}}
-				<button
-					type="button"
+				<div
 					class="sd-talent-option {{#if this.selected}}selected{{/if}}"
-					{{#if ../isChoice}}data-option-uuid="{{this.uuid}}" aria-pressed="{{#if this.selected}}true{{else}}false{{/if}}"{{else}}disabled{{/if}}
+					{{#if ../isChoice}}role="button" tabindex="0" data-option-uuid="{{this.uuid}}" aria-pressed="{{#if this.selected}}true{{else}}false{{/if}}"{{else}}aria-disabled="true"{{/if}}
 				>
-					<img class="sd-talent-option-img" src="{{this.img}}" alt="{{this.name}}" />
+					<a
+						class="sd-option-icon-link"
+						data-action="open-item"
+						data-open-uuid="{{this.uuid}}"
+						data-tooltip="{{localize 'SHADOWDARK.dialog.option_open_tooltip'}}"
+					>
+						<img class="sd-talent-option-img" src="{{this.img}}" alt="{{this.name}}" />
+					</a>
 					<span class="sd-talent-option-text">
 						<strong class="sd-talent-option-name">{{this.name}}</strong>
 						{{#if this.description}}
 							<span class="sd-talent-option-desc">{{this.description}}</span>
 						{{/if}}
+						<a
+							class="sd-option-more"
+							data-action="open-item"
+							data-open-uuid="{{this.uuid}}"
+						>{{localize "SHADOWDARK.dialog.option_see_more"}}</a>
 					</span>
 					{{#if ../isChoice}}
 						<span class="sd-talent-check" aria-hidden="true">
 							<i class="fa-solid fa-check"></i>
 						</span>
 					{{/if}}
-				</button>
+				</div>
 			{{/each}}
 		</div>
 	{{/if}}

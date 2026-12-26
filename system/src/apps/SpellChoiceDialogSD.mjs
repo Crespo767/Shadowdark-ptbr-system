@@ -175,10 +175,30 @@ export default class SpellChoiceDialogSD extends foundry.applications.api.Handle
 			});
 		}
 
+		this.element.querySelectorAll('[data-action="open-item"]').forEach(el => {
+			el.addEventListener("click", async event => {
+				event.preventDefault();
+				event.stopPropagation();
+				const uuid = el.dataset.openUuid;
+				const match = this.data.spells.find(s => s.uuid === uuid);
+				const doc = match?.item ?? (uuid ? await fromUuid(uuid) : null);
+				doc?.sheet?.render(true);
+			});
+		});
+
 		this.element.querySelectorAll("[data-spell-uuid]").forEach(el => {
 			el.addEventListener("click", event => {
+				if (event.target.closest('[data-action="open-item"]')) return;
+				if (el.classList.contains("is-known")) return;
 				event.preventDefault();
-				if (el.disabled) return;
+				this.selectedUuid = el.dataset.spellUuid;
+				this._syncSelectionUI();
+			});
+			el.addEventListener("keydown", event => {
+				if (event.target.closest('[data-action="open-item"]')) return;
+				if (event.key !== "Enter" && event.key !== " ") return;
+				if (el.classList.contains("is-known")) return;
+				event.preventDefault();
 				this.selectedUuid = el.dataset.spellUuid;
 				this._syncSelectionUI();
 			});

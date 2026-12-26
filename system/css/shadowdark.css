@@ -1095,7 +1095,7 @@ section.effect-panel .effect-item .effect-info .tags .talent {
   overflow-y: auto;
   padding-right: 2px;
 }
-.shadowdark.sd-talent-dialog button.sd-talent-option {
+.shadowdark.sd-talent-dialog .sd-talent-option {
   width: 100%;
   height: auto;
   min-height: 54px;
@@ -1114,39 +1114,51 @@ section.effect-panel .effect-item .effect-info .tags .talent {
   border-radius: 2px;
   color: #111111;
   font-family: "Montserrat-Medium", sans-serif !important;
-  cursor: pointer;
+  cursor: default;
   opacity: 1;
   transition: background-color 120ms ease, border-color 120ms ease;
 }
-.shadowdark.sd-talent-dialog button.sd-talent-option:disabled {
-  cursor: default;
-  opacity: 1;
+.shadowdark.sd-talent-dialog .sd-talent-options.is-choice .sd-talent-option:not(.is-known) {
+  cursor: pointer;
 }
-.shadowdark.sd-talent-dialog .sd-talent-options.is-choice button.sd-talent-option:hover {
+.shadowdark.sd-talent-dialog .sd-talent-options.is-choice .sd-talent-option:not(.is-known):hover {
   background: #ffffff;
   border-color: #000000;
   box-shadow: none;
 }
-.shadowdark.sd-talent-dialog button.sd-talent-option.selected {
+.shadowdark.sd-talent-dialog .sd-talent-option.selected {
   background: #000000;
   border-color: #000000;
   color: #ffffff;
 }
-.shadowdark.sd-talent-dialog .sd-talent-options.is-choice button.sd-talent-option.selected:hover {
+.shadowdark.sd-talent-dialog .sd-talent-options.is-choice .sd-talent-option.selected:hover {
   background: #1a1a1a;
   color: #ffffff;
 }
-.shadowdark.sd-talent-dialog .sd-talent-option-img {
+.shadowdark.sd-talent-dialog .sd-option-icon-link {
   flex: 0 0 32px;
   width: 32px;
   height: 32px;
   margin-top: 1px;
+  display: block;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: transform 100ms ease, opacity 100ms ease;
+}
+.shadowdark.sd-talent-dialog .sd-option-icon-link:hover {
+  transform: scale(1.06);
+  opacity: 0.92;
+}
+.shadowdark.sd-talent-dialog .sd-talent-option-img {
+  display: block;
+  width: 32px;
+  height: 32px;
   object-fit: cover;
   border: 1px solid rgba(0, 0, 0, 0.45);
   border-radius: 2px;
   background: #111111;
 }
-.shadowdark.sd-talent-dialog button.sd-talent-option.selected .sd-talent-option-img {
+.shadowdark.sd-talent-dialog .sd-talent-option.selected .sd-talent-option-img {
   border-color: rgba(255, 255, 255, 0.45);
 }
 .shadowdark.sd-talent-dialog .sd-talent-option-text {
@@ -1173,6 +1185,28 @@ section.effect-panel .effect-item .effect-info .tags .talent {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+.shadowdark.sd-talent-dialog .sd-option-more {
+  align-self: flex-start;
+  margin-top: 2px;
+  font-family: "Montserrat-SemiBold", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #444444;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.shadowdark.sd-talent-dialog .sd-option-more:hover {
+  color: #000000;
+  text-shadow: none;
+}
+.shadowdark.sd-talent-dialog .sd-talent-option.selected .sd-option-more {
+  color: rgba(255, 255, 255, 0.88);
+}
+.shadowdark.sd-talent-dialog .sd-talent-option.selected .sd-option-more:hover {
+  color: #ffffff;
+}
 .shadowdark.sd-talent-dialog .sd-talent-check {
   flex: 0 0 20px;
   align-self: center;
@@ -1187,7 +1221,7 @@ section.effect-panel .effect-item .effect-info .tags .talent {
   font-size: 11px;
   color: transparent;
 }
-.shadowdark.sd-talent-dialog button.sd-talent-option.selected .sd-talent-check {
+.shadowdark.sd-talent-dialog .sd-talent-option.selected .sd-talent-check {
   border-color: #ffffff;
   background: #ffffff;
   color: #000000;
@@ -1252,12 +1286,12 @@ section.effect-panel .effect-item .effect-info .tags .talent {
   background: #ffffff;
   border-color: #000000;
 }
-.shadowdark.sd-spell-choice-dialog button.sd-talent-option.is-known {
+.shadowdark.sd-spell-choice-dialog .sd-talent-option.is-known {
   background: rgba(0, 0, 0, 0.06);
   border-color: rgba(0, 0, 0, 0.25);
   color: #555555;
   opacity: 0.72;
-  cursor: not-allowed;
+  cursor: default;
 }
 .shadowdark.sd-spell-choice-dialog .sd-spell-known-badge {
   flex: 0 0 auto;

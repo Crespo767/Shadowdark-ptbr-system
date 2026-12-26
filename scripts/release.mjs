@@ -157,13 +157,14 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Alinhamento e Altura dos Cartões de Magias e Talentos`;
+  const releaseTitle = `${tag} — Abertura de Detalhes (Ícone e "Ver mais") em Magias e Talentos`;
   const releaseBody = [
-    `## Correções (\`${tag}\`)`,
+    `## Novidades (\`${tag}\`)`,
     '',
-    '- **Cartões dos modais Escolher Magia e Talento Obtido (`.sd-talent-option`):**',
-    '  - Corrigido o corte/transbordamento vertical causado pela altura fixa de `<button>` no Foundry v13 (`height: auto; min-height: 54px; line-height: 1.3; white-space: normal; flex-shrink: 0;`).',
-    '  - Ícone alinhado ao topo junto ao nome (`align-items: flex-start; margin-top: 1px;`), mantendo o check e o selo **Conhecida** centralizados à direita (`align-self: center;`).',
+    '- **Modais Escolher Magia e Talento Obtido (`SpellChoiceDialogSD` e `TalentResultDialogSD`):**',
+    '  - Clicar no **ícone** ou no link **`Ver mais`** (logo abaixo da descrição) abre a ficha completa da magia/talento/dádiva para leitura, sem alterar a seleção do cartão (funciona inclusive em magias **Conhecida** ou talento único).',
+    '  - Cartões convertidos de `<button>` para `<div role="button">` com suporte a teclado (`Enter` / `Space`).',
+    '  - Adicionadas as chaves `SHADOWDARK.dialog.option_open_tooltip` (`"Abrir detalhes"`) e `SHADOWDARK.dialog.option_see_more` (`"Ver mais"`) em `pt-BR.json`.',
   ].join('\n');
 
   let release;

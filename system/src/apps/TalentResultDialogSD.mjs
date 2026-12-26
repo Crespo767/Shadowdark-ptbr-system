@@ -366,9 +366,27 @@ export default class TalentResultDialogSD extends foundry.applications.api.Handl
 	_onRender(context, options) {
 		super._onRender(context, options);
 
+		this.element.querySelectorAll('[data-action="open-item"]').forEach(el => {
+			el.addEventListener("click", async event => {
+				event.preventDefault();
+				event.stopPropagation();
+				const uuid = el.dataset.openUuid;
+				const match = this.data.options.find(o => o.uuid === uuid);
+				const doc = match?.item ?? (uuid ? await fromUuid(uuid) : null);
+				doc?.sheet?.render(true);
+			});
+		});
+
 		if (this.data.mode === "choice") {
 			this.element.querySelectorAll("[data-option-uuid]").forEach(el => {
 				el.addEventListener("click", event => {
+					if (event.target.closest('[data-action="open-item"]')) return;
+					event.preventDefault();
+					this._toggleOption(el.dataset.optionUuid);
+				});
+				el.addEventListener("keydown", event => {
+					if (event.target.closest('[data-action="open-item"]')) return;
+					if (event.key !== "Enter" && event.key !== " ") return;
 					event.preventDefault();
 					this._toggleOption(el.dataset.optionUuid);
 				});
