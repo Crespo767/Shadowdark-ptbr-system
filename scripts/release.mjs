@@ -157,15 +157,16 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Automação de Descanso (8 Horas)`;
+  const releaseTitle = `${tag} — Automação do Cronômetro da Morte (0 PV)`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Automação de Descanso 8h (`RestDialogSD.mjs` e `rest.hbs`):**',
-    '  - Novo botão **Descansar** no cabeçalho da ficha de Jogador (visível para o dono da ficha), abrindo o modal de descanso de 8 horas no estilo do sistema.',
-    '  - Três modos fiéis às regras oficiais do Shadowdark RPG: **Com Ração** (consome 1 ração carregada, cura PV ao máximo, restaura magias perdidas e recarrega habilidades de classe), **Estalagem** (restaura tudo sem consumir ração) e **Sem Comida** (restaura magias e habilidades sem curar PV).',
-    '  - Identifica automaticamente rações carregadas (ignora itens armazenados), consome pilhas menores primeiro, remove o item ao chegar em 0 para liberar espaço e bloqueia o modo **Com Ração** se não houver rações disponíveis.',
-    '  - Publica automaticamente um card de resumo do descanso no chat.',
+    '- **Automação do Cronômetro da Morte (`DeathTimerSD.mjs`):**',
+    '  - Totalmente automático via chat e *Combat Tracker* (sem banner extra na ficha do jogador).',
+    '  - Quando um **Player** cai a `0 PV`, rola `1d4 + mod CON` (mín. `1`) primeiro no chat (aguardando animação 3D do *Dice So Nice!*, se instalado) e em seguida publica o card com botões **Rolar d20 (20 = 1 PV)** e **Estabilizar (INT CD 15)**.',
+    '  - Decrementa automaticamente no início de cada turno do jogador morrendo no *Combat Tracker*; ao chegar em `0`, aplica status *Morto* e marca como derrotado.',
+    '  - **20 natural** recupera imediatamente para `1 PV`; sucesso em **Estabilizar (INT CD 15)** estabiliza em `0 PV`; qualquer cura (`PV > 0`) cancela o cronômetro e limpa os status.',
+    '  - NPCs continuam indo diretamente para derrotado ao chegar a `0 PV`.',
   ].join('\n');
 
   let release;

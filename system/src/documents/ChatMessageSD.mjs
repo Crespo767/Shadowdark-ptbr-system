@@ -1,4 +1,5 @@
 import SolodarkSD from "../apps/SoloDarkSD.mjs";
+import DeathTimerSD from "../system/DeathTimerSD.mjs";
 export default class ChatMessageSD extends ChatMessage {
 
 	_addEventHandlers(html) {
@@ -35,6 +36,44 @@ export default class ChatMessageSD extends ChatMessage {
 		html.querySelectorAll('[data-action="focus-target"]').forEach(el => {
 			el.addEventListener("click", event => this._onFocusTarget(event));
 			el.addEventListener("dblclick", event => this._onOpenTargetSheet(event));
+		});
+
+		// death timer buttons
+		html.querySelectorAll('[data-action="death-timer-roll"]').forEach(btn => {
+			btn.addEventListener("click", async event => {
+				event.preventDefault();
+				const actorUuid = btn.dataset.actorUuid;
+				if (!actorUuid) return;
+				const actor = await fromUuid(actorUuid);
+				if (!actor?.isOwner) {
+					ui.notifications?.warn?.(game.i18n.localize("SHADOWDARK.chat.death_timer.no_permission"));
+					return;
+				}
+				btn.disabled = true;
+				try {
+					await DeathTimerSD.rollDeathSave(actor);
+				}
+				finally {
+					btn.disabled = false;
+				}
+			});
+		});
+
+		html.querySelectorAll('[data-action="death-timer-stabilize"]').forEach(btn => {
+			btn.addEventListener("click", async event => {
+				event.preventDefault();
+				const actorUuid = btn.dataset.actorUuid;
+				if (!actorUuid) return;
+				const actor = await fromUuid(actorUuid);
+				if (!actor) return;
+				btn.disabled = true;
+				try {
+					await DeathTimerSD.rollStabilize(actor);
+				}
+				finally {
+					btn.disabled = false;
+				}
+			});
 		});
 	}
 

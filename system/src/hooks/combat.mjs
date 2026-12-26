@@ -1,9 +1,22 @@
+import DeathTimerSD from "../system/DeathTimerSD.mjs";
+
 export const CombatHooks = {
 	attach: () => {
 		Hooks.on("updateCombatant", async (combatant, changes) => {
 			// Prevent update permission errors for Players
 			if (!game.user.isGM) return;
 			await applyClockwiseInitiative(combatant, changes);
+		});
+
+		Hooks.on("updateCombat", async (combat, changed) => {
+			if (!game.user.isGM) return;
+			if (!combat?.started) return;
+			if (!("turn" in changed || "round" in changed)) return;
+
+			const actor = combat.combatant?.actor;
+			if (actor?.type === "Player" && DeathTimerSD.getState(actor)?.status === "dying") {
+				await DeathTimerSD.tickTurn(actor);
+			}
 		});
 	},
 };

@@ -1,3 +1,5 @@
+import DeathTimerSD from "../system/DeathTimerSD.mjs";
+
 export default class ActorSD extends foundry.documents.Actor {
 
 	_animateHpChange(delta) {
@@ -46,11 +48,21 @@ export default class ActorSD extends foundry.documents.Actor {
 	async _onUpdate(data, options, userId) {
 		super._onUpdate(data, options, userId);
 
-		// If _preUpdate captured a previous HP value, animate the change
+		// If _preUpdate captured a previous HP value, animate the change and handle Death Timer
 		const prev = options?.shadowdark?.prevHpValue;
-		if (prev !== undefined && this.system.attributes?.hp?.value) {
-			const delta = this.system.attributes.hp.value - prev;
+		if (prev !== undefined && this.system.attributes?.hp?.value !== undefined) {
+			const curr = Number(this.system.attributes.hp.value);
+			const delta = curr - prev;
 			if (delta !== 0) this._animateHpChange(delta);
+
+			if (this.type === "Player" && (!game.user?.id || game.user.id === userId)) {
+				if (prev > 0 && curr === 0) {
+					DeathTimerSD.startTimer(this);
+				}
+				else if (curr > 0 && DeathTimerSD.getState(this)) {
+					DeathTimerSD.clearTimer(this);
+				}
+			}
 		}
 	}
 
@@ -134,7 +146,7 @@ export default class ActorSD extends foundry.documents.Actor {
 			"system.attributes.hp.value": newHpValue,
 		});
 
-		if (newHpValue === 0 && multiplier === 1) this._setDefeated();
+		if (newHpValue === 0 && multiplier === 1 && this.type !== "Player") this._setDefeated();
 	}
 
 	async changeLightSettings(lightData) {

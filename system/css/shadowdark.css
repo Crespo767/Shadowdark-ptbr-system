@@ -4110,3 +4110,91 @@ body.theme-light .import-errors {
   font-size: 12px;
   line-height: 1.35;
 }
+
+/* ===========================
+   Death Timer Chat Card
+   =========================== */
+.sd-death-card {
+  border: 1.5px solid #000000;
+  background: rgba(255, 255, 255, 0.55);
+  color: #111111;
+  font-family: var(--font-header);
+  overflow: hidden;
+}
+.sd-death-card-hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 8px;
+  background: #4b1111;
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.sd-death-card.is-stable .sd-death-card-hdr {
+  background: #2b2b2b;
+}
+.sd-death-card.is-dead .sd-death-card-hdr {
+  background: #000000;
+}
+.sd-death-card.is-success .sd-death-card-hdr {
+  background: #1f4d2e;
+}
+.sd-death-badge {
+  padding: 1px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  white-space: nowrap;
+}
+.sd-death-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 7px 9px;
+  font-size: 12px;
+  line-height: 1.35;
+}
+.sd-death-card-body p {
+  margin: 0;
+}
+.sd-death-card-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.sd-death-btn {
+  height: auto;
+  min-height: 28px;
+  margin: 0;
+  padding: 5px 6px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  background: #000000;
+  color: #ffffff;
+  font-family: var(--font-header) !important;
+  font-size: 11px !important;
+  font-weight: 700;
+  line-height: 1.15;
+  cursor: pointer;
+}
+.sd-death-btn.is-secondary {
+  background: transparent;
+  color: #111111;
+}
+.sd-death-btn:hover:not(:disabled) {
+  background: #4b1111;
+  border-color: #4b1111;
+  color: #ffffff;
+  box-shadow: none;
+}
+.sd-death-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

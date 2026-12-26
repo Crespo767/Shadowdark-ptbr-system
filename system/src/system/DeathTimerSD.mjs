@@ -1,0 +1,373 @@
+const FLAG_SCOPE = "shadowdark-ptbr-system";
+const FLAG_KEY = "deathTimer";
+
+function escapeHtml(val) {
+	if (foundry.utils?.escapeHTML) return foundry.utils.escapeHTML(String(val ?? ""));
+	return String(val ?? "")
+		.replace(/&/g, "&amp;")
+		.replace(/</g, "&lt;")
+		.replace(/>/g, "&gt;")
+		.replace(/"/g, "&quot;");
+}
+
+function roundLabel(rounds) {
+	const key = rounds === 1
+		? "SHADOWDARK.chat.death_timer.round_singular"
+		: "SHADOWDARK.chat.death_timer.round_plural";
+	return game.i18n.format(key, { rounds });
+}
+
+export default class DeathTimerSD {
+
+	static getState(actor) {
+		return actor?.getFlag?.(FLAG_SCOPE, FLAG_KEY) ?? null;
+	}
+
+	static _findActorCombatants(actor) {
+		const combats = game.combats ?? [];
+		const matches = [];
+		for (const combat of combats) {
+			for (const combatant of (combat.combatants ?? [])) {
+				const combatantActor = combatant.actor;
+				if (!combatantActor) continue;
+				if (combatantActor === actor || combatantActor.id === actor.id || combatantActor.uuid === actor.uuid) {
+					matches.push(combatant);
+				}
+			}
+		}
+		return matches;
+	}
+
+	static _buildActionButtons(actor) {
+		const uuid = escapeHtml(actor.uuid ?? actor.id ?? "");
+		const rollLabel = escapeHtml(game.i18n.localize("SHADOWDARK.chat.death_timer.btn_roll_d20"));
+		const stabilizeLabel = escapeHtml(game.i18n.localize("SHADOWDARK.chat.death_timer.btn_stabilize"));
+		return `
+			<div class="sd-death-card-btns">
+				<button type="button" class="sd-death-btn" data-action="death-timer-roll" data-actor-uuid="${uuid}">
+					${rollLabel}
+				</button>
+				<button type="button" class="sd-death-btn is-secondary" data-action="death-timer-stabilize" data-actor-uuid="${uuid}">
+					${stabilizeLabel}
+				</button>
+			</div>
+		`;
+	}
+
+	static async _postCard({ actor, header, badge = "", body, variant = "dying", buttons = false, rolls = [] }) {
+		const badgeHtml = badge ? `<span class="sd-death-badge">${escapeHtml(badge)}</span>` : "";
+		const buttonsHtml = buttons ? this._buildActionButtons(actor) : "";
+		const content = `
+			<div class="sd-death-card is-${variant}">
+				<div class="sd-death-card-hdr">
+					<span>${escapeHtml(header)}</span>
+					${badgeHtml}
+				</div>
+				<div class="sd-death-card-body">
+					<p>${body}</p>
+					${buttonsHtml}
+				</div>
+			</div>
+		`;
+		const messageData = {
+			speaker: ChatMessage.getSpeaker({ actor }),
+			content,
+		};
+		if (rolls.length > 0) messageData.rolls = rolls;
+		return ChatMessage.create(messageData);
+	}
+
+	/**
+	 * Evaluates a Roll, posts it to chat FIRST, and waits for 3D dice animation
+	 * (Dice So Nice!) when available before the result card is sent.
+	 * @param {Roll} roll
+	 * @param {Actor} speakerActor
+	 * @param {string} flavor
+	 * @returns {Promise<Roll>}
+	 */
+	static async _rollAndWait(roll, speakerActor, flavor) {
+		await roll.evaluate();
+		const speaker = ChatMessage.getSpeaker({ actor: speakerActor });
+		const msg = typeof roll.toMessage === "function"
+			? await roll.toMessage({ speaker, flavor })
+			: await ChatMessage.create({ speaker, flavor, rolls: [roll] });
+
+		if (msg?.id && globalThis.game?.dice3d?.waitFor3DAnimationByMessageID) {
+			await globalThis.game.dice3d.waitFor3DAnimationByMessageID(msg.id);
+		}
+		return roll;
+	}
+
+	/**
+	 * Starts the official Shadowdark Death Timer (1d4 + CON mod, minimum 1 round)
+	 * when a Player drops to 0 HP.
+	 * @param {Actor} actor
+	 * @returns {Promise<object|null>}
+	 */
+	static async startTimer(actor) {
+		if (!actor || actor.type !== "Player") return null;
+
+		const existing = this.getState(actor);
+		if (existing?.status === "dying" && Number(existing.rounds) > 0) {
+			return existing;
+		}
+
+		const conMod = Number(actor.system?.abilities?.con?.mod ?? 0);
+		const roll = new Roll("1d4 + @con", { con: conMod });
+		await this._rollAndWait(
+			roll,
+			actor,
+			game.i18n.localize("SHADOWDARK.chat.death_timer.roll_flavor_start")
+		);
+		const rounds = Math.max(1, Number(roll.total ?? 1));
+
+		const state = {
+			status: "dying",
+			rounds,
+			initial: rounds,
+		};
+
+		await actor.setFlag(FLAG_SCOPE, FLAG_KEY, state);
+
+		if (typeof actor.toggleStatusEffect === "function") {
+			await actor.toggleStatusEffect("unconscious", { active: true, overlay: true });
+		}
+
+		const label = roundLabel(rounds);
+		const body = escapeHtml(
+			game.i18n.format("SHADOWDARK.chat.death_timer.started_body", {
+				name: actor.name,
+				rounds: label,
+				con: conMod >= 0 ? `+${conMod}` : `${conMod}`,
+			})
+		);
+
+		await this._postCard({
+			actor,
+			header: game.i18n.localize("SHADOWDARK.chat.death_timer.title"),
+			badge: label,
+			body,
+			variant: "dying",
+			buttons: true,
+		});
+
+		return state;
+	}
+
+	/**
+	 * Decrements a dying Player's Death Timer at the start of their turn in Combat.
+	 * @param {Actor} actor
+	 * @returns {Promise<object|null>}
+	 */
+	static async tickTurn(actor) {
+		if (!actor || actor.type !== "Player") return null;
+
+		const state = this.getState(actor);
+		if (state?.status !== "dying") return null;
+
+		const nextRounds = Math.max(0, Number(state.rounds ?? 1) - 1);
+
+		if (nextRounds <= 0) {
+			const deadState = {
+				status: "dead",
+				rounds: 0,
+				initial: Number(state.initial ?? 1),
+			};
+			await actor.setFlag(FLAG_SCOPE, FLAG_KEY, deadState);
+
+			if (typeof actor.toggleStatusEffect === "function") {
+				await actor.toggleStatusEffect("dead", { active: true, overlay: true });
+			}
+			for (const combatant of this._findActorCombatants(actor)) {
+				await combatant.update({ defeated: true });
+			}
+
+			await this._postCard({
+				actor,
+				header: game.i18n.localize("SHADOWDARK.chat.death_timer.died_title"),
+				body: escapeHtml(game.i18n.format("SHADOWDARK.chat.death_timer.died", { name: actor.name })),
+				variant: "dead",
+				buttons: false,
+			});
+
+			return deadState;
+		}
+
+		const nextState = {
+			status: "dying",
+			rounds: nextRounds,
+			initial: Number(state.initial ?? nextRounds),
+		};
+		await actor.setFlag(FLAG_SCOPE, FLAG_KEY, nextState);
+
+		const label = roundLabel(nextRounds);
+		await this._postCard({
+			actor,
+			header: game.i18n.localize("SHADOWDARK.chat.death_timer.turn_title"),
+			badge: label,
+			body: escapeHtml(
+				game.i18n.format("SHADOWDARK.chat.death_timer.turn_body", {
+					name: actor.name,
+					rounds: label,
+				})
+			),
+			variant: "dying",
+			buttons: true,
+		});
+
+		return nextState;
+	}
+
+	/**
+	 * Rolls the dying Player's d20 recovery check. Natural 20 restores 1 HP immediately.
+	 * @param {Actor} actor
+	 * @returns {Promise<{ roll: Roll, revived: boolean }|null>}
+	 */
+	static async rollDeathSave(actor) {
+		const state = this.getState(actor);
+		if (!actor || state?.status !== "dying") {
+			ui.notifications?.warn?.(game.i18n.localize("SHADOWDARK.chat.death_timer.not_dying"));
+			return null;
+		}
+
+		const roll = new Roll("1d20");
+		await this._rollAndWait(
+			roll,
+			actor,
+			game.i18n.localize("SHADOWDARK.chat.death_timer.roll_flavor_save")
+		);
+		const total = Number(roll.total ?? 0);
+
+		if (total === 20) {
+			await actor.update({ "system.attributes.hp.value": 1 });
+			await this._postCard({
+				actor,
+				header: game.i18n.localize("SHADOWDARK.chat.death_timer.nat20_title"),
+				badge: "20",
+				body: escapeHtml(game.i18n.format("SHADOWDARK.chat.death_timer.nat20_body", { name: actor.name })),
+				variant: "success",
+				buttons: false,
+			});
+			return { roll, revived: true };
+		}
+
+		const label = roundLabel(Number(state.rounds ?? 1));
+		await this._postCard({
+			actor,
+			header: game.i18n.localize("SHADOWDARK.chat.death_timer.save_fail_title"),
+			badge: String(total),
+			body: escapeHtml(
+				game.i18n.format("SHADOWDARK.chat.death_timer.save_fail_body", {
+					name: actor.name,
+					total,
+					rounds: label,
+				})
+			),
+			variant: "dying",
+			buttons: false,
+		});
+
+		return { roll, revived: false };
+	}
+
+	/**
+	 * Rolls INT DC 15 to stabilize a dying Player at 0 HP.
+	 * @param {Actor} targetActor
+	 * @param {Actor|null} [helperActor=null]
+	 * @returns {Promise<{ roll: Roll, stabilized: boolean }|null>}
+	 */
+	static async rollStabilize(targetActor, helperActor = null) {
+		const state = this.getState(targetActor);
+		if (!targetActor || state?.status !== "dying") {
+			ui.notifications?.warn?.(game.i18n.localize("SHADOWDARK.chat.death_timer.not_dying"));
+			return null;
+		}
+
+		const helper = helperActor
+			?? globalThis.canvas?.tokens?.controlled?.[0]?.actor
+			?? game.user?.character
+			?? null;
+		const helperName = helper?.name ?? game.i18n.localize("SHADOWDARK.chat.death_timer.default_helper");
+		const intMod = Number(helper?.system?.abilities?.int?.mod ?? 0);
+
+		const roll = new Roll("1d20 + @int", { int: intMod });
+		await this._rollAndWait(
+			roll,
+			helper ?? targetActor,
+			game.i18n.format("SHADOWDARK.chat.death_timer.roll_flavor_stabilize", { name: targetActor.name })
+		);
+		const total = Number(roll.total ?? 0);
+
+		if (total >= 15) {
+			await targetActor.setFlag(FLAG_SCOPE, FLAG_KEY, {
+				status: "stabilized",
+				rounds: 0,
+				initial: Number(state.initial ?? 1),
+			});
+
+			await this._postCard({
+				actor: targetActor,
+				header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilized_title"),
+				badge: `${total} / CD 15`,
+				body: escapeHtml(
+					game.i18n.format("SHADOWDARK.chat.death_timer.stabilized_body", {
+						helper: helperName,
+						name: targetActor.name,
+						total,
+					})
+				),
+				variant: "stable",
+				buttons: false,
+			});
+
+			return { roll, stabilized: true };
+		}
+
+		await this._postCard({
+			actor: targetActor,
+			header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilize_fail_title"),
+			badge: `${total} / CD 15`,
+			body: escapeHtml(
+				game.i18n.format("SHADOWDARK.chat.death_timer.stabilize_fail_body", {
+					helper: helperName,
+					name: targetActor.name,
+					total,
+				})
+			),
+			variant: "dying",
+			buttons: false,
+		});
+
+		return { roll, stabilized: false };
+	}
+
+	/**
+	 * Clears the Death Timer and related status effects when a Player recovers above 0 HP.
+	 * @param {Actor} actor
+	 * @returns {Promise<boolean>}
+	 */
+	static async clearTimer(actor) {
+		if (!actor) return false;
+		const existing = this.getState(actor);
+		if (!existing) return false;
+
+		if (typeof actor.unsetFlag === "function") {
+			await actor.unsetFlag(FLAG_SCOPE, FLAG_KEY);
+		}
+		else {
+			await actor.update({ [`flags.${FLAG_SCOPE}.-=${FLAG_KEY}`]: null });
+		}
+
+		if (typeof actor.toggleStatusEffect === "function") {
+			await actor.toggleStatusEffect("unconscious", { active: false });
+			await actor.toggleStatusEffect("dead", { active: false });
+		}
+		for (const combatant of this._findActorCombatants(actor)) {
+			if (combatant.defeated) {
+				await combatant.update({ defeated: false });
+			}
+		}
+
+		return true;
+	}
+}
