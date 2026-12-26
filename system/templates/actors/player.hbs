@@ -5,8 +5,8 @@
 			src="{{ actor.img }}"
 			data-edit="img"
 			data-tooltip="{{ actor.name }}"
-			height="96"
-			width="96"
+			height="48"
+			width="48"
 		/>
 		<div class="SD-title">
 			<input
@@ -15,6 +15,9 @@
 				value="{{ actor.name }}"
 				placeholder="{{localize 'SHADOWDARK.sheet.actor.placeholder.name'}}"
 			/>
+			{{#if headerSubtitle}}
+				<div class="sd-header-subtitle">{{headerSubtitle}}</div>
+			{{/if}}
 		</div>
 	</header>
 

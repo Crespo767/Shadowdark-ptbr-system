@@ -157,14 +157,20 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Remoção Completa de "Arraste e Solte Aqui" em Talentos`;
+  const releaseTitle = `${tag} — Cabeçalho Editorial Compacto, Trava de Subida de Nível e Voltar Nível`;
   const releaseBody = [
-    `## Correções (\`${tag}\`)`,
+    `## Novidades e Correções (\`${tag}\`)`,
     '',
-    '- **Modal Subindo de Nível (`talents.hbs` e `LevelUpSD.mjs`):**',
-    '  - Removido completamente o placeholder `"Arraste e Solte Aqui"` da seção **TALENTOS**; o `<fieldset>` só é exibido quando há talentos selecionados.',
-    '  - Enquanto o modal `TalentResultDialogSD` estiver aberto, o botão **Rolar Talento** / **Rolar Dádiva** permanece visível e desabilitado (`disabled`), evitando clique duplo sem exibir o texto antigo.',
-    '  - `rolls.talent` / `rolls.boon` só são marcados como concluídos após confirmação no modal; ao fechar pelo `X` ou cancelar *Parâmetros do Efeito*, o botão volta habilitado imediatamente.',
+    '- **Cabeçalho Clara Editorial (Fichas de Jogador e NPC):**',
+    '  - Novo cabeçalho minimalista e compacto sobre o fundo de pergaminho, com retrato `48×48` com borda preta, nome editável alinhado à esquerda e linha divisória preta de `2px`.',
+    '  - Subtítulo discreto (`11px`, peso normal, sem caixa alta) exibindo `Ancestralidade · Classe · Nível X` no Jogador e `Nível X · Alinhamento` no NPC.',
+    '- **Modal Subindo de Nível (`LevelUpSD.mjs` e `level-up.hbs`):**',
+    '  - Corrigida a corrida de renderização para que o botão **Rolar Talento** / **Rolar Dádiva** desapareça imediatamente após confirmar o talento.',
+    '  - O botão **SUBIR DE NÍVEL!** agora permanece bloqueado (`disabled`) até que todas as etapas obrigatórias (PV, Talento/Dádiva e Magias) sejam concluídas.',
+    '  - Registro automático de histórico por nível (`levelHistory`) para reversão exata de PV, XP e itens criados.',
+    '- **Novo Modal Voltar Nível (`LevelDownDialogSD.mjs` e `level-down.hbs`):**',
+    '  - Clique com o botão direito no campo **Nível** da ficha de Jogador para reverter para qualquer nível inferior (`0` até `nível atual - 1`).',
+    '  - Exibe prévia da alteração de PV máximo base e lista dos itens que serão removidos, com suporte tanto ao histórico exato quanto ao fallback legado (talentos com nível superior e magias excedentes por grau).',
   ].join('\n');
 
   let release;

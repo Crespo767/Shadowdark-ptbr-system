@@ -9,7 +9,7 @@
 				data-tooltip="{{levelUpTooltip}}"
 			>{{system.level.value}}</a>
 		{{else}}
-			<span>{{system.level.value}}</span>
+			<span {{#if canLevelDown}}data-tooltip="{{levelDownTooltip}}"{{/if}}>{{system.level.value}}</span>
 		{{/if}}
 	</div>
 </div>

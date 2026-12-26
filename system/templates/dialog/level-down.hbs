@@ -1,0 +1,58 @@
+<div class="sd-ld-body">
+	<div class="sd-roll-heading sd-talent-heading">
+		<span class="sd-talent-table-name">{{localize "SHADOWDARK.dialog.level_down.heading"}}</span>
+		<span class="sd-talent-roll-badge">{{currentBadge}}</span>
+	</div>
+
+	<div class="sd-ld-row">
+		<label for="sd-ld-target-level">{{localize "SHADOWDARK.dialog.level_down.select_label"}}</label>
+		<select id="sd-ld-target-level" name="targetLevel">
+			{{#each levelOptions}}
+				<option value="{{this.value}}" {{#if this.selected}}selected{{/if}}>
+					{{this.label}}
+				</option>
+			{{/each}}
+		</select>
+	</div>
+
+	<div class="sd-ld-summary">
+		<span class="sd-ld-summary-lbl">{{localize "SHADOWDARK.dialog.level_down.hp_change"}}</span>
+		<span class="sd-ld-summary-val">
+			<strong>{{currentBaseMaxHP}}</strong>
+			<span class="sd-ld-arrow">→</span>
+			<strong>{{newBaseMaxHP}}</strong>
+		</span>
+	</div>
+
+	<div class="sd-ld-items-section">
+		<p class="sd-ld-items-title">{{itemsToRemoveLabel}}</p>
+		{{#if itemsToRemove.length}}
+			<div class="sd-ld-items-list">
+				{{#each itemsToRemove}}
+					<div class="sd-ld-item">
+						<img class="sd-ld-item-img" src="{{this.img}}" alt="{{this.name}}" />
+						<span class="sd-ld-item-name">{{this.name}}</span>
+						<span class="sd-ld-item-type">{{this.typeLabel}}</span>
+					</div>
+				{{/each}}
+			</div>
+		{{else}}
+			<p class="sd-ld-no-items">{{localize "SHADOWDARK.dialog.level_down.no_items"}}</p>
+		{{/if}}
+	</div>
+
+	{{#if usedLegacyEstimate}}
+		<p class="sd-ld-legacy">{{localize "SHADOWDARK.dialog.level_down.legacy_note"}}</p>
+	{{/if}}
+
+	<p class="sd-ld-warning">{{localize "SHADOWDARK.dialog.level_down.warning"}}</p>
+
+	<div class="sd-ld-footer">
+		<button type="button" class="sd-ld-cancel" data-action="cancel">
+			{{localize "SHADOWDARK.dialog.level_down.cancel"}}
+		</button>
+		<button type="submit" class="sd-ld-confirm">
+			{{localize "SHADOWDARK.dialog.level_down.confirm"}}
+		</button>
+	</div>
+</div>

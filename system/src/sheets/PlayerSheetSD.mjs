@@ -88,6 +88,13 @@ export default class PlayerSheetSD extends ActorSheetSD {
 			event => this._onlevelUp(event)
 		);
 
+		if (this.isEditable) {
+			html.find(".sd-level-box").on(
+				"contextmenu",
+				event => this._onLevelDown(event)
+			);
+		}
+
 		html.find("[data-action='open-spellbook']").click(
 			event => this._onOpenSpellBook(event)
 		);
@@ -192,10 +199,16 @@ export default class PlayerSheetSD extends ActorSheetSD {
 		context.xpNextLevel = currentLevel * 10;
 		context.levelUp = (currentLevel > 0 && this.actor.system.level.xp >= context.xpNextLevel);
 		context.canLevelUp = (this.actor.isOwner && currentLevel < 10);
-		context.levelUpTooltip = game.i18n.format(
+		context.canLevelDown = (this.actor.isOwner && currentLevel > 0);
+		const rightClickHint = game.i18n.localize("SHADOWDARK.dialog.level_down.right_click_hint");
+		const baseLevelUpTooltip = game.i18n.format(
 			"SHADOWDARK.apps.level-up.level_click_tooltip",
 			{ nextLevel: currentLevel + 1 }
 		);
+		context.levelUpTooltip = context.canLevelDown
+			? `${baseLevelUpTooltip} (${rightClickHint})`
+			: baseLevelUpTooltip;
+		context.levelDownTooltip = context.canLevelDown ? rightClickHint : "";
 
 		context.isSpellCaster = this.actor.system.isSpellCaster;
 		context.canUseMagicItems = this.actor.system.canUseMagicItems;
@@ -211,6 +224,10 @@ export default class PlayerSheetSD extends ActorSheetSD {
 		await this._prepareItems(context);
 
 		context.characterClass = await this.actor.system.getClass();
+		const ancestryName = context.backgroundSelectors?.ancestry?.item?.name ?? "";
+		const className = context.characterClass?.name ?? "";
+		const levelLabel = `${game.i18n.localize("SHADOWDARK.sheet.actor.level")} ${currentLevel}`;
+		context.headerSubtitle = [ancestryName, className, levelLabel].filter(Boolean).join(" · ");
 		context.classHasPatron = context.characterClass?.system?.patron?.required ?? false;
 		context.classTitle = await this.actor.system.getTitle();
 
@@ -607,6 +624,14 @@ export default class PlayerSheetSD extends ActorSheetSD {
 		else {
 			this._openLevelUp();
 		}
+	}
+
+	_onLevelDown(event) {
+		event.preventDefault();
+		if (!this.actor.isOwner) return;
+		const currentLevel = Number(this.actor.system.level.value ?? 0);
+		if (currentLevel <= 0) return;
+		shadowdark.apps.LevelDownDialogSD.prompt(this.actor);
 	}
 
 	_openLevelUp() {

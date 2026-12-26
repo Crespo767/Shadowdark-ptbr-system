@@ -559,9 +559,13 @@ section.effect-panel .effect-item .effect-info .tags .talent {
   cursor: pointer;
   transition: background-color 120ms ease;
 }
-.level-up button.sd-lu-submit-btn:hover {
+.level-up button.sd-lu-submit-btn:hover:not(:disabled) {
   background: #222222;
   box-shadow: none;
+}
+.level-up button.sd-lu-submit-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
 }
 .level-up .hit-points {
   text-align: center;
@@ -1353,6 +1357,182 @@ section.effect-panel .effect-item .effect-info .tags .talent {
   font-size: 12.5px;
   font-style: italic;
   color: #555555;
+}
+
+.shadowdark.sd-level-down-dialog .sd-ld-body {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-row {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  align-items: center;
+  gap: 8px;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-row label {
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #111111;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-row select {
+  width: 100%;
+  height: 32px;
+  padding: 0 8px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1.5px solid #222222;
+  border-radius: 2px;
+  color: #111111;
+  font-family: "Montserrat-SemiBold", sans-serif;
+  font-size: 13px;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1.5px solid rgba(0, 0, 0, 0.35);
+  border-radius: 2px;
+  font-size: 13px;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-summary-lbl {
+  font-family: "Montserrat-SemiBold", sans-serif;
+  color: #222222;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-arrow {
+  margin: 0 5px;
+  color: #991b1b;
+  font-weight: 700;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-items-section {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-items-title {
+  margin: 0;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 12px;
+  color: #111111;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 6px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1.5px solid rgba(0, 0, 0, 0.25);
+  border-radius: 2px;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  min-width: 0;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-item-img {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  object-fit: cover;
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  border-radius: 2px;
+  background: #111111;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-item-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: "Montserrat-SemiBold", sans-serif;
+  color: #111111;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-item-type {
+  flex: 0 0 auto;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  padding: 1px 5px;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.1);
+  color: #333333;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-no-items {
+  margin: 0;
+  padding: 8px;
+  text-align: center;
+  font-size: 12px;
+  font-style: italic;
+  color: #555555;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px dashed rgba(0, 0, 0, 0.25);
+  border-radius: 2px;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-legacy {
+  margin: 0;
+  padding: 6px 8px;
+  background: rgba(180, 83, 9, 0.12);
+  border: 1px solid rgba(180, 83, 9, 0.4);
+  border-radius: 2px;
+  font-size: 11.5px;
+  line-height: 1.3;
+  color: #78350f;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-warning {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.3;
+  color: #7f1d1d;
+  font-family: "Montserrat-SemiBold", sans-serif;
+}
+.shadowdark.sd-level-down-dialog .sd-ld-footer {
+  display: flex;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(0, 0, 0, 0.25);
+}
+.shadowdark.sd-level-down-dialog button.sd-ld-cancel {
+  flex: 1;
+  height: 36px;
+  margin: 0;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1.5px solid #222222;
+  border-radius: 2px;
+  color: #111111;
+  font-family: "Montserrat-SemiBold", sans-serif !important;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.shadowdark.sd-level-down-dialog button.sd-ld-cancel:hover {
+  background: #ffffff;
+  border-color: #000000;
+}
+.shadowdark.sd-level-down-dialog button.sd-ld-confirm {
+  flex: 1;
+  height: 36px;
+  margin: 0;
+  background: #7f1d1d;
+  border: 2px solid #5c1313;
+  border-radius: 2px;
+  color: #ffffff;
+  font-family: "Montserrat-Bold", sans-serif !important;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+}
+.shadowdark.sd-level-down-dialog button.sd-ld-confirm:hover:not(:disabled) {
+  background: #991b1b;
+}
+.shadowdark.sd-level-down-dialog button.sd-ld-confirm:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 .shadowdarkling-importer textarea {
@@ -3291,36 +3471,46 @@ body.theme-light .import-errors {
 }
 .shadowdark.sheet.player .SD-header,
 .shadowdark.sheet.npc .SD-header {
-  padding: 6px 14px 6px 6px;
+  margin: 0;
+  padding: 8px 12px;
   column-gap: 12px;
   align-items: center;
+  min-height: 64px;
+  background-color: transparent;
+  color: #111111;
+  border-bottom: 2px solid #000000;
 }
 .shadowdark.sheet.player .portrait,
 .shadowdark.sheet.npc .portrait {
-  width: 96px;
-  height: 96px;
+  width: 48px;
+  height: 48px;
   object-fit: cover;
   display: block;
-  border: none;
+  border: 2px solid #000000;
+  border-radius: 3px;
+  background-color: #000000;
 }
 .shadowdark.sheet.player .SD-title,
 .shadowdark.sheet.npc .SD-title {
   min-width: 0;
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: stretch;
   justify-content: center;
+  gap: 2px;
   font-family: var(--font-header);
-  font-size: 32px;
-  line-height: 1.15;
-  letter-spacing: 0.02em;
-  color: white;
+  font-size: 22px;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  color: #111111;
+  text-align: left;
 }
 .shadowdark.sheet.player .SD-title input,
 .shadowdark.sheet.npc .SD-title input {
   width: 100%;
   height: auto;
-  min-height: 48px;
-  padding: 4px 10px;
+  min-height: 26px;
+  padding: 0 0 1px 0;
   background: transparent;
   border: none;
   border-bottom: 1px solid transparent;
@@ -3330,25 +3520,39 @@ body.theme-light .import-errors {
   font-weight: 700;
   line-height: inherit;
   letter-spacing: inherit;
-  text-align: center;
-  color: white;
+  text-align: left;
+  color: #111111;
   text-overflow: ellipsis;
   transition: border-color 120ms ease, background-color 120ms ease;
 }
 .shadowdark.sheet.player .SD-title input:hover,
 .shadowdark.sheet.npc .SD-title input:hover {
-  border-bottom-color: rgba(255, 255, 255, 0.3);
+  border-bottom-color: rgba(0, 0, 0, 0.25);
 }
 .shadowdark.sheet.player .SD-title input:focus,
 .shadowdark.sheet.npc .SD-title input:focus {
   outline: none;
   box-shadow: none;
-  border-bottom-color: rgba(255, 255, 255, 0.85);
-  background-color: rgba(255, 255, 255, 0.06);
+  border-bottom-color: #000000;
+  background-color: rgba(255, 255, 255, 0.35);
 }
 .shadowdark.sheet.player .SD-title input::placeholder,
 .shadowdark.sheet.npc .SD-title input::placeholder {
-  color: rgba(255, 255, 255, 0.45);
+  color: rgba(17, 17, 17, 0.4);
+}
+.shadowdark.sheet.player .sd-header-subtitle,
+.shadowdark.sheet.npc .sd-header-subtitle {
+  font-family: var(--font-header);
+  font-size: 11px;
+  font-weight: 400;
+  color: #555555;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  line-height: 1.2;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .shadowdark.sheet.player .rollable i,
 .shadowdark.sheet.npc .rollable i {

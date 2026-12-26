@@ -59,6 +59,15 @@ export default class NpcSheetSD extends ActorSheetSD {
 
 		await this._prepareItems(context);
 
+		const npcLevel = this.actor.system.level?.value;
+		const levelLabel = (npcLevel !== undefined && npcLevel !== null && npcLevel !== "")
+			? `${game.i18n.localize("SHADOWDARK.sheet.actor.level")} ${npcLevel}`
+			: "";
+		const alignmentKey = this.actor.system.alignment;
+		const rawAlignment = alignmentKey ? (CONFIG.SHADOWDARK.ALIGNMENTS?.[alignmentKey] ?? "") : "";
+		const alignmentLabel = rawAlignment ? game.i18n.localize(rawAlignment) : "";
+		context.headerSubtitle = [levelLabel, alignmentLabel].filter(Boolean).join(" · ");
+
 		return context;
 	}
 

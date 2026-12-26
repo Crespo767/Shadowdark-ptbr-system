@@ -176,6 +176,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		this.data.talentsRolled = this.data.rolls.talent || this.data.rolls.boon;
 		this.data.talentsChosen = this.data.talents.length > 0;
 		this.data.rollingTalent = Boolean(this._rollingTalent);
+		this.data.canLevelUp = this._canFinalizeLevelUp();
 
 		// get HP advantage
 		const hpRollKey = this.data.actor.system._getActiveEffectKeys("system.roll.hp.advantage", 0);
@@ -296,7 +297,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 
 		let addedCount = 0;
 		for (const item of selectedItems) {
-			const added = await this._onDropTalent(item);
+			const added = await this._onDropTalent(item, { skipRender: true });
 			if (added) addedCount += 1;
 		}
 		return {
@@ -335,7 +336,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		}
 		finally {
 			this._rollingTalent = false;
-			this.render();
+			this.render(true);
 		}
 	}
 
@@ -381,11 +382,11 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		}
 		finally {
 			this._rollingTalent = false;
-			this.render();
+			this.render(true);
 		}
 	}
 
-	async _onDropTalent(talentItem) {
+	async _onDropTalent(talentItem, { skipRender = false } = {}) {
 		if (!this.data.talentGained || !talentItem) return false;
 
 		// checks for effects on talent and prompts if needed
@@ -394,7 +395,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		talentObj.system.level = this.data.targetLevel;
 		talentObj.uuid = talentItem.uuid;
 		this.data.talents.push(talentObj);
-		this.render();
+		if (!skipRender) this.render();
 		return true;
 	}
 
@@ -431,31 +432,42 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		this.render();
 	}
 
-	_onLevelUp() {
+	_canFinalizeLevelUp() {
+		const hpReady = Number(this.data.rolls?.hp) > 0;
 
-		let spellsSelected = true;
-		for (let i = 1; i <= 5; i++) {
-			if (this.data.spells[i].max > this.data.spells[i].objects.length) {
-				spellsSelected = false;
+		let talentReady = true;
+		if (this.data.talentGained) {
+			if (this._rollingTalent) {
+				talentReady = false;
+			}
+			else if (this.data.canRollBoons && this.data.startingBoons > 0 && this.data.targetLevel === 1) {
+				talentReady = Boolean(this.data.rolls.talent && this.data.rolls.boon);
+			}
+			else {
+				talentReady = Boolean(
+					this.data.rolls.talent
+					|| this.data.rolls.boon
+					|| this.data.talents.length > 0
+				);
 			}
 		}
 
-		// Are all selections complete?
-		switch (false) {
-			case (this.data.rolls.hp > 0):
-			case !(this.data.talentGained && this.data.talents.length < 1):
-			case spellsSelected:
-				Dialog.confirm({
-					title: game.i18n.localize("SHADOWDARK.apps.level-up.missing_selections"),
-					content: game.i18n.localize("SHADOWDARK.apps.level-up.prompt"),
-					yes: () => this._finalizeLevelUp(),
-					no: () => null,
-					defaultYes: false,
-				});
+		let spellsReady = true;
+		for (let i = 1; i <= 5; i++) {
+			const maxSpells = Number(this.data.spells?.[i]?.max ?? 0);
+			const chosenSpells = Number(this.data.spells?.[i]?.objects?.length ?? 0);
+			if (chosenSpells < maxSpells) {
+				spellsReady = false;
 				break;
-			default:
-				this._finalizeLevelUp();
+			}
 		}
+
+		return hpReady && talentReady && spellsReady;
+	}
+
+	_onLevelUp() {
+		if (!this._canFinalizeLevelUp()) return;
+		this._finalizeLevelUp();
 	}
 
 	async _finalizeLevelUp() {
@@ -526,9 +538,16 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 			}
 		}
 
+		// capture pre-level-up state for exact level-down history
+		const prevBaseMaxHP = Number(this.data.actor._source.system.attributes.hp.max ?? 0);
+		const prevCurrentHP = Number(this.data.actor.system.attributes.hp.value ?? 0);
+		const prevXP = Number(this.data.actor.system.level.xp ?? 0);
+
 		// add talents, abilities and spells to actor
+		let createdItemIds = [];
 		if (allItems.length > 0) {
-			await this.data.actor.createEmbeddedDocuments("Item", allItems);
+			const createdDocs = await this.data.actor.createEmbeddedDocuments("Item", allItems);
+			createdItemIds = (createdDocs ?? []).map(d => d.id).filter(Boolean);
 		}
 
 		// calculate new base HP from _source (prevents AE double-counting like Dwarf Stout +2 HP)
@@ -548,14 +567,21 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 			newValueHP = Math.max(startingHP + aeBonusAfter, 1);
 		}
 
-		// TODO implement audit log entry
-
-		// update values on actor
+		// update values on actor and store level snapshot
 		await this.data.actor.update({
 			"system.attributes.hp.max": newBaseMaxHP,
 			"system.attributes.hp.value": newValueHP,
 			"system.level.value": this.data.targetLevel,
 			"system.level.xp": newXP,
+			[`flags.shadowdark-ptbr-system.levelHistory.${this.data.targetLevel}`]: {
+				fromLevel: this.data.currentLevel,
+				toLevel: this.data.targetLevel,
+				prevBaseMaxHP,
+				prevCurrentHP,
+				prevXP,
+				rolledHP,
+				createdItemIds,
+			},
 		});
 
 		this.close();

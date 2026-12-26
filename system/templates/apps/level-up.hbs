@@ -12,6 +12,7 @@
 			class="level-up-button sd-lu-submit-btn"
 			data-action="finalize-level-up"
 			type="button"
+			{{#unless canLevelUp}}disabled{{/unless}}
 		>
 			{{localize "SHADOWDARK.apps.level-up.level_up"}}
 		</button>
