@@ -157,13 +157,17 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Modal de Rolagem no Estilo Shadowdark e Fórmula d20 + Atributo (mod)`;
+  const releaseTitle = `${tag} — Modal Subindo de Nível Padronizado e Correção do Ícone X`;
   const releaseBody = [
     `## Novidades e Melhorias (\`${tag}\`)`,
     '',
-    '- **Modal de Rolagem (Jogador e NPC):** reformulado para o estilo visual do sistema Shadowdark (classe reutilizável `.shadowdark.sd-dialog`) com barra superior e cabeçalho pretos (`#000`), fundo em pergaminho claro, bordas `#000`, tipografia `Montserrat`, controles segmentados (`Corpo-a-Corpo` / `Alcance`, `Vantagem` / `Normal` / `Desvantagem`) e botão **Rolar** preto — sobrescrevendo o tema escuro padrão do Foundry v13.',
-    '- **Fórmula com Atributo (`d20 + XX (XX)`):** exibida como `d20 + Des (+2)`, `d20 + For (-1)`, `d20 + For (+0)`, preservando bônus extras (ex.: `d20 + Des (+2) + 1 + 1d4`), com conversão automática (`parseDisplayFormula`) ao enviar se editada manualmente. Ataques de NPC sem atributo mantêm a fórmula numérica direta.',
-    '- **Visual Limpo e Título Localizado:** removido o texto de detalhamento de bônus abaixo dos campos de rolagem no modal (tooltips permanecem no card do chat) e localizado o título da janela (ex.: *Rolagem de Ataque* em vez de `attack`).',
+    '- **Correção do Ícone de Fechar (`X`) nos Modais:** ajustada a regra `.shadowdark button` em `shadowdark.css` para ignorar botões de ícone Font Awesome (`.icon`, `.header-control`, `[class*="fa-"]`), restaurando o `fa-xmark` no Foundry v13 (que antes aparecia como `▯`), e removido o fundo laranja no hover de `.header-control` em `.sd-dialog`.',
+    '- **Modal Subindo de Nível (`LevelUpSD`):**',
+    '  - Removido o nome do personagem do topo; **`Subindo para o nível XX`** agora é o título principal único com linha divisória preta.',
+    '  - Largura ajustada para `340px` para melhor enquadramento.',
+    '  - Cabeçalhos pretos centralizados em **PONTOS DE VIDA**, **TALENTOS** e **MAGIAS** com ícones de ação brancos alinhados à direita.',
+    '  - Dado de vida movido do cabeçalho para o botão **`Rolar PV (dX)`** (ex.: `Rolar PV (d4)`).',
+    '  - Botões internos padronizados (`rgba(255,255,255,0.72)` / borda `#222`), áreas de arrastar e soltar e linhas de talentos/magias alinhadas, e botão principal **`Subir de Nível!`** preto com texto branco.',
   ].join('\n');
 
   let release;

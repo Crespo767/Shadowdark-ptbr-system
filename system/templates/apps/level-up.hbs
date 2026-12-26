@@ -1,21 +1,15 @@
 <form autocomplete="off">
 	<div class="grid-1-columns">
-		<div class="centered">
-			<h2 class="centered">
-				{{actor.name}}
-			</h2>
-			<h3>
-				{{localize "SHADOWDARK.apps.level-up.leveling_to"}}
-				{{targetLevel}}
-			</h3>
-		</div>
+		<h2 class="sd-levelup-title">
+			{{localize "SHADOWDARK.apps.level-up.leveling_to"}} {{targetLevel}}
+		</h2>
 
 		{{> apps/level-up/hp}}
 		{{> apps/level-up/talents}}
 		{{> apps/level-up/spells}}
 
 		<button
-			class="level-up-button"
+			class="level-up-button sd-lu-submit-btn"
 			data-action="finalize-level-up"
 			type="button"
 		>

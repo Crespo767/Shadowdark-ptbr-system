@@ -1,35 +1,40 @@
-<div class="SD-box">
+<div class="SD-box sd-section-box sd-levelup-box">
 	<div class="header">
 		<label>
 			{{localize "SHADOWDARK.apps.level-up.hit_points"}}
 		</label>
-		<span>
-			{{class.system.hitPoints}}
-			{{#if rolls.hp}}
-				<a class="fas fa-dice" data-action="re-roll-hp"></a>
-			{{/if}}
-		</span>
+		{{#if rolls.hp}}
+			<span class="sd-lu-hdr-actions">
+				<a
+					class="fas fa-dice"
+					data-action="re-roll-hp"
+					data-tooltip="{{localize 'SHADOWDARK.sheet.general.roll_hp'}}"
+				></a>
+			</span>
+		{{/if}}
 	</div>
 
 	<div class="content hit-points">
 		{{#if rolls.hp}}
-			{{rolls.hp}}
-			{{#ifEq targetLevel 1}}
-				<span style="font-size:0.7em">
-					({{numberFormat actor.system.abilities.con.mod
-						decimals=0
-						sign=true
-					}})
-				</span>
-			{{/ifEq}}
+			<div class="sd-lu-hp-result">
+				<span>{{rolls.hp}}</span>
+				{{#ifEq targetLevel 1}}
+					<span class="sd-lu-hp-mod">
+						({{numberFormat actor.system.abilities.con.mod
+							decimals=0
+							sign=true
+						}})
+					</span>
+				{{/ifEq}}
+			</div>
 		{{/if}}
 		{{#unless rolls.hp}}
-			<button type="button" data-action="roll-hp">
-				{{localize "SHADOWDARK.sheet.general.roll_hp"}}
+			<button type="button" class="sd-lu-action-btn" data-action="roll-hp">
+				{{localize "SHADOWDARK.sheet.general.roll_hp"}}{{#if class.system.hitPoints}} ({{class.system.hitPoints}}){{/if}}
 			</button>
 		{{/unless}}
 		{{#if hp.tooltips}}
-			<div style="font-size:12px;text-align:left;margin:4px">{{hp.tooltips}}</div>
+			<div class="sd-lu-hp-tooltips">{{hp.tooltips}}</div>
 		{{/if}}
 	</div>
 </div>

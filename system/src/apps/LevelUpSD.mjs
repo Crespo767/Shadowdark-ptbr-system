@@ -29,7 +29,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		return foundry.utils.mergeObject(super.defaultOptions, {
 			classes: ["shadowdark", "level-up"],
 			height: "auto",
-			width: 300,
+			width: 340,
 			resizable: false,
 			closeOnSubmit: true,
 			submitOnChange: false,

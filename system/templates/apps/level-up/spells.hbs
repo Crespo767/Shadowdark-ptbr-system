@@ -1,26 +1,28 @@
 {{#ifCond totalSpellsToChoose ">" 0}}
-	<div class="SD-box">
+	<div class="SD-box sd-section-box sd-levelup-box">
 		<div class="header">
 			<label>
 				{{localize "SHADOWDARK.sheet.player.spells"}}
 			</label>
-			<span>
-				<a class="fas fa-book" data-action="open-spellbook"></a>
+			<span class="sd-lu-hdr-actions">
+				<a
+					class="fas fa-book"
+					data-action="open-spellbook"
+					data-tooltip="{{localize 'SHADOWDARK.sheet.player.spells'}}"
+				></a>
 			</span>
 		</div>
 
 		<div class="content spells">
 			{{#each spells}}
 				{{#if this.max}}
-					<div class="flexrow">
-						<h3>
-							{{this.name}}
-						</h3>
-						<div class="flex3">
+					<div class="sd-lu-spell-row">
+						<span class="sd-lu-spell-tier">{{this.name}}</span>
+						<div class="sd-lu-spell-slots">
 							{{#each (addEmptySlots this.objects this.max)}}
-								<fieldset class="items">
+								<fieldset class="items sd-lu-dropzone">
 									{{#if this}}
-										<div style="white-space: nowrap;">
+										<div class="sd-lu-item-row">
 											<a
 												class="remove-item fas fa-delete-right"
 												data-action="delete-spell"
@@ -38,7 +40,7 @@
 										</div>
 									{{/if}}
 									{{#unless this}}
-										<div>
+										<div class="sd-lu-placeholder">
 											{{localize "SHADOWDARK.apps.level-up.dragdrop"}}
 										</div>
 									{{/unless}}
