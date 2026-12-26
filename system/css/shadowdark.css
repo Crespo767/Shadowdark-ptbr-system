@@ -1331,7 +1331,7 @@ body.theme-light .import-errors {
   top: -26px;
   left: calc(50% - 70px);
   opacity: 0.9;
-  animation: shadowdark-pause-pulse 2.4s ease-in-out infinite;
+  animation: shadowdark-pause-pulse 4s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

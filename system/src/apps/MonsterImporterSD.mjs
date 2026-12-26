@@ -451,7 +451,7 @@ export default class MonsterImporterSD extends ImporterSD {
 
 		return {
 			name: titleName,
-			img: "systems/shadowdark-ptbr-system/assets/ui/default-npc-token.webp",
+			img: "icons/svg/mystery-man.svg",
 			type: "NPC",
 			system: {
 				alignment: alignments[stats.AL.toUpperCase()],

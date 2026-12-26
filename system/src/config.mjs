@@ -56,8 +56,8 @@ SHADOWDARK.BOON_TYPES = {
 SHADOWDARK.DEFAULTS = {
 	ACTOR_IMAGES: {
 		Light: "icons/sundries/lights/torch-purple.webp",
-		NPC: "systems/shadowdark-ptbr-system/assets/ui/default-npc-token.webp",
-		Player: "systems/shadowdark-ptbr-system/assets/ui/default-player-token.webp",
+		NPC: "icons/svg/mystery-man.svg",
+		Player: "icons/svg/mystery-man.svg",
 	},
 	BASE_ARMOR_CLASS: 10,
 	GEAR_SLOTS: 10,

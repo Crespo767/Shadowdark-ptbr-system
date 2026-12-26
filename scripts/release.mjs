@@ -157,12 +157,13 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Animação pulsante no ícone de pausa`;
+  const releaseTitle = `${tag} — Ícone padrão do Foundry em fichas e pulsação mais suave`;
   const releaseBody = [
     `## Novidades (${tag})`,
     '',
-    '### Interface',
-    '- **Ícone de pausa:** substituída a rotação (`fa-spin`) do emblema em `#pause > img` por uma animação suave de pulso (`@keyframes shadowdark-pause-pulse`), com suporte a `prefers-reduced-motion`.',
+    '### Interface e Fichas',
+    '- **Ícones padrão de Personagem e NPC:** removidos os tokens customizados (`default-player-token.webp` e `default-npc-token.webp`) em `config.mjs` e `MonsterImporterSD.mjs`; novos atores voltam a usar o ícone padrão do Foundry (`icons/svg/mystery-man.svg`).',
+    '- **Ícone de pausa:** reduzida a velocidade da animação pulsante de `2.4s` para `4s` em `system/css/shadowdark.css`.',
   ].join('\n');
 
   let release;

@@ -25,7 +25,7 @@ Para instalação manual, extraia o conteúdo do `.zip` em `Data/systems/shadowd
 
 - **PT-BR nativo:** interface completa traduzida (incluindo *Jogo Pausado*, menus, fichas e avisos) e 21 compêndios prontos para uso.
 - **Compêndios revisados e desduplicados:** conteúdo consolidado sem entradas duplicadas, com abas de Talentos enriquecidas (*Detalhes*, *Efeitos*, *Descrição* e *Fonte*).
-- **Identidade visual própria (UI):** plano de fundo da tela de Setup (`setup-background.webp`), emblema do sistema (`system-emblem.webp`), tokens padrão (`default-player-token.webp` e `default-npc-token.webp`) e capa própria para a aventura *A Cidadela Perdida do Minotauro Escarlate*.
+- **Identidade visual própria (UI):** plano de fundo da tela de Setup (`setup-background.webp`), emblema do sistema (`system-emblem.webp`) e capa própria para a aventura *A Cidadela Perdida do Minotauro Escarlate*.
 - **Bestiário completo ilustrado (`244/244` monstros — `488` arquivos `.webp`):**
   - Retrato `512×512` e token circular `512×512` com anel vermelho em estilo **OSR xilogravura 1-bit sobre fundo `#000000` liso**.
   - **41** gravuras em domínio público adaptadas para xilogravura 1-bit.
