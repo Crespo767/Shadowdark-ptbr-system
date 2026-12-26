@@ -157,14 +157,13 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Quadros Padronizados em Dádivas, Inventário, Talentos e Efeitos`;
+  const releaseTitle = `${tag} — Coluna Estado e Simplificação do Quadro Espaços`;
   const releaseBody = [
     `## Novidades e Melhorias (\`${tag}\`)`,
     '',
-    '- **Dádivas (Detalhes — Jogador):** convertido em quadro com borda completa (`.sd-boons-box`), botão `+` na barra preta centralizada e grade equilibrada de 3 colunas (`Dádiva` | `Tipo de Dádiva` | `Nível Adquirido`) com ícones `22×22`.',
-    '- **Inventário (Jogador):** **Equipamento Usado**, **Equipamento Carregado** (`Itens` + `Tesouro`) e **Equipamento Armazenado** (recolhível) convertidos em quadros com borda completa e grade alinhada de 5 colunas; coluna `Qtd` exibindo sempre apenas o número `X` (ou `0`) sem `−`/`+` ou `/X`; barra lateral **`ESPAÇOS`**, **`MOEDAS`** e **`GEMAS`** com cabeçalhos centralizados e **`GEMAS`** exibindo apenas o número clicável para abrir a Bolsa de Gemas. Corrigidos `item.system.slotsUsed`, `item.lightSourceTimeRemaining` e tradução de tipo em itens armazenados.',
-    '- **Talentos (Jogador):** **Ancestralidade & Classe** e **Nível** convertidos em quadros com borda completa, espaçamento de `8px` e colunas `Tipo` / `Nível Adquirido` alinhadas em linha única.',
-    '- **Efeitos (Jogador e NPC):** **Efeitos e Condições** e **Efeitos Ativos** convertidos em quadros com borda completa, botão `+` seguro no cabeçalho recolhível (`stopPropagation` + optional chaining), clique nos ícones compartilhado via `ActorSheetSD` e remoção de `class` duplicada em `active-effect.hbs`.',
+    '- **Inventário — Coluna `Estado` (Jogador):** adicionado o cabeçalho centralizado **`Estado`** na 5ª coluna (ícones de equipado, carregado, armazenado, luz, poção e venda) em **Equipamento Usado**, **Equipamento Carregado** (`Itens` e `Tesouro`) e **Equipamento Armazenado**, com nova chave `SHADOWDARK.sheet.player.inventory.state.label` em `pt-BR.json`.',
+    '- **Inventário — Alinhamento:** centralizados os ícones de estado em `.sd-inv-actions` (`justify-content: center;`) e ajustado `grid-template-columns` para `26px minmax(110px, 1fr) 70px 62px 60px`.',
+    '- **Inventário — Quadro `ESPAÇOS` (Jogador):** removido o detalhamento de subcategorias (`Equipar`, `Tesouro`, `Moedas`, `Gemas`) e a linha divisória interna, mantendo apenas o contador `X / Y` com `min-height: 30px;`.',
   ].join('\n');
 
   let release;

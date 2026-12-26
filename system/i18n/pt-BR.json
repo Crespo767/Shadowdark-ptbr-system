@@ -842,6 +842,7 @@
   "SHADOWDARK.sheet.player.inventory.quantity_short.label": "Qtd",
   "SHADOWDARK.sheet.player.inventory.slots.label": "Espaços",
   "SHADOWDARK.sheet.player.inventory.stashed_item.label": "Itens Armazenados",
+  "SHADOWDARK.sheet.player.inventory.state.label": "Estado",
   "SHADOWDARK.sheet.player.inventory.treasure.label": "Tesouro",
   "SHADOWDARK.sheet.player.inventory.type.label": "Tipo",
   "SHADOWDARK.sheet.player.inventory.value.label": "Valor",
