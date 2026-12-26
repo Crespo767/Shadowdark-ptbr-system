@@ -1,17 +1,25 @@
 <a
-	class="rollable"
+	class="rollable sd-attack-icon"
 	data-action="item-attack"
 	data-attack-type="{{attackType}}"
 	data-item-id="{{this.itemUuid}}"
+	style="background-image: url('{{this.item.img}}')"
 >
-	<span class="sd-attack-icon" style="background-image: url('{{this.item.img}}')">
-		<i class="fa-solid fa-dice-d20"></i>
-	</span>
-	<b class="item-name">{{this.item.name}}</b>
-	{{#if this.mainRoll.bonus}}{{this.mainRoll.bonus}}{{/if}}
-	({{this.damageRoll.formula}})
+	<i class="fa-solid fa-dice-d20"></i>
 </a>
-{{#if this.item.system.subtext}}
-	<span class="sd-attack-sep">-</span>
-	<span class="item-subtext">{{formatSubtext this.item.system.subtext attackType}}</span>
-{{/if}}
+<div class="sd-attack-text">
+	<a
+		class="rollable"
+		data-action="item-attack"
+		data-attack-type="{{attackType}}"
+		data-item-id="{{this.itemUuid}}"
+	>
+		<b class="item-name">{{this.item.name}}</b>
+		{{#if this.mainRoll.bonus}}{{this.mainRoll.bonus}}{{/if}}
+		({{this.damageRoll.formula}})
+	</a>
+	{{#if this.item.system.subtext}}
+		<span class="sd-attack-sep">-</span>
+		<span class="item-subtext">{{formatSubtext this.item.system.subtext}}</span>
+	{{/if}}
+</div>

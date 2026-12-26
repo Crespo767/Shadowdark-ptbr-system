@@ -17,6 +17,7 @@ export default function() {
 		"systems/shadowdark-ptbr-system/templates/actors/npc/spells.hbs",
 		"systems/shadowdark-ptbr-system/templates/actors/player/abilities.hbs",
 		"systems/shadowdark-ptbr-system/templates/actors/player/abilities/ac.hbs",
+		"systems/shadowdark-ptbr-system/templates/actors/player/abilities/armor.hbs",
 		"systems/shadowdark-ptbr-system/templates/actors/player/abilities/attacks.hbs",
 		"systems/shadowdark-ptbr-system/templates/actors/player/abilities/class.hbs",
 		"systems/shadowdark-ptbr-system/templates/actors/player/abilities/hp.hbs",

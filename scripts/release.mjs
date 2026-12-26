@@ -157,14 +157,13 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Ataques em Linha Única com Ícone dos Itens (Jogador e NPC)`;
+  const releaseTitle = `${tag} — Alinhamento Flexbox, Seção Única Armas e Armaduras/Escudos`;
   const releaseBody = [
     `## Novidades e Melhorias (\`${tag}\`)`,
     '',
-    'Alterações aplicadas simultaneamente nas fichas de **Jogador** e de **NPC**:',
-    '',
-    '- **Ataques em linha única:** formato **`Nome +Bônus (Dano) - Descrição`** nos ataques de armas do Jogador (`weapon-attack.hbs`) e nos ataques físicos e especiais de NPC (`npc-attack.hbs`, `npc-special-attack.hbs`), com `d20`/balão de comentário mantido no hover.',
-    '- **Ícone dos itens antes do nome:** miniatura `22×22` exibindo a imagem do próprio item (`this.item.img` no Jogador e `img: item.img` em `NpcSD.mjs`) com borda discreta e sobreposição do dado ao passar o mouse.',
+    '- **Alinhamento Flexbox nos ataques (Jogador e NPC):** ícones `22×22`, nomes e descrições centralizados no mesmo eixo horizontal (`display: flex; align-items: center`), sem deslocamento vertical e com quebra de linha alinhada.',
+    '- **Seção única `ARMAS` e `Corpo-a-corpo/Alcance` (Jogador):** unificadas as antigas caixas de ataques corpo-a-corpo e à distância em **`ARMAS`** (sem duplicar armas arremessáveis); armas duplas exibem `Corpo-a-corpo/Alcance` na descrição e oferecem seletor **`Corpo-a-Corpo` | `Alcance`** no diálogo de rolagem recalculando bônus e efeitos automaticamente.',
+    '- **Nova seção `ARMADURAS E ESCUDOS` (Jogador):** exibida logo abaixo de **`ARMAS`** na aba Habilidades com armaduras e escudos equipados (`22×22` ícone, resumo de CA em PT-BR e propriedades, clique para card no chat) + correção do atributo `Des` no subtexto de armaduras.',
   ].join('\n');
 
   let release;

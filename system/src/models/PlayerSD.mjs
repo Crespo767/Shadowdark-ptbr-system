@@ -751,7 +751,7 @@ export default class PlayerSD extends ActorBaseSD {
 
 	async getAttacks() {
 		const weapons = this.parent.items.filter(i => i.system.isWeapon && i.system.equipped);
-		const attacks = {};
+		const attacks = { all: [], melee: [], ranged: [] };
 
 		// get attacks from weapons
 		for (const weapon of weapons) {
@@ -763,11 +763,13 @@ export default class PlayerSD extends ActorBaseSD {
 			if (!attacks[type]) attacks[type] = [];
 
 			if (attackData.itemUuid) attackData.item = await fromUuid(attackData.itemUuid);
+			attackData.isDualMode = weapon.system.isDualMode;
 
 			attacks[type].push(attackData);
+			attacks.all.push(attackData);
 
-			// if thrown then add a range attack
-			if (weapon.system.isThrown) {
+			// if dual-mode (melee + thrown) then also include in attacks.ranged for compatibility
+			if (weapon.system.isDualMode) {
 				const ranged = "ranged";
 				const rangedAttackData = {itemUuid: weapon.uuid, attack: {type: ranged}};
 				await this.rollConfigGenerators.attack?.(rangedAttackData);
@@ -776,6 +778,7 @@ export default class PlayerSD extends ActorBaseSD {
 				if (rangedAttackData.itemUuid) {
 					rangedAttackData.item = await fromUuid(rangedAttackData.itemUuid);
 				}
+				rangedAttackData.isDualMode = true;
 				attacks[ranged].push(rangedAttackData);
 			}
 
@@ -1002,6 +1005,11 @@ export default class PlayerSD extends ActorBaseSD {
 					{ permanent: false }
 				);
 			}
+		}
+
+		if (weapon.system.isDualMode) {
+			config.attack ??= {};
+			config.attack.allowTypeSwitch = true;
 		}
 
 		// generates attack data based on the weapon and actor

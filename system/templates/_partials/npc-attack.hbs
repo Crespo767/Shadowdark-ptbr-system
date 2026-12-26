@@ -1,16 +1,23 @@
-<a class="rollable" data-action="item-attack" data-item-id="{{itemId}}">
-	<span class="sd-attack-icon" style="background-image: url('{{img}}')">
-		<i class="fas fa-dice-d20"></i>
-	</span>
-	<b class="item-name">{{{numAttacks}}} {{attackName}}</b>
-	{{#ifCond attackBonus '!=' 0}}
-		{{numberFormat attackBonus decimals=0 sign=true}}
-	{{/ifCond}}
-	{{#ifCond attackType '!==' "special"}}
-		({{baseDamage}}{{#ifCond bonusDamage '!=' 0}}{{numberFormat bonusDamage decimals=0 sign=true}}{{/ifCond}}{{#ifCond special '!==' ''}} + {{special}}{{/ifCond}})
-	{{/ifCond}}
+<a
+	class="rollable sd-attack-icon"
+	data-action="item-attack"
+	data-item-id="{{itemId}}"
+	style="background-image: url('{{img}}')"
+>
+	<i class="fas fa-dice-d20"></i>
 </a>
-{{#if ranges}}
-	<span class="sd-attack-sep">-</span>
-	<span class="item-subtext">{{ranges}}</span>
-{{/if}}
+<div class="sd-attack-text">
+	<a class="rollable" data-action="item-attack" data-item-id="{{itemId}}">
+		<b class="item-name">{{{numAttacks}}} {{attackName}}</b>
+		{{#ifCond attackBonus '!=' 0}}
+			{{numberFormat attackBonus decimals=0 sign=true}}
+		{{/ifCond}}
+		{{#ifCond attackType '!==' "special"}}
+			({{baseDamage}}{{#ifCond bonusDamage '!=' 0}}{{numberFormat bonusDamage decimals=0 sign=true}}{{/ifCond}}{{#ifCond special '!==' ''}} + {{special}}{{/ifCond}})
+		{{/ifCond}}
+	</a>
+	{{#if ranges}}
+		<span class="sd-attack-sep">-</span>
+		<span class="item-subtext">{{ranges}}</span>
+	{{/if}}
+</div>

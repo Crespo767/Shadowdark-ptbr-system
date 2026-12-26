@@ -1,6 +1,15 @@
 <div>
 	<h2>{{heading}}</h2>
 	<hr>
+	{{#if attackTypeOptions}}
+		<div class="advantage-buttons">
+			{{#each attackTypeOptions}}
+				<input type="radio" name="attackType" value="{{this.value}}" {{#if this.checked}}checked{{/if}} id="atk-type-{{this.value}}">
+				<label for="atk-type-{{this.value}}">{{this.label}}</label>
+			{{/each}}
+		</div>
+		<hr>
+	{{/if}}
 	{{#if mainRoll}}
 		<div class="roll-input flexrow">
 			<label>{{mainRoll.label}}</label>

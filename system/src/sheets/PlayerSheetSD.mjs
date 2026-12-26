@@ -42,6 +42,10 @@ export default class PlayerSheetSD extends ActorSheetSD {
 			event => this._onItemChatClick(event)
 		);
 
+		html.find("[data-action='item-chat']").click(
+			event => this._onItemChatClick(event)
+		);
+
 		html.find("[data-action='ability-decrement']").click(
 			event => this._onAbilityUsesDecrement(event)
 		);
@@ -955,8 +959,13 @@ export default class PlayerSheetSD extends ActorSheetSD {
 			spells[tier].sort((a, b) => a.name.localeCompare(b.name));
 		}
 
+		const equippedArmor = inventory.equipped
+			.filter(i => i.system.isArmor)
+			.sort((a, b) => Number(a.system.isAShield) - Number(b.system.isAShield));
+
 		context.classAbilities = this.actor.system.getClassAbilities();
 		context.attacks = attacks;
+		context.equippedArmor = equippedArmor;
 		context.boons = boons;
 		context.gems = {items: gems, totalGems: gems.length};
 		context.inventory = inventory;

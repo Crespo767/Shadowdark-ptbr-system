@@ -32,11 +32,35 @@ export default class ArmorSD extends PhysicalItemSD {
 		return this.hasProperty("shield");
 	}
 
+	get acSummary() {
+		const base = Number(this.ac.base) || 0;
+		const mod = Number(this.ac.modifier) || 0;
+		const attrKey = this.ac.attribute
+			? (CONFIG.SHADOWDARK.ARMOR_BONUS_ATTRIBUTES[this.ac.attribute] ?? `SHADOWDARK.ability_${this.ac.attribute}`)
+			: "";
+		const attr = attrKey ? game.i18n.localize(attrKey) : "";
+
+		let acPart = "";
+		if (base && mod) acPart = `CA ${base + mod}`;
+		else if (base) acPart = `CA ${base}`;
+		else if (mod) acPart = `${mod.signedString()} CA`;
+
+		if (acPart && attr) return `${acPart} + ${attr}`;
+		return acPart || attr;
+	}
+
+	get propertiesSummary() {
+		return this.propertyDisplayNames.filter(Boolean).join(", ");
+	}
+
 	get subtext() {
 		const base = this.ac.base;
 		const mod = this.ac.modifier ? Number(this.ac.modifier).signedString() : "";
 		const ac = base || mod ? `CA ${base || ""}${mod}` : "";
-		const attr = this.ac.attribute.titleCase();
+		const attrKey = this.ac.attribute
+			? (CONFIG.SHADOWDARK.ARMOR_BONUS_ATTRIBUTES[this.ac.attribute] ?? `SHADOWDARK.ability_${this.ac.attribute}`)
+			: "";
+		const attr = attrKey ? game.i18n.localize(attrKey) : "";
 		const properties = this.propertyDisplayNames.filter(Boolean).join(", ");
 		return [ac, attr, properties].filter(Boolean).join(" • ");
 	}

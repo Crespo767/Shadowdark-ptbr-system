@@ -44,6 +44,23 @@ export default class RollDialogSD extends foundry.applications.api.HandlebarsApp
 
 		context.heading = this.config.heading;
 
+		// Dual-mode weapon attack type switcher (melee / ranged)
+		if (this.config.attack?.allowTypeSwitch) {
+			const currentAttackType = this.config.attack.type ?? "melee";
+			context.attackTypeOptions = [
+				{
+					value: "melee",
+					label: game.i18n.localize("SHADOWDARK.weapon.type.melee"),
+					checked: currentAttackType === "melee",
+				},
+				{
+					value: "ranged",
+					label: game.i18n.localize("SHADOWDARK.weapon.type.ranged"),
+					checked: currentAttackType === "ranged",
+				},
+			];
+		}
+
 		// Main Roll
 		if (this.config?.mainRoll?.formula) {
 			context.mainRoll = {
@@ -147,6 +164,31 @@ export default class RollDialogSD extends foundry.applications.api.HandlebarsApp
 		checkboxes.forEach(checkbox => {
 			checkbox.addEventListener("change", this._onCheckboxChange.bind(this));
 		});
+
+		// Add change listeners to attack type radio buttons (dual-mode weapons)
+		const attackTypeRadios = this.element.querySelectorAll('input[type="radio"][name="attackType"]');
+		attackTypeRadios.forEach(radio => {
+			radio.addEventListener("change", this._onAttackTypeChange.bind(this));
+		});
+	}
+
+	/**
+	 * Handle attack type switch (melee vs ranged) for dual-mode weapons
+	 */
+	async _onAttackTypeChange(event) {
+		const formData = new FormDataExtended(this.element).object;
+		const selectedArray = formData.selected
+			? (Array.isArray(formData.selected) ? formData.selected : [formData.selected])
+			: [];
+
+		this.config.selected = selectedArray;
+		this.config.attack.type = event.currentTarget.value;
+		this.config.situational = [];
+		if (this.config.damageRoll) delete this.config.damageRoll.criticalMultiplier;
+
+		const actor = await fromUuid(this.config.actorUuid);
+		await actor?.system.rollConfigGenerators[this.config.type]?.(this.config);
+		await this.render(true);
 	}
 
 	/**
@@ -208,6 +250,10 @@ export default class RollDialogSD extends foundry.applications.api.HandlebarsApp
 			if (this.config?.mainRoll) {
 				this.config.mainRoll.advantage = advantageValue;
 			}
+		}
+
+		if (formData.attackType !== undefined && this.config.attack) {
+			this.config.attack.type = formData.attackType;
 		}
 
 		if (formData.ammunitionId !== undefined) {

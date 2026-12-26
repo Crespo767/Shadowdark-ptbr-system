@@ -1,0 +1,34 @@
+<div class="SD-box sd-section-box">
+	<div class="header">
+		<label>{{localize 'SHADOWDARK.sheet.player.armor_and_shields_label'}}</label>
+	</div>
+	<div class="content">
+		{{#each equippedArmor}}
+			<div class="attack item" data-item-id="{{this._id}}" data-item-uuid="{{this.uuid}}">
+				<a
+					class="rollable sd-attack-icon"
+					data-action="item-chat"
+					data-item-id="{{this._id}}"
+					style="background-image: url('{{this.img}}')"
+				>
+					<i class="fa-solid fa-comment"></i>
+				</a>
+				<div class="sd-attack-text">
+					<a
+						class="rollable"
+						data-action="item-chat"
+						data-item-id="{{this._id}}"
+						{{#if this.system.broken}}style="text-decoration: line-through;"{{/if}}
+					>
+						<b class="item-name">{{this.name}}</b>
+						{{#if this.system.acSummary}}({{this.system.acSummary}}){{/if}}
+					</a>
+					{{#if this.system.propertiesSummary}}
+						<span class="sd-attack-sep">-</span>
+						<span class="item-subtext">{{this.system.propertiesSummary}}</span>
+					{{/if}}
+				</div>
+			</div>
+		{{/each}}
+	</div>
+</div>

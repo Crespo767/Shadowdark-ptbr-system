@@ -70,12 +70,20 @@ export default class WeaponSD extends PhysicalItemSD {
 		return this.hasProperty("versatile");
 	}
 
+	get isDualMode() {
+		return this.type === "melee" && this.isThrown;
+	}
+
 	get isWeapon() {
 		return true;
 	}
 
 	get subtext() {
-		const type = game.i18n.localize(CONFIG.SHADOWDARK.WEAPON_TYPES[this.type]).titleCase();
+		const meleeLabel = game.i18n.localize(CONFIG.SHADOWDARK.WEAPON_TYPES.melee).titleCase();
+		const rangedLabel = game.i18n.localize(CONFIG.SHADOWDARK.WEAPON_TYPES.ranged).titleCase();
+		const type = this.isDualMode
+			? `${meleeLabel}/${rangedLabel}`
+			: game.i18n.localize(CONFIG.SHADOWDARK.WEAPON_TYPES[this.type]).titleCase();
 		const range = game.i18n.localize(CONFIG.SHADOWDARK.RANGES[this.range]);
 		const oneHandedDie = CONFIG.SHADOWDARK.WEAPON_BASE_DAMAGE[this.damage.oneHanded];
 		const twoHandedDie = CONFIG.SHADOWDARK.WEAPON_BASE_DAMAGE[this.damage.twoHanded];
