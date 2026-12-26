@@ -631,39 +631,118 @@ section.effect-panel .effect-item .effect-info .tags .talent {
   height: 16px;
 }
 
-#sd-roll-dialog hr {
-  margin: 0.75rem 0;
-  border: none;
-  border-top: 1px solid var(--color-border-light-primary);
+.shadowdark.sd-dialog {
+  --color-text-primary: #111111;
+  --color-text-dark-primary: #111111;
+  --color-text-dark-secondary: #333333;
+  --input-background-color: rgba(255, 255, 255, 0.72);
+  --input-text-color: #111111;
+  --color-border-light-primary: rgba(0, 0, 0, 0.25);
+  border: 2px solid #000000;
+  border-radius: 2px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  font-family: "Montserrat-Medium", sans-serif;
 }
-#sd-roll-dialog h2 {
-  font-size: 24px;
-  font-family: var(--font-display);
+.shadowdark.sd-dialog .window-header {
+  background: #000000;
+  color: #ffffff;
+  border-bottom: 1px solid #000000;
+  font-family: "Montserrat-Bold", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.shadowdark.sd-dialog .window-header .window-title {
+  color: #ffffff;
+  font-size: 13px;
+  font-family: "Montserrat-Bold", sans-serif;
+}
+.shadowdark.sd-dialog .window-header .header-control {
+  color: rgba(255, 255, 255, 0.85);
+}
+.shadowdark.sd-dialog .window-header .header-control:hover {
+  color: #ffffff;
+}
+.shadowdark.sd-dialog .window-content {
+  background: #e5e3db url("/ui/parchment.jpg") repeat;
+  color: #111111;
+  font-family: "Montserrat-Medium", sans-serif;
+  padding: 10px 12px 12px;
+}
+
+#sd-roll-dialog .sd-roll-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#sd-roll-dialog .sd-roll-heading {
+  background: #000000;
+  color: #ffffff;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
   text-align: center;
+  padding: 6px 10px;
+  line-height: 1.25;
+}
+#sd-roll-dialog .sd-roll-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(0, 0, 0, 0.25);
+}
+#sd-roll-dialog .sd-roll-heading + .sd-roll-section,
+#sd-roll-dialog .sd-roll-heading + .advantage-buttons {
+  padding-top: 0;
+  border-top: none;
+}
+#sd-roll-dialog hr {
+  margin: 0.5rem 0;
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.25);
 }
 #sd-roll-dialog .roll-input {
-  gap: 0.5rem;
-  margin-bottom: 0.5rem;
+  display: grid;
+  grid-template-columns: 1fr 160px;
+  align-items: center;
+  gap: 8px;
 }
 #sd-roll-dialog .roll-input label {
-  font-weight: bold;
-  flex: 1;
-  font-size: 1.25em;
-}
-#sd-roll-dialog .roll-input input {
-  flex: 1;
-}
-#sd-roll-dialog .roll-input .tooltips {
-  flex-basis: 100%;
-  font-size: 0.75rem;
-  color: var(--color-text-dark-secondary);
-  line-height: 1.2;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-weight: 700;
+  font-size: 13.5px;
+  color: #111111;
   margin: 0;
+}
+#sd-roll-dialog .roll-input input,
+#sd-roll-dialog .roll-input select {
+  width: 100%;
+  height: 32px;
+  padding: 0 8px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1.5px solid #222222;
+  border-radius: 2px;
+  color: #111111;
+  font-family: "Montserrat-SemiBold", sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: center;
+}
+#sd-roll-dialog .roll-input input:focus,
+#sd-roll-dialog .roll-input select:focus {
+  outline: none;
+  box-shadow: none;
+  background: #ffffff;
+  border-color: #000000;
 }
 #sd-roll-dialog .advantage-buttons {
   display: flex;
-  gap: 0.5rem;
-  margin-bottom: 0.5rem;
+  gap: 0;
+  border: 2px solid #000000;
+  background: rgba(255, 255, 255, 0.45);
+  overflow: hidden;
 }
 #sd-roll-dialog .advantage-buttons input {
   position: absolute;
@@ -672,75 +751,120 @@ section.effect-panel .effect-item .effect-info .tags .talent {
 }
 #sd-roll-dialog .advantage-buttons label {
   flex: 1;
-  display: block;
-  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 8px;
   text-align: center;
   background: transparent;
-  color: #777;
-  border-radius: 3px;
-  transition: background 0.15s;
+  color: #222222;
+  font-family: "Montserrat-SemiBold", sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  border-right: 1px solid rgba(0, 0, 0, 0.35);
+  transition: background-color 120ms ease, color 120ms ease;
   user-select: none;
   cursor: pointer;
 }
+#sd-roll-dialog .advantage-buttons label:last-of-type {
+  border-right: none;
+}
 #sd-roll-dialog .advantage-buttons input:checked + label {
-  background: #6c757d;
-  color: #fff;
+  background: #000000;
+  color: #ffffff;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-weight: 700;
 }
 #sd-roll-dialog .advantage-buttons input:not(:checked) + label:hover {
-  background: #1f2224;
+  background: rgba(0, 0, 0, 0.08);
+  color: #000000;
 }
 #sd-roll-dialog .advantage-buttons input:focus-visible + label {
-  outline: 2px solid #4a9eff;
-  outline-offset: 2px;
+  outline: 2px solid #000000;
+  outline-offset: -2px;
 }
-#sd-roll-dialog .situational-options label {
-  font-weight: bold;
-  flex: 1;
-  font-size: 1.25em;
+#sd-roll-dialog .situational-options .sd-situational-title {
+  font-family: "Montserrat-Bold", sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #111111;
 }
 #sd-roll-dialog .situational-options .situational-option {
   display: flex;
   align-items: start;
-  gap: 0.75rem;
-  padding: 0.5rem;
-  border: 1px solid var(--color-border-light-primary);
-  border-radius: 3px;
-  margin-bottom: 0.5rem;
+  gap: 8px;
+  padding: 6px 8px;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 2px;
 }
 #sd-roll-dialog .situational-options .situational-option .tooltips {
   flex: 1;
-  font-size: 0.75rem;
+  font-size: 12px;
   line-height: 1.3;
-  color: var(--color-text-dark-primary);
+  color: #111111;
   margin: 0;
 }
 #sd-roll-dialog .situational-options .situational-option input {
   flex-shrink: 0;
-  width: 1.2rem;
-  height: 1.2rem;
-  margin: 0;
+  width: 16px;
+  height: 16px;
+  margin: 2px 0 0;
   cursor: pointer;
+  accent-color: #000000;
 }
 #sd-roll-dialog .situational-options .situational-option:hover {
   background: rgba(0, 0, 0, 0.05);
 }
 #sd-roll-dialog .roll-footer {
   display: flex;
-  align-items: flex-end;
-  gap: 1rem;
-  margin-bottom: 0.5rem;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.25);
 }
 #sd-roll-dialog .roll-footer select {
   flex: 1;
-  height: 2.5rem;
+  height: 36px;
+  padding: 0 8px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1.5px solid #222222;
+  border-radius: 2px;
+  color: #111111;
+  font-family: "Montserrat-SemiBold", sans-serif;
+  font-size: 12.5px;
+}
+#sd-roll-dialog .roll-footer select:focus {
+  outline: none;
+  box-shadow: none;
+  background: #ffffff;
+  border-color: #000000;
 }
 #sd-roll-dialog .roll-footer button {
   flex: 1;
-  height: 2.5rem;
+  height: 36px;
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 2px;
+  font-family: "Montserrat-Bold", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease;
 }
-
-body.theme-light #sd-roll-dialog hr {
-  background-image: linear-gradient(90deg, transparent 0%, #000000 50%, transparent 100%);
+#sd-roll-dialog .roll-footer button:hover {
+  background: #222222;
+  box-shadow: none;
 }
 
 .shadowdarkling-importer textarea {

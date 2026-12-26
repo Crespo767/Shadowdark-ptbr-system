@@ -1,66 +1,64 @@
-<div>
-	<h2>{{heading}}</h2>
-	<hr>
+<div class="sd-roll-body">
+	<div class="sd-roll-heading">{{heading}}</div>
+
 	{{#if attackTypeOptions}}
-		<div class="advantage-buttons">
+		<div class="advantage-buttons sd-seg-group">
 			{{#each attackTypeOptions}}
 				<input type="radio" name="attackType" value="{{this.value}}" {{#if this.checked}}checked{{/if}} id="atk-type-{{this.value}}">
 				<label for="atk-type-{{this.value}}">{{this.label}}</label>
 			{{/each}}
 		</div>
-		<hr>
 	{{/if}}
+
 	{{#if mainRoll}}
-		<div class="roll-input flexrow">
-			<label>{{mainRoll.label}}</label>
-			<input type="text" name="{{mainRoll.key}}" value="{{mainRoll.formula}}">
-			{{#if mainRoll.tooltip}}
-				<p class="tooltips">{{mainRoll.tooltip}}</p>
+		<div class="sd-roll-section">
+			<div class="roll-input">
+				<label>{{mainRoll.label}}</label>
+				<input type="text" name="{{mainRoll.key}}" value="{{mainRoll.formula}}">
+			</div>
+
+			{{#if advantageOptions}}
+				<div class="advantage-buttons sd-seg-group">
+					{{#each advantageOptions}}
+						<input type="radio" name="advantage" value="{{this.value}}" {{#if this.checked}}checked{{/if}} id="adv-{{this.value}}">
+						<label for="adv-{{this.value}}">{{this.label}}</label>
+					{{/each}}
+				</div>
 			{{/if}}
 		</div>
-
-		{{#if advantageOptions}}
-			<div class="advantage-buttons">
-				{{#each advantageOptions}}
-					<input type="radio" name="advantage" value="{{this.value}}" {{#if this.checked}}checked{{/if}} id="adv-{{this.value}}">
-					<label for="adv-{{this.value}}">{{this.label}}</label>
-				{{/each}}
-			</div>
-			<hr>
-		{{/if}}
 	{{/if}}
 
 	{{#if damageRoll}}
-		<div class="roll-input flexrow">
-			<label>{{damageRoll.label}}</label>
-			<input type="text" name="{{damageRoll.key}}" value="{{damageRoll.formula}}">
-			{{#if damageRoll.tooltip}}
-				<p class="tooltips">{{damageRoll.tooltip}}</p>
-			{{/if}}
+		<div class="sd-roll-section">
+			<div class="roll-input">
+				<label>{{damageRoll.label}}</label>
+				<input type="text" name="{{damageRoll.key}}" value="{{damageRoll.formula}}">
+			</div>
 		</div>
-		<hr>
 	{{/if}}
-	{{#if ammunitionOptions}}
-		<div class="roll-input flexrow">
-			<label>{{localize 'SHADOWDARK.item.ammunition'}}</label>
-			<select name="ammunitionId">
-			{{#each ammunitionOptions}}
-				<option
-					title="{{this.name}}"
-					value="{{this.uuid}}"
-					{{#if this.isDefault}}
-						selected
-					{{/if}}
-				>{{this.name}} ({{this.quantity}}/{{this.perSlot}})</option>
-			{{/each}}
-			</select>
-		</div>
 
+	{{#if ammunitionOptions}}
+		<div class="sd-roll-section">
+			<div class="roll-input">
+				<label>{{localize 'SHADOWDARK.item.ammunition'}}</label>
+				<select name="ammunitionId">
+				{{#each ammunitionOptions}}
+					<option
+						title="{{this.name}}"
+						value="{{this.uuid}}"
+						{{#if this.isDefault}}
+							selected
+						{{/if}}
+					>{{this.name}} ({{this.quantity}}/{{this.perSlot}})</option>
+				{{/each}}
+				</select>
+			</div>
+		</div>
 	{{/if}}
 
 	{{#if situationalOptions}}
-		<div class="situational-options">
-			<label style="font-size:1.25em;">{{localize "SHADOWDARK.dialog.roll_situational_bonuses"}}</label>
+		<div class="sd-roll-section situational-options">
+			<label class="sd-situational-title">{{localize "SHADOWDARK.dialog.roll_situational_bonuses"}}</label>
 			{{#each situationalOptions}}
 				<div class="situational-option">
 					<p class="tooltips"><b>{{this.name}}.</b> {{this.description}}</p>
@@ -68,7 +66,5 @@
 				</div>
 			{{/each}}
 		</div>
-		<hr>
 	{{/if}}
-
 </div>

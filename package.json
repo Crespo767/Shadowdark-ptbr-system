@@ -1,6 +1,6 @@
 {
   "name": "shadowdark-ptbr-system",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "private": true,
   "description": "Sistema Shadowdark RPG em Português do Brasil (PT-BR) nativo para Foundry VTT",
   "type": "module",

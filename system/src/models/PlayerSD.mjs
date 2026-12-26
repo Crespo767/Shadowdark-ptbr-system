@@ -246,6 +246,8 @@ export default class PlayerSD extends ActorBaseSD {
 			weapon,
 			config
 		);
+		config.mainRoll.ability = abilityBonus.ability;
+		config.mainRoll.abilityModifier = abilityBonus.modifier;
 		config.mainRoll.bonus = shadowdark.dice.formatBonus(attackRollKey.value);
 		config.mainRoll.formula = `${config.mainRoll.base}${config.mainRoll.bonus}`;
 
@@ -375,6 +377,8 @@ export default class PlayerSD extends ActorBaseSD {
 			// generate check formula from ability mod and AE roll bonuses
 			const modifier = this.abilities[ability.system.ability].mod;
 			const rollKey = this._getActiveEffectKeys("roll.ability.bonus", modifier, ability, config);
+			config.mainRoll.ability = ability.system.ability;
+			config.mainRoll.abilityModifier = modifier;
 			config.mainRoll.bonus = shadowdark.dice.formatBonus(rollKey.value);
 			config.mainRoll.formula = `${config.mainRoll.base}${config.mainRoll.bonus}`;
 
@@ -463,6 +467,8 @@ export default class PlayerSD extends ActorBaseSD {
 			config
 		);
 
+		config.mainRoll.ability = config.cast.ability;
+		config.mainRoll.abilityModifier = ability.modifier;
 		config.mainRoll.bonus = shadowdark.dice.formatBonus(spellRollKey.value);
 		config.mainRoll.formula = `${config.mainRoll.base}${config.mainRoll.bonus}`;
 

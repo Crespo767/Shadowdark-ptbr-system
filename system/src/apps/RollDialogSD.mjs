@@ -7,11 +7,12 @@ export default class RollDialogSD extends foundry.applications.api.HandlebarsApp
 	static DEFAULT_OPTIONS = {
 		id: "sd-roll-dialog",
 		tag: "form",
+		classes: ["shadowdark", "sd-dialog"],
 		window: {
 			resizable: false,
 		},
 		position: {
-			width: 380,
+			width: 390,
 		},
 		form: {
 			closeOnSubmit: false,
@@ -35,7 +36,70 @@ export default class RollDialogSD extends foundry.applications.api.HandlebarsApp
 
 	/** @override */
 	get title() {
-		return this.config.type ?? "";
+		if (this.config.title) return this.config.title;
+		const typeLabels = {
+			attack: "SHADOWDARK.roll.attack",
+			check: "SHADOWDARK.roll.check",
+			spell: "SHADOWDARK.roll.spell_cast",
+			ability: "SHADOWDARK.roll.special_ability",
+		};
+		const key = typeLabels[this.config.type];
+		if (key) return game.i18n.localize(key);
+		return this.config.heading || this.config.type || "";
+	}
+
+	/**
+	 * Formats the main roll formula for display as `d20 + Des (+2)` when tied to an ability.
+	 * @param {object} mainRoll
+	 * @returns {string}
+	 */
+	static formatDisplayFormula(mainRoll) {
+		if (!mainRoll) return "";
+		const ability = mainRoll.ability;
+		if (ability && CONFIG.SHADOWDARK.ABILITY_KEYS.includes(ability)) {
+			const shortLabel = game.i18n.localize(`SHADOWDARK.ability_${ability}`);
+			const base = mainRoll.base || "d20";
+			const mod = Number(mainRoll.abilityModifier ?? 0);
+			const signedMod = mod >= 0 ? `+${mod}` : `${mod}`;
+			const rawBonus = String(mainRoll.bonus ?? "");
+
+			const leadingNumMatch = rawBonus.match(/^\s*([+-])\s*(\d+)(?!d)\b([\s\S]*)$/i);
+			let numericTotal = 0;
+			let rest = "";
+			if (leadingNumMatch) {
+				const sign = leadingNumMatch[1] === "-" ? -1 : 1;
+				numericTotal = sign * Number(leadingNumMatch[2]);
+				rest = leadingNumMatch[3] ?? "";
+			}
+			else if (rawBonus.trim() !== "") {
+				numericTotal = 0;
+				rest = ` ${rawBonus.trim()}`;
+			}
+
+			const extra = numericTotal - mod;
+			let extraSuffix = "";
+			if (extra > 0) extraSuffix = ` + ${extra}`;
+			else if (extra < 0) extraSuffix = ` - ${Math.abs(extra)}`;
+
+			return `${base} + ${shortLabel} (${signedMod})${extraSuffix}${rest}`;
+		}
+		return mainRoll.formula ?? "";
+	}
+
+	/**
+	 * Converts display tokens like `+ Des (+2)` back into valid Foundry formula terms.
+	 * @param {string} formula
+	 * @returns {string}
+	 */
+	static parseDisplayFormula(formula) {
+		return String(formula ?? "").replace(
+			/([+-])\s*[A-Za-zÀ-ÿ]{2,}\s*\(\s*([+-]?\d+)\s*\)/g,
+			(_, op, num) => {
+				const n = Number(num);
+				const effective = op === "-" ? -n : n;
+				return effective >= 0 ? `+ ${effective}` : `- ${Math.abs(effective)}`;
+			}
+		).trim();
 	}
 
 	/** @override */
@@ -63,11 +127,12 @@ export default class RollDialogSD extends foundry.applications.api.HandlebarsApp
 
 		// Main Roll
 		if (this.config?.mainRoll?.formula) {
+			const displayFormula = RollDialogSD.formatDisplayFormula(this.config.mainRoll);
+			this._initialMainDisplayFormula = displayFormula;
 			context.mainRoll = {
 				label: this.config.mainRoll.label,
 				key: "mainRoll.formula",
-				tooltip: this.config.mainRoll.tooltips,
-				formula: this.config.mainRoll.formula,
+				formula: displayFormula,
 			};
 		}
 
@@ -218,15 +283,22 @@ export default class RollDialogSD extends foundry.applications.api.HandlebarsApp
 		// Get form data - this.element is the form since tag is "form"
 		const formData = new FormDataExtended(this.element).object;
 
-		// Update config.mainRoll.formula if present
+		// Update config.mainRoll.formula if present and changed by user
 		if (formData["mainRoll.formula"] !== undefined && this.config?.mainRoll) {
-			if (formData["mainRoll.formula"] !== this.config.mainRoll.formula) {
+			const submittedDisplay = String(formData["mainRoll.formula"]).trim();
+			const initialDisplay = String(this._initialMainDisplayFormula ?? this.config.mainRoll.formula).trim();
+			if (submittedDisplay !== initialDisplay) {
+				const parsedFormula = RollDialogSD.parseDisplayFormula(submittedDisplay);
 				this.config.mainRoll.modified = true;
 				const fr = `${game.i18n.format("SHADOWDARK.roll.tooltip.formula_replaced",
 					{ formula: this.config.mainRoll.formula })}, `;
-				this.config.mainRoll.tooltips = fr.concat(this.config.mainRoll.tooltips);
+				this.config.mainRoll.tooltips = fr.concat(this.config.mainRoll.tooltips ?? "");
+				this.config.mainRoll.formula = parsedFormula;
+				formData["mainRoll.formula"] = parsedFormula;
 			}
-			this.config.mainRoll.formula = formData["mainRoll.formula"];
+			else {
+				formData["mainRoll.formula"] = this.config.mainRoll.formula;
+			}
 		}
 
 		// Update config.damageRoll.formula if present

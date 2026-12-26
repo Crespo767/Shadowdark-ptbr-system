@@ -151,7 +151,7 @@ export class ActorBaseSD extends foundry.abstract.TypeDataModel {
 			);
 		}
 
-		return {modifier, tooltip};
+		return {ability, modifier, tooltip};
 	}
 
 	/**
@@ -336,6 +336,8 @@ export class ActorBaseSD extends foundry.abstract.TypeDataModel {
 		const ability = config.check.stat;
 		const abilityMod = this._getAbilityModifier(ability);
 		const rollKey = this._getActiveEffectKeys(`roll.stat.bonus.${ability}`, abilityMod.modifier, null, config);
+		config.mainRoll.ability = ability;
+		config.mainRoll.abilityModifier = abilityMod.modifier;
 		config.mainRoll.bonus = shadowdark.dice.formatBonus(rollKey.value);
 		config.mainRoll.formula = `${config.mainRoll.base}${config.mainRoll.bonus}`;
 

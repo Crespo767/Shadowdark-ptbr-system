@@ -157,13 +157,13 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Coluna Estado e Simplificação do Quadro Espaços`;
+  const releaseTitle = `${tag} — Modal de Rolagem no Estilo Shadowdark e Fórmula d20 + Atributo (mod)`;
   const releaseBody = [
     `## Novidades e Melhorias (\`${tag}\`)`,
     '',
-    '- **Inventário — Coluna `Estado` (Jogador):** adicionado o cabeçalho centralizado **`Estado`** na 5ª coluna (ícones de equipado, carregado, armazenado, luz, poção e venda) em **Equipamento Usado**, **Equipamento Carregado** (`Itens` e `Tesouro`) e **Equipamento Armazenado**, com nova chave `SHADOWDARK.sheet.player.inventory.state.label` em `pt-BR.json`.',
-    '- **Inventário — Alinhamento:** centralizados os ícones de estado em `.sd-inv-actions` (`justify-content: center;`) e ajustado `grid-template-columns` para `26px minmax(110px, 1fr) 70px 62px 60px`.',
-    '- **Inventário — Quadro `ESPAÇOS` (Jogador):** removido o detalhamento de subcategorias (`Equipar`, `Tesouro`, `Moedas`, `Gemas`) e a linha divisória interna, mantendo apenas o contador `X / Y` com `min-height: 30px;`.',
+    '- **Modal de Rolagem (Jogador e NPC):** reformulado para o estilo visual do sistema Shadowdark (classe reutilizável `.shadowdark.sd-dialog`) com barra superior e cabeçalho pretos (`#000`), fundo em pergaminho claro, bordas `#000`, tipografia `Montserrat`, controles segmentados (`Corpo-a-Corpo` / `Alcance`, `Vantagem` / `Normal` / `Desvantagem`) e botão **Rolar** preto — sobrescrevendo o tema escuro padrão do Foundry v13.',
+    '- **Fórmula com Atributo (`d20 + XX (XX)`):** exibida como `d20 + Des (+2)`, `d20 + For (-1)`, `d20 + For (+0)`, preservando bônus extras (ex.: `d20 + Des (+2) + 1 + 1d4`), com conversão automática (`parseDisplayFormula`) ao enviar se editada manualmente. Ataques de NPC sem atributo mantêm a fórmula numérica direta.',
+    '- **Visual Limpo e Título Localizado:** removido o texto de detalhamento de bônus abaixo dos campos de rolagem no modal (tooltips permanecem no card do chat) e localizado o título da janela (ex.: *Rolagem de Ataque* em vez de `attack`).',
   ].join('\n');
 
   let release;
