@@ -1,18 +1,16 @@
 <!-- Languages -->
-<div class="SD-box grid-rowspan-2">
+<div class="SD-box sd-section-box sd-languages-box">
 	<div class="header">
 		<label>
 			{{localize 'SHADOWDARK.sheet.player.languages'}}
 		</label>
-		<span>
-			{{#if owner}}
-				<a
-					class="item-selector fas fa-pen-to-square edit-button"
-					data-options="language"
-					for="system.languages">
-				</a>
-			{{/if}}
-		</span>
+		{{#if owner}}
+			<a
+				class="item-selector fas fa-pen-to-square sd-section-action"
+				data-options="language"
+				for="system.languages">
+			</a>
+		{{/if}}
 	</div>
 	<div class="content">
 		<ul class="tags">

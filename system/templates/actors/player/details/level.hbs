@@ -1,12 +1,9 @@
 <!-- Level -->
-<div class="SD-box">
-	<div class="header">
-		<label>{{localize 'SHADOWDARK.sheet.actor.level'}}</label>
-		<span></span>
-	</div>
-	<div class="content centered">
+<div class="SD-box sd-inline-box sd-level-box">
+	<label class="sd-inline-label">{{localize 'SHADOWDARK.sheet.actor.level'}}:</label>
+	<div class="sd-inline-value">
 		{{#unless levelUp}}
-			{{system.level.value}}
+			<span>{{system.level.value}}</span>
 		{{/unless}}
 		{{#if levelUp}}
 			<a class="fa-solid fa-arrow-up fa-beat" data-action="level-up"></a>

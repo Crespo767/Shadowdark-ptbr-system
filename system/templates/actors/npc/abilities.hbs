@@ -29,17 +29,18 @@
 			{{/ui/sd-box}}
 
 			<!-- Alignment -->
-			{{#> ui/sd-box
-				header-label=(localize 'SHADOWDARK.sheet.actor.alignment')
-			}}
-				<select name="system.alignment">
-					{{selectOptions
-						config.ALIGNMENTS
-						selected=system.alignment
-						localize=false
-					}}
-				</select>
-			{{/ui/sd-box}}
+			<div class="SD-box sd-inline-box is-editable">
+				<label class="sd-inline-label">{{localize 'SHADOWDARK.sheet.actor.alignment'}}:</label>
+				<div class="sd-inline-value sd-inline-select-wrap">
+					<select name="system.alignment" class="sd-inline-select">
+						{{selectOptions
+							config.ALIGNMENTS
+							selected=system.alignment
+							localize=false
+						}}
+					</select>
+				</div>
+			</div>
 
 			<!-- Dark Adapted -->
 			<div class="grid-dark-adapted">

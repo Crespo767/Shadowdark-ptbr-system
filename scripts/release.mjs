@@ -157,13 +157,13 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Alinhamento Flexbox, Seção Única Armas e Armaduras/Escudos`;
+  const releaseTitle = `${tag} — Aba Detalhes Compacta e Alinhada (Jogador e NPC)`;
   const releaseBody = [
     `## Novidades e Melhorias (\`${tag}\`)`,
     '',
-    '- **Alinhamento Flexbox nos ataques (Jogador e NPC):** ícones `22×22`, nomes e descrições centralizados no mesmo eixo horizontal (`display: flex; align-items: center`), sem deslocamento vertical e com quebra de linha alinhada.',
-    '- **Seção única `ARMAS` e `Corpo-a-corpo/Alcance` (Jogador):** unificadas as antigas caixas de ataques corpo-a-corpo e à distância em **`ARMAS`** (sem duplicar armas arremessáveis); armas duplas exibem `Corpo-a-corpo/Alcance` na descrição e oferecem seletor **`Corpo-a-Corpo` | `Alcance`** no diálogo de rolagem recalculando bônus e efeitos automaticamente.',
-    '- **Nova seção `ARMADURAS E ESCUDOS` (Jogador):** exibida logo abaixo de **`ARMAS`** na aba Habilidades com armaduras e escudos equipados (`22×22` ícone, resumo de CA em PT-BR e propriedades, clique para card no chat) + correção do atributo `Des` no subtexto de armaduras.',
+    '- **Aba Detalhes em formato compacto `36px` (Jogador):** `NÍVEL:`, `TÍTULO:`, `CLASSE:`, `XP:`, `ANCESTRALIDADE:`, `ANTECEDENTE:`, `RENOME:`, `ALINHAMENTO:` e `DIVINDADE:` padronizados no formato horizontal `LABEL: valor`, com proporções ajustadas e espaçamento uniforme de `8px`.',
+    '- **Idiomas e Patrono centralizados (Jogador):** `IDIOMAS` (e `PATRONO`) no padrão `.sd-section-box` com barra preta centralizada, tags centralizadas e botão de edição fixado à direita.',
+    '- **Paridade na ficha de NPC:** `ALINHAMENTO:` convertido para o mesmo bloco compacto `36px` na aba Habilidades do NPC.',
   ].join('\n');
 
   let release;

@@ -1,15 +1,10 @@
-<!-- renown -->
-<div class="SD-box">
-	<div class="header">
-		<label tooltip="{{localize 'SHADOWDARK.sheet.player.renown'}}">
-			{{localize 'SHADOWDARK.sheet.player.renown'}}
-		</label>
-		<span></span>
-	</div>
-	<div class="content centered">
+<!-- Renown -->
+<div class="SD-box sd-inline-box is-editable">
+	<label class="sd-inline-label" data-tooltip="{{localize 'SHADOWDARK.sheet.player.renown'}}">{{localize 'SHADOWDARK.sheet.player.renown'}}:</label>
+	<div class="sd-inline-value">
 		{{numberInput
 			system.renown
-			class="ability-score"
+			class="sd-inline-input"
 			name="system.renown"
 			placeholder="0"
 		}}

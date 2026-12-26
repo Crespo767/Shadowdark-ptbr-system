@@ -1224,6 +1224,75 @@ body.theme-light .import-errors {
   cursor: pointer;
   accent-color: black;
 }
+.shadowdark .SD-box.sd-inline-box .sd-inline-value.sd-inline-text {
+  justify-content: flex-start;
+  gap: 6px;
+  padding: 2px 8px;
+  font-size: 15px;
+  font-weight: 500;
+  overflow: hidden;
+}
+.shadowdark .SD-box.sd-inline-box .sd-inline-text .sd-inline-ellipsis,
+.shadowdark .SD-box.sd-inline-box .sd-inline-text .background-content-link {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 15px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-inline-box .sd-inline-icon-btn {
+  flex: 0 0 auto;
+  font-size: 14px;
+  color: #333;
+}
+.shadowdark .SD-box.sd-inline-box .sd-inline-icon-btn:hover {
+  color: black;
+}
+.shadowdark .SD-box.sd-inline-box .sd-inline-edit {
+  flex: 0 0 auto;
+  margin-left: auto;
+  font-size: 14px;
+}
+.shadowdark .SD-box.sd-inline-box .sd-inline-value.sd-xp-value {
+  gap: 3px;
+  padding: 2px 6px;
+  font-size: 17px;
+}
+.shadowdark .SD-box.sd-inline-box .sd-xp-input {
+  width: 34px;
+  flex: 0 1 38px;
+  font-size: 17px;
+}
+.shadowdark .SD-box.sd-inline-box .sd-xp-sep {
+  opacity: 0.7;
+  font-size: 15px;
+}
+.shadowdark .SD-box.sd-inline-box .sd-xp-next {
+  min-width: 18px;
+  text-align: center;
+}
+.shadowdark .SD-box.sd-inline-box .sd-inline-value.sd-inline-select-wrap {
+  padding: 0 4px;
+}
+.shadowdark .SD-box.sd-inline-box .sd-inline-select {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0 4px;
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: black;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+.shadowdark .SD-box.sd-inline-box .sd-inline-select:focus {
+  outline: none;
+  box-shadow: none;
+}
 .shadowdark .SD-box.sd-stats-box {
   box-sizing: border-box;
   grid-template-rows: 22px 1fr;
@@ -1450,6 +1519,26 @@ body.theme-light .import-errors {
 }
 .shadowdark .SD-box.sd-section-box .attack:hover {
   background-color: rgba(0, 0, 0, 0.04);
+}
+.shadowdark .SD-box.sd-section-box.sd-languages-box .content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+}
+.shadowdark .SD-box.sd-section-box.sd-languages-box .tags {
+  justify-content: center;
+  margin: 0;
+  gap: 4px;
+}
+.shadowdark .SD-box.sd-section-box.sd-languages-box .tags .tag {
+  margin-right: 0;
+}
+.shadowdark .SD-box.sd-section-box.sd-patron-box .content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
 }
 .shadowdark .SD-banner {
   font-family: "Montserrat-SemiBold";
@@ -1899,7 +1988,7 @@ body.theme-light .import-errors {
 }
 .shadowdark.sheet.player .background-grid-a {
   display: grid;
-  grid-template-rows: 1fr;
+  grid-template-rows: auto;
   gap: 8px;
   font-size: 16px;
 }
@@ -1910,7 +1999,7 @@ body.theme-light .import-errors {
   font-size: 16px;
 }
 .shadowdark.sheet.player .background-grid-a {
-  grid-template-columns: 1fr 2fr 2.5fr;
+  grid-template-columns: minmax(124px, 1.15fr) minmax(205px, 2.25fr) minmax(190px, 2.1fr);
 }
 .shadowdark.sheet.player .inventory-grid {
   display: grid;

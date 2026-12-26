@@ -1,18 +1,16 @@
 <!-- Patron -->
-<div class="SD-box">
+<div class="SD-box sd-section-box sd-patron-box">
 	<div class="header">
 		<label>
 			{{localize "SHADOWDARK.form.section_header.patron.label"}}
 		</label>
-		<span>
-			{{#if owner}}
-				<a
-					class="item-selector fas fa-pen-to-square edit-button"
-					data-options="patron"
-					for="system.patron">
-				</a>
-			{{/if}}
-		</span>
+		{{#if owner}}
+			<a
+				class="item-selector fas fa-pen-to-square sd-section-action"
+				data-options="patron"
+				for="system.patron">
+			</a>
+		{{/if}}
 	</div>
 	<div class="content">
 		<a

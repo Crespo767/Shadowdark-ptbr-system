@@ -1,26 +1,12 @@
 <!-- Class -->
-<div class="SD-box">
-	<div class="header">
-		<label>
-			{{localize "SHADOWDARK.sheet.player.class.label"}}
-		</label>
-		<span>
-			{{#if owner}}
-				<a
-					class="item-selector fas fa-pen-to-square edit-button"
-					data-options="class"
-					for="system.class">
-				</a>
-			{{/if}}
-		</span>
-	</div>
-	<div class="content">
+<div class="SD-box sd-inline-box">
+	<label class="sd-inline-label">{{localize "SHADOWDARK.sheet.player.class.label"}}:</label>
+	<div class="sd-inline-value sd-inline-text">
 		{{#if isSpellCaster}}
 			<a
-				class="fas fa-book"
+				class="fas fa-book sd-inline-icon-btn"
 				data-action="open-spellbook"
 				data-tooltip="{{localize 'SHADOWDARK.sheet.player.open_spellbook.tooltip'}}"
-				style="margin-right:4px"
 			></a>
 		{{/if}}
 		<a
@@ -30,5 +16,12 @@
 		>
 			{{uuidToName system.class}}
 		</a>
+		{{#if owner}}
+			<a
+				class="item-selector fas fa-pen-to-square edit-button sd-inline-edit"
+				data-options="class"
+				for="system.class">
+			</a>
+		{{/if}}
 	</div>
 </div>

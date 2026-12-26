@@ -1,20 +1,7 @@
 <!-- Ancestry -->
-<div class="SD-box">
-	<div class="header">
-		<label>
-			{{localize "SHADOWDARK.sheet.player.ancestry.label"}}
-		</label>
-		<span>
-			{{#if owner}}
-				<a
-					class="item-selector fas fa-pen-to-square edit-button"
-					data-options="ancestry"
-					for="system.ancestry">
-				</a>
-			{{/if}}
-		</span>
-	</div>
-	<div class="content">
+<div class="SD-box sd-inline-box">
+	<label class="sd-inline-label">{{localize "SHADOWDARK.sheet.player.ancestry.label"}}:</label>
+	<div class="sd-inline-value sd-inline-text">
 		<a
 			class="content-link background-content-link"
 			data-link
@@ -22,5 +9,12 @@
 		>
 			{{uuidToName system.ancestry}}
 		</a>
+		{{#if owner}}
+			<a
+				class="item-selector fas fa-pen-to-square edit-button sd-inline-edit"
+				data-options="ancestry"
+				for="system.ancestry">
+			</a>
+		{{/if}}
 	</div>
 </div>

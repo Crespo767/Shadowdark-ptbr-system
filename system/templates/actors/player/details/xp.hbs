@@ -1,25 +1,14 @@
 <!-- XP -->
-<div class="SD-box">
-	<div class="header">
-		<label>
-			{{localize 'SHADOWDARK.sheet.player.xp'}}
-		</label>
-		<span></span>
-	</div>
-	<div class="content">
-		<div class="value-grid">
-			{{numberInput
-				system.level.xp
-				class="ability-score"
-				name="system.level.xp"
-				placeholder="0"
-			}}
-			<div>
-				&sol;
-			</div>
-			<div>
-				{{xpNextLevel}}
-			</div>
-		</div>
+<div class="SD-box sd-inline-box is-editable">
+	<label class="sd-inline-label">{{localize 'SHADOWDARK.sheet.player.xp'}}:</label>
+	<div class="sd-inline-value sd-xp-value">
+		{{numberInput
+			system.level.xp
+			class="sd-inline-input sd-xp-input"
+			name="system.level.xp"
+			placeholder="0"
+		}}
+		<span class="sd-xp-sep">&sol;</span>
+		<span class="sd-xp-next">{{xpNextLevel}}</span>
 	</div>
 </div>
