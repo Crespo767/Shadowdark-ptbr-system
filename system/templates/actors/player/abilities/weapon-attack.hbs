@@ -4,11 +4,14 @@
 	data-attack-type="{{attackType}}"
 	data-item-id="{{this.itemUuid}}"
 >
-	<i class="fa-solid fa-dice-d20"></i>
+	<span class="sd-attack-icon" style="background-image: url('{{this.item.img}}')">
+		<i class="fa-solid fa-dice-d20"></i>
+	</span>
 	<b class="item-name">{{this.item.name}}</b>
-	{{this.mainRoll.bonus}}
+	{{#if this.mainRoll.bonus}}{{this.mainRoll.bonus}}{{/if}}
 	({{this.damageRoll.formula}})
 </a>
-<span class="item-subtext">
-	{{formatSubtext this.item.system.subtext attackType}}
-</span>
+{{#if this.item.system.subtext}}
+	<span class="sd-attack-sep">-</span>
+	<span class="item-subtext">{{formatSubtext this.item.system.subtext attackType}}</span>
+{{/if}}

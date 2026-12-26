@@ -157,14 +157,14 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Novo Layout da Aba Habilidades (Atributos 3×2 no Topo e Ataques Centralizados)`;
+  const releaseTitle = `${tag} — Ataques em Linha Única com Ícone dos Itens (Jogador e NPC)`;
   const releaseBody = [
     `## Novidades e Melhorias (\`${tag}\`)`,
     '',
     'Alterações aplicadas simultaneamente nas fichas de **Jogador** e de **NPC**:',
     '',
-    '- **Atributos / Modificadores no topo-direito (`80px` exatos):** movido para o lado de `PV` + `CA` / `SORTE` (`NÍVEL`), alinhado pixel a pixel com `box-sizing: border-box`, título centralizado na barra preta e grade horizontal **3×2** (`FOR INT DES` / `SAB CON CAR`).',
-    '- **Ataques centralizados e enquadrados:** `ATAQUES CORPO-A-CORPO` e `ATAQUES À DISTÂNCIA` (Jogador, em largura total logo abaixo da faixa superior) e `ATAQUES` / `ATAQUES ESPECIAIS` (NPC, com botão `+` fixado à direita e tooltips traduzidos) com cabeçalho preto centralizado, separadores sutis entre linhas e hover discreto.',
+    '- **Ataques em linha única:** formato **`Nome +Bônus (Dano) - Descrição`** nos ataques de armas do Jogador (`weapon-attack.hbs`) e nos ataques físicos e especiais de NPC (`npc-attack.hbs`, `npc-special-attack.hbs`), com `d20`/balão de comentário mantido no hover.',
+    '- **Ícone dos itens antes do nome:** miniatura `22×22` exibindo a imagem do próprio item (`this.item.img` no Jogador e `img: item.img` em `NpcSD.mjs`) com borda discreta e sobreposição do dado ao passar o mouse.',
   ].join('\n');
 
   let release;

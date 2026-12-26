@@ -2,22 +2,14 @@
 	data-action="{{#if attackBonus}}item-attack{{else}}display-feature{{/if}}"
 	data-item-id="{{itemId}}"
 >
-	<i class="fas {{#if attackBonus}}fa-dice-d20{{else}}fa-comment{{/if}}"></i>
-	<b style="font-size:16px">
-		{{{numAttacks}}} {{attackName}}
-	</b>
-	{{#if ranges}}
-		{{#if attackBonus}}
-			({{ranges}})
-			+{{attackBonus}}.
-		{{else}}
-			({{ranges}}).
-		{{/if}}
-	{{else}}
-		{{#if attackBonus}}
-			+{{attackBonus}}.
-		{{/if}}
-	{{/if}}
+	<span class="sd-attack-icon" style="background-image: url('{{img}}')">
+		<i class="fas {{#if attackBonus}}fa-dice-d20{{else}}fa-comment{{/if}}"></i>
+	</span>
+	<b class="item-name">{{{numAttacks}}} {{attackName}}</b>
+	{{#if attackBonus}}+{{attackBonus}}{{/if}}
+	{{#if ranges}}({{ranges}}){{/if}}
 </a>
-{{{description}}}
-
+{{#if description}}
+	<span class="sd-attack-sep">-</span>
+	<span class="item-subtext">{{{remove-p-tag description}}}</span>
+{{/if}}

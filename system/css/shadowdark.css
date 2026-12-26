@@ -1375,12 +1375,64 @@ body.theme-light .import-errors {
   padding: 6px 10px;
   min-height: 30px;
 }
-.shadowdark .SD-box.sd-section-box .attack {
+.shadowdark.sheet .SD-box.sd-section-box .attack {
   margin: 0;
-  padding: 4px 6px 4px 24px;
+  padding: 4px 8px;
+  line-height: 1.4;
   border-bottom: 1px solid rgba(0, 0, 0, 0.12);
   border-radius: 3px;
   transition: background-color 120ms ease;
+}
+.shadowdark.sheet .SD-box.sd-section-box .attack .rollable {
+  margin-left: 0;
+}
+.shadowdark.sheet .SD-box.sd-section-box .attack .sd-attack-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-right: 6px;
+  vertical-align: -5px;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.shadowdark.sheet .SD-box.sd-section-box .attack .sd-attack-icon i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-size: 12px;
+  color: white;
+  background: rgba(0, 0, 0, 0.65);
+  visibility: visible;
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.shadowdark.sheet .SD-box.sd-section-box .attack .rollable:hover .sd-attack-icon i,
+.shadowdark.sheet .SD-box.sd-section-box .attack:hover .sd-attack-icon i {
+  opacity: 1;
+}
+.shadowdark .SD-box.sd-section-box .attack .item-name {
+  font-size: 14px;
+}
+.shadowdark .SD-box.sd-section-box .attack .sd-attack-sep {
+  margin: 0 5px;
+  color: #555;
+  font-weight: 600;
+}
+.shadowdark .SD-box.sd-section-box .attack .item-subtext {
+  display: inline;
+  font-size: 0.85em;
+  color: #555;
+  font-style: italic;
 }
 .shadowdark .SD-box.sd-section-box .attack:first-child {
   padding-top: 2px;

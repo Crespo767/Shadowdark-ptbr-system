@@ -71,6 +71,7 @@ export default class NpcSD extends ActorBaseSD {
 		const attackOptions = {
 			attackType: item.system.attackType,
 			attackName: item.name,
+			img: item.img,
 			numAttacks: item.system.attack.num,
 			attackBonus: parseInt(item.system.bonuses?.attackBonus, 10),
 			baseDamage: item.system.damage.value,
@@ -99,6 +100,7 @@ export default class NpcSD extends ActorBaseSD {
 
 		const attackOptions = {
 			attackName: item.name,
+			img: item.img,
 			numAttacks: item.system.attack.num,
 			attackBonus: item.system.bonuses?.attackBonus,
 			itemId,
