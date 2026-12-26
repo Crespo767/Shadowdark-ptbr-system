@@ -157,25 +157,12 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Correções PT-BR, Munição, Gerador Nv0 e Build Autônomo`;
+  const releaseTitle = `${tag} — Animação pulsante no ícone de pausa`;
   const releaseBody = [
-    '## Novidades e Correções (`v1.0.1`)',
+    `## Novidades (${tag})`,
     '',
-    '### Correções Mecânicas e Slugs PT-BR',
-    '- **Munição automática corrigida:** adicionado mapeamento bidirecional de slugs EN ↔ PT-BR (`UtilitySD.getSlugAliases`) e suporte a `originalName` / sufixo de quantidade (ex.: `Flechas (5)`).',
-    '- **Maestria em Armas/Armaduras e Active Effects:** `_ActorBaseSD._getActiveEffectKeys` agora cruza `name`, `originalName`, `baseWeapon` e `baseArmor` em ambos os idiomas.',
-    '- **Fontes de luz ativas:** corrigidos `hasActiveLightSources()` e `hasNoActiveLightSources()` em `ActorSD.mjs`.',
-    '- **Venda de tesouro:** `sellAllTreasure()` agora filtra por `item.system.treasure === true`.',
-    '- **Efeitos dinâmicos (`REPLACEME`):** `ActiveEffectsSD.handlePredefinedEffect` agora reconhece chaves e nomes em inglês e PT-BR; efeitos traduzidos em `talents.json`.',
-    '- **Gerador de Personagens (Nível 0):** corrigida detecção da classe `Nível 0` (com acento e normalização) e textos residuais.',
-    '- **Compêndios e Filtros:** corrigidos filtros de tabelas (`Talentos de Classe`, `Dádivas Patronais`) e tipo `NPC Feature` em `CompendiumsSD.mjs`, e `ItemSheetSD.mjs`.',
-    '- **Personagens Prontos:** itens, magias e talentos embutidos nos 8 personagens prontos traduzidos nativamente para PT-BR (`quickstart-pregens.json`).',
-    '- **Idiomas e Localização:** corrigido typo `Dracônico`, removida chamada depreciada `renderTemplate` global, e traduzidos textos restantes (`LevelUpSD`, `PlayerSD`, `dice.mjs`, `ShadowdarklingImporterSD`, `UtilitySD`).',
-    '',
-    '### Pipeline de Build e Release',
-    '- `classic-level` adicionado em `devDependencies` para compilação autônoma dos 21 compêndios.',
-    '- Removidos caminhos absolutos de máquina específica nos scripts.',
-    '- Adicionado `scripts/release.mjs` para empacotamento `.zip` compatível com Linux/Windows e publicação automatizada no GitHub Releases.',
+    '### Interface',
+    '- **Ícone de pausa:** substituída a rotação (`fa-spin`) do emblema em `#pause > img` por uma animação suave de pulso (`@keyframes shadowdark-pause-pulse`), com suporte a `prefers-reduced-motion`.',
   ].join('\n');
 
   let release;

@@ -2,14 +2,14 @@
   "id": "shadowdark-ptbr-system",
   "title": "Shadowdark-ptbr-system",
   "description": "Sistema Shadowdark RPG em Português do Brasil (PT-BR) nativo para Foundry VTT.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
   },
   "url": "https://github.com/Crespo767/Shadowdark-ptbr-system",
   "manifest": "https://github.com/Crespo767/Shadowdark-ptbr-system/releases/latest/download/system.json",
-  "download": "https://github.com/Crespo767/Shadowdark-ptbr-system/releases/download/v1.0.1/shadowdark-ptbr-system.zip",
+  "download": "https://github.com/Crespo767/Shadowdark-ptbr-system/releases/download/v1.0.2/shadowdark-ptbr-system.zip",
   "authors": [
     {
       "name": "Shadowdark-ptbr-system"

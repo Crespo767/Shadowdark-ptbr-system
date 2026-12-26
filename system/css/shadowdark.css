@@ -1310,14 +1310,35 @@ body.theme-light .import-errors {
   background-color: #c1e0be;
 }
 
-#pause > img {
+@keyframes shadowdark-pause-pulse {
+  0%, 100% {
+    transform: scale(0.95);
+    opacity: 0.75;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.25));
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+    filter: drop-shadow(0 0 16px rgba(255, 255, 255, 0.55));
+  }
+}
+
+#pause > img,
+#pause.paused > img.fa-spin {
   content: url("../assets/ui/system-emblem.webp");
   width: 140px;
   height: 140px;
   top: -26px;
   left: calc(50% - 70px);
   opacity: 0.9;
-  --fa-animation-duration: 30s;
+  animation: shadowdark-pause-pulse 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #pause > img,
+  #pause.paused > img.fa-spin {
+    animation: none;
+  }
 }
 
 #pause {
