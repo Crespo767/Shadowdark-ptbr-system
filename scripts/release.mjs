@@ -157,17 +157,18 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Modal Subindo de Nível Padronizado e Correção do Ícone X`;
+  const releaseTitle = `${tag} — Seleção Automática de Talentos, Dádivas e Magias no Level-Up`;
   const releaseBody = [
     `## Novidades e Melhorias (\`${tag}\`)`,
     '',
-    '- **Correção do Ícone de Fechar (`X`) nos Modais:** ajustada a regra `.shadowdark button` em `shadowdark.css` para ignorar botões de ícone Font Awesome (`.icon`, `.header-control`, `[class*="fa-"]`), restaurando o `fa-xmark` no Foundry v13 (que antes aparecia como `▯`), e removido o fundo laranja no hover de `.header-control` em `.sd-dialog`.',
-    '- **Modal Subindo de Nível (`LevelUpSD`):**',
-    '  - Removido o nome do personagem do topo; **`Subindo para o nível XX`** agora é o título principal único com linha divisória preta.',
-    '  - Largura ajustada para `340px` para melhor enquadramento.',
-    '  - Cabeçalhos pretos centralizados em **PONTOS DE VIDA**, **TALENTOS** e **MAGIAS** com ícones de ação brancos alinhados à direita.',
-    '  - Dado de vida movido do cabeçalho para o botão **`Rolar PV (dX)`** (ex.: `Rolar PV (d4)`).',
-    '  - Botões internos padronizados (`rgba(255,255,255,0.72)` / borda `#222`), áreas de arrastar e soltar e linhas de talentos/magias alinhadas, e botão principal **`Subir de Nível!`** preto com texto branco.',
+    '- **Modal de Talento/Dádiva Obtido (`TalentResultDialogSD`):** ao clicar em **Rolar Talento** ou **Rolar Dádiva** no modal **Subindo de nível**, o resultado da tabela abre automaticamente em um modal no estilo Shadowdark (`.shadowdark.sd-dialog`):',
+    '  - **1 resultado:** exibe ícone, nome, descrição e resultado do dado; basta clicar em **Continuar** para inserir no slot sem precisar arrastar do chat.',
+    '  - **Múltiplas opções (ex.: "Escolha 1" ou resultado `12` com `Distribuir entre Atributos`):** expande tabelas aninhadas, remove duplicatas, permite escolher 1 talento ou 2 bônus `+1` em atributos diferentes e envia ao slot ao clicar em **Continuar**.',
+    '  - Suporte completo a `documentUuid` (Foundry v13), `documentCollection`/`documentId` legados, resultados somente texto e talento **Ambicioso** (Humano nível 1).',
+    '- **Modal de Escolha de Magia (`SpellChoiceDialogSD`):** substituído o campo **"Arraste e Solte Aqui"** em **MAGIAS** pelo botão **`Escolher Magia`**:',
+    '  - Lista automaticamente as magias da classe filtradas pelo círculo/nível do slot com busca em tempo real por nome ou descrição.',
+    '  - Magias já conhecidas ou já selecionadas aparecem desabilitadas com selo **`Conhecida`**.',
+    '  - Ao selecionar e clicar em **Continuar**, a magia entra diretamente no slot.',
   ].join('\n');
 
   let release;

@@ -1,0 +1,54 @@
+<div class="sd-talent-body">
+	<div class="sd-roll-heading sd-talent-heading">
+		<span class="sd-talent-table-name">{{heading}}</span>
+		<span class="sd-talent-roll-badge">Nível {{tier}}</span>
+	</div>
+
+	<p class="sd-talent-hint">{{hint}}</p>
+
+	<input
+		type="search"
+		class="sd-spell-search"
+		placeholder="{{searchPlaceholder}}"
+		autocomplete="off"
+	/>
+
+	<div class="sd-talent-options is-choice">
+		{{#each spells}}
+			<button
+				type="button"
+				class="sd-talent-option {{#if this.selected}}selected{{/if}} {{#if this.known}}is-known{{/if}}"
+				data-search-text="{{this.searchText}}"
+				{{#if this.known}}disabled{{else}}data-spell-uuid="{{this.uuid}}" aria-pressed="{{#if this.selected}}true{{else}}false{{/if}}"{{/if}}
+			>
+				<img class="sd-talent-option-img" src="{{this.img}}" alt="{{this.name}}" />
+				<span class="sd-talent-option-text">
+					<strong class="sd-talent-option-name">{{this.name}}</strong>
+					{{#if this.description}}
+						<span class="sd-talent-option-desc">{{this.description}}</span>
+					{{/if}}
+				</span>
+				{{#if this.known}}
+					<span class="sd-spell-known-badge">{{../knownLabel}}</span>
+				{{else}}
+					<span class="sd-talent-check" aria-hidden="true">
+						<i class="fa-solid fa-check"></i>
+					</span>
+				{{/if}}
+			</button>
+		{{/each}}
+		<p class="sd-spell-empty" {{#if spells.length}}style="display: none;"{{/if}}>
+			{{emptyMessage}}
+		</p>
+	</div>
+
+	<div class="sd-talent-footer">
+		<button
+			type="submit"
+			class="sd-talent-continue"
+			{{#unless canContinue}}disabled{{/unless}}
+		>
+			{{localize "SHADOWDARK.dialog.spell_choice.continue"}}
+		</button>
+	</div>
+</div>

@@ -12,5 +12,7 @@ export {default as RequestCheckSD} from "./RequestCheckSD.mjs";
 export {default as RollDialogSD} from "./RollDialogSD.mjs";
 export {default as ShadowdarklingImporterSD} from "./ShadowdarklingImporterSD.mjs";
 export {default as SpellBookSD} from "./SpellBookSD.mjs";
+export {default as SpellChoiceDialogSD} from "./SpellChoiceDialogSD.mjs";
 export {default as SpellImporterSD} from "./SpellImporterSD.mjs";
 export {default as SoloDarkSD} from "./SoloDarkSD.mjs";
+export {default as TalentResultDialogSD} from "./TalentResultDialogSD.mjs";

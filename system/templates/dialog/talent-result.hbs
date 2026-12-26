@@ -1,0 +1,57 @@
+<div class="sd-talent-body">
+	<div class="sd-roll-heading sd-talent-heading">
+		<span class="sd-talent-table-name">{{tableName}}</span>
+		{{#if hasRollTotal}}
+			<span class="sd-talent-roll-badge">
+				{{#if rollFormula}}{{rollFormula}} = {{/if}}{{rollTotal}}
+			</span>
+		{{/if}}
+	</div>
+
+	{{#if hint}}
+		<p class="sd-talent-hint">{{hint}}</p>
+	{{/if}}
+
+	{{#if options.length}}
+		<div class="sd-talent-options {{#if isChoice}}is-choice{{/if}}">
+			{{#each options}}
+				<button
+					type="button"
+					class="sd-talent-option {{#if this.selected}}selected{{/if}}"
+					{{#if ../isChoice}}data-option-uuid="{{this.uuid}}" aria-pressed="{{#if this.selected}}true{{else}}false{{/if}}"{{else}}disabled{{/if}}
+				>
+					<img class="sd-talent-option-img" src="{{this.img}}" alt="{{this.name}}" />
+					<span class="sd-talent-option-text">
+						<strong class="sd-talent-option-name">{{this.name}}</strong>
+						{{#if this.description}}
+							<span class="sd-talent-option-desc">{{this.description}}</span>
+						{{/if}}
+					</span>
+					{{#if ../isChoice}}
+						<span class="sd-talent-check" aria-hidden="true">
+							<i class="fa-solid fa-check"></i>
+						</span>
+					{{/if}}
+				</button>
+			{{/each}}
+		</div>
+	{{/if}}
+
+	{{#if notes.length}}
+		<div class="sd-talent-notes">
+			{{#each notes}}
+				<p class="sd-talent-note">{{this}}</p>
+			{{/each}}
+		</div>
+	{{/if}}
+
+	<div class="sd-talent-footer">
+		<button
+			type="submit"
+			class="sd-talent-continue"
+			{{#unless canContinue}}disabled{{/unless}}
+		>
+			{{localize "SHADOWDARK.dialog.talent_result.continue"}}
+		</button>
+	</div>
+</div>

@@ -20,8 +20,8 @@
 						<span class="sd-lu-spell-tier">{{this.name}}</span>
 						<div class="sd-lu-spell-slots">
 							{{#each (addEmptySlots this.objects this.max)}}
-								<fieldset class="items sd-lu-dropzone">
-									{{#if this}}
+								{{#if this}}
+									<fieldset class="items sd-lu-dropzone">
 										<div class="sd-lu-item-row">
 											<a
 												class="remove-item fas fa-delete-right"
@@ -38,13 +38,18 @@
 												{{this.name}}
 											</a>
 										</div>
-									{{/if}}
-									{{#unless this}}
-										<div class="sd-lu-placeholder">
-											{{localize "SHADOWDARK.apps.level-up.dragdrop"}}
-										</div>
-									{{/unless}}
-								</fieldset>
+									</fieldset>
+								{{/if}}
+								{{#unless this}}
+									<button
+										type="button"
+										class="sd-lu-action-btn sd-lu-choose-spell-btn"
+										data-action="choose-spell"
+										data-tier="{{@../key}}"
+									>
+										{{localize "SHADOWDARK.apps.level-up.choose_spell"}}
+									</button>
+								{{/unless}}
 							{{/each}}
 						</div>
 					</div>

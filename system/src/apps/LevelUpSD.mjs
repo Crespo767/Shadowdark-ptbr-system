@@ -72,6 +72,10 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 			event => this._openSpellBook(event)
 		);
 
+		html.find("[data-action='choose-spell']").click(
+			event => this._onChooseSpell(event)
+		);
+
 		html.find("[data-action='delete-talent']").click(
 			event => this._onDeleteTalent(event)
 		);
@@ -221,6 +225,27 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		}
 	}
 
+	async _onChooseSpell(event) {
+		const tier = Number(event.currentTarget.dataset.tier);
+		if (!tier) return;
+		if (!this.data.spellcastingClass) {
+			return ui.notifications.warn(
+				game.i18n.localize("SHADOWDARK.apps.level-up.errors.missing_spells_known_table")
+			);
+		}
+
+		const chosenSpell = await shadowdark.apps.SpellChoiceDialogSD.prompt({
+			classUuid: this.data.spellcastingClass,
+			tier,
+			actor: this.data.actor,
+			alreadySelected: this.data.spells[tier]?.objects ?? [],
+		});
+
+		if (chosenSpell) {
+			this._onDropSpell(chosenSpell);
+		}
+	}
+
 	async _onRollHP({isReroll = false} = {}) {
 		if (!this.data.class?.system?.hitPoints) return;
 
@@ -256,6 +281,19 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		  });
 	}
 
+	async _drawAndPromptTalent(table, { isBoon = false } = {}) {
+		const draw = await table.draw();
+		const selectedItems = await shadowdark.apps.TalentResultDialogSD.prompt({
+			table,
+			draw,
+			isBoon,
+		});
+
+		for (const item of (selectedItems ?? [])) {
+			await this._onDropTalent(item);
+		}
+	}
+
 	async _onRollBoon() {
 		if (!this.data.boonTable) {
 			return ui.notifications.warn(
@@ -263,8 +301,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 			);
 		}
 
-		await this.data.boonTable.draw();
-		ui.sidebar?.changeTab?.("chat", "primary");
+		await this._drawAndPromptTalent(this.data.boonTable, { isBoon: true });
 
 		if (this.data.targetLevel > 1) {
 			this.data.rolls.talent = true;
@@ -281,8 +318,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 			);
 		}
 
-		await this.data.talentTable.draw();
-		ui.sidebar?.changeTab?.("chat", "primary");
+		await this._drawAndPromptTalent(this.data.talentTable);
 
 		// Humans get extra talent at level 1 with the ambitious talent
 		if (this.data.targetLevel === 1) {
@@ -296,7 +332,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 					flavor: ambitious.name,
 					content: `${ambitious.system.description}`,
 				});
-				await this.data.talentTable.draw();
+				await this._drawAndPromptTalent(this.data.talentTable);
 			}
 		}
 
