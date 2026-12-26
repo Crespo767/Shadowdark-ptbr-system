@@ -1,15 +1,16 @@
 <section class="tab tab-abilities" data-group="primary" data-tab="tab-abilities">
 	<div class="abilities-grid">
-		<div class="grid-2-columns">
+		<div class="grid-2-columns sd-vitals-col">
 			{{> actors/npc/partials/hp }}
 			{{> actors/npc/partials/ac }}
 			{{> actors/npc/partials/level }}
-			{{> actors/npc/partials/ability-scores }}
+		</div>
+		{{> actors/npc/partials/ability-scores }}
 
+		<div class="grid-1-columns sd-npc-meta-col">
 			<!-- Movement -->
 			{{#> ui/sd-box
 				header-label=(localize 'SHADOWDARK.sheet.npc.movement')
-				class="grid-colspan-2"
 				content-class="grid-1-columns"
 			}}
 				<select name="system.move">
@@ -30,7 +31,6 @@
 			<!-- Alignment -->
 			{{#> ui/sd-box
 				header-label=(localize 'SHADOWDARK.sheet.actor.alignment')
-				class="grid-colspan-2"
 			}}
 				<select name="system.alignment">
 					{{selectOptions
@@ -42,11 +42,10 @@
 			{{/ui/sd-box}}
 
 			<!-- Dark Adapted -->
-			<div class="grid-colspan-2 grid-dark-adapted">
+			<div class="grid-dark-adapted">
 				<h3>{{localize 'SHADOWDARK.sheet.npc.dark_adapted'}}</h3>
 				<input type="checkbox" name="system.darkAdapted" {{checked system.darkAdapted}}>
 			</div>
-
 		</div>
 
 		<div class="grid-1-columns">

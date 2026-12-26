@@ -1069,9 +1069,11 @@ body.theme-light .import-errors {
   padding: 5px;
 }
 .shadowdark .SD-box.sd-hp-box {
+  box-sizing: border-box;
   display: flex;
   align-items: stretch;
   grid-template-rows: none;
+  height: 36px;
   min-height: 36px;
   user-select: none;
 }
@@ -1147,6 +1149,7 @@ body.theme-light .import-errors {
 }
 .shadowdark .SD-box.sd-ac-box,
 .shadowdark .SD-box.sd-inline-box {
+  box-sizing: border-box;
   display: flex;
   align-items: stretch;
   align-self: start;
@@ -1220,6 +1223,174 @@ body.theme-light .import-errors {
   margin: 0;
   cursor: pointer;
   accent-color: black;
+}
+.shadowdark .SD-box.sd-stats-box {
+  box-sizing: border-box;
+  grid-template-rows: 22px 1fr;
+  height: 80px;
+  min-height: 80px;
+  align-self: start;
+}
+.shadowdark .SD-box.sd-stats-box .header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: black;
+  height: 22px;
+}
+.shadowdark .SD-box.sd-stats-box .header label {
+  float: none;
+  background: transparent;
+  color: white;
+  font-family: var(--font-header);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  padding: 0;
+  line-height: 22px;
+  text-align: center;
+}
+.shadowdark .SD-box.sd-stats-box .header .sd-stats-edit {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.72);
+}
+.shadowdark .SD-box.sd-stats-box .header .sd-stats-edit:hover {
+  color: white;
+}
+.shadowdark .SD-box.sd-stats-box .sd-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  row-gap: 2px;
+  column-gap: 6px;
+  padding: 2px 8px;
+  align-content: center;
+}
+.shadowdark .SD-box.sd-stats-box .sd-stats-grid .ability-score {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  min-width: 0;
+  white-space: nowrap;
+}
+.shadowdark .SD-box.sd-stats-box .sd-stats-grid .sd-stat-label {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  line-height: 1.15;
+  color: black;
+}
+.shadowdark .SD-box.sd-stats-box .sd-stats-grid .sd-stat-label:hover {
+  color: var(--clickable);
+}
+.shadowdark .SD-box.sd-stats-box .sd-stats-grid .sd-stat-value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 20px;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+}
+.shadowdark .SD-box.sd-stats-box .sd-stats-grid .sd-stat-mod {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  color: #333;
+}
+.shadowdark .SD-box.sd-stats-box .sd-stats-grid .sd-stat-input {
+  width: 36px;
+  height: 20px;
+  padding: 0 2px;
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  color: black;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid #333;
+  border-radius: 2px;
+  -moz-appearance: textfield;
+}
+.shadowdark .SD-box.sd-stats-box .sd-stats-grid .sd-stat-input::-webkit-outer-spin-button,
+.shadowdark .SD-box.sd-stats-box .sd-stats-grid .sd-stat-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.shadowdark.sheet.npc .SD-box.sd-stats-box .sd-stats-grid .sd-stat-input {
+  background: transparent;
+  border-color: rgba(0, 0, 0, 0.25);
+}
+.shadowdark.sheet.npc .SD-box.sd-stats-box .sd-stats-grid .sd-stat-input:focus {
+  outline: none;
+  box-shadow: none;
+  background: rgba(255, 255, 255, 0.85);
+  border-color: #222;
+}
+.shadowdark .SD-box.sd-section-box {
+  box-sizing: border-box;
+  grid-template-rows: 24px 1fr;
+}
+.shadowdark .SD-box.sd-section-box .header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: black;
+  height: 24px;
+}
+.shadowdark .SD-box.sd-section-box .header label {
+  float: none;
+  background: transparent;
+  color: white;
+  font-family: var(--font-header);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  padding: 0;
+  line-height: 24px;
+  text-align: center;
+}
+.shadowdark .SD-box.sd-section-box .header .sd-section-action {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+}
+.shadowdark .SD-box.sd-section-box .header .sd-section-action:hover {
+  color: white;
+}
+.shadowdark .SD-box.sd-section-box .content {
+  padding: 6px 10px;
+  min-height: 30px;
+}
+.shadowdark .SD-box.sd-section-box .attack {
+  margin: 0;
+  padding: 4px 6px 4px 24px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 3px;
+  transition: background-color 120ms ease;
+}
+.shadowdark .SD-box.sd-section-box .attack:first-child {
+  padding-top: 2px;
+}
+.shadowdark .SD-box.sd-section-box .attack:last-child {
+  border-bottom: none;
+  padding-bottom: 2px;
+}
+.shadowdark .SD-box.sd-section-box .attack:hover {
+  background-color: rgba(0, 0, 0, 0.04);
 }
 .shadowdark .SD-banner {
   font-family: "Montserrat-SemiBold";
@@ -1659,28 +1830,13 @@ body.theme-light .import-errors {
 
 .shadowdark.sheet.player .abilities-grid {
   display: grid;
-  grid-template-columns: minmax(195px, 1fr) 2.5fr;
+  grid-template-columns: minmax(195px, 1fr) 2.2fr;
   column-gap: 8px;
+  row-gap: 8px;
   align-items: start;
 }
-.shadowdark.sheet.player .ability-score div {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  min-width: 2em;
-  text-align: center;
-}
-.shadowdark.sheet.player .ability-score a {
-  text-transform: uppercase;
-  font-size: 18px;
-  font-family: var(--font-display);
-  font-weight: bold;
-}
-.shadowdark.sheet.player .ability-score input,
-.shadowdark.sheet.player .ability-score span {
-  font-size: 18px;
-  font-family: "Montserrat-SemiBold";
-  width: 2.5em;
+.shadowdark.sheet.player .sd-combat-col {
+  grid-column: 1 / -1;
 }
 .shadowdark.sheet.player .background-grid-a {
   display: grid;
@@ -1710,24 +1866,10 @@ body.theme-light .import-errors {
 
 .shadowdark.sheet.npc .abilities-grid {
   display: grid;
-  grid-template-columns: minmax(195px, 1fr) 3fr;
+  grid-template-columns: minmax(195px, 1fr) 2.2fr;
   column-gap: 8px;
+  row-gap: 8px;
   align-items: start;
-}
-.shadowdark.sheet.npc .ability-score {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  text-align: center;
-}
-.shadowdark.sheet.npc .ability-score a {
-  text-transform: uppercase;
-  font-size: 16px;
-  font-family: var(--font-display);
-  font-weight: bold;
-}
-.shadowdark.sheet.npc .ability-score input {
-  font-size: 16px;
 }
 .shadowdark.sheet.npc .grid-dark-adapted {
   display: grid;

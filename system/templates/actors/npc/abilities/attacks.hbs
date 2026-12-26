@@ -1,14 +1,12 @@
-<div class="SD-box">
+<div class="SD-box sd-section-box">
 	<div class="header">
 		<label>{{localize 'SHADOWDARK.sheet.npc.attacks_label'}}</label>
-		<span>
-			<a
-				class="fas fa-square-plus"
-				data-tooltip="{{localize 'SHADOWDARK.sheet.general.item_create.tooltip' type='NPC Attack'}}"
-				data-action="item-create"
-				data-item-type="NPC Attack"
-			></a>
-		</span>
+		<a
+			class="fas fa-square-plus sd-section-action"
+			data-tooltip="{{localize 'SHADOWDARK.sheet.general.item_create.tooltip' type=(localize 'TYPES.Item.NPC Attack')}}"
+			data-action="item-create"
+			data-item-type="NPC Attack"
+		></a>
 	</div>
 	<div class="content">
 		{{#each attacks as |attack|}}

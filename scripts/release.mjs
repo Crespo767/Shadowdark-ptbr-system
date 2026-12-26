@@ -157,16 +157,14 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Polimento Visual das Fichas (Cabeçalho, PV por Duplo Clique, CA, Sorte e Nível)`;
+  const releaseTitle = `${tag} — Novo Layout da Aba Habilidades (Atributos 3×2 no Topo e Ataques Centralizados)`;
   const releaseBody = [
     `## Novidades e Melhorias (\`${tag}\`)`,
     '',
     'Alterações aplicadas simultaneamente nas fichas de **Jogador** e de **NPC**:',
     '',
-    '- **Cabeçalho limpo:** removido o texto `ShadowDark` acima do nome, retrato ajustado para `96×96` (`object-fit: cover`) e nome centralizado em `32px` com foco/hover sutis.',
-    '- **Bloco `PV: XX / XX` compacto (`36px`):** removido o botão de lápis; agora a edição é feita dando **duplo clique** no valor (`Tab` alterna entre atual e máximo, `Enter` ou clique fora salva e `Esc` cancela). No NPC, o dado discreto à direita foi mantido para rolar PV sem conflitar com o duplo clique.',
-    '- **Bloco `CA: XX` compacto (`36px`):** alinhado em linha única (`align-self: start`), mantendo tooltip de cálculo na ficha de Jogador e edição direta limpa na ficha de NPC.',
-    '- **Blocos `SORTE:` e `NÍVEL:` compactos (`36px`):** `SORTE:` (checkbox padrão e numérico no modo Pulp) na ficha de Jogador e `NÍVEL:` na ficha de NPC alinhados ao `CA:`, com largura mínima da coluna esquerda ajustada para `minmax(195px, 1fr)`.',
+    '- **Atributos / Modificadores no topo-direito (`80px` exatos):** movido para o lado de `PV` + `CA` / `SORTE` (`NÍVEL`), alinhado pixel a pixel com `box-sizing: border-box`, título centralizado na barra preta e grade horizontal **3×2** (`FOR INT DES` / `SAB CON CAR`).',
+    '- **Ataques centralizados e enquadrados:** `ATAQUES CORPO-A-CORPO` e `ATAQUES À DISTÂNCIA` (Jogador, em largura total logo abaixo da faixa superior) e `ATAQUES` / `ATAQUES ESPECIAIS` (NPC, com botão `+` fixado à direita e tooltips traduzidos) com cabeçalho preto centralizado, separadores sutis entre linhas e hover discreto.',
   ].join('\n');
 
   let release;
