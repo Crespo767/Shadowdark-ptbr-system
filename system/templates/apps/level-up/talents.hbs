@@ -26,25 +26,30 @@
 	<div class="content talents">
 		{{#if talentGained}}
 			{{#unless rolls.talent}}
-				<button type="button" class="sd-lu-action-btn" data-action="roll-talent">
+				<button
+					type="button"
+					class="sd-lu-action-btn"
+					data-action="roll-talent"
+					{{#if rollingTalent}}disabled{{/if}}
+				>
 					{{localize "SHADOWDARK.apps.level-up.roll_talent"}}
 				</button>
 			{{/unless}}
 			{{#if canRollBoons}}
 				{{#unless rolls.boon}}
-					<button type="button" class="sd-lu-action-btn" data-action="roll-boon">
+					<button
+						type="button"
+						class="sd-lu-action-btn"
+						data-action="roll-boon"
+						{{#if rollingTalent}}disabled{{/if}}
+					>
 						{{localize "SHADOWDARK.apps.level-up.roll_boon"}}
 					</button>
 				{{/unless}}
 			{{/if}}
 
-			{{#if talentsRolled}}
+			{{#if talentsChosen}}
 				<fieldset class="items sd-lu-dropzone">
-					{{#unless talentsChosen}}
-						<div class="sd-lu-placeholder">
-							{{localize "SHADOWDARK.apps.level-up.dragdrop"}}
-						</div>
-					{{/unless}}
 					{{#each talents}}
 						<div class="sd-lu-item-row">
 							<img

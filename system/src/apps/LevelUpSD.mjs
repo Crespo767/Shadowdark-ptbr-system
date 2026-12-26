@@ -175,6 +175,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		}
 		this.data.talentsRolled = this.data.rolls.talent || this.data.rolls.boon;
 		this.data.talentsChosen = this.data.talents.length > 0;
+		this.data.rollingTalent = Boolean(this._rollingTalent);
 
 		// get HP advantage
 		const hpRollKey = this.data.actor.system._getActiveEffectKeys("system.roll.hp.advantage", 0);
@@ -319,16 +320,16 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		if (this._rollingTalent) return;
 
 		this._rollingTalent = true;
+		this.render();
 		try {
-			if (this.data.targetLevel > 1) {
-				this.data.rolls.talent = true;
-			}
-			this.data.rolls.boon = true;
-			this.render();
-
 			const outcome = await this._drawAndPromptTalent(this.data.boonTable, { isBoon: true });
-			if ((outcome.cancelled || (outcome.hasOptions && outcome.addedCount === 0))
-				&& this.data.talents.length === 0) {
+			if (!outcome.cancelled && (outcome.addedCount > 0 || !outcome.hasOptions)) {
+				if (this.data.targetLevel > 1) {
+					this.data.rolls.talent = true;
+				}
+				this.data.rolls.boon = true;
+			}
+			else if (this.data.talents.length === 0) {
 				this._resetTalentRollFlags();
 			}
 		}
@@ -347,19 +348,20 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 		if (this._rollingTalent) return;
 
 		this._rollingTalent = true;
+		this.render();
 		try {
+			const outcome = await this._drawAndPromptTalent(this.data.talentTable);
+			if (outcome.cancelled || (outcome.hasOptions && outcome.addedCount === 0)) {
+				if (this.data.talents.length === 0) {
+					this._resetTalentRollFlags();
+				}
+				return;
+			}
+
 			if (this.data.targetLevel > 1) {
 				this.data.rolls.boon = true;
 			}
 			this.data.rolls.talent = true;
-			this.render();
-
-			const outcome = await this._drawAndPromptTalent(this.data.talentTable);
-			if ((outcome.cancelled || (outcome.hasOptions && outcome.addedCount === 0))
-				&& this.data.talents.length === 0) {
-				this._resetTalentRollFlags();
-				return;
-			}
 
 			// Humans get extra talent at level 1 with the ambitious talent
 			if (this.data.targetLevel === 1) {

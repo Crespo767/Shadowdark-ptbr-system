@@ -534,10 +534,14 @@ section.effect-panel .effect-item .effect-info .tags .talent {
   cursor: pointer;
   transition: background-color 120ms ease, border-color 120ms ease;
 }
-.level-up button.sd-lu-action-btn:hover {
+.level-up button.sd-lu-action-btn:hover:not(:disabled) {
   background: #ffffff;
   border-color: #000000;
   box-shadow: none;
+}
+.level-up button.sd-lu-action-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
 }
 .level-up button.sd-lu-submit-btn {
   width: 100%;

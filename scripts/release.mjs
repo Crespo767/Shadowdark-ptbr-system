@@ -157,17 +157,14 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Correções da Auditoria de Level-Up (Talentos, Magias e Resultado 12)`;
+  const releaseTitle = `${tag} — Remoção Completa de "Arraste e Solte Aqui" em Talentos`;
   const releaseBody = [
     `## Correções (\`${tag}\`)`,
     '',
-    '- **Resultado `12` (`Distribuir entre Atributos`):** detecta corretamente o texto achatado do Foundry (`"ou +2 pontos para distribuir entre atributos"`) ativando `pickRule = "one-or-two-plus1"` (1 talento normal ou 2 bônus `+1` diferentes).',
-    '- **`TALENTOS` ao cancelar ou remover:** `_resetTalentRollFlags()` restaura o botão **Rolar Talento** / **Rolar Dádiva** ao fechar o modal pelo `X`, cancelar *Parâmetros do Efeito* ou remover o talento do slot (`✕`).',
-    '- **Link da magia no slot (`data-uuid`):** `addEmptySlots` agora preserva `uuid`, `name` e `img` dos getters de `ItemSD`.',
-    '- **`Parâmetros do Efeito` atrás do Level-Up:** `ActiveEffectsSD.askEffectInput` traz o diálogo automaticamente para a frente (`bringToTop()` + `z-index`).',
-    '- **Overflow de nomes longos em Magias:** `minmax(0, 1fr)` e `min-width: 0; overflow: hidden;` em `fieldset.sd-lu-dropzone` impedem que nomes longos empurrem o botão `✕` para fora do modal.',
-    '- **Janela única de `Subindo de nível`:** `_openLevelUp()` reutiliza e foca a janela existente para o mesmo ator.',
-    '- **Acessibilidade e texto:** removido `aria-disabled="true"` do cartão único em `talent-result.hbs`, limpeza de `@UUID[...]` e espaços após tags HTML nas descrições, e mensagem própria `"Nenhuma magia encontrada para a busca."` na busca sem resultados.',
+    '- **Modal Subindo de Nível (`talents.hbs` e `LevelUpSD.mjs`):**',
+    '  - Removido completamente o placeholder `"Arraste e Solte Aqui"` da seção **TALENTOS**; o `<fieldset>` só é exibido quando há talentos selecionados.',
+    '  - Enquanto o modal `TalentResultDialogSD` estiver aberto, o botão **Rolar Talento** / **Rolar Dádiva** permanece visível e desabilitado (`disabled`), evitando clique duplo sem exibir o texto antigo.',
+    '  - `rolls.talent` / `rolls.boon` só são marcados como concluídos após confirmação no modal; ao fechar pelo `X` ou cancelar *Parâmetros do Efeito*, o botão volta habilitado imediatamente.',
   ].join('\n');
 
   let release;
