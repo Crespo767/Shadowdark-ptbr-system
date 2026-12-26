@@ -157,13 +157,13 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Correção de Clique Duplo e Estado ao Rolar Talento/Dádiva`;
+  const releaseTitle = `${tag} — Alinhamento e Altura dos Cartões de Magias e Talentos`;
   const releaseBody = [
     `## Correções (\`${tag}\`)`,
     '',
-    '- **Modal Subindo de Nível (`LevelUpSD`):**',
-    '  - Adicionada trava `this._rollingTalent` (com `try / finally`) em `_onRollTalent()` e `_onRollBoon()` para impedir cliques duplos enquanto o modal de resultado/efeito estiver aberto.',
-    '  - `this.data.rolls.talent` e `this.data.rolls.boon` (para níveis `> 1`) agora são marcados e renderizados **antes** de abrir `TalentResultDialogSD` / *Parâmetros do Efeito*, garantindo que o botão **Rolar Talento** / **Rolar Dádiva** suma imediatamente e não reapareça após fechar o diálogo de efeito.',
+    '- **Cartões dos modais Escolher Magia e Talento Obtido (`.sd-talent-option`):**',
+    '  - Corrigido o corte/transbordamento vertical causado pela altura fixa de `<button>` no Foundry v13 (`height: auto; min-height: 54px; line-height: 1.3; white-space: normal; flex-shrink: 0;`).',
+    '  - Ícone alinhado ao topo junto ao nome (`align-items: flex-start; margin-top: 1px;`), mantendo o check e o selo **Conhecida** centralizados à direita (`align-self: center;`).',
   ].join('\n');
 
   let release;
