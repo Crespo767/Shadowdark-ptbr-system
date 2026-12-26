@@ -157,13 +157,15 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Campo de Nome Transparente no Cabeçalho Editorial`;
+  const releaseTitle = `${tag} — Automação de Descanso (8 Horas)`;
   const releaseBody = [
-    `## Correções (\`${tag}\`)`,
+    `## Novidades (\`${tag}\`)`,
     '',
-    '- **Cabeçalho Clara Editorial (Fichas de Jogador e NPC):**',
-    '  - Removido o fundo cinza (`--input-background-color` / `background`), bordas, sombra, `margin` e `padding` padrão do Foundry v13 no campo de nome do cabeçalho.',
-    '  - O texto agora fica diretamente sobre o fundo de pergaminho da ficha (incluindo nos estados `:hover` e `:focus`, mantendo apenas uma linha inferior sutil).',
+    '- **Automação de Descanso 8h (`RestDialogSD.mjs` e `rest.hbs`):**',
+    '  - Novo botão **Descansar** no cabeçalho da ficha de Jogador (visível para o dono da ficha), abrindo o modal de descanso de 8 horas no estilo do sistema.',
+    '  - Três modos fiéis às regras oficiais do Shadowdark RPG: **Com Ração** (consome 1 ração carregada, cura PV ao máximo, restaura magias perdidas e recarrega habilidades de classe), **Estalagem** (restaura tudo sem consumir ração) e **Sem Comida** (restaura magias e habilidades sem curar PV).',
+    '  - Identifica automaticamente rações carregadas (ignora itens armazenados), consome pilhas menores primeiro, remove o item ao chegar em 0 para liberar espaço e bloqueia o modo **Com Ração** se não houver rações disponíveis.',
+    '  - Publica automaticamente um card de resumo do descanso no chat.',
   ].join('\n');
 
   let release;

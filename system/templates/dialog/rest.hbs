@@ -1,0 +1,62 @@
+<div class="sd-rest-body">
+	<div class="sd-roll-heading sd-talent-heading">
+		<span class="sd-talent-table-name">{{localize "SHADOWDARK.dialog.rest.heading"}}</span>
+		<span class="sd-talent-roll-badge {{#unless hasRation}}is-empty{{/unless}}">{{rationsBadge}}</span>
+	</div>
+
+	<div class="sd-rest-seg" role="tablist" aria-label="{{localize 'SHADOWDARK.dialog.rest.title'}}">
+		<button type="button" data-mode="ration" class="{{#if isRationMode}}is-active{{/if}}">
+			{{localize "SHADOWDARK.dialog.rest.mode_ration"}}
+		</button>
+		<button type="button" data-mode="inn" class="{{#if isInnMode}}is-active{{/if}}">
+			{{localize "SHADOWDARK.dialog.rest.mode_inn"}}
+		</button>
+		<button type="button" data-mode="none" class="{{#if isNoneMode}}is-active{{/if}}">
+			{{localize "SHADOWDARK.dialog.rest.mode_none"}}
+		</button>
+	</div>
+
+	<p class="sd-rest-hint {{#if hintIsWarning}}is-warning{{/if}}">{{modeHint}}</p>
+
+	<div class="sd-rest-summary">
+		<div class="sd-rest-row">
+			<span class="sd-rest-row-lbl">{{localize "SHADOWDARK.dialog.rest.hp_label"}}</span>
+			<span class="sd-rest-row-val {{#unless healsHp}}is-warning{{/unless}}">
+				<strong>{{hpSummary}}</strong>
+			</span>
+		</div>
+		<div class="sd-rest-row">
+			<span class="sd-rest-row-lbl">{{localize "SHADOWDARK.dialog.rest.spells_label"}}</span>
+			<span class="sd-rest-row-val">
+				<strong>{{spellsSummary}}</strong>
+				{{#if hasLostSpells}}
+					<span class="sd-rest-row-sub">{{spellsList}}</span>
+				{{/if}}
+			</span>
+		</div>
+		<div class="sd-rest-row">
+			<span class="sd-rest-row-lbl">{{localize "SHADOWDARK.dialog.rest.abilities_label"}}</span>
+			<span class="sd-rest-row-val">
+				<strong>{{abilitiesSummary}}</strong>
+				{{#if hasAbilitiesToRestore}}
+					<span class="sd-rest-row-sub">{{abilitiesList}}</span>
+				{{/if}}
+			</span>
+		</div>
+		<div class="sd-rest-row">
+			<span class="sd-rest-row-lbl">{{localize "SHADOWDARK.dialog.rest.rations_label"}}</span>
+			<span class="sd-rest-row-val {{#if isRationMode}}{{#unless hasRation}}is-warning{{/unless}}{{/if}}">
+				{{rationsSummary}}
+			</span>
+		</div>
+	</div>
+
+	<div class="sd-rest-footer">
+		<button type="button" class="sd-rest-cancel" data-action="cancel">
+			{{localize "SHADOWDARK.dialog.rest.cancel"}}
+		</button>
+		<button type="submit" class="sd-rest-confirm" {{#unless canConfirm}}disabled{{/unless}}>
+			{{localize "SHADOWDARK.dialog.rest.confirm"}}
+		</button>
+	</div>
+</div>

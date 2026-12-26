@@ -103,6 +103,10 @@ export default class PlayerSheetSD extends ActorSheetSD {
 			event => this._onOpenGemBag(event)
 		);
 
+		html.find("[data-action='rest']").click(
+			event => this._onRest(event)
+		);
+
 		html.find("[data-action='sell-treasure']").click(
 			event => this._onSellTreasure(event)
 		);
@@ -200,6 +204,7 @@ export default class PlayerSheetSD extends ActorSheetSD {
 		context.levelUp = (currentLevel > 0 && this.actor.system.level.xp >= context.xpNextLevel);
 		context.canLevelUp = (this.actor.isOwner && currentLevel < 10);
 		context.canLevelDown = (this.actor.isOwner && currentLevel > 0);
+		context.isOwner = this.actor.isOwner;
 		const rightClickHint = game.i18n.localize("SHADOWDARK.dialog.level_down.right_click_hint");
 		const baseLevelUpTooltip = game.i18n.format(
 			"SHADOWDARK.apps.level-up.level_click_tooltip",
@@ -651,6 +656,12 @@ export default class PlayerSheetSD extends ActorSheetSD {
 		event.preventDefault();
 
 		this.gemBag.render(true);
+	}
+
+	_onRest(event) {
+		event.preventDefault();
+		if (!this.actor.isOwner) return;
+		shadowdark.apps.RestDialogSD.prompt(this.actor);
 	}
 
 	_onSellTreasure(event) {
