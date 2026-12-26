@@ -157,18 +157,13 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Seleção Automática de Talentos, Dádivas e Magias no Level-Up`;
+  const releaseTitle = `${tag} — Correção de Clique Duplo e Estado ao Rolar Talento/Dádiva`;
   const releaseBody = [
-    `## Novidades e Melhorias (\`${tag}\`)`,
+    `## Correções (\`${tag}\`)`,
     '',
-    '- **Modal de Talento/Dádiva Obtido (`TalentResultDialogSD`):** ao clicar em **Rolar Talento** ou **Rolar Dádiva** no modal **Subindo de nível**, o resultado da tabela abre automaticamente em um modal no estilo Shadowdark (`.shadowdark.sd-dialog`):',
-    '  - **1 resultado:** exibe ícone, nome, descrição e resultado do dado; basta clicar em **Continuar** para inserir no slot sem precisar arrastar do chat.',
-    '  - **Múltiplas opções (ex.: "Escolha 1" ou resultado `12` com `Distribuir entre Atributos`):** expande tabelas aninhadas, remove duplicatas, permite escolher 1 talento ou 2 bônus `+1` em atributos diferentes e envia ao slot ao clicar em **Continuar**.',
-    '  - Suporte completo a `documentUuid` (Foundry v13), `documentCollection`/`documentId` legados, resultados somente texto e talento **Ambicioso** (Humano nível 1).',
-    '- **Modal de Escolha de Magia (`SpellChoiceDialogSD`):** substituído o campo **"Arraste e Solte Aqui"** em **MAGIAS** pelo botão **`Escolher Magia`**:',
-    '  - Lista automaticamente as magias da classe filtradas pelo círculo/nível do slot com busca em tempo real por nome ou descrição.',
-    '  - Magias já conhecidas ou já selecionadas aparecem desabilitadas com selo **`Conhecida`**.',
-    '  - Ao selecionar e clicar em **Continuar**, a magia entra diretamente no slot.',
+    '- **Modal Subindo de Nível (`LevelUpSD`):**',
+    '  - Adicionada trava `this._rollingTalent` (com `try / finally`) em `_onRollTalent()` e `_onRollBoon()` para impedir cliques duplos enquanto o modal de resultado/efeito estiver aberto.',
+    '  - `this.data.rolls.talent` e `this.data.rolls.boon` (para níveis `> 1`) agora são marcados e renderizados **antes** de abrir `TalentResultDialogSD` / *Parâmetros do Efeito*, garantindo que o botão **Rolar Talento** / **Rolar Dádiva** suma imediatamente e não reapareça após fechar o diálogo de efeito.',
   ].join('\n');
 
   let release;

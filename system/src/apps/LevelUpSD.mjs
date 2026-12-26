@@ -300,15 +300,22 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 				game.i18n.localize("SHADOWDARK.apps.level-up.errors.missing_boon_table")
 			);
 		}
+		if (this._rollingTalent) return;
 
-		await this._drawAndPromptTalent(this.data.boonTable, { isBoon: true });
+		this._rollingTalent = true;
+		try {
+			if (this.data.targetLevel > 1) {
+				this.data.rolls.talent = true;
+			}
+			this.data.rolls.boon = true;
+			this.render();
 
-		if (this.data.targetLevel > 1) {
-			this.data.rolls.talent = true;
+			await this._drawAndPromptTalent(this.data.boonTable, { isBoon: true });
 		}
-		this.data.rolls.boon = true;
-
-		this.render();
+		finally {
+			this._rollingTalent = false;
+			this.render();
+		}
 	}
 
 	async _onRollTalent() {
@@ -317,31 +324,38 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 				game.i18n.localize("SHADOWDARK.apps.level-up.errors.missing_talent_table")
 			);
 		}
+		if (this._rollingTalent) return;
 
-		await this._drawAndPromptTalent(this.data.talentTable);
+		this._rollingTalent = true;
+		try {
+			if (this.data.targetLevel > 1) {
+				this.data.rolls.boon = true;
+			}
+			this.data.rolls.talent = true;
+			this.render();
 
-		// Humans get extra talent at level 1 with the ambitious talent
-		if (this.data.targetLevel === 1) {
-			let ambitious = this.data.actor.items.find(x =>
-				x.name === "Ambitious"
-				|| x.name === "Ambicioso"
-				|| x.flags?.["shadowdark-ptbr-system"]?.originalName === "Ambitious"
-			);
-			if (ambitious) {
-				ChatMessage.create({
-					flavor: ambitious.name,
-					content: `${ambitious.system.description}`,
-				});
-				await this._drawAndPromptTalent(this.data.talentTable);
+			await this._drawAndPromptTalent(this.data.talentTable);
+
+			// Humans get extra talent at level 1 with the ambitious talent
+			if (this.data.targetLevel === 1) {
+				let ambitious = this.data.actor.items.find(x =>
+					x.name === "Ambitious"
+					|| x.name === "Ambicioso"
+					|| x.flags?.["shadowdark-ptbr-system"]?.originalName === "Ambitious"
+				);
+				if (ambitious) {
+					ChatMessage.create({
+						flavor: ambitious.name,
+						content: `${ambitious.system.description}`,
+					});
+					await this._drawAndPromptTalent(this.data.talentTable);
+				}
 			}
 		}
-
-		if (this.data.targetLevel > 1) {
-			this.data.rolls.boon = true;
+		finally {
+			this._rollingTalent = false;
+			this.render();
 		}
-		this.data.rolls.talent = true;
-
-		this.render();
 	}
 
 	async _onDropTalent(talentItem) {
