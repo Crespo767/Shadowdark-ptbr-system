@@ -157,15 +157,13 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Lembrete e Manutenção de Concentração em Combate`;
+  const releaseTitle = `${tag} — Alerta Visual de Sobrecarga (Espaços de Carga)`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Lembrete e Manutenção de Concentração em Combate (`FocusTrackerSD.mjs`):**',
-    '  - Registra automaticamente a magia de duração **Concentração** (`focus`) ao conjurar com sucesso (substituindo qualquer concentração anterior, conforme regra oficial), com paridade **Jogador + PNJ** e 100% via chat.',
-    '  - Envia lembrete com botões **`Manter Concentração (CD X)`** e **`Encerrar`** no **início do turno** (`updateCombat`) e **ao sofrer dano** (`ActorSD._onUpdate`); cards de PNJ são sussurrados apenas para o Mestre.',
-    '  - Ao cair a **`0 PV`** ou falhar em um teste de concentração (exceto **`1 Natural`**), encerra a concentração automaticamente **sem** marcar a magia como perdida (em `1 Natural`, aciona Falha Mágica / Penitência).',
-    '  - Botões visíveis apenas para o dono da ficha e o Mestre, com resolução sincronizada via socket (`resolveFocusPrompt`).',
+    '- **Alerta Visual de Sobrecarga (`PlayerSheetSD.mjs` / `slots.hbs` / `player.hbs`):**',
+    '  - Quando os espaços usados ultrapassam o limite (`máx(10, FOR)` + bônus de talentos/efeitos), o quadro **`ESPAÇOS`** destaca cabeçalho, borda, fundo sutil e contador em `#7a1c1c`, exibindo **`Sobrecarregado (+X)`** e tooltip detalhado.',
+    '  - A aba **`Inventário`** exibe um ícone discreto `fa-triangle-exclamation` em `#7a1c1c` com tooltip enquanto o personagem estiver sobrecarregado, alertando mesmo fora da aba.',
   ].join('\n');
 
   let release;

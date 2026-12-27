@@ -1,14 +1,15 @@
-<div class="SD-box sd-section-box sd-inv-side-box sd-slots-box">
+<div class="SD-box sd-section-box sd-inv-side-box sd-slots-box {{#if isOverEncumbered}}is-over-encumbered{{/if}}" data-tooltip="{{slotsTooltip}}">
 	<div class="header">
 		<label>{{localize 'SHADOWDARK.inventory.slots'}}</label>
 	</div>
 	<div class="content">
 		<div class="sd-slots-total">
-			<span {{#ifCond slots.total '>' gearSlots}}style="color: #b91c1c;"{{/ifCond}}>
-				{{slots.total}}
-			</span>
+			<span class="sd-slots-used">{{slots.total}}</span>
 			<span class="sd-slots-sep">/</span>
 			<span>{{gearSlots}}</span>
 		</div>
+		{{#if isOverEncumbered}}
+			<div class="sd-slots-over-label">{{overEncumberedLabel}}</div>
+		{{/if}}
 	</div>
 </div>

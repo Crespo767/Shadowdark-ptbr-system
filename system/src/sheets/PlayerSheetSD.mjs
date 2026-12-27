@@ -197,6 +197,20 @@ export default class PlayerSheetSD extends ActorSheetSD {
 		}
 	}
 
+	static computeEncumbrance(usedSlots, maxSlots) {
+		const used = Number(usedSlots ?? 0);
+		const max = Number(maxSlots ?? 0);
+		const isOverEncumbered = used > max;
+		const overEncumberedBy = isOverEncumbered ? Number((used - max).toFixed(2)) : 0;
+		const overEncumberedLabel = isOverEncumbered
+			? game.i18n.format("SHADOWDARK.inventory.over_encumbered_badge", { over: overEncumberedBy })
+			: "";
+		const slotsTooltip = isOverEncumbered
+			? game.i18n.format("SHADOWDARK.inventory.over_encumbered_tooltip", { used, max, over: overEncumberedBy })
+			: game.i18n.format("SHADOWDARK.inventory.slots_tooltip", { used, max });
+		return { isOverEncumbered, overEncumberedBy, overEncumberedLabel, slotsTooltip };
+	}
+
 	/** @override */
 	async getData(options) {
 		const context = await super.getData(options);
@@ -232,6 +246,11 @@ export default class PlayerSheetSD extends ActorSheetSD {
 
 		// Get the inventory ready
 		await this._prepareItems(context);
+
+		Object.assign(
+			context,
+			PlayerSheetSD.computeEncumbrance(context.slots?.total ?? 0, context.gearSlots ?? 0)
+		);
 
 		context.characterClass = await this.actor.system.getClass();
 		const ancestryName = context.backgroundSelectors?.ancestry?.item?.name ?? "";

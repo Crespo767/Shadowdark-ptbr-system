@@ -1202,5 +1202,8 @@
   "SHADOWDARK.chat.focus.btn_maintain": "Manter Concentração (CD {dc})",
   "SHADOWDARK.chat.focus.btn_end": "Encerrar",
   "SHADOWDARK.chat.focus.no_permission": "Apenas o dono do personagem ou o Mestre pode controlar esta concentração.",
-  "SHADOWDARK.chat.focus.no_active_focus": "Nenhuma magia de concentração ativa."
+  "SHADOWDARK.chat.focus.no_active_focus": "Nenhuma magia de concentração ativa.",
+  "SHADOWDARK.inventory.over_encumbered_badge": "Sobrecarregado (+{over})",
+  "SHADOWDARK.inventory.over_encumbered_tooltip": "Sobrecarregado: {used} / {max} espaços (+{over} acima do limite).",
+  "SHADOWDARK.inventory.slots_tooltip": "Espaços de carga: {used} / {max}."
 }

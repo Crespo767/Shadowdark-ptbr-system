@@ -4956,3 +4956,34 @@ body.theme-light .import-errors {
   opacity: 0.45;
   cursor: not-allowed;
 }
+
+/* ==========================================
+   Gear Slots Over-Encumbered Alert (Item 8)
+   ========================================== */
+.shadowdark .SD-box.sd-section-box.sd-slots-box.is-over-encumbered {
+  border-color: #7a1c1c;
+  background: rgba(122, 28, 28, 0.08);
+}
+.shadowdark .SD-box.sd-section-box.sd-slots-box.is-over-encumbered .header {
+  background: #7a1c1c;
+}
+.shadowdark .SD-box.sd-section-box.sd-slots-box.is-over-encumbered .sd-slots-used {
+  color: #7a1c1c;
+  font-weight: 800;
+}
+.shadowdark .SD-box.sd-section-box.sd-slots-box .sd-slots-over-label {
+  margin-top: 2px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #7a1c1c;
+  text-align: center;
+  line-height: 1.2;
+}
+.shadowdark .SD-nav .navigation-tab.is-over-encumbered {
+  color: #7a1c1c;
+}
+.shadowdark .SD-nav .navigation-tab .sd-inv-over-icon {
+  margin-left: 3px;
+  font-size: 11px;
+  color: #7a1c1c;
+}

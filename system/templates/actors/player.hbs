@@ -48,8 +48,8 @@
 			</a>
 		{{/if}}
 
-		<a class="navigation-tab" data-tab="tab-inventory">
-			{{localize "SHADOWDARK.sheet.player.tab.inventory"}}
+		<a class="navigation-tab {{#if isOverEncumbered}}is-over-encumbered{{/if}}" data-tab="tab-inventory" {{#if isOverEncumbered}}data-tooltip="{{slotsTooltip}}"{{/if}}>
+			{{localize "SHADOWDARK.sheet.player.tab.inventory"}}{{#if isOverEncumbered}} <i class="fa-solid fa-triangle-exclamation sd-inv-over-icon" aria-hidden="true"></i>{{/if}}
 		</a>
 
 		<a class="navigation-tab" data-tab="tab-talents">
