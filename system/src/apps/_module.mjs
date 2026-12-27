@@ -1,5 +1,6 @@
 // Property selector applications
 export {default as CharacterGeneratorSD} from "./CharacterGeneratorSD.mjs";
+export {default as CrawlingTrackerSD} from "./CrawlingTrackerSD.mjs";
 export {default as EffectPanelSD} from "./EffectPanelSD.mjs";
 export {default as GemBagSD} from "./GemBagSD.mjs";
 export {default as ItemImporterSD} from "./ItemImporterSD.mjs";

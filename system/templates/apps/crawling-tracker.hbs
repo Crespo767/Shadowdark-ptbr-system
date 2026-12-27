@@ -1,0 +1,111 @@
+<div class="sd-crawl-body">
+	<div class="sd-crawl-round-row">
+		<div class="sd-crawl-round-meta">
+			<div class="sd-crawl-section-label">{{localize "SHADOWDARK.app.crawling_tracker.round_label"}}</div>
+			<div class="sd-crawl-next-check">{{nextCheckText}}</div>
+		</div>
+		<div class="sd-crawl-round-badge">{{round}}</div>
+	</div>
+
+	<div class="sd-crawl-block">
+		<div class="sd-crawl-section-label">{{localize "SHADOWDARK.app.crawling_tracker.danger_label"}}</div>
+		<div class="sd-crawl-danger-grid">
+			{{#each dangers as |d|}}
+				<button
+					type="button"
+					class="sd-crawl-seg-btn {{#if d.isActive}}is-active{{/if}} {{#if d.isDeadly}}is-deadly{{/if}}"
+					data-action="set-danger"
+					data-danger="{{d.key}}"
+				>
+					<span class="sd-crawl-seg-title">{{d.label}}</span>
+					<span class="sd-crawl-seg-sub">{{d.freqLabel}}</span>
+				</button>
+			{{/each}}
+		</div>
+	</div>
+
+	<div class="sd-crawl-fields">
+		<div class="sd-crawl-field sd-crawl-field-cha">
+			<label class="sd-crawl-section-label" for="sd-crawl-cha-mod">
+				{{localize "SHADOWDARK.app.crawling_tracker.cha_mod_label"}}
+			</label>
+			<select id="sd-crawl-cha-mod" name="chaMod" class="sd-crawl-select">
+				{{#each chaOptions as |opt|}}
+					<option value="{{opt.value}}" {{#if opt.selected}}selected{{/if}}>{{opt.label}}</option>
+				{{/each}}
+			</select>
+		</div>
+
+		<div class="sd-crawl-field sd-crawl-field-table">
+			<label class="sd-crawl-section-label" for="sd-crawl-table">
+				{{localize "SHADOWDARK.app.crawling_tracker.table_label"}}
+			</label>
+			<select id="sd-crawl-table" name="tableUuid" class="sd-crawl-select">
+				<option value="" {{#unless tableUuid}}selected{{/unless}}>
+					{{localize "SHADOWDARK.app.crawling_tracker.table_none"}}
+				</option>
+				<optgroup label="{{localize 'SHADOWDARK.app.crawling_tracker.table_group_compendium'}}">
+					{{#each compendiumTables as |t|}}
+						<option value="{{t.uuid}}" {{#if t.selected}}selected{{/if}}>{{t.label}}</option>
+					{{/each}}
+				</optgroup>
+				{{#if hasWorldTables}}
+					<optgroup label="{{localize 'SHADOWDARK.app.crawling_tracker.table_group_world'}}">
+						{{#each worldTables as |t|}}
+							<option value="{{t.uuid}}" {{#if t.selected}}selected{{/if}}>{{t.name}}</option>
+						{{/each}}
+					</optgroup>
+				{{/if}}
+			</select>
+		</div>
+	</div>
+
+	<div class="sd-crawl-options-row">
+		<label class="sd-crawl-checkbox">
+			<input type="checkbox" name="autoCheck" {{#if autoCheck}}checked{{/if}} />
+			<span>{{localize "SHADOWDARK.app.crawling_tracker.auto_check_label"}}</span>
+		</label>
+		<button
+			type="button"
+			class="sd-crawl-whisper-btn {{#if whisper}}is-whisper{{/if}}"
+			data-action="toggle-whisper"
+		>
+			{{#if whisper}}
+				<i class="fa-solid fa-lock"></i>
+				{{localize "SHADOWDARK.app.crawling_tracker.gm_only"}}
+			{{else}}
+				<i class="fa-solid fa-globe"></i>
+				{{localize "SHADOWDARK.app.crawling_tracker.public"}}
+			{{/if}}
+		</button>
+	</div>
+
+	<div class="sd-crawl-actions">
+		<button
+			type="button"
+			class="sd-crawl-btn is-primary"
+			data-action="next-round"
+			{{#if rolling}}disabled{{/if}}
+		>
+			{{localize "SHADOWDARK.app.crawling_tracker.next_round"}}
+		</button>
+		<button
+			type="button"
+			class="sd-crawl-btn is-secondary"
+			data-action="check-encounter"
+			{{#if rolling}}disabled{{/if}}
+		>
+			{{localize "SHADOWDARK.app.crawling_tracker.check_now"}}
+		</button>
+		<button
+			type="button"
+			class="sd-crawl-btn is-icon"
+			data-action="reset-rounds"
+			data-tooltip="{{localize 'SHADOWDARK.app.crawling_tracker.reset_tooltip'}}"
+			aria-label="{{localize 'SHADOWDARK.app.crawling_tracker.reset_tooltip'}}"
+			{{#if rolling}}disabled{{/if}}
+		>
+			<i class="fa-solid fa-rotate-left"></i>
+		</button>
+	</div>
+</div>

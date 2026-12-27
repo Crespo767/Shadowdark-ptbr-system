@@ -157,15 +157,15 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Passar Ficha de Sorte pela ficha de Jogador`;
+  const releaseTitle = `${tag} — Rastreador de Masmorra e Encontros Aleatórios`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Passar Ficha de Sorte (`PassLuckDialogSD.mjs` / `luck.hbs` / `socket.mjs`):**',
-    '  - O quadro `SORTE:` permanece visualmente idêntico (sem ícones extras); clicar com o botão esquerdo no rótulo **`SORTE:`** abre o modal **Passar Ficha de Sorte** (`.shadowdark.sd-dialog`).',
-    '  - Respeita o **Modo Normal** (bloqueia aliados que já possuem Ficha de Sorte) e o **Modo Pulp** (permite passar para qualquer aliado com contador).',
-    '  - Quando o destinatário pertence a outro jogador, delega o crédito ao GM ativo via socket `passLuckToken` (sem debitar o remetente caso não haja GM conectado).',
-    '  - Posta aviso da transferência no chat.',
+    '- **Rastreador de Masmorra e Encontros Aleatórios (`CrawlingTrackerSD.mjs`):**',
+    '  - Novo painel AppV2 exclusivo do Mestre, acessível pelo botão nos Controles de Cena (*Tokens*, compatível com Foundry v13 e v12) ou via `game.shadowdark.crawlingTracker.toggleInterface()`.',
+    '  - Suporta os níveis oficiais de perigo **Inseguro** (a cada 3 rodadas), **Arriscado** (a cada 2 rodadas) e **Mortal** (toda rodada), com persistência de estado por mundo.',
+    '  - Seletor de **Mod. CAR** (`-4` a `+4`), **Tabela (opcional)** (compêndio + tabelas do mundo, incluindo *Encontros em Ruínas* e *Algo Acontece!*), opção de auto-checagem em `+1 Rodada` e toggle **Só Mestre / Público**.',
+    '  - Usa as tabelas oficiais de **Distância (`1d6`)**, **Atividade (`2d6`)** e **Reação (`2d6 + CAR`)**, com *Dice So Nice!* antes de postar **um único card** estruturado no chat (sem mensagem cinza duplicada).',
   ].join('\n');
 
   let release;

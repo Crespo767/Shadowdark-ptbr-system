@@ -1,5 +1,6 @@
 import { CanvasHooks } from "./hooks/canvas.mjs";
 import { CombatHooks } from "./hooks/combat.mjs";
+import { CrawlingTrackerHooks } from "./hooks/crawling-tracker.mjs";
 import { DropLightsourceHooks } from "./hooks/drop-lightsource-on-scene.mjs";
 import { EffectHooks } from "./hooks/effects.mjs";
 import { EffectPanelHooks } from "./hooks/effect-panel.mjs";
@@ -31,6 +32,7 @@ export const HooksSD = {
 export const HooksInitSD = {
 	attach: () => {
 		const listeners = [
+			CrawlingTrackerHooks,
 			SDAppsButtons,
 			EffectPanelHooks,
 		];

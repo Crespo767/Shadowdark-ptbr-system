@@ -267,4 +267,22 @@ export default function registerSystemSettings() {
 		requiresReload: true,
 	});
 
+	// ------------------------
+	//  CRAWLING TRACKER STATE
+	// ------------------------
+	//
+	game.settings.register("shadowdark-ptbr-system", "crawlingTrackerState", {
+		scope: "world",
+		config: false,
+		type: Object,
+		default: {
+			round: 0,
+			danger: "unsafe",
+			chaMod: 0,
+			tableUuid: "",
+			autoCheck: true,
+			whisper: true,
+		},
+	});
+
 }

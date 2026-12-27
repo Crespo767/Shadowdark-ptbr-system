@@ -65,6 +65,7 @@ Hooks.once("init", () => {
 
 	game.shadowdark = {
 		config: SHADOWDARK,
+		crawlingTracker: new apps.CrawlingTrackerSD(),
 		lightSourceTracker: new apps.LightSourceTrackerSD(),
 		effectPanel: new apps.EffectPanelSD(),
 	};
