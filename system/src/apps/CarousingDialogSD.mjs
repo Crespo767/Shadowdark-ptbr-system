@@ -205,28 +205,34 @@ export default class CarousingDialogSD extends foundry.applications.api.Handleba
 			current: newXp,
 			next: nextLevelXp,
 		});
-		const badges = [`<span class="sd-carousing-tag is-xp">${escapeHtml(xpBadge)}</span>`];
+		const xpTagHtml = `<span class="sd-carousing-tag is-xp">${escapeHtml(xpBadge)}</span>`;
+		const extraBadges = [];
 		if (readyToLevelUp) {
-			badges.push(`<span class="sd-carousing-tag is-level">${escapeHtml(game.i18n.localize("SHADOWDARK.chat.carousing.ready_level_up"))}</span>`);
+			extraBadges.push(`<span class="sd-carousing-tag is-level">${escapeHtml(game.i18n.localize("SHADOWDARK.chat.carousing.ready_level_up"))}</span>`);
 		}
 		if (lossGp > 0) {
 			const lossLabel = game.i18n.format("SHADOWDARK.chat.carousing.loss_badge", {
 				loss: formatGp(lossGp),
 				pct: outcome.lossPct,
 			});
-			badges.push(`<span class="sd-carousing-tag is-loss">${escapeHtml(lossLabel)}</span>`);
+			extraBadges.push(`<span class="sd-carousing-tag is-loss">${escapeHtml(lossLabel)}</span>`);
 		}
 		if (luckGranted) {
-			badges.push(`<span class="sd-carousing-tag is-luck">${escapeHtml(game.i18n.localize("SHADOWDARK.chat.carousing.luck_badge"))}</span>`);
+			extraBadges.push(`<span class="sd-carousing-tag is-luck">${escapeHtml(game.i18n.localize("SHADOWDARK.chat.carousing.luck_badge"))}</span>`);
 		}
 		else if (luckAlreadyOwned) {
-			badges.push(`<span class="sd-carousing-tag is-neutral">${escapeHtml(game.i18n.localize("SHADOWDARK.chat.carousing.luck_already"))}</span>`);
+			extraBadges.push(`<span class="sd-carousing-tag is-neutral">${escapeHtml(game.i18n.localize("SHADOWDARK.chat.carousing.luck_already"))}</span>`);
 		}
 
-		const footerText = game.i18n.format("SHADOWDARK.chat.carousing.final_balance", {
+		const xpLabel = game.i18n.localize("SHADOWDARK.chat.carousing.label_xp_gained");
+		const goldLabel = game.i18n.localize("SHADOWDARK.chat.carousing.label_gold_spent");
+		const goldSummary = game.i18n.format("SHADOWDARK.chat.carousing.gold_summary", {
 			cost: tier.label,
 			balance: formatGp(finalGp),
 		});
+		const extraTagsHtml = extraBadges.length > 0
+			? `<div class="sd-carousing-extra-tags">${extraBadges.join("")}</div>`
+			: "";
 
 		const content = `
 <div class="shadowdark chat-card sd-carousing-card">
@@ -236,8 +242,17 @@ export default class CarousingDialogSD extends foundry.applications.api.Handleba
 	</div>
 	<div class="sd-carousing-card-body">
 		<p class="sd-carousing-text">${escapeHtml(outcomeText)}</p>
-		<div class="sd-carousing-tags">${badges.join("")}</div>
-		<div class="sd-carousing-footer">${footerText}</div>
+		<div class="sd-carousing-meta">
+			<div class="sd-carousing-meta-row">
+				<span class="sd-carousing-meta-label">${escapeHtml(xpLabel)}</span>
+				${xpTagHtml}
+			</div>
+			<div class="sd-carousing-meta-row">
+				<span class="sd-carousing-meta-label">${escapeHtml(goldLabel)}</span>
+				<span class="sd-carousing-meta-val">${escapeHtml(goldSummary)}</span>
+			</div>
+			${extraTagsHtml}
+		</div>
 	</div>
 </div>`;
 

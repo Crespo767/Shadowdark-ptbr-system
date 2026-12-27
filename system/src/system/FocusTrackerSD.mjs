@@ -230,7 +230,7 @@ export default class FocusTrackerSD {
 		const message = await this._postCard({
 			actor,
 			header,
-			badge: `CD ${focus.dc}`,
+			badge: "",
 			body,
 			variant: isNpc ? "npc" : "turn",
 			withButtons: true,
@@ -261,7 +261,7 @@ export default class FocusTrackerSD {
 		const message = await this._postCard({
 			actor,
 			header: game.i18n.localize("SHADOWDARK.chat.focus.damage_header"),
-			badge: `CD ${focus.dc}`,
+			badge: "",
 			body,
 			variant: "damage",
 			withButtons: true,

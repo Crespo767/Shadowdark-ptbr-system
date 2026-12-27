@@ -4,6 +4,7 @@ import FocusTrackerSD from "../system/FocusTrackerSD.mjs";
 import SpellMishapSD from "../system/SpellMishapSD.mjs";
 import MoraleCheckSD from "../system/MoraleCheckSD.mjs";
 import TurnUndeadSD from "../system/TurnUndeadSD.mjs";
+import { EDITORIAL_PROSE_SELECTOR, hyphenatePtBrElement } from "../utils/HyphenatePtBr.mjs";
 export default class ChatMessageSD extends ChatMessage {
 
 	_addEventHandlers(html) {
@@ -181,8 +182,14 @@ export default class ChatMessageSD extends ChatMessage {
     	const html = await super.renderHTML(options);
 		this._updateChatHeader(html);
 		await this._applyVisibilityRules(html);
+		this._applyEditorialTypography(html);
 		this._addEventHandlers(html);
 		return html;
+	}
+
+	_applyEditorialTypography(html) {
+		if (!html) return;
+		hyphenatePtBrElement(html, EDITORIAL_PROSE_SELECTOR);
 	}
 
 	getRoll(type=null) {

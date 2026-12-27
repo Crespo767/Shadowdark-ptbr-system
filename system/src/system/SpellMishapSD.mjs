@@ -1,3 +1,5 @@
+import TurnUndeadSD from "./TurnUndeadSD.mjs";
+
 const FLAG_SCOPE = "shadowdark-ptbr-system";
 const PENANCE_FLAG = "penance";
 
@@ -290,17 +292,11 @@ export default class SpellMishapSD {
 		});
 
 		const spellUuid = escapeHtml(spell.uuid ?? "");
+		const spellName = escapeHtml(TurnUndeadSD.getDisplaySpellName(spell));
 		const title = escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.penance_title"));
-		const badge = escapeHtml(game.i18n.format("SHADOWDARK.chat.spell_mishap.tier_badge", { tier }));
-		const body = escapeHtml(
-			game.i18n.format("SHADOWDARK.chat.spell_mishap.penance_body", {
-				spell: spell.name,
-				tier,
-			})
-		);
-		const sacrifice = escapeHtml(
-			game.i18n.format("SHADOWDARK.chat.spell_mishap.penance_sacrifice", { cost })
-		);
+		const badge = escapeHtml(game.i18n.format("SHADOWDARK.chat.spell_mishap.penance_badge", { tier }));
+		const desc = escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.penance_body"));
+		const sacrificeLabel = escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.penance_sacrifice"));
 		const btnLabel = escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.btn_clear_penance"));
 
 		const content = `
@@ -310,8 +306,9 @@ export default class SpellMishapSD {
 					<span class="sd-penance-badge">${badge}</span>
 				</div>
 				<div class="sd-penance-card-body">
-					<p>${body}</p>
-					<div class="sd-penance-sub">${sacrifice}</div>
+					<div class="sd-penance-spell">${spellName}</div>
+					<div class="sd-penance-desc">${desc}</div>
+					<div class="sd-penance-row"><span class="sd-penance-row-label">${sacrificeLabel}</span><span class="sd-penance-row-val">${escapeHtml(cost)}</span></div>
 					<button type="button" class="sd-penance-btn" data-action="clear-spell-penance" data-spell-uuid="${spellUuid}">
 						${btnLabel}
 					</button>
@@ -351,19 +348,17 @@ export default class SpellMishapSD {
 
 		if (postCard) {
 			const actor = spell.parent ?? null;
+			const spellName = escapeHtml(TurnUndeadSD.getDisplaySpellName(spell));
 			const title = escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.penance_cleared_title"));
-			const body = escapeHtml(
-				game.i18n.format("SHADOWDARK.chat.spell_mishap.penance_cleared_body", {
-					spell: spell.name,
-				})
-			);
+			const desc = escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.penance_cleared_body"));
 			const content = `
 				<div class="sd-penance-card is-cleared">
 					<div class="sd-penance-card-hdr">
 						<span>${title}</span>
 					</div>
 					<div class="sd-penance-card-body">
-						<p>${body}</p>
+						<div class="sd-penance-spell">${spellName}</div>
+						<div class="sd-penance-desc">${desc}</div>
 					</div>
 				</div>
 			`;

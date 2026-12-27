@@ -157,18 +157,16 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Traduções PT-BR, Pergaminhos Corrigidos e Compêndios Recompilados`;
+  const releaseTitle = `${tag} — Refino dos Cards de Chat, Hifenização PT-BR e Penitência`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Título em PT-BR em *Expulsar Mortos-Vivos* / *Expulsar Profano* (`TurnUndeadSD.mjs`):**',
-    '  - Magias legadas salvas como `"Turn Undead"` / `"Turn Unholy"` em atores antigos agora exibem corretamente **`Expulsar Mortos-Vivos`** / **`Expulsar Profano`** nos cards do chat.',
-    '- **Pergaminhos do compêndio *Itens Mágicos* (`magic-items.json`):**',
-    '  - *Pergaminho de Mãos Flamejantes* e *Pergaminho de Obstruir Porta* convertidos de `Basic` para `Scroll` com `system.spellUuid` vinculado às respectivas magias.',
-    '- **Efeitos situacionais & *Maestria em Armas* (`talents.json`):**',
-    '  - Os 7 efeitos situacionais foram traduzidos para PT-BR e migrados de `flags.shadowdark.situational` para `flags["shadowdark-ptbr-system"].situational` (incluindo *Apunhalada pelas Costas*, *Destinado*, *Vantagem contra Força Oposta*, *Pele de Pedra* e *+1 CA Combate com Duas Armas*), e *Dado Extra de Apunhalada pelas Costas* traduzido.',
-    '  - *Maestria em Armas* atualizado para `system.roll.attack.(bonus|damage).REPLACEME`.',
-    '- **Compêndios recompilados (`system/packs/`):** todos os 21 compêndios atualizados.',
+    '- **Armadilha Gerada (`GmGeneratorsSD.mjs`):** 4 linhas (`Gatilho`, `Armadilha`, `Dano`, `Efeito`), ocultando `Efeito` quando há só dano e removendo o prefixo redundante `Efeito:` nos links.',
+    '- **Consequência da Farra (`CarousingDialogSD.mjs`):** bloco inferior reestruturado com `XP Ganho:` e `Ouro Gasto:`, mantendo tags extras apenas quando aplicáveis.',
+    '- **Tipografia editorial no chat (`HyphenatePtBr.mjs`, `ChatMessageSD.mjs`, `shadowdark.css`):** margens horizontais simétricas (`8px 10px`) e texto justificado com hifenização silábica PT-BR (`&shy;`) apenas em textos corridos (preservando cards centralizados e grades).',
+    '- **Prompts em 1 linha (`FocusTrackerSD.mjs`, `pt-BR.json`, `shadowdark.css`):** removido badge/texto `CD` redundante no cabeçalho e botão de Concentração, e encurtados botões de Teste de Moral (`Rolar Moral`) e Cronômetro da Morte (`Rolar d20` / `Estabilizar`).',
+    '- **Valor do dado apenas no título (`pt-BR.json`):** removido número repetido no corpo em *Recuperação Crítica*, *Estabilizado*, *Falha ao Estabilizar*, *Continua Morrendo* e *Moral Mantida/Quebrada*.',
+    '- **Penitência & Falha Mágica (`SpellMishapSD.mjs`, `rollable-tables.json`):** novo layout com destaque na magia, badge `1 · Grau X`, normalização de `Turn Undead` → `Expulsar Mortos-Vivos` / `Turn Unholy` → `Expulsar Profano`, e correção de `<0>Puft!</0>` → `<b>Puft!</b>` e `<b>Infecção arcana!</b> Você` no compêndio `rollable-tables`.',
   ].join('\n');
 
   let release;

@@ -18607,11 +18607,11 @@
   },
   "!tables.results!NiiJKAiBjpPAj5U1.75GJHt36EtuofTvq": {
     "_id": "75GJHt36EtuofTvq",
-    "description": "<b>Infecção arcana!</b>Você perde a habilidade de conjurar uma magia aleatória em cada um de seus turnos, até que tenha sucesso em um teste de [[check 12 con]]. Você recupera a habilidade de conjurar essas magias depois de completar um descanso.",
+    "description": "<b>Infecção arcana!</b> Você perde a habilidade de conjurar uma magia aleatória em cada um de seus turnos, até que tenha sucesso em um teste de [[check 12 con]]. Você recupera a habilidade de conjurar essas magias depois de completar um descanso.",
     "drawn": false,
     "flags": {},
     "img": "icons/svg/d20-black.svg",
-    "name": "<b>Infecção arcana!</b>Você perde a habilidade de conjurar uma magia aleatória em cada um de seus turnos, até que tenha sucesso em um teste de [[check 12 con]]. Você recupera a habilidade de conjurar essas magias depois de completar um descanso.",
+    "name": "<b>Infecção arcana!</b> Você perde a habilidade de conjurar uma magia aleatória em cada um de seus turnos, até que tenha sucesso em um teste de [[check 12 con]]. Você recupera a habilidade de conjurar essas magias depois de completar um descanso.",
     "range": [
       7,
       7
@@ -18682,11 +18682,11 @@
   },
   "!tables.results!NiiJKAiBjpPAj5U1.FL0DEM3DhRGbv4AG": {
     "_id": "FL0DEM3DhRGbv4AG",
-    "description": "<0>Puft!</0> Você suprime qualquer luz que estiver Perto de você, incluindo a luz do sol e luzes mágicas. Dura 10 rodadas.",
+    "description": "<b>Puft!</b> Você suprime qualquer luz que estiver Perto de você, incluindo a luz do sol e luzes mágicas. Dura 10 rodadas.",
     "drawn": false,
     "flags": {},
     "img": "icons/svg/d20-black.svg",
-    "name": "<0>Puft!</0> Você suprime qualquer luz que estiver Perto de você, incluindo a luz do sol e luzes mágicas. Dura 10 rodadas.",
+    "name": "<b>Puft!</b> Você suprime qualquer luz que estiver Perto de você, incluindo a luz do sol e luzes mágicas. Dura 10 rodadas.",
     "range": [
       9,
       9

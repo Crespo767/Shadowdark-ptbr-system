@@ -4180,6 +4180,7 @@ body.theme-light .import-errors {
   color: #ffffff;
   font-family: var(--font-header) !important;
   font-size: 11px !important;
+  white-space: nowrap;
   font-weight: 700;
   line-height: 1.15;
   cursor: pointer;
@@ -4418,6 +4419,7 @@ body.theme-light .import-errors {
   color: #ffffff;
   font-family: var(--font-header) !important;
   font-size: 11px !important;
+  white-space: nowrap;
   font-weight: 700;
   cursor: pointer;
 }
@@ -4934,6 +4936,7 @@ body.theme-light .import-errors {
   font-size: 11px !important;
   font-weight: 800;
   cursor: pointer;
+  white-space: nowrap;
 }
 .sd-focus-btn.is-primary {
   background: #000000;
@@ -5261,12 +5264,47 @@ body.theme-light .import-errors {
   padding-top: 5px;
   border-top: 1px solid rgba(0, 0, 0, 0.2);
 }
+.sd-carousing-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+  font-size: 11.5px;
+}
+.sd-carousing-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.sd-carousing-meta-label {
+  font-weight: 700;
+  color: #3a3832;
+  white-space: nowrap;
+}
+.sd-carousing-meta-val {
+  font-weight: 700;
+  color: #111111;
+  text-align: right;
+  white-space: nowrap;
+}
+.sd-carousing-extra-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+}
 .sd-carousing-tag {
+  display: inline-flex;
+  align-items: center;
   padding: 1px 6px;
   font-size: 11px;
   font-weight: 800;
   color: #ffffff;
   background: #404040;
+  white-space: nowrap;
 }
 .sd-carousing-tag.is-xp {
   background: #1f4d2e;
@@ -5458,6 +5496,7 @@ body.theme-light .import-errors {
 }
 .sd-gen-row {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 8px;
   padding-bottom: 4px;
@@ -5594,4 +5633,72 @@ body.theme-light .import-errors {
 .sd-potion-footer {
   font-size: 11.5px;
   color: #3a3832;
+}
+
+/* ==========================================
+   Editorial Chat Cards — Symmetric Padding &
+   Justified PT-BR Hyphenated Prose
+   (centered cards like .sd-gen-center keep default alignment)
+   ========================================== */
+.sd-gen-card-body,
+.sd-carousing-card-body,
+.sd-crawl-card-body,
+.sd-turn-card-body,
+.sd-potion-card-body,
+.sd-focus-card-body,
+.sd-death-card-body,
+.sd-morale-card-body,
+.sd-mishap-card-body,
+.sd-penance-card-body {
+  padding: 8px 10px;
+}
+.sd-gen-single,
+.sd-carousing-text,
+.sd-crawl-clear-desc,
+.sd-crawl-extra-text,
+.sd-turn-card-body > p,
+.sd-potion-card-body > p,
+.sd-focus-card-body > p,
+.sd-death-card-body > p,
+.sd-morale-card-body > p,
+.sd-mishap-item,
+.sd-penance-card-body > p {
+  text-align: justify;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+.sd-penance-spell {
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  color: #111111;
+  padding: 2px 0;
+}
+.sd-penance-desc {
+  text-align: center;
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: #2f2c26;
+}
+.sd-penance-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+  font-size: 11.5px;
+}
+.sd-penance-row-label {
+  font-weight: 700;
+  color: #3a3832;
+  white-space: nowrap;
+}
+.sd-penance-row-val {
+  font-weight: 800;
+  color: #111111;
+  white-space: nowrap;
+}
+.sd-penance-btn {
+  white-space: nowrap;
 }

@@ -33,7 +33,7 @@ const GENERATORS = {
 		parts: [
 			{ tableKey: "trapTrigger", labelKey: "SHADOWDARK.chat.gm_generators.label_trigger" },
 			{ tableKey: "trapType", labelKey: "SHADOWDARK.chat.gm_generators.label_trap" },
-			{ tableKey: "trapEffect", labelKey: "SHADOWDARK.chat.gm_generators.label_effect" },
+			{ tableKey: "trapEffect", splitTrapEffect: true },
 		],
 	},
 	treasure: {
@@ -207,6 +207,33 @@ export default class GmGeneratorsSD extends foundry.applications.api.HandlebarsA
 		}
 	}
 
+	static _splitTrapEffect(raw) {
+		const text = String(raw ?? "").trim();
+		const match = text.match(/^(.+?)\s+\/\s+(.+)$/);
+		if (!match) {
+			return { damage: text, effect: "" };
+		}
+		return {
+			damage: match[1].trim(),
+			effect: match[2].trim(),
+		};
+	}
+
+	static _stripEffectPrefix(html) {
+		return String(html ?? "")
+			.replace(/(<i\b[^>]*><\/i>\s*)Efeito:\s*/gi, "$1")
+			.replace(/(>)\s*Efeito:\s*/gi, "$1")
+			.replace(/^Efeito:\s*/i, "");
+	}
+
+	static _capitalizePlainEffect(raw) {
+		const text = String(raw ?? "").trim();
+		if (!text || text.startsWith("@") || text.startsWith("[") || text.startsWith("<")) {
+			return text;
+		}
+		return text.charAt(0).toLocaleUpperCase("pt-BR") + text.slice(1);
+	}
+
 	static async _enrichHtml(raw) {
 		const text = String(raw ?? "");
 		try {
@@ -293,11 +320,28 @@ export default class GmGeneratorsSD extends foundry.applications.api.HandlebarsA
 
 			let bodyHtml = "";
 			if (def.mode === "rows") {
-				const rows = def.parts.map((p, idx) => {
-					const label = escapeHtml(game.i18n.localize(p.labelKey));
-					return `<div class="sd-gen-row"><span class="sd-gen-row-label">${label}</span><span class="sd-gen-row-val">${enrichedParts[idx]}</span></div>`;
-				}).join("");
-				bodyHtml = `<div class="sd-gen-rows">${rows}</div>`;
+				const rows = [];
+				for (let idx = 0; idx < def.parts.length; idx += 1) {
+					const part = def.parts[idx];
+					if (part.splitTrapEffect) {
+						const { damage, effect } = GmGeneratorsSD._splitTrapEffect(draws[idx].raw);
+						const damageLabel = escapeHtml(game.i18n.localize("SHADOWDARK.chat.gm_generators.label_damage"));
+						const damageHtml = await GmGeneratorsSD._enrichHtml(damage);
+						rows.push(`<div class="sd-gen-row"><span class="sd-gen-row-label">${damageLabel}</span><span class="sd-gen-row-val">${damageHtml}</span></div>`);
+						if (effect) {
+							const effectLabel = escapeHtml(game.i18n.localize("SHADOWDARK.chat.gm_generators.label_effect"));
+							const effectHtml = GmGeneratorsSD._stripEffectPrefix(
+								await GmGeneratorsSD._enrichHtml(GmGeneratorsSD._capitalizePlainEffect(effect))
+							);
+							rows.push(`<div class="sd-gen-row"><span class="sd-gen-row-label">${effectLabel}</span><span class="sd-gen-row-val">${effectHtml}</span></div>`);
+						}
+					}
+					else {
+						const label = escapeHtml(game.i18n.localize(part.labelKey));
+						rows.push(`<div class="sd-gen-row"><span class="sd-gen-row-label">${label}</span><span class="sd-gen-row-val">${enrichedParts[idx]}</span></div>`);
+					}
+				}
+				bodyHtml = `<div class="sd-gen-rows">${rows.join("")}</div>`;
 			}
 			else if (def.mode === "join") {
 				const combined = draws.map(d => d.raw).filter(Boolean).join(def.separator ?? " ");
