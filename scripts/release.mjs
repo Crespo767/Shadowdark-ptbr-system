@@ -157,19 +157,18 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Habilidades Escaláveis, Expulsar Mortos-Vivos e Consumíveis`;
+  const releaseTitle = `${tag} — Traduções PT-BR, Pergaminhos Corrigidos e Compêndios Recompilados`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Ataque Furtivo (*Apunhalada pelas Costas*) & *Maestria em Armas*:**',
-    '  - `ActiveEffectSD.isSituational` agora reconhece também o flag legado `shadowdark.situational`.',
-    '  - Inicializa `backstabdice = 0` em `PlayerSD`, corrige o cálculo de dados extras para armas `1dX` (ex.: Adaga `1d4`, Espada Curta `1d6`) e exibe a descrição em português no diálogo de ataque.',
-    '  - *Maestria em Armas* agora aplica o bônus escalável tanto em armas **Corpo-a-Corpo** quanto de **Alcance** (mantendo retrocompatibilidade com efeitos legados).',
-    '- **Expulsar Mortos-Vivos / Profano (`TurnUndeadSD.mjs`):**',
-    '  - Ao conjurar com sucesso, envia card sussurrado ao Mestre com botão **`Testar Expulsar (CAR vs X)`**, rolando para os mortos-vivos selecionados/alvos (com *Dice So Nice!* em paralelo) e classificando em **Destruído!**, **Foge (5 rod.)** ou **Resistiu**.',
-    '- **Poção de Cura & Pergaminhos (`ConsumablesSD.mjs`):**',
-    '  - *Poção de Cura* rola automaticamente a cura oficial por nível (`0–3: 1d6`, `4–6: 2d8`, `7–9: 3d10`, `10+: 4d12`), aplica cura limitada ao PV máximo, anima *Dice So Nice!*, decrementa a pilha e posta card único.',
-    '  - *Pergaminhos* e demais *Poções* agora consomem 1 unidade da pilha de forma segura (removendo apenas o último item).',
+    '- **Título em PT-BR em *Expulsar Mortos-Vivos* / *Expulsar Profano* (`TurnUndeadSD.mjs`):**',
+    '  - Magias legadas salvas como `"Turn Undead"` / `"Turn Unholy"` em atores antigos agora exibem corretamente **`Expulsar Mortos-Vivos`** / **`Expulsar Profano`** nos cards do chat.',
+    '- **Pergaminhos do compêndio *Itens Mágicos* (`magic-items.json`):**',
+    '  - *Pergaminho de Mãos Flamejantes* e *Pergaminho de Obstruir Porta* convertidos de `Basic` para `Scroll` com `system.spellUuid` vinculado às respectivas magias.',
+    '- **Efeitos situacionais & *Maestria em Armas* (`talents.json`):**',
+    '  - Os 7 efeitos situacionais foram traduzidos para PT-BR e migrados de `flags.shadowdark.situational` para `flags["shadowdark-ptbr-system"].situational` (incluindo *Apunhalada pelas Costas*, *Destinado*, *Vantagem contra Força Oposta*, *Pele de Pedra* e *+1 CA Combate com Duas Armas*), e *Dado Extra de Apunhalada pelas Costas* traduzido.',
+    '  - *Maestria em Armas* atualizado para `system.roll.attack.(bonus|damage).REPLACEME`.',
+    '- **Compêndios recompilados (`system/packs/`):** todos os 21 compêndios atualizados.',
   ].join('\n');
 
   let release;

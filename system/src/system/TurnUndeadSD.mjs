@@ -27,6 +27,20 @@ export default class TurnUndeadSD {
 		return /\bexpulsar\s+(mortos-vivos|profano)\b|\bturn\s+(undead|unholy)\b/i.test(name);
 	}
 
+	static getDisplaySpellName(spellOrName) {
+		const raw = typeof spellOrName === "string"
+			? spellOrName
+			: (spellOrName?.name ?? "");
+		const norm = normalizeName(raw);
+		if (norm === "turn undead") {
+			return game.i18n.localize("SHADOWDARK.chat.turn_undead.default_title");
+		}
+		if (norm === "turn unholy") {
+			return game.i18n.localize("SHADOWDARK.chat.turn_undead.unholy_title");
+		}
+		return raw || game.i18n.localize("SHADOWDARK.chat.turn_undead.default_title");
+	}
+
 	static evaluateSave({ total, dc, npcLevel, casterLevel }) {
 		const t = Number(total ?? 0);
 		const targetDc = Number(dc ?? 11);
@@ -109,7 +123,8 @@ export default class TurnUndeadSD {
 		const casterLevel = Number(actor.system?.level?.value ?? 1);
 		const gmIds = this._gmWhisperIds();
 
-		const header = escapeHtml(spell.name || game.i18n.localize("SHADOWDARK.chat.turn_undead.default_title"));
+		const displaySpellName = this.getDisplaySpellName(spell);
+		const header = escapeHtml(displaySpellName);
 		const pill = game.i18n.format("SHADOWDARK.chat.turn_undead.dc_pill", { total: dc });
 		const body = game.i18n.format("SHADOWDARK.chat.turn_undead.prompt_body", {
 			dc,
@@ -131,7 +146,7 @@ export default class TurnUndeadSD {
 			data-action="turn-undead-roll"
 			data-dc="${dc}"
 			data-caster-level="${casterLevel}"
-			data-spell-name="${escapeHtml(spell.name ?? "")}"
+			data-spell-name="${escapeHtml(displaySpellName)}"
 		>${escapeHtml(btnLabel)}</button>
 	</div>
 </div>`;
@@ -192,7 +207,7 @@ export default class TurnUndeadSD {
 		}).join("");
 
 		const header = game.i18n.format("SHADOWDARK.chat.turn_undead.result_header", {
-			spell: spellName || game.i18n.localize("SHADOWDARK.chat.turn_undead.default_title"),
+			spell: this.getDisplaySpellName(spellName),
 		});
 		const gmIds = this._gmWhisperIds();
 

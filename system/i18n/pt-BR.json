@@ -1285,6 +1285,7 @@
   "SHADOWDARK.chat.gm_generators.label_trap": "Armadilha",
   "SHADOWDARK.chat.gm_generators.label_effect": "Dano / Efeito",
   "SHADOWDARK.chat.turn_undead.default_title": "Expulsar Mortos-Vivos",
+  "SHADOWDARK.chat.turn_undead.unholy_title": "Expulsar Profano",
   "SHADOWDARK.chat.turn_undead.dc_pill": "Total {total}",
   "SHADOWDARK.chat.turn_undead.prompt_body": "Sucesso! Selecione os mortos-vivos afetados para testar <strong>CAR vs {dc}</strong> (falha por 10+ e nível até {casterLevel} = destruído; senão foge por 5 rodadas).",
   "SHADOWDARK.chat.turn_undead.btn_roll": "Testar Expulsar (CAR vs {dc})",

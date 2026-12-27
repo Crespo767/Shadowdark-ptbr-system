@@ -6977,13 +6977,13 @@
     "_id": "E7SwrOhzSAyMZ1Ec",
     "changes": [
       {
-        "key": "system.roll.melee.bonus.REPLACEME",
+        "key": "system.roll.attack.bonus.REPLACEME",
         "mode": 2,
         "priority": null,
         "value": "1+floor(@level.value/2)"
       },
       {
-        "key": "system.roll.melee.damage.REPLACEME",
+        "key": "system.roll.attack.damage.REPLACEME",
         "mode": 2,
         "priority": null,
         "value": "1+floor(@level.value/2)"
@@ -7312,7 +7312,7 @@
         "value": "d@bonus.destineddie"
       }
     ],
-    "description": "<p>Whenever you use a luck token, add 1d6 to the roll. Damage.</p>",
+    "description": "<p>Sempre que usar uma ficha de sorte, adicione 1d6 ao dano.</p>",
     "disabled": false,
     "duration": {
       "combat": null,
@@ -7324,12 +7324,12 @@
       "turns": null
     },
     "flags": {
-      "shadowdark": {
+      "shadowdark-ptbr-system": {
         "situational": true
       }
     },
     "img": "icons/sundries/gaming/dice-runed-brown.webp",
-    "name": "Destined (Dmg)",
+    "name": "Destinado (Dano)",
     "origin": "Compendium.shadowdark-ptbr-system.talents.Item.Az2fXCwgo5C3x2X7",
     "statuses": [],
     "system": {},
@@ -7371,7 +7371,7 @@
         "value": "d@bonus.destineddie"
       }
     ],
-    "description": "<p>Whenever you use a luck token, add 1d6 to the roll.</p>",
+    "description": "<p>Sempre que usar uma ficha de sorte, adicione 1d6 à rolagem.</p>",
     "disabled": false,
     "duration": {
       "combat": null,
@@ -7383,12 +7383,12 @@
       "turns": null
     },
     "flags": {
-      "shadowdark": {
+      "shadowdark-ptbr-system": {
         "situational": true
       }
     },
     "img": "icons/sundries/gaming/dice-runed-brown.webp",
-    "name": "Destined",
+    "name": "Destinado",
     "origin": "Compendium.shadowdark-ptbr-system.talents.Item.Az2fXCwgo5C3x2X7",
     "statuses": [],
     "system": {},
@@ -7508,7 +7508,7 @@
         "value": "1"
       }
     ],
-    "description": "<p>You have advantage on Dexterity checks to overcome an opposing force, such as slipping free of rusty chains, etc.</p>",
+    "description": "<p>Você tem vantagem em testes de Destreza para superar uma força oposta, como escapar de correntes enferrujadas.</p>",
     "disabled": false,
     "duration": {
       "combat": null,
@@ -7520,12 +7520,12 @@
       "turns": null
     },
     "flags": {
-      "shadowdark": {
+      "shadowdark-ptbr-system": {
         "situational": true
       }
     },
     "img": "icons/environment/people/infantry.webp",
-    "name": "Advantage Against Opposing Force",
+    "name": "Vantagem contra Força Oposta (DES)",
     "origin": "Compendium.shadowdark-ptbr-system.talents.Item.DGZqkVUtcmxejdm1",
     "statuses": [],
     "system": {},
@@ -7645,7 +7645,7 @@
         "value": "1"
       }
     ],
-    "description": "<p>You have advantage on Strength checks to overcome an opposing force, such as kicking open a stuck door, etc.</p>",
+    "description": "<p>Você tem vantagem em testes de Força para superar uma força oposta, como arrombar uma porta emperrada.</p>",
     "disabled": false,
     "duration": {
       "combat": null,
@@ -7657,12 +7657,12 @@
       "turns": null
     },
     "flags": {
-      "shadowdark": {
+      "shadowdark-ptbr-system": {
         "situational": true
       }
     },
     "img": "icons/environment/people/infantry.webp",
-    "name": "Advantage Against Opposing Force",
+    "name": "Vantagem contra Força Oposta (FOR)",
     "origin": "Compendium.shadowdark-ptbr-system.talents.Item.F0NXUJcnBOYKzhMi",
     "statuses": [],
     "system": {},
@@ -7735,7 +7735,7 @@
         "value": "1"
       }
     ],
-    "description": "<p>Your Backstab deals +1 dice of damage.</p>",
+    "description": "<p>Suas apunhaladas pelas costas causam +1 dado de dano.</p>",
     "disabled": false,
     "duration": {
       "combat": null,
@@ -7748,7 +7748,7 @@
     },
     "flags": {},
     "img": "icons/skills/melee/strike-dagger-white-orange.webp",
-    "name": "Additional Backstab Die",
+    "name": "Dado Extra de Apunhalada pelas Costas",
     "origin": null,
     "statuses": [],
     "system": {},
@@ -7868,7 +7868,7 @@
         "value": "1+@bonus.backstabdice+floor(@level.value/2)"
       }
     ],
-    "description": "<p>If you hit a creature who is unaware of your attack, you deal an extra weapon die of damage. Add additional weapon dice of damage equal to half your level (round down).</p>",
+    "description": "<p>Se acertar uma criatura que não esteja ciente do seu ataque, você causa um dado de arma extra de dano. Adicione dados de arma adicionais equivalentes à metade do seu nível (arredondado para baixo).</p>",
     "disabled": false,
     "duration": {
       "combat": null,
@@ -7880,12 +7880,12 @@
       "turns": null
     },
     "flags": {
-      "shadowdark": {
+      "shadowdark-ptbr-system": {
         "situational": true
       }
     },
     "img": "icons/skills/melee/sword-stuck-glowing-pink.webp",
-    "name": "Backstab",
+    "name": "Apunhalada pelas Costas",
     "origin": "Compendium.shadowdark-ptbr-system.talents.Item.KLDZKFY6SrqQKSva",
     "statuses": [],
     "system": {},
@@ -8318,7 +8318,7 @@
         "value": "1"
       }
     ],
-    "description": "<p>You have advantage on checks to hide in natural environments.</p>",
+    "description": "<p>Você tem vantagem em testes para se esconder em ambientes naturais.</p>",
     "disabled": false,
     "duration": {
       "combat": null,
@@ -8330,12 +8330,12 @@
       "turns": null
     },
     "flags": {
-      "shadowdark": {
+      "shadowdark-ptbr-system": {
         "situational": true
       }
     },
     "img": "icons/commodities/stone/boulder-grey-blue.webp",
-    "name": "Stone Skin Advantage on Hide",
+    "name": "Pele de Pedra: Vantagem para Esconder",
     "origin": "Compendium.shadowdark-ptbr-system.talents.Item.RyaDaPST58N9e7aJ",
     "statuses": [],
     "system": {},
@@ -9141,12 +9141,12 @@
       "turns": null
     },
     "flags": {
-      "shadowdark": {
+      "shadowdark-ptbr-system": {
         "situational": true
       }
     },
     "img": "icons/skills/melee/swords-parry-block-blue.webp",
-    "name": "+1 AC Dual Wield",
+    "name": "+1 CA Combate com Duas Armas",
     "origin": "Compendium.shadowdark-ptbr-system.talents.Item.quYUUqTTAX3QlAGa",
     "statuses": [],
     "system": {},

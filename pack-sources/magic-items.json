@@ -2679,19 +2679,9 @@
       },
       "description": "<p>@UUID[Compendium.shadowdark-ptbr-system.spells.ItN82uLU3PhJFLNm]</p>",
       "equipped": false,
-      "isAmmunition": false,
-      "light": {
-        "active": false,
-        "hasBeenUsed": false,
-        "isSource": false,
-        "longevityMins": 60,
-        "remainingSecs": 3600,
-        "template": "torch"
-      },
       "magicItem": true,
       "properties": [],
       "quantity": 1,
-      "scroll": false,
       "slots": {
         "free_carry": 0,
         "per_slot": 1,
@@ -2701,9 +2691,9 @@
         "title": "core-rules"
       },
       "stashed": false,
-      "treasure": false
+      "spellUuid": "Compendium.shadowdark-ptbr-system.spells.Item.ItN82uLU3PhJFLNm"
     },
-    "type": "Basic",
+    "type": "Scroll",
     "_stats": {
       "coreVersion": "13.350",
       "systemId": null,
@@ -5934,19 +5924,9 @@
       },
       "description": "<p>@UUID[Compendium.shadowdark-ptbr-system.spells.q600IZtPTAgkz6vB]</p>",
       "equipped": false,
-      "isAmmunition": false,
-      "light": {
-        "active": false,
-        "hasBeenUsed": false,
-        "isSource": false,
-        "longevityMins": 60,
-        "remainingSecs": 3600,
-        "template": "torch"
-      },
       "magicItem": true,
       "properties": [],
       "quantity": 1,
-      "scroll": false,
       "slots": {
         "free_carry": 0,
         "per_slot": 1,
@@ -5956,9 +5936,9 @@
         "title": "core-rules"
       },
       "stashed": false,
-      "treasure": false
+      "spellUuid": "Compendium.shadowdark-ptbr-system.spells.Item.q600IZtPTAgkz6vB"
     },
-    "type": "Basic",
+    "type": "Scroll",
     "_stats": {
       "coreVersion": "13.350",
       "systemId": null,
