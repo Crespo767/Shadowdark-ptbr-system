@@ -157,20 +157,20 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Estabilizar via socket, correção de listeners AppV2 e compêndios PT-BR`;
+  const releaseTitle = `${tag} — Cronômetro da Morte em card único e visibilidade por papel`;
   const releaseBody = [
-    `## Correções (\`${tag}\`)`,
+    `## Melhorias e Correções (\`${tag}\`)`,
     '',
-    '- **Estabilizar (INT CD 15) multi-usuário via socket (`DeathTimerSD.mjs` / `socket.mjs` / `pt-BR.json`):**',
-    '  - Quando outro jogador (sem permissão `OWNER`) obtém sucesso ao estabilizar, a atualização da flag `stabilized` e a postagem do card final são delegadas ao GM ativo via socket `deathTimerStabilize` (idempotente).',
-    '  - Se nenhum GM estiver conectado, exibe aviso (`stabilize_no_gm`) e posta o card informativo sem erro de permissão.',
-    '- **Listeners duplicados corrigidos em 5 modais ApplicationV2:**',
-    '  - `LevelDownDialogSD.mjs`, `RestDialogSD.mjs`, `RollDialogSD.mjs`, `SpellChoiceDialogSD.mjs` e `TalentResultDialogSD.mjs` agora vinculam `submit` (e `keydown` em `RollDialogSD`) apenas uma vez em `this.element`, com trava `_submitting` nos modais de ação.',
-    '  - `LevelDownDialogSD.applyRevert` também filtra IDs já inexistentes antes de `deleteEmbeddedDocuments`, eliminando o erro `Item "..." does not exist!`.',
-    '- **Speaker correto na rolagem de talentos/dádivas (`LevelUpSD.mjs`):**',
-    '  - `_drawAndPromptTalent` e o aviso de `Ambicioso` passam a usar explicitamente o speaker do ator que está subindo de nível (evitando sair com o nome de outro token selecionado).',
-    '- **Compêndios PT-BR recompilados (`compile-packs.mjs`):**',
-    '  - Os 21 compêndios foram recompilados, corrigindo `quickstart-pregens` (itens embutidos agora 100% traduzidos: 149/149 em PT-BR).',
+    '- **Card único no Cronômetro da Morte (`DeathTimerSD.mjs`):**',
+    '  - Removida a mensagem bruta duplicada (`1d20 + 0`, `1d20`, `1d4 + CON`) antes dos cards de resultado.',
+    '  - Mantida a animação 3D do *Dice So Nice!* via `game.dice3d.showForRoll(roll, game.user, true)` antes da postagem do único card (com fallback `diceSound(true)` sem *Dice So Nice!*).',
+    '- **Visibilidade dos botões por papel (`ChatMessageSD.mjs` / `shadowdark.css`):**',
+    '  - **Jogador que caiu (`0 PV`):** vê apenas `Rolar d20 (20 = 1 PV)` (largura total).',
+    '  - **Outros jogadores (aliados):** veem apenas `Estabilizar (INT CD 15)` (largura total).',
+    '  - **Mestre (GM):** vê os 2 botões lado a lado.',
+    '- **Bloqueio de auto-estabilização e textos (`DeathTimerSD.mjs` / `pt-BR.json`):**',
+    '  - Personagens a `0 PV` estão inconscientes e não podem mais se estabilizar (com avisos claros para jogador e GM).',
+    '  - Adicionadas chaves `stabilize_fail_body_self` e `stabilized_body_self` evitando repetição de nome.',
   ].join('\n');
 
   let release;

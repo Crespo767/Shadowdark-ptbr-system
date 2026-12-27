@@ -123,6 +123,23 @@ export default class ChatMessageSD extends ChatMessage {
 		}
 		else {
     		html.querySelectorAll(".apply-damage").forEach(a => a.remove());
+
+			const deathBtnGroups = Array.from(html.querySelectorAll(".sd-death-card-btns"));
+			await Promise.all(deathBtnGroups.map(async group => {
+				const rollBtn = group.querySelector('[data-action="death-timer-roll"]');
+				const stabilizeBtn = group.querySelector('[data-action="death-timer-stabilize"]');
+				const actorUuid = rollBtn?.dataset?.actorUuid ?? stabilizeBtn?.dataset?.actorUuid;
+				const actor = actorUuid ? await fromUuid(actorUuid) : null;
+				const isDyingOwner = Boolean(
+					actor && (actor.isOwner || (game.user.character?.id && game.user.character.id === actor.id))
+				);
+				if (isDyingOwner) {
+					stabilizeBtn?.remove();
+				}
+				else {
+					rollBtn?.remove();
+				}
+			}));
 		}
 	}
 

@@ -78,22 +78,24 @@ export default class DeathTimerSD {
 	}
 
 	/**
-	 * Evaluates a Roll, posts it to chat FIRST, and waits for 3D dice animation
-	 * (Dice So Nice!) when available before the result card is sent.
+	 * Evaluates a Roll and plays the 3D dice animation (Dice So Nice!) when
+	 * available BEFORE the single result card is posted, without creating a
+	 * second raw roll message in chat.
 	 * @param {Roll} roll
-	 * @param {Actor} speakerActor
-	 * @param {string} flavor
 	 * @returns {Promise<Roll>}
 	 */
-	static async _rollAndWait(roll, speakerActor, flavor) {
+	static async _rollAndWait(roll) {
 		await roll.evaluate();
-		const speaker = ChatMessage.getSpeaker({ actor: speakerActor });
-		const msg = typeof roll.toMessage === "function"
-			? await roll.toMessage({ speaker, flavor })
-			: await ChatMessage.create({ speaker, flavor, rolls: [roll] });
-
-		if (msg?.id && globalThis.game?.dice3d?.waitFor3DAnimationByMessageID) {
-			await globalThis.game.dice3d.waitFor3DAnimationByMessageID(msg.id);
+		if (globalThis.game?.dice3d?.showForRoll) {
+			try {
+				await globalThis.game.dice3d.showForRoll(roll, game.user, true);
+			}
+			catch {
+				// Ignore 3D dice errors and still post the result card
+			}
+		}
+		else {
+			globalThis.shadowdark?.utils?.diceSound?.(true);
 		}
 		return roll;
 	}
@@ -276,6 +278,23 @@ export default class DeathTimerSD {
 	 * @param {Actor|null} [helperActor=null]
 	 * @returns {Promise<{ roll: Roll, stabilized: boolean }|null>}
 	 */
+	static _formatStabilizeBody(targetActor, helperName, total, stabilized) {
+		const targetName = String(targetActor?.name ?? "").trim();
+		const isSelf = !helperName || String(helperName).trim() === targetName;
+		const key = stabilized
+			? (isSelf
+				? "SHADOWDARK.chat.death_timer.stabilized_body_self"
+				: "SHADOWDARK.chat.death_timer.stabilized_body")
+			: (isSelf
+				? "SHADOWDARK.chat.death_timer.stabilize_fail_body_self"
+				: "SHADOWDARK.chat.death_timer.stabilize_fail_body");
+		return escapeHtml(game.i18n.format(key, {
+			helper: helperName,
+			name: targetActor.name,
+			total,
+		}));
+	}
+
 	static async applyStabilized(targetActor, { helperName, total, initial } = {}) {
 		const state = this.getState(targetActor);
 		if (!targetActor || state?.status !== "dying") return false;
@@ -290,13 +309,7 @@ export default class DeathTimerSD {
 			actor: targetActor,
 			header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilized_title"),
 			badge: `${total} / CD 15`,
-			body: escapeHtml(
-				game.i18n.format("SHADOWDARK.chat.death_timer.stabilized_body", {
-					helper: helperName,
-					name: targetActor.name,
-					total,
-				})
-			),
+			body: this._formatStabilizeBody(targetActor, helperName, total, true),
 			variant: "stable",
 			buttons: false,
 		});
@@ -319,10 +332,56 @@ export default class DeathTimerSD {
 			return null;
 		}
 
-		const helper = helperActor
-			?? globalThis.canvas?.tokens?.controlled?.[0]?.actor
-			?? game.user?.character
-			?? null;
+		const isSameActor = (a, b) => Boolean(a && b && (a === b || (a.id && b.id && a.id === b.id) || (a.uuid && b.uuid && a.uuid === b.uuid)));
+		let helper = null;
+
+		if (helperActor) {
+			if (isSameActor(helperActor, targetActor)) {
+				ui.notifications?.warn?.(
+					game.i18n.localize("SHADOWDARK.chat.death_timer.cannot_self_stabilize")
+				);
+				return null;
+			}
+			helper = helperActor;
+		}
+		else {
+			const controlledActors = (globalThis.canvas?.tokens?.controlled ?? [])
+				.map(t => t?.actor)
+				.filter(Boolean);
+			const otherControlled = controlledActors.find(a => !isSameActor(a, targetActor));
+			const hasSelfControlled = controlledActors.some(a => isSameActor(a, targetActor));
+
+			if (otherControlled) {
+				helper = otherControlled;
+			}
+			else if (hasSelfControlled) {
+				if (game.user?.isGM) {
+					ui.notifications?.warn?.(
+						game.i18n.format("SHADOWDARK.chat.death_timer.select_ally_token", { name: targetActor.name })
+					);
+				}
+				else {
+					ui.notifications?.warn?.(
+						game.i18n.localize("SHADOWDARK.chat.death_timer.cannot_self_stabilize")
+					);
+				}
+				return null;
+			}
+			else if (game.user?.character) {
+				if (isSameActor(game.user.character, targetActor)) {
+					if (!game.user?.isGM) {
+						ui.notifications?.warn?.(
+							game.i18n.localize("SHADOWDARK.chat.death_timer.cannot_self_stabilize")
+						);
+						return null;
+					}
+				}
+				else {
+					helper = game.user.character;
+				}
+			}
+		}
+
 		const helperName = helper?.name ?? game.i18n.localize("SHADOWDARK.chat.death_timer.default_helper");
 		const intMod = Number(helper?.system?.abilities?.int?.mod ?? 0);
 
@@ -365,13 +424,7 @@ export default class DeathTimerSD {
 						actor: targetActor,
 						header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilized_title"),
 						badge: `${total} / CD 15`,
-						body: escapeHtml(
-							game.i18n.format("SHADOWDARK.chat.death_timer.stabilized_body", {
-								helper: helperName,
-								name: targetActor.name,
-								total,
-							})
-						),
+						body: this._formatStabilizeBody(targetActor, helperName, total, true),
 						variant: "stable",
 						buttons: false,
 					});
@@ -385,13 +438,7 @@ export default class DeathTimerSD {
 			actor: targetActor,
 			header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilize_fail_title"),
 			badge: `${total} / CD 15`,
-			body: escapeHtml(
-				game.i18n.format("SHADOWDARK.chat.death_timer.stabilize_fail_body", {
-					helper: helperName,
-					name: targetActor.name,
-					total,
-				})
-			),
+			body: this._formatStabilizeBody(targetActor, helperName, total, false),
 			variant: "dying",
 			buttons: false,
 		});
