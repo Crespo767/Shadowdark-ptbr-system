@@ -304,11 +304,18 @@ export default class ActiveEffectsSD {
 			if (slugifiedValue) {
 				itemObject.name += ` (${linkedName})`;
 
+				const isWeaponMastery = /weapon mastery|maestria em armas|maestria com arma/i.test(
+					`${effect.name ?? ""} ${effect.flags?.["shadowdark-ptbr-system"]?.originalName ?? ""} ${itemObject.name ?? ""}`
+				);
+
 				for (const effectEntry of itemObject.effects) {
 					if (effect.name !== effectEntry.name) continue;
 
 					effectEntry.changes.forEach(change => {
 						change.key = change.key.replace("REPLACEME", slugifiedValue);
+						if (isWeaponMastery) {
+							change.key = change.key.replace(/^system\.roll\.melee\./, "system.roll.attack.");
+						}
 					});
 				}
 			}

@@ -1283,5 +1283,18 @@
   "SHADOWDARK.chat.gm_generators.badge_3_tables": "3 tabelas",
   "SHADOWDARK.chat.gm_generators.label_trigger": "Gatilho",
   "SHADOWDARK.chat.gm_generators.label_trap": "Armadilha",
-  "SHADOWDARK.chat.gm_generators.label_effect": "Dano / Efeito"
+  "SHADOWDARK.chat.gm_generators.label_effect": "Dano / Efeito",
+  "SHADOWDARK.chat.turn_undead.default_title": "Expulsar Mortos-Vivos",
+  "SHADOWDARK.chat.turn_undead.dc_pill": "Total {total}",
+  "SHADOWDARK.chat.turn_undead.prompt_body": "Sucesso! Selecione os mortos-vivos afetados para testar <strong>CAR vs {dc}</strong> (falha por 10+ e nível até {casterLevel} = destruído; senão foge por 5 rodadas).",
+  "SHADOWDARK.chat.turn_undead.btn_roll": "Testar Expulsar (CAR vs {dc})",
+  "SHADOWDARK.chat.turn_undead.no_targets": "Selecione ou marque como alvo ao menos um morto-vivo na cena.",
+  "SHADOWDARK.chat.turn_undead.result_header": "Resultado · {spell}",
+  "SHADOWDARK.chat.turn_undead.outcome_destroyed": "Destruído!",
+  "SHADOWDARK.chat.turn_undead.outcome_flee": "Foge (5 rod.)",
+  "SHADOWDARK.chat.turn_undead.outcome_resist": "Resistiu",
+  "SHADOWDARK.chat.potion_heal.header": "Vida Recuperada",
+  "SHADOWDARK.chat.potion_heal.body": "Recuperou <strong>+{healed} PV</strong> ({before}/{max} → <strong>{after}/{max}</strong>).",
+  "SHADOWDARK.chat.potion_heal.remaining": "Resta(m) {count} frasco(s).",
+  "SHADOWDARK.chat.potion_heal.removed": "Último frasco removido da mochila."
 }

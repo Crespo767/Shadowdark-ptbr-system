@@ -238,13 +238,25 @@ export class ActorBaseSD extends foundry.abstract.TypeDataModel {
 		}
 
 		// get data from all matching keys
+		const isRangedWeaponCheck = item?.system?.isWeapon
+			&& (baseKey === "system.roll.ranged.bonus" || baseKey === "system.roll.ranged.damage");
+		const legacyMeleeKeys = isRangedWeaponCheck
+			? keys
+				.filter(k => k.startsWith("system.roll.ranged.") && !k.endsWith(".all") && k !== baseKey)
+				.map(k => k.replace(/^system\.roll\.ranged\./, "system.roll.melee."))
+			: [];
+
 		this.parent.appliedEffects.forEach(e => e.changes.forEach(c => {
 
 			const isItem = item && baseKeys.some(base =>
 				c.key === `${base}.this` && e.parent.uuid === item.uuid
 			);
+			const isLegacyWeaponMastery = legacyMeleeKeys.includes(c.key)
+				&& /weapon mastery|maestria em armas|maestria com arma/i.test(
+					`${e.name ?? ""} ${e.flags?.["shadowdark-ptbr-system"]?.originalName ?? ""} ${e.parent?.name ?? ""}`
+				);
 
-			if (keys.includes(c.key) || isItem) {
+			if (keys.includes(c.key) || isItem || isLegacyWeaponMastery) {
 				// include only selected situational active effects
 				if (e.isSituational) {
 					if (!config.situational.includes(e.uuid)) {

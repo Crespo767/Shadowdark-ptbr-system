@@ -192,9 +192,17 @@ export default class RollDialogSD extends foundry.applications.api.HandlebarsApp
 				if (!effect) continue;
 				// Check if this option is in the selected array
 				const isSelected = this.config.selected?.includes(uuid) ?? false;
+				// Prefer PT-BR parent item description when effect description is empty or legacy English
+				let rawDesc = effect.description ?? "";
+				const parentDesc = effect.parent?.system?.description ?? "";
+				const isLegacyEnglish = /^(\s*<p>)?\s*If you hit a creature/i.test(rawDesc)
+					|| (effect.name === "Backstab" && parentDesc);
+				if ((!rawDesc || isLegacyEnglish) && parentDesc) {
+					rawDesc = parentDesc;
+				}
 				context.situationalOptions.push({
 					name: effect.parent.name,
-					description: shadowdark.utils.removeHTML(effect.description),
+					description: shadowdark.utils.removeHTML(rawDesc),
 					key: uuid,
 					selected: isSelected,
 				});

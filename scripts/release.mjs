@@ -157,17 +157,19 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Painel de Geradores do Mestre em 1 Clique`;
+  const releaseTitle = `${tag} — Habilidades Escaláveis, Expulsar Mortos-Vivos e Consumíveis`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Geradores do Mestre em 1 Clique (`GmGeneratorsSD.mjs` / `gm-generators.mjs`):**',
-    '  - Novo painel AppV2 exclusivo do Mestre acessível pelo botão nos Controles de Cena (*Tokens*, compatível com Foundry v13 e v12) ou via `game.shadowdark.gmGenerators.toggleInterface()`.',
-    '  - Usa diretamente **21 tabelas oficiais** já traduzidas do compêndio com 12 geradores combinados em 1 único card:',
-    '    - **Masmorra & Tesouro:** Armadilha (3 tabelas: Gatilho + Armadilha + Dano/Efeito), Tesouro (0–3), Perigos (Movimento, Dano e Enfraquecimento).',
-    '    - **Inspiração:** Rumor, Algo Acontece!, Oráculo e Verbo + Substantivo (2 tabelas).',
-    '    - **Nomes (3 partes):** Masmorra, Local da Aventura e Item Mágico.',
-    '  - Enriquecimento HTML (`[[/r ...]]`, `@UUID[...]`), *Dice So Nice!* em paralelo e toggle **Só Mestre** (padrão) / **Público**.',
+    '- **Ataque Furtivo (*Apunhalada pelas Costas*) & *Maestria em Armas*:**',
+    '  - `ActiveEffectSD.isSituational` agora reconhece também o flag legado `shadowdark.situational`.',
+    '  - Inicializa `backstabdice = 0` em `PlayerSD`, corrige o cálculo de dados extras para armas `1dX` (ex.: Adaga `1d4`, Espada Curta `1d6`) e exibe a descrição em português no diálogo de ataque.',
+    '  - *Maestria em Armas* agora aplica o bônus escalável tanto em armas **Corpo-a-Corpo** quanto de **Alcance** (mantendo retrocompatibilidade com efeitos legados).',
+    '- **Expulsar Mortos-Vivos / Profano (`TurnUndeadSD.mjs`):**',
+    '  - Ao conjurar com sucesso, envia card sussurrado ao Mestre com botão **`Testar Expulsar (CAR vs X)`**, rolando para os mortos-vivos selecionados/alvos (com *Dice So Nice!* em paralelo) e classificando em **Destruído!**, **Foge (5 rod.)** ou **Resistiu**.',
+    '- **Poção de Cura & Pergaminhos (`ConsumablesSD.mjs`):**',
+    '  - *Poção de Cura* rola automaticamente a cura oficial por nível (`0–3: 1d6`, `4–6: 2d8`, `7–9: 3d10`, `10+: 4d12`), aplica cura limitada ao PV máximo, anima *Dice So Nice!*, decrementa a pilha e posta card único.',
+    '  - *Pergaminhos* e demais *Poções* agora consomem 1 unidade da pilha de forma segura (removendo apenas o último item).',
   ].join('\n');
 
   let release;

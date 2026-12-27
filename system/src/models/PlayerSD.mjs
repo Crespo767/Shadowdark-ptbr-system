@@ -1,7 +1,9 @@
 import { ActorBaseSD } from "./_ActorBaseSD.mjs";
 import * as actorFields from "./_fields/actorFields.mjs";
 import SpellMishapSD from "../system/SpellMishapSD.mjs";
+import ConsumablesSD from "../system/ConsumablesSD.mjs";
 import FocusTrackerSD from "../system/FocusTrackerSD.mjs";
+import TurnUndeadSD from "../system/TurnUndeadSD.mjs";
 
 const fields = foundry.data.fields;
 
@@ -86,6 +88,9 @@ export default class PlayerSD extends ActorBaseSD {
 	prepareBaseData() {
 		super.prepareBaseData();
 		this.slots = 10;
+		this.bonus = {
+			backstabdice: 0,
+		};
 
 		// initilize spellcasting class
 		this.spellcasting = {
@@ -334,8 +339,10 @@ export default class PlayerSD extends ActorBaseSD {
 			config
 		);
 		if (extraDieRollKey.value) {
-			const baseDie = baseDamageValue.match(/^[dD](\d*)/)[1];
-			baseDamageValue += ` + ${extraDieRollKey.value}d${baseDie}`;
+			const dieMatch = String(baseDamageValue).match(/^\d*[dD](\d+)/);
+			if (dieMatch) {
+				baseDamageValue += ` + ${extraDieRollKey.value}d${dieMatch[1]}`;
+			}
 		}
 
 		// Get damage formula and bonuses from Rolls keys
@@ -614,7 +621,7 @@ export default class PlayerSD extends ActorBaseSD {
 		}
 
 		// original scroll always lost regardless of outcome
-		await this.parent.deleteEmbeddedDocuments("Item", [item._id]);
+		await ConsumablesSD.consumeItem(this.parent, item);
 	}
 
 	/* ----------------------- */
@@ -749,7 +756,7 @@ export default class PlayerSD extends ActorBaseSD {
 			}
 		}
 		else if (triggeringItem?.system.isScroll) {
-			triggeringItem.delete();
+			await ConsumablesSD.consumeItem(this.parent, triggeringItem);
 		}
 		else if (triggeringItem?.system.isWand) {
 			if (!roll.success && (!config.cast.focus || roll.criticalFailure)) {
@@ -772,6 +779,12 @@ export default class PlayerSD extends ActorBaseSD {
 			spell,
 			triggeringItem,
 			config,
+			roll,
+		});
+
+		await TurnUndeadSD.onSpellCast({
+			actor: this.parent,
+			spell,
 			roll,
 		});
 
@@ -1191,8 +1204,10 @@ export default class PlayerSD extends ActorBaseSD {
 
 	async usePotion(itemId) {
 		const item = this.parent.items.get(itemId);
+		if (!item) return;
 
 		const confirmed = await foundry.applications.api.DialogV2.confirm({
+			classes: ["shadowdark", "sd-dialog"],
 			window: {
 				title: game.i18n.format(
 					"SHADOWDARK.dialog.item.use", { name: item.name }
@@ -1207,6 +1222,10 @@ export default class PlayerSD extends ActorBaseSD {
 			await item.system.toggleIdentified();
 		}
 
+		if (ConsumablesSD.isHealingPotion(item)) {
+			return await ConsumablesSD.useHealingPotion(this.parent, item);
+		}
+
 		const config = {
 			actorUuid: this.parent.uuid,
 			itemUuid: item.uuid,
@@ -1219,7 +1238,7 @@ export default class PlayerSD extends ActorBaseSD {
 		const chatData = await shadowdark.chat.renderRollMessage(config);
 		await ChatMessage.create(chatData);
 
-		await this.parent.deleteEmbeddedDocuments("Item", [itemId]);
+		await ConsumablesSD.consumeItem(this.parent, item);
 	}
 
 	async useLuckToken(postToChat=false) {

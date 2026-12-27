@@ -5486,3 +5486,112 @@ body.theme-light .import-errors {
   font-weight: 800;
   text-align: center;
 }
+
+/* ==========================================
+   Turn Undead & Healing Potion Cards (Item 11)
+   ========================================== */
+.sd-turn-card,
+.sd-potion-card {
+  margin: 2px 0;
+  border: 2px solid #000000;
+  background: #f5f3ec;
+  color: #111111;
+  font-family: var(--font-header);
+  font-size: 12px;
+}
+.sd-turn-card-header,
+.sd-potion-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 8px;
+  background: #3b2a54;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.sd-potion-card-header {
+  background: #1f5c2e;
+}
+.sd-turn-badge,
+.sd-potion-badge {
+  flex: 0 0 auto;
+  padding: 1px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(0, 0, 0, 0.28);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.sd-turn-card-body,
+.sd-potion-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  line-height: 1.35;
+}
+.sd-turn-card-body p,
+.sd-potion-card-body p {
+  margin: 0;
+}
+.sd-turn-btn {
+  height: auto;
+  min-height: 30px;
+  margin: 0;
+  padding: 6px 8px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  background: #000000;
+  color: #ffffff;
+  font-family: var(--font-header) !important;
+  font-size: 11.5px !important;
+  font-weight: 800;
+  cursor: pointer;
+}
+.sd-turn-btn:hover:not(:disabled) {
+  background: #3b2a54;
+  border-color: #3b2a54;
+  box-shadow: none;
+}
+.sd-turn-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.sd-turn-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.sd-turn-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+.sd-turn-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+.sd-turn-total {
+  font-variant-numeric: tabular-nums;
+}
+.sd-turn-outcome {
+  padding: 1px 6px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #ffffff;
+  white-space: nowrap;
+}
+.sd-turn-outcome.is-destroyed { background: #6b1414; }
+.sd-turn-outcome.is-flee { background: #7c4a03; }
+.sd-turn-outcome.is-resist { background: #1f4d2e; }
+.sd-potion-footer {
+  font-size: 11.5px;
+  color: #3a3832;
+}

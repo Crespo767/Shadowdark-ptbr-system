@@ -3,6 +3,7 @@ import DeathTimerSD from "../system/DeathTimerSD.mjs";
 import FocusTrackerSD from "../system/FocusTrackerSD.mjs";
 import SpellMishapSD from "../system/SpellMishapSD.mjs";
 import MoraleCheckSD from "../system/MoraleCheckSD.mjs";
+import TurnUndeadSD from "../system/TurnUndeadSD.mjs";
 export default class ChatMessageSD extends ChatMessage {
 
 	_addEventHandlers(html) {
@@ -156,6 +157,23 @@ export default class ChatMessageSD extends ChatMessage {
 				if (!res) setFocusButtonsDisabled(false);
 			});
 		});
+
+		// turn undead saves button (GM only)
+		html.querySelectorAll('[data-action="turn-undead-roll"]').forEach(btn => {
+			btn.addEventListener("click", async event => {
+				event.preventDefault();
+				const dc = Number(btn.dataset.dc ?? 11);
+				const casterLevel = Number(btn.dataset.casterLevel ?? 1);
+				const spellName = btn.dataset.spellName ?? "";
+				btn.disabled = true;
+				try {
+					await TurnUndeadSD.rollSaves({ dc, casterLevel, spellName });
+				}
+				finally {
+					btn.disabled = false;
+				}
+			});
+		});
 	}
 
 	/** @override */
@@ -216,6 +234,7 @@ export default class ChatMessageSD extends ChatMessage {
     		html.querySelectorAll(".apply-damage").forEach(a => a.remove());
 			html.querySelectorAll('[data-action="clear-spell-penance"]').forEach(btn => btn.remove());
 			html.querySelectorAll('[data-action="morale-roll"], [data-action="morale-ignore"]').forEach(btn => btn.remove());
+			html.querySelectorAll('[data-action="turn-undead-roll"]').forEach(btn => btn.remove());
 
 			const deathBtnGroups = Array.from(html.querySelectorAll(".sd-death-card-btns"));
 			await Promise.all(deathBtnGroups.map(async group => {

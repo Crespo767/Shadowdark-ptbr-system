@@ -52,7 +52,9 @@ export default class ActiveEffectSD extends ActiveEffect {
 	}
 
 	get isSituational() {
-		return this.getFlag("shadowdark-ptbr-system", "situational") ?? false;
+		return this.getFlag("shadowdark-ptbr-system", "situational")
+			?? this.flags?.shadowdark?.situational
+			?? false;
 	}
 
 	/**
