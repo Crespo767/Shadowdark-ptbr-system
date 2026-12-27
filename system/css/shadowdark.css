@@ -4987,3 +4987,333 @@ body.theme-light .import-errors {
   font-size: 11px;
   color: #7a1c1c;
 }
+
+/* ==========================================
+   Carousing & Award XP (Item 9)
+   ========================================== */
+.shadowdark .SD-box.sd-xp-box .sd-xp-carouse-trigger {
+  cursor: pointer;
+}
+.shadowdark .SD-box.sd-xp-box .sd-xp-carouse-trigger:hover {
+  background: #2b2b2b;
+  text-decoration: underline;
+}
+.sd-carousing-dialog .sd-carousing-body,
+.sd-award-xp-dialog .sd-award-xp-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: var(--font-header);
+  color: #111111;
+}
+.sd-carousing-dialog .sd-carousing-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #000000;
+  font-size: 12px;
+  font-weight: 700;
+}
+.sd-carousing-dialog .sd-carousing-stats {
+  font-variant-numeric: tabular-nums;
+}
+.sd-carousing-dialog .sd-carousing-tiers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+}
+.sd-carousing-dialog .sd-carousing-tier-btn {
+  height: auto;
+  min-height: 28px;
+  margin: 0;
+  padding: 5px 8px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  background: #f5f3ec;
+  color: #111111;
+  font-family: var(--font-header) !important;
+  font-size: 12px !important;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.sd-carousing-dialog .sd-carousing-tier-btn.is-full {
+  grid-column: span 2;
+}
+.sd-carousing-dialog .sd-carousing-tier-btn.is-active {
+  background: #000000;
+  color: #ffffff;
+}
+.sd-carousing-dialog .sd-carousing-tier-btn:hover:not(:disabled):not(.is-active) {
+  background: #dcd7c6;
+  box-shadow: none;
+}
+.sd-carousing-dialog .sd-carousing-tier-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  background: #dedad0;
+}
+.sd-carousing-dialog .sd-carousing-actions,
+.sd-award-xp-dialog .sd-award-xp-actions {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr;
+  gap: 8px;
+}
+.sd-carousing-dialog .sd-carousing-cancel,
+.sd-carousing-dialog .sd-carousing-submit,
+.sd-award-xp-dialog .sd-award-xp-cancel,
+.sd-award-xp-dialog .sd-award-xp-submit {
+  height: auto;
+  min-height: 32px;
+  margin: 0;
+  padding: 7px 10px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  font-family: var(--font-header) !important;
+  font-size: 11.5px !important;
+  font-weight: 800;
+  cursor: pointer;
+}
+.sd-carousing-dialog .sd-carousing-cancel,
+.sd-award-xp-dialog .sd-award-xp-cancel {
+  background: transparent;
+  color: #111111;
+}
+.sd-carousing-dialog .sd-carousing-submit,
+.sd-award-xp-dialog .sd-award-xp-submit {
+  background: #000000;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.sd-carousing-dialog .sd-carousing-submit:hover:not(:disabled) {
+  background: #4a3512;
+  border-color: #4a3512;
+  box-shadow: none;
+}
+.sd-award-xp-dialog .sd-award-xp-submit:hover:not(:disabled) {
+  background: #1f4d2e;
+  border-color: #1f4d2e;
+  box-shadow: none;
+}
+.sd-carousing-dialog .sd-carousing-submit:disabled,
+.sd-award-xp-dialog .sd-award-xp-submit:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.sd-award-xp-dialog .sd-award-xp-presets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+.sd-award-xp-dialog .sd-award-xp-preset {
+  height: auto;
+  min-height: 28px;
+  margin: 0;
+  padding: 4px 4px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  background: #f5f3ec;
+  color: #111111;
+  font-family: var(--font-header) !important;
+  font-size: 11.5px !important;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sd-award-xp-dialog .sd-award-xp-preset.is-active {
+  background: #000000;
+  color: #ffffff;
+}
+.sd-award-xp-dialog .sd-award-xp-fields {
+  display: grid;
+  grid-template-columns: 1fr 2.2fr;
+  gap: 8px;
+}
+.sd-award-xp-dialog .sd-award-xp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.sd-award-xp-dialog .sd-award-xp-field label {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #3a3832;
+}
+.sd-award-xp-dialog .sd-award-xp-field input {
+  height: 28px;
+  padding: 2px 6px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  background: #f8f6f0;
+  color: #111111;
+  font-size: 12px;
+}
+.sd-award-xp-dialog .sd-award-xp-actors-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 4px;
+  border-top: 1px solid rgba(0, 0, 0, 0.25);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #3a3832;
+}
+.sd-award-xp-dialog .sd-award-xp-bulk a {
+  text-transform: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sd-award-xp-dialog .sd-award-xp-actors {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sd-award-xp-dialog .sd-award-xp-actor-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 6px;
+  border: 1px solid #a8a090;
+  background: rgba(255, 255, 255, 0.55);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.sd-award-xp-dialog .sd-award-xp-actor-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.sd-award-xp-dialog .sd-award-xp-actor-left input[type="checkbox"] {
+  margin: 0;
+  accent-color: #000000;
+}
+.sd-award-xp-dialog .sd-award-xp-actor-val {
+  font-size: 11.5px;
+  color: #3a3832;
+  font-variant-numeric: tabular-nums;
+}
+.sd-award-xp-dialog .sd-award-xp-empty {
+  margin: 0;
+  font-size: 12px;
+  color: #555;
+}
+
+/* Carousing & Award XP Chat Cards */
+.sd-carousing-card,
+.sd-xp-card {
+  margin: 2px 0;
+  border: 2px solid #000000;
+  background: #f5f3ec;
+  color: #111111;
+  font-family: var(--font-header);
+  font-size: 12px;
+}
+.sd-carousing-card-header,
+.sd-xp-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 8px;
+  background: #4a3512;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.sd-xp-card-header {
+  background: #1f4d2e;
+}
+.sd-carousing-badge,
+.sd-xp-badge {
+  flex: 0 0 auto;
+  padding: 1px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(0, 0, 0, 0.28);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.sd-carousing-card-body,
+.sd-xp-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  line-height: 1.35;
+}
+.sd-carousing-text {
+  margin: 0;
+  font-weight: 600;
+}
+.sd-carousing-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+}
+.sd-carousing-tag {
+  padding: 1px 6px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #ffffff;
+  background: #404040;
+}
+.sd-carousing-tag.is-xp {
+  background: #1f4d2e;
+}
+.sd-carousing-tag.is-level {
+  background: #000000;
+}
+.sd-carousing-tag.is-loss {
+  background: #6b1414;
+}
+.sd-carousing-tag.is-luck {
+  background: #1f4e5f;
+}
+.sd-carousing-footer {
+  font-size: 11.5px;
+  color: #3a3832;
+  font-variant-numeric: tabular-nums;
+}
+.sd-xp-reason {
+  font-weight: 700;
+  color: #1f1f1f;
+}
+.sd-xp-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.sd-xp-rows.has-reason {
+  padding-top: 5px;
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+}
+.sd-xp-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.sd-xp-row-val {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.sd-xp-level-tag {
+  display: inline-block;
+  margin-left: 3px;
+  padding: 0 5px;
+  background: #000000;
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 800;
+}

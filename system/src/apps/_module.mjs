@@ -1,4 +1,6 @@
 // Property selector applications
+export {default as AwardXpDialogSD} from "./AwardXpDialogSD.mjs";
+export {default as CarousingDialogSD} from "./CarousingDialogSD.mjs";
 export {default as CharacterGeneratorSD} from "./CharacterGeneratorSD.mjs";
 export {default as CrawlingTrackerSD} from "./CrawlingTrackerSD.mjs";
 export {default as EffectPanelSD} from "./EffectPanelSD.mjs";

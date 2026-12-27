@@ -64,6 +64,7 @@ Hooks.once("init", () => {
 	shadowdark.log("Initialising the Shadowdark RPG Game System");
 
 	game.shadowdark = {
+		awardXp: () => apps.AwardXpDialogSD.prompt(),
 		config: SHADOWDARK,
 		crawlingTracker: new apps.CrawlingTrackerSD(),
 		lightSourceTracker: new apps.LightSourceTrackerSD(),

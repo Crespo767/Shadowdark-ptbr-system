@@ -1,6 +1,14 @@
 <!-- XP -->
-<div class="SD-box sd-inline-box is-editable">
-	<label class="sd-inline-label">{{localize 'SHADOWDARK.sheet.player.xp'}}:</label>
+<div class="SD-box sd-inline-box is-editable sd-xp-box">
+	{{#if isOwner}}
+		<label
+			class="sd-inline-label sd-xp-carouse-trigger"
+			data-action="carouse"
+			data-tooltip="{{localize 'SHADOWDARK.dialog.carousing.trigger_tooltip'}}"
+		>{{localize 'SHADOWDARK.sheet.player.xp'}}:</label>
+	{{else}}
+		<label class="sd-inline-label">{{localize 'SHADOWDARK.sheet.player.xp'}}:</label>
+	{{/if}}
 	<div class="sd-inline-value sd-xp-value">
 		{{numberInput
 			system.level.xp

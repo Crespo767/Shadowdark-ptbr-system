@@ -157,13 +157,16 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Alerta Visual de Sobrecarga (Espaços de Carga)`;
+  const releaseTitle = `${tag} — Farra (Carousing) e Distribuição de XP em Lote`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Alerta Visual de Sobrecarga (`PlayerSheetSD.mjs` / `slots.hbs` / `player.hbs`):**',
-    '  - Quando os espaços usados ultrapassam o limite (`máx(10, FOR)` + bônus de talentos/efeitos), o quadro **`ESPAÇOS`** destaca cabeçalho, borda, fundo sutil e contador em `#7a1c1c`, exibindo **`Sobrecarregado (+X)`** e tooltip detalhado.',
-    '  - A aba **`Inventário`** exibe um ícone discreto `fa-triangle-exclamation` em `#7a1c1c` com tooltip enquanto o personagem estiver sobrecarregado, alertando mesmo fora da aba.',
+    '- **Farra / *Carousing* (`CarousingDialogSD.mjs` / `xp.hbs`):**',
+    '  - Clicar com o botão esquerdo no rótulo **`XP:`** da ficha de Jogador abre o modal de **Farra** (sem ícones extras), com as 7 faixas oficiais (`30` a `1.800 PO`, `1d8 + 0` a `+6`).',
+    '  - Bloqueia faixas sem ouro suficiente, desconta `PO` (+ eventual perda percentual nos resultados `2–6`), soma o **XP ganho** automaticamente (com badge `Subir de Nível!`), concede **`+1 Sorte`** nos resultados `8` e `10` (Normal e Pulp) e anima o dado 3D (*Dice So Nice!*) antes de postar **um único card** no chat.',
+    '- **Distribuição de XP em Lote (`AwardXpDialogSD.mjs` / `award-xp.mjs`):**',
+    '  - Novo modal exclusivo do Mestre acessível pelo botão estrela nos Controles de Cena (*Tokens*, compatível com Foundry v13 e v12) ou via `game.shadowdark.awardXp()`.',
+    '  - Atalhos oficiais de qualidade de tesouro (**Normal `+1`**, **Fabuloso `+3`**, **Lendário `+10`**), valor livre, motivo opcional, seleção de PJs (`Todos` / `Nenhum`) e card único no chat.',
   ].join('\n');
 
   let release;

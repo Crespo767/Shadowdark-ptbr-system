@@ -1,0 +1,59 @@
+<div class="sd-award-xp-body">
+	<div class="sd-award-xp-presets">
+		{{#each presets as |p|}}
+			<button
+				type="button"
+				class="sd-award-xp-preset {{#if p.active}}is-active{{/if}}"
+				data-action="set-preset"
+				data-xp="{{p.xp}}"
+			>
+				{{p.label}}
+			</button>
+		{{/each}}
+	</div>
+
+	<div class="sd-award-xp-fields">
+		<div class="sd-award-xp-field sd-award-xp-amount">
+			<label for="sd-award-xp-input">{{localize "SHADOWDARK.dialog.award_xp.amount_label"}}</label>
+			<input id="sd-award-xp-input" type="number" name="amount" min="1" max="100" value="{{amount}}" />
+		</div>
+		<div class="sd-award-xp-field sd-award-xp-reason">
+			<label for="sd-award-xp-reason">{{localize "SHADOWDARK.dialog.award_xp.reason_label"}}</label>
+			<input id="sd-award-xp-reason" type="text" name="reason" value="{{reason}}" placeholder="{{localize 'SHADOWDARK.dialog.award_xp.reason_placeholder'}}" />
+		</div>
+	</div>
+
+	<div class="sd-award-xp-actors-head">
+		<span>{{localize "SHADOWDARK.dialog.award_xp.actors_label"}}</span>
+		<span class="sd-award-xp-bulk">
+			<a data-action="select-all">{{localize "SHADOWDARK.dialog.award_xp.select_all"}}</a>
+			·
+			<a data-action="select-none">{{localize "SHADOWDARK.dialog.award_xp.select_none"}}</a>
+		</span>
+	</div>
+
+	<div class="sd-award-xp-actors">
+		{{#if hasActors}}
+			{{#each actors as |a|}}
+				<label class="sd-award-xp-actor-row">
+					<span class="sd-award-xp-actor-left">
+						<input type="checkbox" name="actorUuid" value="{{a.uuid}}" {{#if a.checked}}checked{{/if}} />
+						<span>{{a.name}}</span>
+					</span>
+					<span class="sd-award-xp-actor-val">{{a.xp}}/{{a.nextLevelXp}} XP</span>
+				</label>
+			{{/each}}
+		{{else}}
+			<p class="sd-award-xp-empty">{{localize "SHADOWDARK.dialog.award_xp.no_actors"}}</p>
+		{{/if}}
+	</div>
+
+	<div class="sd-award-xp-actions">
+		<button type="button" class="sd-award-xp-cancel" data-action="cancel">
+			{{localize "SHADOWDARK.dialog.general.cancel"}}
+		</button>
+		<button type="submit" class="sd-award-xp-submit" {{#unless hasActors}}disabled{{/unless}}>
+			{{localize "SHADOWDARK.dialog.award_xp.submit_btn"}}
+		</button>
+	</div>
+</div>

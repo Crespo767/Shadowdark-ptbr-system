@@ -1,3 +1,4 @@
+import { AwardXpHooks } from "./hooks/award-xp.mjs";
 import { CanvasHooks } from "./hooks/canvas.mjs";
 import { CombatHooks } from "./hooks/combat.mjs";
 import { CrawlingTrackerHooks } from "./hooks/crawling-tracker.mjs";
@@ -32,6 +33,7 @@ export const HooksSD = {
 export const HooksInitSD = {
 	attach: () => {
 		const listeners = [
+			AwardXpHooks,
 			CrawlingTrackerHooks,
 			SDAppsButtons,
 			EffectPanelHooks,

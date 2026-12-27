@@ -1,0 +1,29 @@
+<div class="sd-carousing-body">
+	<div class="sd-carousing-summary">
+		<span class="sd-carousing-actor">{{actorName}}</span>
+		<span class="sd-carousing-stats">{{gpLabel}} · XP: {{xp}}/{{nextLevelXp}}</span>
+	</div>
+
+	<div class="sd-carousing-tiers">
+		{{#each tiers as |t|}}
+			<button
+				type="button"
+				class="sd-carousing-tier-btn {{#if t.selected}}is-active{{/if}} {{#if t.fullWidth}}is-full{{/if}}"
+				data-action="select-tier"
+				data-cost="{{t.cost}}"
+				{{#if t.disabled}}disabled{{/if}}
+			>
+				{{t.label}} · +{{t.bonus}}
+			</button>
+		{{/each}}
+	</div>
+
+	<div class="sd-carousing-actions">
+		<button type="button" class="sd-carousing-cancel" data-action="cancel">
+			{{localize "SHADOWDARK.dialog.general.cancel"}}
+		</button>
+		<button type="submit" class="sd-carousing-submit" {{#unless canSubmit}}disabled{{/unless}}>
+			{{submitLabel}}
+		</button>
+	</div>
+</div>

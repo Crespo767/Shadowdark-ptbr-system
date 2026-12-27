@@ -93,6 +93,11 @@ export default class PlayerSheetSD extends ActorSheetSD {
 			shadowdark.apps.PassLuckDialogSD.prompt(this.actor);
 		});
 
+		html.find("[data-action='carouse']").click(event => {
+			event.preventDefault();
+			shadowdark.apps.CarousingDialogSD.prompt(this.actor);
+		});
+
 		if (this.isEditable) {
 			html.find(".sd-level-box").on(
 				"contextmenu",
