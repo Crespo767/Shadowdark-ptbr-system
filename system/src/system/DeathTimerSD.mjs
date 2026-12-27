@@ -276,6 +276,42 @@ export default class DeathTimerSD {
 	 * @param {Actor|null} [helperActor=null]
 	 * @returns {Promise<{ roll: Roll, stabilized: boolean }|null>}
 	 */
+	static async applyStabilized(targetActor, { helperName, total, initial } = {}) {
+		const state = this.getState(targetActor);
+		if (!targetActor || state?.status !== "dying") return false;
+
+		await targetActor.setFlag(FLAG_SCOPE, FLAG_KEY, {
+			status: "stabilized",
+			rounds: 0,
+			initial: Number(initial ?? state.initial ?? 1),
+		});
+
+		await this._postCard({
+			actor: targetActor,
+			header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilized_title"),
+			badge: `${total} / CD 15`,
+			body: escapeHtml(
+				game.i18n.format("SHADOWDARK.chat.death_timer.stabilized_body", {
+					helper: helperName,
+					name: targetActor.name,
+					total,
+				})
+			),
+			variant: "stable",
+			buttons: false,
+		});
+
+		return true;
+	}
+
+	static async handleStabilizeSocket(payload = {}) {
+		const targetActor = payload.targetActorUuid
+			? await fromUuid(payload.targetActorUuid)
+			: null;
+		if (!targetActor) return false;
+		return await this.applyStabilized(targetActor, payload);
+	}
+
 	static async rollStabilize(targetActor, helperActor = null) {
 		const state = this.getState(targetActor);
 		if (!targetActor || state?.status !== "dying") {
@@ -299,26 +335,48 @@ export default class DeathTimerSD {
 		const total = Number(roll.total ?? 0);
 
 		if (total >= 15) {
-			await targetActor.setFlag(FLAG_SCOPE, FLAG_KEY, {
-				status: "stabilized",
-				rounds: 0,
-				initial: Number(state.initial ?? 1),
-			});
-
-			await this._postCard({
-				actor: targetActor,
-				header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilized_title"),
-				badge: `${total} / CD 15`,
-				body: escapeHtml(
-					game.i18n.format("SHADOWDARK.chat.death_timer.stabilized_body", {
-						helper: helperName,
-						name: targetActor.name,
-						total,
-					})
-				),
-				variant: "stable",
-				buttons: false,
-			});
+			if (targetActor.isOwner || game.user?.isGM) {
+				await this.applyStabilized(targetActor, {
+					helperName,
+					total,
+					initial: state.initial,
+				});
+			}
+			else {
+				const hasActiveGM = Boolean(
+					game.users?.activeGM ?? game.users?.some?.(u => u.isGM && u.active)
+				);
+				if (hasActiveGM && typeof game.socket?.emit === "function") {
+					game.socket.emit("system.shadowdark-ptbr-system", {
+						type: "deathTimerStabilize",
+						payload: {
+							targetActorUuid: targetActor.uuid,
+							helperName,
+							total,
+							initial: Number(state.initial ?? 1),
+						},
+					});
+				}
+				else {
+					ui.notifications?.warn?.(
+						game.i18n.localize("SHADOWDARK.chat.death_timer.stabilize_no_gm")
+					);
+					await this._postCard({
+						actor: targetActor,
+						header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilized_title"),
+						badge: `${total} / CD 15`,
+						body: escapeHtml(
+							game.i18n.format("SHADOWDARK.chat.death_timer.stabilized_body", {
+								helper: helperName,
+								name: targetActor.name,
+								total,
+							})
+						),
+						variant: "stable",
+						buttons: false,
+					});
+				}
+			}
 
 			return { roll, stabilized: true };
 		}

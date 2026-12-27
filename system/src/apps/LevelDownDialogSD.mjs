@@ -193,10 +193,13 @@ export default class LevelDownDialogSD extends foundry.applications.api.Handleba
 	static async applyRevert(actor, targetLevel) {
 		const plan = await this.computeRevertPlan(actor, targetLevel);
 
-		if (plan.itemsToRemove.length > 0) {
+		const idsToDelete = plan.itemsToRemove
+			.map(i => i.id)
+			.filter(id => (actor.items?.has ? actor.items.has(id) : true));
+		if (idsToDelete.length > 0) {
 			await actor.deleteEmbeddedDocuments(
 				"Item",
-				plan.itemsToRemove.map(i => i.id)
+				idsToDelete
 			);
 		}
 
@@ -303,17 +306,23 @@ export default class LevelDownDialogSD extends foundry.applications.api.Handleba
 			});
 		}
 
-		this.element.addEventListener("submit", async event => {
-			event.preventDefault();
-			const submitBtn = this.element.querySelector(".sd-ld-confirm");
-			if (submitBtn) submitBtn.disabled = true;
-			try {
-				await LevelDownDialogSD.applyRevert(this.actor, this.targetLevel);
-				this.close();
-			}
-			finally {
-				if (submitBtn) submitBtn.disabled = false;
-			}
-		});
+		if (!this._submitBound) {
+			this._submitBound = true;
+			this.element.addEventListener("submit", async event => {
+				event.preventDefault();
+				if (this._submitting) return;
+				this._submitting = true;
+				const submitBtn = this.element.querySelector(".sd-ld-confirm");
+				if (submitBtn) submitBtn.disabled = true;
+				try {
+					await LevelDownDialogSD.applyRevert(this.actor, this.targetLevel);
+					this.close();
+				}
+				finally {
+					this._submitting = false;
+					if (submitBtn) submitBtn.disabled = false;
+				}
+			});
+		}
 	}
 }

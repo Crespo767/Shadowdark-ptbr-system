@@ -214,15 +214,18 @@ export default class RollDialogSD extends foundry.applications.api.HandlebarsApp
 	_onRender(context, options) {
 		super._onRender(context, options);
 
-		// Add submit listener to the form for the roll button
-		this.element.addEventListener("submit", this._onSubmit.bind(this));
+		if (!this._formListenersBound) {
+			this._formListenersBound = true;
+			// Add submit listener to the form for the roll button
+			this.element.addEventListener("submit", this._onSubmit.bind(this));
 
-		// Prevent form submission on Enter key press
-		this.element.addEventListener("keydown", event => {
-			if (event.key === "Enter") {
-				event.preventDefault();
-			}
-		});
+			// Prevent form submission on Enter key press
+			this.element.addEventListener("keydown", event => {
+				if (event.key === "Enter") {
+					event.preventDefault();
+				}
+			});
+		}
 
 		// Add change listeners to situational effect checkboxes
 		const checkboxes = this.element.querySelectorAll('input[type="checkbox"][name="selected"]');

@@ -284,7 +284,15 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 	}
 
 	async _drawAndPromptTalent(table, { isBoon = false } = {}) {
-		const draw = await table.draw();
+		const draw = await table.draw({ displayChat: false });
+		if (draw?.results?.length > 0 && typeof table.toMessage === "function") {
+			await table.toMessage(draw.results, {
+				roll: draw.roll,
+				messageData: {
+					speaker: ChatMessage.getSpeaker({ actor: this.data.actor }),
+				},
+			});
+		}
 		const selectedItems = await shadowdark.apps.TalentResultDialogSD.prompt({
 			table,
 			draw,
@@ -375,6 +383,7 @@ export default class LevelUpSD extends foundry.appv1.api.FormApplication {
 					ChatMessage.create({
 						flavor: ambitious.name,
 						content: `${ambitious.system.description}`,
+						speaker: ChatMessage.getSpeaker({ actor: this.data.actor }),
 					});
 					await this._drawAndPromptTalent(this.data.talentTable);
 				}

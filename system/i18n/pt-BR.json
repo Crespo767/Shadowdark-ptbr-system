@@ -209,6 +209,7 @@
   "SHADOWDARK.chat.death_timer.save_fail_title": "Continua Morrendo",
   "SHADOWDARK.chat.death_timer.stabilize_fail_body": "{helper} rolou {total} (CD 15) e falhou ao tentar estabilizar {name}.",
   "SHADOWDARK.chat.death_timer.stabilize_fail_title": "Falha ao Estabilizar",
+  "SHADOWDARK.chat.death_timer.stabilize_no_gm": "Sucesso ao estabilizar, mas nenhum Mestre está conectado para atualizar o status do personagem.",
   "SHADOWDARK.chat.death_timer.stabilized_body": "{helper} rolou {total} (CD 15) e estabilizou {name} em 0 PV!",
   "SHADOWDARK.chat.death_timer.stabilized_title": "Estabilizado",
   "SHADOWDARK.chat.death_timer.started_body": "{name} caiu a 0 PV e está morrendo! Cronômetro (1d4 {con}): {rounds}.",

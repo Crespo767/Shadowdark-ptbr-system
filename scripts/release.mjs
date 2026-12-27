@@ -157,29 +157,20 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Correções no fluxo de ataque, rolagem e aplicação de dano`;
+  const releaseTitle = `${tag} — Estabilizar via socket, correção de listeners AppV2 e compêndios PT-BR`;
   const releaseBody = [
     `## Correções (\`${tag}\`)`,
     '',
-    '- **Namespace da flag `rollConfig` corrigido (`ChatSD.mjs` / `ChatMessageSD.mjs`):**',
-    '  - Novas mensagens salvam em `flags.shadowdark-ptbr-system.rollConfig` (com fallback para mensagens legadas em `flags.shadowdark.rollConfig`), restaurando aplicação de dano/cura, rolagem manual de dano e re-rolagem no chat.',
-    '  - `UtilitySD.mjs`: `createHotbarMacro` atualizado para `flags.shadowdark-ptbr-system.itemMacro`.',
-    '- **Aplicação de dano no chat (`ChatMessageSD.mjs` / `pt-BR.json`):**',
-    '  - Suporte a múltiplos tokens selecionados (com deduplicação de atores vinculados).',
-    '  - Notificação de erro quando nenhum token está selecionado.',
-    '  - Diálogo de reaplicação migrado para `DialogV2.confirm` (`.shadowdark.sd-dialog`).',
-    '  - Correção de corrida assíncrona nos ícones/tooltips de `.apply-damage` com textos mais claros em PT-BR (`Aplicar {damageType} ao alvo` e `Aplicar {damageType} ao(s) token(s) selecionado(s)`).',
-    '- **Rolagens e críticos (`RollSD.mjs` / `dice.mjs`):**',
-    '  - `RollSD.success`: 20 natural sempre conta como sucesso (rolando dano crítico mesmo contra CA alta) e 1 natural sempre conta como falha.',
-    '  - `applyCriticalHit` corrigido para fórmulas com 2+ dígitos e `D` maiúsculo.',
-    '  - `rerollFromMessage` clona `rollConfig` antes de mutar.',
-    '- **Dano e derrota de NPC (`ActorSD.mjs`):**',
-    '  - `applyDamage` aguarda `await this.update(...)` e marca NPC como derrotado para qualquer dano positivo que zere os PV (inclusive resistência `0.5x`, nunca em cura).',
-    '- **Template do card de chat (`roll-card.hbs`):**',
-    '  - Corrigida tag `<div class="shadowdark chat-card">` e botão manual de dano localizado (`Rolar`).',
-    '- **Pergaminhos, poções e foco de NPC (`PlayerSD.mjs` / `NpcSheetSD.mjs` / `NpcSD.mjs`):**',
-    '  - `_learnSpell` e `usePotion` corrigidos de `actorId` para `actorUuid` (evitando erro ao aprender magia e perda indevida do pergaminho).',
-    '  - Teste de foco de NPC agora propaga `cast.focus = true` e não marca a magia como perdida ao falhar foco.',
+    '- **Estabilizar (INT CD 15) multi-usuário via socket (`DeathTimerSD.mjs` / `socket.mjs` / `pt-BR.json`):**',
+    '  - Quando outro jogador (sem permissão `OWNER`) obtém sucesso ao estabilizar, a atualização da flag `stabilized` e a postagem do card final são delegadas ao GM ativo via socket `deathTimerStabilize` (idempotente).',
+    '  - Se nenhum GM estiver conectado, exibe aviso (`stabilize_no_gm`) e posta o card informativo sem erro de permissão.',
+    '- **Listeners duplicados corrigidos em 5 modais ApplicationV2:**',
+    '  - `LevelDownDialogSD.mjs`, `RestDialogSD.mjs`, `RollDialogSD.mjs`, `SpellChoiceDialogSD.mjs` e `TalentResultDialogSD.mjs` agora vinculam `submit` (e `keydown` em `RollDialogSD`) apenas uma vez em `this.element`, com trava `_submitting` nos modais de ação.',
+    '  - `LevelDownDialogSD.applyRevert` também filtra IDs já inexistentes antes de `deleteEmbeddedDocuments`, eliminando o erro `Item "..." does not exist!`.',
+    '- **Speaker correto na rolagem de talentos/dádivas (`LevelUpSD.mjs`):**',
+    '  - `_drawAndPromptTalent` e o aviso de `Ambicioso` passam a usar explicitamente o speaker do ator que está subindo de nível (evitando sair com o nome de outro token selecionado).',
+    '- **Compêndios PT-BR recompilados (`compile-packs.mjs`):**',
+    '  - Os 21 compêndios foram recompilados, corrigindo `quickstart-pregens` (itens embutidos agora 100% traduzidos: 149/149 em PT-BR).',
   ].join('\n');
 
   let release;

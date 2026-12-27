@@ -222,18 +222,21 @@ export default class SpellChoiceDialogSD extends foundry.applications.api.Handle
 			});
 		});
 
-		this.element.addEventListener("submit", async event => {
-			event.preventDefault();
-			if (!this.selectedUuid) return;
+		if (!this._submitBound) {
+			this._submitBound = true;
+			this.element.addEventListener("submit", async event => {
+				event.preventDefault();
+				if (!this.selectedUuid) return;
 
-			const chosen = this.data.spells.find(s => s.uuid === this.selectedUuid);
-			if (!chosen || chosen.known) return;
+				const chosen = this.data.spells.find(s => s.uuid === this.selectedUuid);
+				if (!chosen || chosen.known) return;
 
-			this.selectedSpell = chosen.item?.toObject
-				? chosen.item
-				: ((await fromUuid(chosen.uuid)) ?? chosen.item);
-			this.submitted = true;
-			this.close();
-		});
+				this.selectedSpell = chosen.item?.toObject
+					? chosen.item
+					: ((await fromUuid(chosen.uuid)) ?? chosen.item);
+				this.submitted = true;
+				this.close();
+			});
+		}
 	}
 }

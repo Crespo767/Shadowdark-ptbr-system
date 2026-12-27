@@ -410,15 +410,18 @@ export default class TalentResultDialogSD extends foundry.applications.api.Handl
 			});
 		}
 
-		this.element.addEventListener("submit", event => {
-			event.preventDefault();
-			if (!this._isSelectionValid()) return;
+		if (!this._submitBound) {
+			this._submitBound = true;
+			this.element.addEventListener("submit", event => {
+				event.preventDefault();
+				if (!this._isSelectionValid()) return;
 
-			this.selectedItems = this.data.options
-				.filter(o => this.selectedUuids.has(o.uuid))
-				.map(o => o.item);
-			this.submitted = true;
-			this.close();
-		});
+				this.selectedItems = this.data.options
+					.filter(o => this.selectedUuids.has(o.uuid))
+					.map(o => o.item);
+				this.submitted = true;
+				this.close();
+			});
+		}
 	}
 }

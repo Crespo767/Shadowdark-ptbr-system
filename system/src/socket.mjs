@@ -1,3 +1,5 @@
+import DeathTimerSD from "./system/DeathTimerSD.mjs";
+
 export default function listenOnSocket() {
 
 	game.socket.on("system.shadowdark-ptbr-system", event => {
@@ -48,6 +50,13 @@ export default function listenOnSocket() {
 				event.data.actor,
 				event.data.item
 			);
+		}
+
+		if (event.type === "deathTimerStabilize") {
+			const activeGM = game.users?.activeGM;
+			const shouldHandle = activeGM ? activeGM.id === game.user.id : game.user.isGM;
+			if (!shouldHandle) return;
+			DeathTimerSD.handleStabilizeSocket(event.payload);
 		}
 	});
 }

@@ -340,18 +340,24 @@ export default class RestDialogSD extends foundry.applications.api.HandlebarsApp
 			});
 		}
 
-		this.element.addEventListener("submit", async event => {
-			event.preventDefault();
-			const submitBtn = this.element.querySelector(".sd-rest-confirm");
-			if (submitBtn?.disabled) return;
-			if (submitBtn) submitBtn.disabled = true;
-			try {
-				const result = await RestDialogSD.applyRest(this.actor, this.mode);
-				if (result) this.close();
-			}
-			finally {
-				if (submitBtn) submitBtn.disabled = false;
-			}
-		});
+		if (!this._submitBound) {
+			this._submitBound = true;
+			this.element.addEventListener("submit", async event => {
+				event.preventDefault();
+				if (this._submitting) return;
+				const submitBtn = this.element.querySelector(".sd-rest-confirm");
+				if (submitBtn?.disabled) return;
+				this._submitting = true;
+				if (submitBtn) submitBtn.disabled = true;
+				try {
+					const result = await RestDialogSD.applyRest(this.actor, this.mode);
+					if (result) this.close();
+				}
+				finally {
+					this._submitting = false;
+					if (submitBtn) submitBtn.disabled = false;
+				}
+			});
+		}
 	}
 }
