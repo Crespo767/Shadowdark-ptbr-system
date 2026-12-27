@@ -1,4 +1,5 @@
 import DeathTimerSD from "../system/DeathTimerSD.mjs";
+import MoraleCheckSD from "../system/MoraleCheckSD.mjs";
 
 export const CombatHooks = {
 	attach: () => {
@@ -6,6 +7,9 @@ export const CombatHooks = {
 			// Prevent update permission errors for Players
 			if (!game.user.isGM) return;
 			await applyClockwiseInitiative(combatant, changes);
+			if (changes?.defeated === true && combatant.actor?.type === "NPC") {
+				await MoraleCheckSD.checkGroupTrigger(combatant.parent);
+			}
 		});
 
 		Hooks.on("updateCombat", async (combat, changed) => {

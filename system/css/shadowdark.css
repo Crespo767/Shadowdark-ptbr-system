@@ -4349,3 +4349,89 @@ body.theme-light .import-errors {
 .sd-rest-dialog .sd-rest-badge-penance {
   background: #7a1c1c;
 }
+
+/* ===========================
+   Morale Check Chat Card (Item 4)
+   =========================== */
+.sd-morale-card {
+  border: 1.5px solid #000000;
+  background: rgba(255, 255, 255, 0.65);
+  color: #111111;
+  font-family: var(--font-header);
+}
+.sd-morale-card-hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 8px;
+  background: #2b2b2b;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.sd-morale-card.is-hold .sd-morale-card-hdr {
+  background: #1f4d2e;
+}
+.sd-morale-card.is-flee .sd-morale-card-hdr {
+  background: #4b1111;
+}
+.sd-morale-card.is-ignored .sd-morale-card-hdr {
+  background: #5c564b;
+}
+.sd-morale-badge {
+  padding: 1px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: none;
+  white-space: nowrap;
+}
+.sd-morale-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 7px 9px;
+  font-size: 12px;
+  line-height: 1.38;
+  color: #111111;
+}
+.sd-morale-card-body p {
+  margin: 0;
+}
+.sd-morale-btns {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 6px;
+}
+.sd-morale-btn {
+  height: auto;
+  min-height: 28px;
+  margin: 0;
+  padding: 5px 6px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  background: #000000;
+  color: #ffffff;
+  font-family: var(--font-header) !important;
+  font-size: 11px !important;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sd-morale-btn.is-secondary {
+  background: transparent;
+  color: #111111;
+}
+.sd-morale-btn:hover:not(:disabled) {
+  background: #4b1111;
+  border-color: #4b1111;
+  color: #ffffff;
+  box-shadow: none;
+}
+.sd-morale-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

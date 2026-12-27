@@ -157,21 +157,15 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Automação de Falha Crítica em Magia (Falha Mágica e Penitência)`;
+  const releaseTitle = `${tag} — Automação do Teste de Moral de Monstros (Solo e Grupo)`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Automação de Falha Mágica Arcana (`SpellMishapSD.mjs`):**',
-    '  - Ao tirar **1 Natural** em conjuração arcana (`INT`/`CAR` ou NPCs correspondentes), seleciona automaticamente a tabela oficial (`1-2`, `3-4` ou `5`).',
-    '  - Roda *Dice So Nice!* via `showForRoll` antes da postagem do único card `.sd-mishap-card` (sem mensagem bruta duplicada).',
-    '  - Trata automaticamente o resultado **`1` (`Devastação!`)**, re-rolando `1`s adicionais e combinando os 2 efeitos em um único card (`1 → X + Y`).',
-    '- **Automação de Penitência Divina (`SpellMishapSD.mjs` / `ChatMessageSD.mjs` / Fichas):**',
-    '  - Ao tirar **1 Natural** em conjuração divina (`SAB` / Sacerdote / Vidente), marca a magia como perdida + flag `penance` e posta card `.sd-penance-card` com **`1 Natural`** e sacrifício sugerido (`5 PO`–`150 PO`).',
-    '  - Botão **Cumprir Penitência** visível exclusivamente para o Mestre (GM), mantendo a magia perdida até o próximo descanso de 8h e postando card verde de confirmação.',
-    '  - Badge `Penitência` exibido com paridade nas fichas de **Jogador e NPC** (e limpeza automática se uma re-rolagem de Sorte obtiver sucesso).',
-    '- **Integração com Descanso 8h (`RestDialogSD.mjs` / `rest.hbs`):**',
-    '  - Seção **Magias** unificada listando cada magia como `Será restaurada` (verde) ou `Bloqueada (Penitência)` (vermelho escuro).',
-    '  - Magias em penitência não são restauradas no descanso até a penitência ser cumprida e aparecem no card de resumo do chat.',
+    '- **Automação do Teste de Moral de Monstros (`MoraleCheckSD.mjs`):**',
+    '  - **Gatilho solo (`≤ 50% PV`):** envia sussurro exclusivo ao Mestre (`whisper`) apenas uma vez por NPC (`moraleChecked`), evitando repetição se o PV oscilar e resetando ao curar para PV cheio.',
+    '  - **Gatilho de grupo (`≥ 50%` derrotados):** em combates com 2+ NPCs, envia sussurro único (`groupMoraleChecked`) selecionando automaticamente o líder vivo de maior Nível (desempate por maior `SAB`).',
+    '  - **Botões exclusivos do GM (`ChatMessageSD.mjs`):** **Rolar Moral (SAB CD 15)** (dado 3D whisper via `showForRoll` antes do card único `.is-hold` / `.is-flee`, respeitando `20 Natural` e `1 Natural`) e **Ignorar** (`.is-ignored`).',
+    '  - Trava `moraleResolved` desabilita os botões após a decisão para evitar rolagens duplicadas.',
   ].join('\n');
 
   let release;

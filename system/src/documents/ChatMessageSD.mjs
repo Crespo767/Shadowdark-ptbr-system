@@ -1,6 +1,7 @@
 import SolodarkSD from "../apps/SoloDarkSD.mjs";
 import DeathTimerSD from "../system/DeathTimerSD.mjs";
 import SpellMishapSD from "../system/SpellMishapSD.mjs";
+import MoraleCheckSD from "../system/MoraleCheckSD.mjs";
 export default class ChatMessageSD extends ChatMessage {
 
 	_addEventHandlers(html) {
@@ -94,6 +95,35 @@ export default class ChatMessageSD extends ChatMessage {
 				}
 			});
 		});
+
+		// morale check buttons (GM only)
+		const disableMoraleButtons = () => {
+			html.querySelectorAll('[data-action="morale-roll"], [data-action="morale-ignore"]').forEach(b => {
+				b.disabled = true;
+			});
+		};
+		html.querySelectorAll('[data-action="morale-roll"]').forEach(btn => {
+			btn.addEventListener("click", async event => {
+				event.preventDefault();
+				const actorUuid = btn.dataset.actorUuid;
+				const mode = btn.dataset.moraleMode || "solo";
+				if (!actorUuid) return;
+				const actor = await fromUuid(actorUuid);
+				if (!actor) return;
+				disableMoraleButtons();
+				await MoraleCheckSD.rollMorale(actor, { mode, promptMessage: this });
+			});
+		});
+		html.querySelectorAll('[data-action="morale-ignore"]').forEach(btn => {
+			btn.addEventListener("click", async event => {
+				event.preventDefault();
+				const actorUuid = btn.dataset.actorUuid;
+				const mode = btn.dataset.moraleMode || "solo";
+				const actor = actorUuid ? await fromUuid(actorUuid) : null;
+				disableMoraleButtons();
+				await MoraleCheckSD.ignoreMorale(actor, { mode, promptMessage: this });
+			});
+		});
 	}
 
 	/** @override */
@@ -139,10 +169,16 @@ export default class ChatMessageSD extends ChatMessage {
 				);
 				a.innerHTML = selectorhtml;
 			}));
+			if (this.getFlag("shadowdark-ptbr-system", "moraleResolved")) {
+				html.querySelectorAll('[data-action="morale-roll"], [data-action="morale-ignore"]').forEach(btn => {
+					btn.disabled = true;
+				});
+			}
 		}
 		else {
     		html.querySelectorAll(".apply-damage").forEach(a => a.remove());
 			html.querySelectorAll('[data-action="clear-spell-penance"]').forEach(btn => btn.remove());
+			html.querySelectorAll('[data-action="morale-roll"], [data-action="morale-ignore"]').forEach(btn => btn.remove());
 
 			const deathBtnGroups = Array.from(html.querySelectorAll(".sd-death-card-btns"));
 			await Promise.all(deathBtnGroups.map(async group => {

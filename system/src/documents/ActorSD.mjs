@@ -1,4 +1,5 @@
 import DeathTimerSD from "../system/DeathTimerSD.mjs";
+import MoraleCheckSD from "../system/MoraleCheckSD.mjs";
 
 export default class ActorSD extends foundry.documents.Actor {
 
@@ -62,6 +63,9 @@ export default class ActorSD extends foundry.documents.Actor {
 				else if (curr > 0 && DeathTimerSD.getState(this)) {
 					DeathTimerSD.clearTimer(this);
 				}
+			}
+			else if (this.type === "NPC" && delta !== 0) {
+				MoraleCheckSD.onNpcHpChanged(this, { prev, curr });
 			}
 		}
 	}
