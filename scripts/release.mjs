@@ -157,15 +157,15 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Automação do Teste de Moral de Monstros (Solo e Grupo)`;
+  const releaseTitle = `${tag} — Passar Ficha de Sorte pela ficha de Jogador`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Automação do Teste de Moral de Monstros (`MoraleCheckSD.mjs`):**',
-    '  - **Gatilho solo (`≤ 50% PV`):** envia sussurro exclusivo ao Mestre (`whisper`) apenas uma vez por NPC (`moraleChecked`), evitando repetição se o PV oscilar e resetando ao curar para PV cheio.',
-    '  - **Gatilho de grupo (`≥ 50%` derrotados):** em combates com 2+ NPCs, envia sussurro único (`groupMoraleChecked`) selecionando automaticamente o líder vivo de maior Nível (desempate por maior `SAB`).',
-    '  - **Botões exclusivos do GM (`ChatMessageSD.mjs`):** **Rolar Moral (SAB CD 15)** (dado 3D whisper via `showForRoll` antes do card único `.is-hold` / `.is-flee`, respeitando `20 Natural` e `1 Natural`) e **Ignorar** (`.is-ignored`).',
-    '  - Trava `moraleResolved` desabilita os botões após a decisão para evitar rolagens duplicadas.',
+    '- **Passar Ficha de Sorte (`PassLuckDialogSD.mjs` / `luck.hbs` / `socket.mjs`):**',
+    '  - O quadro `SORTE:` permanece visualmente idêntico (sem ícones extras); clicar com o botão esquerdo no rótulo **`SORTE:`** abre o modal **Passar Ficha de Sorte** (`.shadowdark.sd-dialog`).',
+    '  - Respeita o **Modo Normal** (bloqueia aliados que já possuem Ficha de Sorte) e o **Modo Pulp** (permite passar para qualquer aliado com contador).',
+    '  - Quando o destinatário pertence a outro jogador, delega o crédito ao GM ativo via socket `passLuckToken` (sem debitar o remetente caso não haja GM conectado).',
+    '  - Posta aviso da transferência no chat.',
   ].join('\n');
 
   let release;

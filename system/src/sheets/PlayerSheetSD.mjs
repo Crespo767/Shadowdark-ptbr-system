@@ -88,6 +88,11 @@ export default class PlayerSheetSD extends ActorSheetSD {
 			event => this._onlevelUp(event)
 		);
 
+		html.find("[data-action='pass-luck']").click(event => {
+			event.preventDefault();
+			shadowdark.apps.PassLuckDialogSD.prompt(this.actor);
+		});
+
 		if (this.isEditable) {
 			html.find(".sd-level-box").on(
 				"contextmenu",

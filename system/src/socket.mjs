@@ -1,4 +1,5 @@
 import DeathTimerSD from "./system/DeathTimerSD.mjs";
+import PassLuckDialogSD from "./apps/PassLuckDialogSD.mjs";
 
 export default function listenOnSocket() {
 
@@ -57,6 +58,13 @@ export default function listenOnSocket() {
 			const shouldHandle = activeGM ? activeGM.id === game.user.id : game.user.isGM;
 			if (!shouldHandle) return;
 			DeathTimerSD.handleStabilizeSocket(event.payload);
+		}
+
+		if (event.type === "passLuckToken") {
+			const activeGM = game.users?.activeGM;
+			const shouldHandle = activeGM ? activeGM.id === game.user.id : game.user.isGM;
+			if (!shouldHandle) return;
+			PassLuckDialogSD.handlePassLuckSocket(event.payload);
 		}
 	});
 }

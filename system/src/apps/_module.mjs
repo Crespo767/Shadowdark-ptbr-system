@@ -9,6 +9,7 @@ export {default as LightSourceTrackerSD} from "./LightSourceTrackerSD.mjs";
 export {default as LoadingSD} from "./LoadingSD.mjs";
 export {default as MonsterImporterSD} from "./MonsterImporterSD.mjs";
 export {default as NpcAttackRangesSD} from "./NpcAttackRangesSD.mjs";
+export {default as PassLuckDialogSD} from "./PassLuckDialogSD.mjs";
 export {default as RequestCheckSD} from "./RequestCheckSD.mjs";
 export {default as RestDialogSD} from "./RestDialogSD.mjs";
 export {default as RollDialogSD} from "./RollDialogSD.mjs";

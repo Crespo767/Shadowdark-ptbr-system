@@ -1,5 +1,11 @@
 <div class="SD-box sd-inline-box sd-luck-box{{#if usePulpMode}} is-editable{{/if}}">
-	<label class="sd-inline-label">{{localize 'SHADOWDARK.sheet.player.luck'}}:</label>
+	<label
+		class="sd-inline-label{{#if isOwner}} sd-luck-pass-trigger{{/if}}"
+		{{#if isOwner}}
+			data-action="pass-luck"
+			data-tooltip="{{localize 'SHADOWDARK.sheet.player.pass_luck_tooltip'}}"
+		{{/if}}
+	>{{localize 'SHADOWDARK.sheet.player.luck'}}:</label>
 	<div class="sd-inline-value">
 		{{#if usePulpMode}}
 			<input

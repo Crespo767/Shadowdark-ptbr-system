@@ -1,0 +1,27 @@
+<div class="sd-pass-luck-body">
+	<div class="sd-roll-heading">{{heading}}</div>
+
+	<div class="sd-pass-luck-list">
+		{{#each recipients}}
+			<div
+				class="sd-pass-luck-row {{#if this.selected}}is-selected{{/if}} {{#if this.disabled}}is-disabled{{/if}}"
+				data-actor-uuid="{{this.uuid}}"
+				role="option"
+				tabindex="{{#if this.disabled}}-1{{else}}0{{/if}}"
+			>
+				<img src="{{this.img}}" alt="{{this.name}}" />
+				<span class="sd-pass-luck-name">{{this.name}}</span>
+				<span class="sd-pass-luck-status">{{this.statusLabel}}</span>
+			</div>
+		{{/each}}
+	</div>
+
+	<div class="sd-pass-luck-footer">
+		<button type="button" class="sd-pass-luck-cancel" data-action="cancel">
+			{{localize "SHADOWDARK.dialog.pass_luck.cancel"}}
+		</button>
+		<button type="submit" class="sd-pass-luck-confirm" {{#unless canConfirm}}disabled{{/unless}}>
+			{{localize "SHADOWDARK.dialog.pass_luck.confirm"}}
+		</button>
+	</div>
+</div>
