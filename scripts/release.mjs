@@ -157,16 +157,17 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Farra (Carousing) e Distribuição de XP em Lote`;
+  const releaseTitle = `${tag} — Painel de Geradores do Mestre em 1 Clique`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Farra / *Carousing* (`CarousingDialogSD.mjs` / `xp.hbs`):**',
-    '  - Clicar com o botão esquerdo no rótulo **`XP:`** da ficha de Jogador abre o modal de **Farra** (sem ícones extras), com as 7 faixas oficiais (`30` a `1.800 PO`, `1d8 + 0` a `+6`).',
-    '  - Bloqueia faixas sem ouro suficiente, desconta `PO` (+ eventual perda percentual nos resultados `2–6`), soma o **XP ganho** automaticamente (com badge `Subir de Nível!`), concede **`+1 Sorte`** nos resultados `8` e `10` (Normal e Pulp) e anima o dado 3D (*Dice So Nice!*) antes de postar **um único card** no chat.',
-    '- **Distribuição de XP em Lote (`AwardXpDialogSD.mjs` / `award-xp.mjs`):**',
-    '  - Novo modal exclusivo do Mestre acessível pelo botão estrela nos Controles de Cena (*Tokens*, compatível com Foundry v13 e v12) ou via `game.shadowdark.awardXp()`.',
-    '  - Atalhos oficiais de qualidade de tesouro (**Normal `+1`**, **Fabuloso `+3`**, **Lendário `+10`**), valor livre, motivo opcional, seleção de PJs (`Todos` / `Nenhum`) e card único no chat.',
+    '- **Geradores do Mestre em 1 Clique (`GmGeneratorsSD.mjs` / `gm-generators.mjs`):**',
+    '  - Novo painel AppV2 exclusivo do Mestre acessível pelo botão nos Controles de Cena (*Tokens*, compatível com Foundry v13 e v12) ou via `game.shadowdark.gmGenerators.toggleInterface()`.',
+    '  - Usa diretamente **21 tabelas oficiais** já traduzidas do compêndio com 12 geradores combinados em 1 único card:',
+    '    - **Masmorra & Tesouro:** Armadilha (3 tabelas: Gatilho + Armadilha + Dano/Efeito), Tesouro (0–3), Perigos (Movimento, Dano e Enfraquecimento).',
+    '    - **Inspiração:** Rumor, Algo Acontece!, Oráculo e Verbo + Substantivo (2 tabelas).',
+    '    - **Nomes (3 partes):** Masmorra, Local da Aventura e Item Mágico.',
+    '  - Enriquecimento HTML (`[[/r ...]]`, `@UUID[...]`), *Dice So Nice!* em paralelo e toggle **Só Mestre** (padrão) / **Público**.',
   ].join('\n');
 
   let release;

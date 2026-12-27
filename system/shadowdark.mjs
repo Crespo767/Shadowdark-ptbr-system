@@ -67,6 +67,7 @@ Hooks.once("init", () => {
 		awardXp: () => apps.AwardXpDialogSD.prompt(),
 		config: SHADOWDARK,
 		crawlingTracker: new apps.CrawlingTrackerSD(),
+		gmGenerators: new apps.GmGeneratorsSD(),
 		lightSourceTracker: new apps.LightSourceTrackerSD(),
 		effectPanel: new apps.EffectPanelSD(),
 	};

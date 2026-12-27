@@ -1,0 +1,74 @@
+<div class="sd-gen-panel-body">
+	<div class="sd-gen-vis-row">
+		<span class="sd-gen-section-label">{{localize "SHADOWDARK.app.gm_generators.visibility_label"}}</span>
+		<button
+			type="button"
+			class="sd-gen-whisper-btn {{#if whisper}}is-whisper{{/if}}"
+			data-action="toggle-whisper"
+		>
+			{{#if whisper}}
+				<i class="fa-solid fa-lock"></i>
+				{{localize "SHADOWDARK.app.gm_generators.gm_only"}}
+			{{else}}
+				<i class="fa-solid fa-globe"></i>
+				{{localize "SHADOWDARK.app.gm_generators.public"}}
+			{{/if}}
+		</button>
+	</div>
+
+	<div class="sd-gen-group">
+		<div class="sd-gen-section-label">{{localize "SHADOWDARK.app.gm_generators.group_dungeon"}}</div>
+		<div class="sd-gen-grid-2">
+			<button type="button" class="sd-gen-btn is-accent" data-action="generate" data-gen="trap" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_trap"}}
+			</button>
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="treasure" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_treasure"}}
+			</button>
+		</div>
+		<div class="sd-gen-grid-3">
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="hazMove" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_haz_move"}}
+			</button>
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="hazDmg" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_haz_dmg"}}
+			</button>
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="hazWeak" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_haz_weak"}}
+			</button>
+		</div>
+	</div>
+
+	<div class="sd-gen-group">
+		<div class="sd-gen-section-label">{{localize "SHADOWDARK.app.gm_generators.group_inspiration"}}</div>
+		<div class="sd-gen-grid-2">
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="rumor" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_rumor"}}
+			</button>
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="something" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_something"}}
+			</button>
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="oracle" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_oracle"}}
+			</button>
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="prompt" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_prompt"}}
+			</button>
+		</div>
+	</div>
+
+	<div class="sd-gen-group">
+		<div class="sd-gen-section-label">{{localize "SHADOWDARK.app.gm_generators.group_names"}}</div>
+		<div class="sd-gen-grid-3">
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="dungeonName" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_dungeon_name"}}
+			</button>
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="siteName" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_site_name"}}
+			</button>
+			<button type="button" class="sd-gen-btn" data-action="generate" data-gen="magicName" {{#if rolling}}disabled{{/if}}>
+				{{localize "SHADOWDARK.app.gm_generators.btn_magic_name"}}
+			</button>
+		</div>
+	</div>
+</div>

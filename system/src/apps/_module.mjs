@@ -5,6 +5,7 @@ export {default as CharacterGeneratorSD} from "./CharacterGeneratorSD.mjs";
 export {default as CrawlingTrackerSD} from "./CrawlingTrackerSD.mjs";
 export {default as EffectPanelSD} from "./EffectPanelSD.mjs";
 export {default as GemBagSD} from "./GemBagSD.mjs";
+export {default as GmGeneratorsSD} from "./GmGeneratorsSD.mjs";
 export {default as ItemImporterSD} from "./ItemImporterSD.mjs";
 export {default as LevelDownDialogSD} from "./LevelDownDialogSD.mjs";
 export {default as LevelUpSD} from "./LevelUpSD.mjs";

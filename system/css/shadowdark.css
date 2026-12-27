@@ -5317,3 +5317,172 @@ body.theme-light .import-errors {
   font-size: 10.5px;
   font-weight: 800;
 }
+
+/* ==========================================
+   GM Generators (Item 10)
+   ========================================== */
+.sd-gm-generators .sd-gen-panel-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: var(--font-header);
+  color: #111111;
+}
+.sd-gm-generators .sd-gen-vis-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #000000;
+}
+.sd-gm-generators .sd-gen-section-label {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #3a3832;
+}
+.sd-gm-generators .sd-gen-whisper-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: auto;
+  min-height: 24px;
+  margin: 0;
+  padding: 3px 8px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  background: #f5f3ec;
+  color: #111111;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sd-gm-generators .sd-gen-whisper-btn.is-whisper {
+  border-color: #4b3a6b;
+  color: #3b2c59;
+}
+.sd-gm-generators .sd-gen-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.sd-gm-generators .sd-gen-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+}
+.sd-gm-generators .sd-gen-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+.sd-gm-generators .sd-gen-btn {
+  height: auto;
+  min-height: 28px;
+  margin: 0;
+  padding: 5px 6px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  background: #f5f3ec;
+  color: #111111;
+  font-family: var(--font-header) !important;
+  font-size: 11.5px !important;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sd-gm-generators .sd-gen-btn:hover:not(:disabled) {
+  background: #000000;
+  color: #ffffff;
+  box-shadow: none;
+}
+.sd-gm-generators .sd-gen-btn.is-accent {
+  background: #000000;
+  color: #ffffff;
+}
+.sd-gm-generators .sd-gen-btn.is-accent:hover:not(:disabled) {
+  background: #5c1111;
+  border-color: #5c1111;
+  box-shadow: none;
+}
+.sd-gm-generators .sd-gen-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* GM Generators Chat Card */
+.sd-gen-card {
+  margin: 2px 0;
+  border: 2px solid #000000;
+  background: #f5f3ec;
+  color: #111111;
+  font-family: var(--font-header);
+  font-size: 12px;
+}
+.sd-gen-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 8px;
+  background: #1f2421;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.sd-gen-card.is-trap .sd-gen-card-header { background: #5c1111; }
+.sd-gen-card.is-treasure .sd-gen-card-header { background: #4a3512; }
+.sd-gen-card.is-hazard .sd-gen-card-header { background: #6b3400; }
+.sd-gen-card.is-oracle .sd-gen-card-header { background: #2f2342; }
+.sd-gen-card.is-name .sd-gen-card-header { background: #1f3d4d; }
+.sd-gen-badge {
+  flex: 0 0 auto;
+  padding: 1px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(0, 0, 0, 0.28);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.sd-gen-card-body {
+  padding: 8px;
+  line-height: 1.35;
+}
+.sd-gen-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.sd-gen-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+.sd-gen-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+.sd-gen-row-label {
+  font-weight: 700;
+  color: #3a3832;
+  white-space: nowrap;
+}
+.sd-gen-row-val {
+  font-weight: 800;
+  text-align: right;
+  color: #111111;
+}
+.sd-gen-single {
+  font-weight: 700;
+}
+.sd-gen-center {
+  padding: 4px 0;
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+}

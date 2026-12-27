@@ -5,6 +5,7 @@ import { CrawlingTrackerHooks } from "./hooks/crawling-tracker.mjs";
 import { DropLightsourceHooks } from "./hooks/drop-lightsource-on-scene.mjs";
 import { EffectHooks } from "./hooks/effects.mjs";
 import { EffectPanelHooks } from "./hooks/effect-panel.mjs";
+import { GmGeneratorsHooks } from "./hooks/gm-generators.mjs";
 import { LightSourceTrackerHooks } from "./hooks/light-source-tracker.mjs";
 import { NPCHooks } from "./hooks/npc.mjs";
 import { TargetingHooks } from "./hooks/targeting.mjs";
@@ -35,6 +36,7 @@ export const HooksInitSD = {
 		const listeners = [
 			AwardXpHooks,
 			CrawlingTrackerHooks,
+			GmGeneratorsHooks,
 			SDAppsButtons,
 			EffectPanelHooks,
 		];
