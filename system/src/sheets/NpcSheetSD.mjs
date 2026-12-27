@@ -32,7 +32,7 @@ export default class NpcSheetSD extends ActorSheetSD {
 		);
 
 		html.find("[data-action='focus-npc-spell']").click(
-			event => this._onCastSpell(event, { isFocusRoll: true })
+			event => this._onCastSpell(event, { focus: true })
 		);
 
 		html.find("[data-action='cast-npc-spell']").click(
@@ -153,17 +153,15 @@ export default class NpcSheetSD extends ActorSheetSD {
 		return shadowdark.chat.showItemCard(item.uuid);
 	}
 
-	async _onCastSpell(event, options) {
+	async _onCastSpell(event, options={}) {
 		event.preventDefault();
 
 		const itemUuid = event.currentTarget.dataset.itemUuid;
-
-		if (event.shiftKey) {
-			this.actor.system.castSpell(itemUuid, {skipPrompt: true});
-		}
-		else {
-			this.actor.system.castSpell(itemUuid);
-		}
+		const config = {
+			skipPrompt: event.shiftKey,
+			cast: { focus: options.focus ?? false },
+		};
+		this.actor.system.castSpell(itemUuid, config);
 	}
 
 	async _onDropItem(event, data) {

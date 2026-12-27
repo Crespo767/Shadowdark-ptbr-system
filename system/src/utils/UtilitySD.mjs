@@ -102,7 +102,7 @@ export default class UtilitySD {
 
 		if (itemData.system.isRollable) {
 			command = `shadowdark.macro.rollItemMacro("${itemData.name}")`;
-			flags = {"shadowdark.itemMacro": true};
+			flags = {"shadowdark-ptbr-system": {itemMacro: true}};
 			name = `${game.i18n.localize("SHADOWDARK.macro.roll")} ${name}`;
 		}
 		else {

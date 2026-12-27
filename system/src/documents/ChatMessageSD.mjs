@@ -81,7 +81,7 @@ export default class ChatMessageSD extends ChatMessage {
 	async renderHTML(options={}) {
     	const html = await super.renderHTML(options);
 		this._updateChatHeader(html);
-		this._applyVisibilityRules(html);
+		await this._applyVisibilityRules(html);
 		this._addEventHandlers(html);
 		return html;
 	}
@@ -91,10 +91,11 @@ export default class ChatMessageSD extends ChatMessage {
 	}
 
 	get rollConfig() {
-		return this.getFlag("shadowdark-ptbr-system", "rollConfig");
+		return this.getFlag("shadowdark-ptbr-system", "rollConfig")
+			?? this.flags?.shadowdark?.rollConfig;
 	}
 
-	_applyVisibilityRules(html) {
+	async _applyVisibilityRules(html) {
 		const canReroll = game.user.isGM || game.user.id === this.author?.id;
 		if (!canReroll) {
 			html.querySelectorAll('[data-action="reroll"]').forEach(btn => btn.remove());
@@ -104,25 +105,21 @@ export default class ChatMessageSD extends ChatMessage {
 				? "SHADOWDARK.chat_card.context.healing"
 				: "SHADOWDARK.chat_card.context.damage";
 			const damageType = game.i18n.localize(damageTypeKey);
-			html.querySelectorAll(".apply-damage").forEach(async a => {
+			const buttons = Array.from(html.querySelectorAll(".apply-damage"));
+			await Promise.all(buttons.map(async a => {
 				const context = {};
 				context.healing = (this.rollConfig?.cast?.damageType === "healing");
 				context.target = a.dataset.target === "target";
-				const selectedTypeKey = context.target
-					? "SHADOWDARK.chat_card.context.targets"
-					: "SHADOWDARK.chat_card.context.tokens";
-				const selectedType = game.i18n.localize(selectedTypeKey);
-				a.dataset.tooltip = game.i18n.format(
-					"SHADOWDARK.chat_card.context.apply_damageType_to_selectedType",
-					{ damageType, selectedType }
-				);
+				const tooltipKey = context.target
+					? "SHADOWDARK.chat_card.context.apply_damageType_to_target"
+					: "SHADOWDARK.chat_card.context.apply_damageType_to_selected_tokens";
+				a.dataset.tooltip = game.i18n.format(tooltipKey, { damageType });
 				const selectorhtml = await foundry.applications.handlebars.renderTemplate(
 					"systems/shadowdark-ptbr-system/templates/dice/_partials/damage-selectors.hbs",
 					context
 				);
 				a.innerHTML = selectorhtml;
-			}
-			);
+			}));
 		}
 		else {
     		html.querySelectorAll(".apply-damage").forEach(a => a.remove());
@@ -134,35 +131,47 @@ export default class ChatMessageSD extends ChatMessage {
 		const config = this.rollConfig;
 		if (!config) return;
 
+		const damageRoll = this.getRoll("damage");
+		if (!damageRoll) return;
+
+		let actors = [];
+		if (btn.dataset.target === "target" && config.targetUuid) {
+			const target = await fromUuid(config.targetUuid);
+			if (target?.actor) actors.push(target.actor);
+		}
+		else if (btn.dataset.target === "selected") {
+			const uniqueActors = new Set();
+			for (const token of canvas.tokens.controlled) {
+				if (token?.actor) uniqueActors.add(token.actor);
+			}
+			actors = [...uniqueActors];
+		}
+
+		if (actors.length === 0) {
+			ui.notifications.error(game.i18n.localize("SHADOWDARK.error.no_token_selected"));
+			return;
+		}
+
 		if (this.getFlag("shadowdark-ptbr-system", "damageApplied")) {
-			const reapply = await Dialog.confirm({
-				title: game.i18n.localize("SHADOWDARK.chat_card.dialog.reapply_damage.title"),
+			const reapply = await foundry.applications.api.DialogV2.confirm({
+				classes: ["shadowdark", "sd-dialog"],
+				window: {
+					title: game.i18n.localize("SHADOWDARK.chat_card.dialog.reapply_damage.title"),
+				},
 				content: `<p>${game.i18n.localize("SHADOWDARK.chat_card.dialog.reapply_damage.content")}</p>`,
-				defaultYes: false,
+				yes: { default: false },
+				no: { default: true },
+				rejectClose: false,
 			});
 			if (!reapply) return;
 		}
 
-		const damageRoll = this.getRoll("damage");
-		if (!damageRoll) return;
-
-		let actor;
-		if (btn.dataset.target === "target" && config.targetUuid) {
-			const target = await fromUuid(config.targetUuid);
-			actor = target?.actor;
-		}
-		else if (btn.dataset.target === "selected") {
-			actor = canvas.tokens.controlled[0]?.actor;
-		}
-		else {
-			ui.notifications.error(game.i18n.localize("SHADOWDARK.error.no_token_selected"));
-		}
-
-		if (!actor) return;
 		const damage = (config.cast?.damageType === "healing")
 			? -damageRoll.total
 			: damageRoll.total;
-		actor.applyDamage(damage);
+		for (const actor of actors) {
+			await actor.applyDamage(damage);
+		}
 
 		await this.setFlag("shadowdark-ptbr-system", "damageApplied", true);
 	}

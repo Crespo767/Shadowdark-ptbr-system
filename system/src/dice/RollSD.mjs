@@ -28,6 +28,8 @@ export default class RollSD extends foundry.dice.Roll {
 
 	get success() {
 		if (!this._evaluated || !this.options?.dc) return null;
+		if (this.criticalSuccess) return true;
+		if (this.criticalFailure) return false;
 		return this.total >= this.options?.dc;
 	}
 

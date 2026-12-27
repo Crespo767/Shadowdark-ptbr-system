@@ -137,7 +137,9 @@ export default class ChatSD {
 			content,
 			flags: {
 				"core.canPopout": true,
-				"shadowdark.rollConfig": config,
+				"shadowdark-ptbr-system": {
+					rollConfig: config,
+				},
 			},
 			flavor: config.heading ?? undefined,
 			speaker: ChatMessage.getSpeaker({

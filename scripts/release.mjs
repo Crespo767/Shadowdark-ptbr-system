@@ -157,16 +157,29 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Automação do Cronômetro da Morte (0 PV)`;
+  const releaseTitle = `${tag} — Correções no fluxo de ataque, rolagem e aplicação de dano`;
   const releaseBody = [
-    `## Novidades (\`${tag}\`)`,
+    `## Correções (\`${tag}\`)`,
     '',
-    '- **Automação do Cronômetro da Morte (`DeathTimerSD.mjs`):**',
-    '  - Totalmente automático via chat e *Combat Tracker* (sem banner extra na ficha do jogador).',
-    '  - Quando um **Player** cai a `0 PV`, rola `1d4 + mod CON` (mín. `1`) primeiro no chat (aguardando animação 3D do *Dice So Nice!*, se instalado) e em seguida publica o card com botões **Rolar d20 (20 = 1 PV)** e **Estabilizar (INT CD 15)**.',
-    '  - Decrementa automaticamente no início de cada turno do jogador morrendo no *Combat Tracker*; ao chegar em `0`, aplica status *Morto* e marca como derrotado.',
-    '  - **20 natural** recupera imediatamente para `1 PV`; sucesso em **Estabilizar (INT CD 15)** estabiliza em `0 PV`; qualquer cura (`PV > 0`) cancela o cronômetro e limpa os status.',
-    '  - NPCs continuam indo diretamente para derrotado ao chegar a `0 PV`.',
+    '- **Namespace da flag `rollConfig` corrigido (`ChatSD.mjs` / `ChatMessageSD.mjs`):**',
+    '  - Novas mensagens salvam em `flags.shadowdark-ptbr-system.rollConfig` (com fallback para mensagens legadas em `flags.shadowdark.rollConfig`), restaurando aplicação de dano/cura, rolagem manual de dano e re-rolagem no chat.',
+    '  - `UtilitySD.mjs`: `createHotbarMacro` atualizado para `flags.shadowdark-ptbr-system.itemMacro`.',
+    '- **Aplicação de dano no chat (`ChatMessageSD.mjs` / `pt-BR.json`):**',
+    '  - Suporte a múltiplos tokens selecionados (com deduplicação de atores vinculados).',
+    '  - Notificação de erro quando nenhum token está selecionado.',
+    '  - Diálogo de reaplicação migrado para `DialogV2.confirm` (`.shadowdark.sd-dialog`).',
+    '  - Correção de corrida assíncrona nos ícones/tooltips de `.apply-damage` com textos mais claros em PT-BR (`Aplicar {damageType} ao alvo` e `Aplicar {damageType} ao(s) token(s) selecionado(s)`).',
+    '- **Rolagens e críticos (`RollSD.mjs` / `dice.mjs`):**',
+    '  - `RollSD.success`: 20 natural sempre conta como sucesso (rolando dano crítico mesmo contra CA alta) e 1 natural sempre conta como falha.',
+    '  - `applyCriticalHit` corrigido para fórmulas com 2+ dígitos e `D` maiúsculo.',
+    '  - `rerollFromMessage` clona `rollConfig` antes de mutar.',
+    '- **Dano e derrota de NPC (`ActorSD.mjs`):**',
+    '  - `applyDamage` aguarda `await this.update(...)` e marca NPC como derrotado para qualquer dano positivo que zere os PV (inclusive resistência `0.5x`, nunca em cura).',
+    '- **Template do card de chat (`roll-card.hbs`):**',
+    '  - Corrigida tag `<div class="shadowdark chat-card">` e botão manual de dano localizado (`Rolar`).',
+    '- **Pergaminhos, poções e foco de NPC (`PlayerSD.mjs` / `NpcSheetSD.mjs` / `NpcSD.mjs`):**',
+    '  - `_learnSpell` e `usePotion` corrigidos de `actorId` para `actorUuid` (evitando erro ao aprender magia e perda indevida do pergaminho).',
+    '  - Teste de foco de NPC agora propaga `cast.focus = true` e não marca a magia como perdida ao falhar foco.',
   ].join('\n');
 
   let release;

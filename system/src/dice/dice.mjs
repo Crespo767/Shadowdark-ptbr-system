@@ -25,16 +25,10 @@ export function applyAdvantage(formula, adv) {
  * @returns {string} // new roll formula
  */
 export function applyCriticalHit(formula, multiplier=2) {
-	return formula.replace(/(\d*)d(\d+[a-z0-9]*)/ig, function(match) {
-		if (match.startsWith("d")) {
-			let count = Number(multiplier);
-			return `${count}${match}`; // match starting with a "d" means a single die
-		}
-		else {
-			let diceCountMatch = match.match(/(\d)(d[a-z0-9]+)/);
-			let count = Number(diceCountMatch[1]) * Number(multiplier);
-			return `${count}${diceCountMatch[2]}`;
-		}
+	return formula.replace(/(\d*)d(\d+[a-z0-9]*)/ig, function(match, countStr, rest) {
+		const baseCount = countStr ? Number(countStr) : 1;
+		const count = baseCount * Number(multiplier);
+		return `${count}d${rest}`;
 	});
 }
 
@@ -257,7 +251,7 @@ export async function rollDamageFromMessage(msg) {
  * @param {string} rollType "main" or "damage"
  */
 export async function rerollFromMessage(msg, rollType) {
-	const config = msg?.rollConfig;
+	const config = msg?.rollConfig ? foundry.utils.deepClone(msg.rollConfig) : null;
 	if (!config) {
 		console.error("Error: No roll config found on message");
 		return;

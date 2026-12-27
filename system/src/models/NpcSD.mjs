@@ -150,7 +150,7 @@ export default class NpcSD extends ActorBaseSD {
 
 		const roll = await shadowdark.dice.rollFromConfig(config);
 
-		if (!roll.success) spell.update({"system.lost": true});
+		if (!roll.success && !config.cast?.focus) spell.update({"system.lost": true});
 
 		return roll.success;
 	}

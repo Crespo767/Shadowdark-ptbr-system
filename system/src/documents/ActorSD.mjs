@@ -142,11 +142,13 @@ export default class ActorSD extends foundry.documents.Actor {
 		// Ensures that we don't go above Max or below Zero
 		const newHpValue = Math.clamp(currentHpValue - amountToApply, 0, maxHpValue);
 
-		this.update({
+		await this.update({
 			"system.attributes.hp.value": newHpValue,
 		});
 
-		if (newHpValue === 0 && multiplier === 1 && this.type !== "Player") this._setDefeated();
+		if (newHpValue === 0 && amountToApply > 0 && this.type !== "Player") {
+			await this._setDefeated();
+		}
 	}
 
 	async changeLightSettings(lightData) {

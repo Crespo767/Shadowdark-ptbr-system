@@ -180,6 +180,8 @@
   "SHADOWDARK.chat_card.context.apply_damage_secondary": "Aplicar Dano Secundário",
   "SHADOWDARK.chat_card.context.apply_damage": "Aplicar Dano",
   "SHADOWDARK.chat_card.context.apply_damageType_to_selectedType": "Aplicar {damageType} ao(s) {selectedType} selecionado(s)",
+  "SHADOWDARK.chat_card.context.apply_damageType_to_target": "Aplicar {damageType} ao alvo",
+  "SHADOWDARK.chat_card.context.apply_damageType_to_selected_tokens": "Aplicar {damageType} ao(s) token(s) selecionado(s)",
   "SHADOWDARK.chat_card.context.damage": "dano",
   "SHADOWDARK.chat_card.context.healing": "cura",
   "SHADOWDARK.chat_card.context.targets": "alvos",

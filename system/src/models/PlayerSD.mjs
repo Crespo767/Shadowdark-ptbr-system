@@ -581,7 +581,7 @@ export default class PlayerSD extends ActorBaseSD {
 			characterClass?.system?.spellcasting?.ability ?? "int";
 
 		const config = {
-			actorId: this.parent.id,
+			actorUuid: this.parent.uuid,
 			itemUuid: item.uuid,
 			heading: game.i18n.format(
 				"SHADOWDARK.dialog.roll_learn_spell",
@@ -605,6 +605,7 @@ export default class PlayerSD extends ActorBaseSD {
 		if (!await shadowdark.dice.rollDialog(config)) return;
 
 		const roll = await shadowdark.dice.rollFromConfig(config);
+		if (!roll) return;
 
 		if (roll.success) {
 			this.parent.createEmbeddedDocuments("Item", [linkedSpell.toObject()]);
@@ -1180,7 +1181,7 @@ export default class PlayerSD extends ActorBaseSD {
 		}
 
 		const config = {
-			actorId: this.parent.id,
+			actorUuid: this.parent.uuid,
 			itemUuid: item.uuid,
 			heading: game.i18n.format(
 				"SHADOWDARK.chat.potion_used",
