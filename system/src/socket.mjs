@@ -1,4 +1,5 @@
 import DeathTimerSD from "./system/DeathTimerSD.mjs";
+import FocusTrackerSD from "./system/FocusTrackerSD.mjs";
 import PassLuckDialogSD from "./apps/PassLuckDialogSD.mjs";
 
 export default function listenOnSocket() {
@@ -65,6 +66,13 @@ export default function listenOnSocket() {
 			const shouldHandle = activeGM ? activeGM.id === game.user.id : game.user.isGM;
 			if (!shouldHandle) return;
 			PassLuckDialogSD.handlePassLuckSocket(event.payload);
+		}
+
+		if (event.type === "resolveFocusPrompt") {
+			const activeGM = game.users?.activeGM;
+			const shouldHandle = activeGM ? activeGM.id === game.user.id : game.user.isGM;
+			if (!shouldHandle) return;
+			FocusTrackerSD.handleResolvePromptSocket(event.data ?? event.payload);
 		}
 	});
 }

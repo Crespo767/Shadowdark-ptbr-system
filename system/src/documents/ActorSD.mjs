@@ -1,4 +1,5 @@
 import DeathTimerSD from "../system/DeathTimerSD.mjs";
+import FocusTrackerSD from "../system/FocusTrackerSD.mjs";
 import MoraleCheckSD from "../system/MoraleCheckSD.mjs";
 
 export default class ActorSD extends foundry.documents.Actor {
@@ -66,6 +67,10 @@ export default class ActorSD extends foundry.documents.Actor {
 			}
 			else if (this.type === "NPC" && delta !== 0) {
 				MoraleCheckSD.onNpcHpChanged(this, { prev, curr });
+			}
+
+			if (delta < 0) {
+				FocusTrackerSD.onActorDamaged(this, { prev, curr, userId });
 			}
 		}
 	}

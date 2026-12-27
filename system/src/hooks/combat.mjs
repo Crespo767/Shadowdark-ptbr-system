@@ -1,4 +1,5 @@
 import DeathTimerSD from "../system/DeathTimerSD.mjs";
+import FocusTrackerSD from "../system/FocusTrackerSD.mjs";
 import MoraleCheckSD from "../system/MoraleCheckSD.mjs";
 
 export const CombatHooks = {
@@ -20,6 +21,9 @@ export const CombatHooks = {
 			const actor = combat.combatant?.actor;
 			if (actor?.type === "Player" && DeathTimerSD.getState(actor)?.status === "dying") {
 				await DeathTimerSD.tickTurn(actor);
+			}
+			if (actor && (actor.type === "Player" || actor.type === "NPC")) {
+				await FocusTrackerSD.promptTurnStart(actor);
 			}
 		});
 	},

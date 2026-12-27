@@ -1,6 +1,7 @@
 import { ActorBaseSD } from "./_ActorBaseSD.mjs";
 import * as actorFields from "./_fields/actorFields.mjs";
 import SpellMishapSD from "../system/SpellMishapSD.mjs";
+import FocusTrackerSD from "../system/FocusTrackerSD.mjs";
 
 const TextEditor = foundry.applications.ux.TextEditor.implementation;
 
@@ -150,6 +151,7 @@ export default class NpcSD extends ActorBaseSD {
 		if (!await Hooks.call("SD-NPC-Spell-Cast", config)) return false;
 
 		const roll = await shadowdark.dice.rollFromConfig(config);
+		if (roll) config._rolled = true;
 
 		if (!roll.success && (!config.cast?.focus || roll.criticalFailure)) {
 			await spell.update({"system.lost": true});
@@ -164,6 +166,14 @@ export default class NpcSD extends ActorBaseSD {
 				roll,
 			});
 		}
+
+		await FocusTrackerSD.onSpellCast({
+			actor: this.parent,
+			spell,
+			triggeringItem: spell,
+			config,
+			roll,
+		});
 
 		return roll.success;
 	}

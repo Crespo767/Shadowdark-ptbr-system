@@ -1185,5 +1185,22 @@
   "SHADOWDARK.chat.crawling_tracker.encounter_header": "Encontro Aleatório!",
   "SHADOWDARK.chat.crawling_tracker.distance": "Distância",
   "SHADOWDARK.chat.crawling_tracker.activity": "Atividade",
-  "SHADOWDARK.chat.crawling_tracker.reaction": "Reação"
+  "SHADOWDARK.chat.crawling_tracker.reaction": "Reação",
+  "SHADOWDARK.chat.focus.turn_header": "Concentração · Início do Turno",
+  "SHADOWDARK.chat.focus.turn_body": "É o início do turno de <strong>{actor}</strong>. Faça um teste de conjuração para manter <strong>{spell}</strong> (CD {dc}).",
+  "SHADOWDARK.chat.focus.damage_header": "Concentração · Sofreu Dano",
+  "SHADOWDARK.chat.focus.damage_body": "<strong>{actor}</strong> sofreu <strong>{damage} de dano</strong>! Faça um teste de conjuração imediatamente para manter <strong>{spell}</strong> (CD {dc}).",
+  "SHADOWDARK.chat.focus.npc_header": "Concentração · PNJ",
+  "SHADOWDARK.chat.focus.npc_body": "<strong>{actor}</strong> está mantendo <strong>{spell}</strong> (CD {dc}). Role para manter ou encerre a magia.",
+  "SHADOWDARK.chat.focus.ended_header": "Concentração Encerrada",
+  "SHADOWDARK.chat.focus.badge_failure": "Falha",
+  "SHADOWDARK.chat.focus.badge_zero_hp": "0 PV",
+  "SHADOWDARK.chat.focus.badge_manual": "Voluntário",
+  "SHADOWDARK.chat.focus.failed_body": "<strong>{actor}</strong> falhou ao manter a concentração em <strong>{spell}</strong>. A magia se encerrou, mas <strong>não</strong> foi perdida.",
+  "SHADOWDARK.chat.focus.zero_hp_body": "<strong>{actor}</strong> caiu a 0 PV e perdeu a concentração em <strong>{spell}</strong>. A magia <strong>não</strong> foi perdida.",
+  "SHADOWDARK.chat.focus.manual_body": "<strong>{actor}</strong> encerrou a concentração em <strong>{spell}</strong>.",
+  "SHADOWDARK.chat.focus.btn_maintain": "Manter Concentração (CD {dc})",
+  "SHADOWDARK.chat.focus.btn_end": "Encerrar",
+  "SHADOWDARK.chat.focus.no_permission": "Apenas o dono do personagem ou o Mestre pode controlar esta concentração.",
+  "SHADOWDARK.chat.focus.no_active_focus": "Nenhuma magia de concentração ativa."
 }

@@ -1,6 +1,7 @@
 import { ActorBaseSD } from "./_ActorBaseSD.mjs";
 import * as actorFields from "./_fields/actorFields.mjs";
 import SpellMishapSD from "../system/SpellMishapSD.mjs";
+import FocusTrackerSD from "../system/FocusTrackerSD.mjs";
 
 const fields = foundry.data.fields;
 
@@ -701,6 +702,9 @@ export default class PlayerSD extends ActorBaseSD {
 		if (!triggeringItem?.system?.isSpell && this.spellcasting.allowAllItems) {
 			canCast = true;
 		}
+		if (config.cast?.focus) {
+			canCast = true;
+		}
 		if (!canCast) {
 			return ui.notifications.error(
 				game.i18n.localize("SHADOWDARK.error.spells.not_a_spellcaster")
@@ -708,10 +712,13 @@ export default class PlayerSD extends ActorBaseSD {
 		}
 
 		// get casting ability
-		const castingAbility = await this._getSpellcastingAbility(
+		let castingAbility = await this._getSpellcastingAbility(
 			spellUuid,
 			triggeringItem !== null
 		);
+		if (castingAbility === "" && config.cast?.focus) {
+			castingAbility = "int";
+		}
 		if (castingAbility === "") {
 			return ui.notifications.error(
 				game.i18n.format("SHADOWDARK.error.spells.unable_to_cast_spell")
@@ -733,6 +740,7 @@ export default class PlayerSD extends ActorBaseSD {
 		if (!await Hooks.call("SD-Player-Spell", config)) return false;
 
 		const roll = await shadowdark.dice.rollFromConfig(config);
+		if (roll) config._rolled = true;
 
 		// After cast actions
 		if (triggeringItem?.system?.isSpell && !roll.success) {
@@ -744,7 +752,7 @@ export default class PlayerSD extends ActorBaseSD {
 			triggeringItem.delete();
 		}
 		else if (triggeringItem?.system.isWand) {
-			if (!roll.success) {
+			if (!roll.success && (!config.cast.focus || roll.criticalFailure)) {
 				triggeringItem.system.setSpellLost(spellUuid, true, roll.criticalFailure);
 			}
 		}
@@ -758,6 +766,14 @@ export default class PlayerSD extends ActorBaseSD {
 				roll,
 			});
 		}
+
+		await FocusTrackerSD.onSpellCast({
+			actor: this.parent,
+			spell,
+			triggeringItem,
+			config,
+			roll,
+		});
 
 		return roll.success;
 	}

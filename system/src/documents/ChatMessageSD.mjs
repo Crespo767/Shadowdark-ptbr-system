@@ -1,5 +1,6 @@
 import SolodarkSD from "../apps/SoloDarkSD.mjs";
 import DeathTimerSD from "../system/DeathTimerSD.mjs";
+import FocusTrackerSD from "../system/FocusTrackerSD.mjs";
 import SpellMishapSD from "../system/SpellMishapSD.mjs";
 import MoraleCheckSD from "../system/MoraleCheckSD.mjs";
 export default class ChatMessageSD extends ChatMessage {
@@ -124,6 +125,37 @@ export default class ChatMessageSD extends ChatMessage {
 				await MoraleCheckSD.ignoreMorale(actor, { mode, promptMessage: this });
 			});
 		});
+
+		// focus maintenance buttons
+		const setFocusButtonsDisabled = disabled => {
+			html.querySelectorAll('[data-action="focus-maintain"], [data-action="focus-end"]').forEach(b => {
+				b.disabled = disabled;
+			});
+		};
+		html.querySelectorAll('[data-action="focus-maintain"]').forEach(btn => {
+			btn.addEventListener("click", async event => {
+				event.preventDefault();
+				const actorUuid = btn.dataset.actorUuid;
+				if (!actorUuid) return;
+				const actor = await fromUuid(actorUuid);
+				if (!actor) return;
+				setFocusButtonsDisabled(true);
+				const res = await FocusTrackerSD.maintainFocus(actor, { promptMessage: this });
+				if (!res?.rolled) setFocusButtonsDisabled(false);
+			});
+		});
+		html.querySelectorAll('[data-action="focus-end"]').forEach(btn => {
+			btn.addEventListener("click", async event => {
+				event.preventDefault();
+				const actorUuid = btn.dataset.actorUuid;
+				if (!actorUuid) return;
+				const actor = await fromUuid(actorUuid);
+				if (!actor) return;
+				setFocusButtonsDisabled(true);
+				const res = await FocusTrackerSD.endFocus(actor, { reason: "manual", promptMessage: this });
+				if (!res) setFocusButtonsDisabled(false);
+			});
+		});
 	}
 
 	/** @override */
@@ -148,6 +180,11 @@ export default class ChatMessageSD extends ChatMessage {
 		const canReroll = game.user.isGM || game.user.id === this.author?.id;
 		if (!canReroll) {
 			html.querySelectorAll('[data-action="reroll"]').forEach(btn => btn.remove());
+		}
+		if (this.getFlag("shadowdark-ptbr-system", "focusPromptResolved")) {
+			html.querySelectorAll('[data-action="focus-maintain"], [data-action="focus-end"]').forEach(btn => {
+				btn.disabled = true;
+			});
 		}
 		if (game.user.isGM) {
 			const damageTypeKey = this.rollConfig?.cast?.damageType === "healing"
@@ -194,6 +231,19 @@ export default class ChatMessageSD extends ChatMessage {
 				}
 				else {
 					rollBtn?.remove();
+				}
+			}));
+
+			const focusBtnGroups = Array.from(html.querySelectorAll(".sd-focus-btns"));
+			await Promise.all(focusBtnGroups.map(async group => {
+				const btn = group.querySelector('[data-action="focus-maintain"], [data-action="focus-end"]');
+				const actorUuid = btn?.dataset?.actorUuid;
+				const actor = actorUuid ? await fromUuid(actorUuid) : null;
+				const isOwner = Boolean(
+					actor && (actor.isOwner || (game.user.character?.id && game.user.character.id === actor.id))
+				);
+				if (!isOwner) {
+					group.remove();
 				}
 			}));
 		}

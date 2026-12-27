@@ -1,4 +1,6 @@
 
+import FocusTrackerSD from "../system/FocusTrackerSD.mjs";
+
 /**
  * Functions for handling Shadowdark dice roles
 */
@@ -282,17 +284,26 @@ export async function rerollFromMessage(msg, rollType) {
 				const triggeringItem = await fromUuid(config?.itemUuid);
 				if (triggeringItem?.system?.isWand) {
 					triggeringItem?.system?.setSpellLost(
-						spell?.uuid, !result?.success, result?.criticalFailure
+						spell?.uuid,
+						!result?.success && (!config.cast?.focus || Boolean(result?.criticalFailure)),
+						result?.criticalFailure
 					);
 				}
 			}
 			// Revert spell
 			else if (spell) {
-				const spellUpdate = {"system.lost": !result?.success};
+				const spellUpdate = {
+					"system.lost": !result?.success && (!config.cast?.focus || Boolean(result?.criticalFailure)),
+				};
 				if (result?.success) {
 					spellUpdate["flags.shadowdark-ptbr-system.-=penance"] = null;
 				}
 				await spell.update(spellUpdate);
+			}
+
+			if (result?.success && spell && FocusTrackerSD.isFocusSpell(spell)) {
+				const triggeringItem = config?.itemUuid ? await fromUuid(config.itemUuid) : spell;
+				await FocusTrackerSD.registerFocus(actor, spell, { triggeringItem, config });
 			}
 		}
 

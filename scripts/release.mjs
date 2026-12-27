@@ -157,15 +157,15 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Rastreador de Masmorra e Encontros Aleatórios`;
+  const releaseTitle = `${tag} — Lembrete e Manutenção de Concentração em Combate`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Rastreador de Masmorra e Encontros Aleatórios (`CrawlingTrackerSD.mjs`):**',
-    '  - Novo painel AppV2 exclusivo do Mestre, acessível pelo botão nos Controles de Cena (*Tokens*, compatível com Foundry v13 e v12) ou via `game.shadowdark.crawlingTracker.toggleInterface()`.',
-    '  - Suporta os níveis oficiais de perigo **Inseguro** (a cada 3 rodadas), **Arriscado** (a cada 2 rodadas) e **Mortal** (toda rodada), com persistência de estado por mundo.',
-    '  - Seletor de **Mod. CAR** (`-4` a `+4`), **Tabela (opcional)** (compêndio + tabelas do mundo, incluindo *Encontros em Ruínas* e *Algo Acontece!*), opção de auto-checagem em `+1 Rodada` e toggle **Só Mestre / Público**.',
-    '  - Usa as tabelas oficiais de **Distância (`1d6`)**, **Atividade (`2d6`)** e **Reação (`2d6 + CAR`)**, com *Dice So Nice!* antes de postar **um único card** estruturado no chat (sem mensagem cinza duplicada).',
+    '- **Lembrete e Manutenção de Concentração em Combate (`FocusTrackerSD.mjs`):**',
+    '  - Registra automaticamente a magia de duração **Concentração** (`focus`) ao conjurar com sucesso (substituindo qualquer concentração anterior, conforme regra oficial), com paridade **Jogador + PNJ** e 100% via chat.',
+    '  - Envia lembrete com botões **`Manter Concentração (CD X)`** e **`Encerrar`** no **início do turno** (`updateCombat`) e **ao sofrer dano** (`ActorSD._onUpdate`); cards de PNJ são sussurrados apenas para o Mestre.',
+    '  - Ao cair a **`0 PV`** ou falhar em um teste de concentração (exceto **`1 Natural`**), encerra a concentração automaticamente **sem** marcar a magia como perdida (em `1 Natural`, aciona Falha Mágica / Penitência).',
+    '  - Botões visíveis apenas para o dono da ficha e o Mestre, com resolução sincronizada via socket (`resolveFocusPrompt`).',
   ].join('\n');
 
   let release;
