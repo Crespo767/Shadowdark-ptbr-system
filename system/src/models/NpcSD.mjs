@@ -1,5 +1,6 @@
 import { ActorBaseSD } from "./_ActorBaseSD.mjs";
 import * as actorFields from "./_fields/actorFields.mjs";
+import SpellMishapSD from "../system/SpellMishapSD.mjs";
 
 const TextEditor = foundry.applications.ux.TextEditor.implementation;
 
@@ -150,7 +151,19 @@ export default class NpcSD extends ActorBaseSD {
 
 		const roll = await shadowdark.dice.rollFromConfig(config);
 
-		if (!roll.success && !config.cast?.focus) spell.update({"system.lost": true});
+		if (!roll.success && (!config.cast?.focus || roll.criticalFailure)) {
+			await spell.update({"system.lost": true});
+		}
+
+		if (roll?.criticalFailure) {
+			await SpellMishapSD.handleCriticalFailure({
+				actor: this.parent,
+				spell,
+				triggeringItem: spell,
+				config,
+				roll,
+			});
+		}
 
 		return roll.success;
 	}

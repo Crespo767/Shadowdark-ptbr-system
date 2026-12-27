@@ -1,5 +1,6 @@
 import SolodarkSD from "../apps/SoloDarkSD.mjs";
 import DeathTimerSD from "../system/DeathTimerSD.mjs";
+import SpellMishapSD from "../system/SpellMishapSD.mjs";
 export default class ChatMessageSD extends ChatMessage {
 
 	_addEventHandlers(html) {
@@ -75,6 +76,24 @@ export default class ChatMessageSD extends ChatMessage {
 				}
 			});
 		});
+
+		// clear divine spell penance (GM only)
+		html.querySelectorAll('[data-action="clear-spell-penance"]').forEach(btn => {
+			btn.addEventListener("click", async event => {
+				event.preventDefault();
+				const spellUuid = btn.dataset.spellUuid;
+				if (!spellUuid) return;
+				const spell = await fromUuid(spellUuid);
+				if (!spell) return;
+				btn.disabled = true;
+				try {
+					await SpellMishapSD.clearPenance(spell);
+				}
+				finally {
+					btn.disabled = false;
+				}
+			});
+		});
 	}
 
 	/** @override */
@@ -123,6 +142,7 @@ export default class ChatMessageSD extends ChatMessage {
 		}
 		else {
     		html.querySelectorAll(".apply-damage").forEach(a => a.remove());
+			html.querySelectorAll('[data-action="clear-spell-penance"]').forEach(btn => btn.remove());
 
 			const deathBtnGroups = Array.from(html.querySelectorAll(".sd-death-card-btns"));
 			await Promise.all(deathBtnGroups.map(async group => {

@@ -25,14 +25,28 @@
 				<strong>{{hpSummary}}</strong>
 			</span>
 		</div>
-		<div class="sd-rest-row">
-			<span class="sd-rest-row-lbl">{{localize "SHADOWDARK.dialog.rest.spells_label"}}</span>
-			<span class="sd-rest-row-val">
-				<strong>{{spellsSummary}}</strong>
-				{{#if hasLostSpells}}
-					<span class="sd-rest-row-sub">{{spellsList}}</span>
-				{{/if}}
-			</span>
+		<div class="sd-rest-row {{#if hasAnySpellItems}}is-stacked{{/if}}">
+			<span class="sd-rest-row-lbl">{{localize "SHADOWDARK.dialog.rest.spells_section_label"}}</span>
+			{{#if hasAnySpellItems}}
+				<div class="sd-rest-spell-list">
+					{{#each lostSpells}}
+						<div class="sd-rest-spell-item">
+							<span class="sd-rest-spell-name">✓ {{this.name}}</span>
+							<span class="sd-rest-badge-ok">{{localize "SHADOWDARK.dialog.rest.spell_will_restore"}}</span>
+						</div>
+					{{/each}}
+					{{#each penanceSpells}}
+						<div class="sd-rest-spell-item is-blocked">
+							<span class="sd-rest-spell-name">✕ {{this.name}}</span>
+							<span class="sd-rest-badge-penance">{{localize "SHADOWDARK.dialog.rest.spell_blocked_penance"}}</span>
+						</div>
+					{{/each}}
+				</div>
+			{{else}}
+				<span class="sd-rest-row-val">
+					<strong>{{localize "SHADOWDARK.dialog.rest.none_pending"}}</strong>
+				</span>
+			{{/if}}
 		</div>
 		<div class="sd-rest-row">
 			<span class="sd-rest-row-lbl">{{localize "SHADOWDARK.dialog.rest.abilities_label"}}</span>

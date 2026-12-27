@@ -1,3 +1,5 @@
+import SpellMishapSD from "../system/SpellMishapSD.mjs";
+
 export default class RestDialogSD extends foundry.applications.api.HandlebarsApplicationMixin(
 	foundry.applications.api.ApplicationV2
 ) {
@@ -83,7 +85,15 @@ export default class RestDialogSD extends foundry.applications.api.HandlebarsApp
 
 		const allItems = Array.from(actor?.items ?? []);
 		const lostSpells = allItems
-			.filter(i => i.type === "Spell" && Boolean(i.system?.lost))
+			.filter(i => i.type === "Spell" && Boolean(i.system?.lost) && !SpellMishapSD.hasPenance(i))
+			.map(i => ({
+				id: i.id,
+				name: i.name,
+				img: i.img,
+			}));
+
+		const penanceSpells = allItems
+			.filter(i => i.type === "Spell" && SpellMishapSD.hasPenance(i))
 			.map(i => ({
 				id: i.id,
 				name: i.name,
@@ -120,6 +130,7 @@ export default class RestDialogSD extends foundry.applications.api.HandlebarsApp
 			hpAfter,
 			hpGained,
 			lostSpells,
+			penanceSpells,
 			abilitiesToRestore,
 			totalRations: rations.totalRations,
 			hasRation,
@@ -217,6 +228,12 @@ export default class RestDialogSD extends foundry.applications.api.HandlebarsApp
 			);
 		}
 
+		if (plan.penanceSpells.length > 0) {
+			rows.push(
+				`<li><strong>${esc(game.i18n.localize("SHADOWDARK.dialog.rest.spells_blocked_label"))}:</strong> ${esc(plan.penanceSpells.map(s => s.name).join(", "))}</li>`
+			);
+		}
+
 		if (plan.abilitiesToRestore.length > 0) {
 			rows.push(
 				`<li><strong>${esc(game.i18n.localize("SHADOWDARK.dialog.rest.abilities_label"))}:</strong> ${esc(plan.abilitiesToRestore.map(a => a.name).join(", "))}</li>`
@@ -296,6 +313,10 @@ export default class RestDialogSD extends foundry.applications.api.HandlebarsApp
 			: `${plan.hpCurrent}/${plan.hpMax} (${game.i18n.localize("SHADOWDARK.dialog.rest.hp_no_heal")})`;
 
 		context.hasLostSpells = plan.lostSpells.length > 0;
+		context.hasPenanceSpells = plan.penanceSpells.length > 0;
+		context.hasAnySpellItems = context.hasLostSpells || context.hasPenanceSpells;
+		context.lostSpells = plan.lostSpells;
+		context.penanceSpells = plan.penanceSpells;
 		context.spellsSummary = context.hasLostSpells
 			? game.i18n.format("SHADOWDARK.dialog.rest.spells_restored", { count: plan.lostSpells.length })
 			: game.i18n.localize("SHADOWDARK.dialog.rest.none_pending");

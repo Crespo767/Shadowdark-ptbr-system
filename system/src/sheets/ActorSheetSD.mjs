@@ -1,4 +1,5 @@
 import * as select from "../apps/CompendiumItemSelectors/_module.mjs";
+import SpellMishapSD from "../system/SpellMishapSD.mjs";
 
 export default class ActorSheetSD extends foundry.appv1.sheets.ActorSheet {
 	editingHp = false;
@@ -80,6 +81,13 @@ export default class ActorSheetSD extends foundry.appv1.sheets.ActorSheet {
 		html.find("[data-action='toggle-lost']").click(
 			event => this._onToggleLost(event)
 		);
+
+		html.find("[data-action='clear-penance']").click(async event => {
+			event.preventDefault();
+			const itemId = event.currentTarget.dataset.itemId;
+			const item = this.actor.getEmbeddedDocument("Item", itemId);
+			if (item) await SpellMishapSD.clearPenance(item);
+		});
 
 		html.find("[data-action='item-create']").click(
 			event => this._onItemCreate(event)
@@ -364,6 +372,22 @@ export default class ActorSheetSD extends foundry.appv1.sheets.ActorSheet {
 			item.system.toggleSpellLost(wandSpellUuid);
 		}
 		else {
+			if (item && SpellMishapSD.hasPenance(item) && item.system.lost) {
+				if (!game.user.isGM) {
+					ui.notifications?.warn?.(
+						game.i18n.localize("SHADOWDARK.chat.spell_mishap.blocked_by_penance_toggle")
+					);
+					return;
+				}
+				this.actor.updateEmbeddedDocuments("Item", [
+					{
+						"_id": itemId,
+						"system.lost": false,
+						"flags.shadowdark-ptbr-system.-=penance": null,
+					},
+				]);
+				return;
+			}
 			this.actor.updateEmbeddedDocuments("Item", [
 				{
 					"_id": itemId,

@@ -21,6 +21,14 @@
 							<a class="item-name {{#if spell.system.lost}}strike-through{{/if}}" data-action="show-details">
 								{{this.name}}
 							</a>
+							{{#if (hasPenance spell)}}
+								<a
+									class="sd-spell-penance-badge"
+									data-action="clear-penance"
+									data-item-id="{{spell._id}}"
+									data-tooltip="{{localize 'SHADOWDARK.sheet.spells.penance_tooltip'}}"
+								>{{localize "SHADOWDARK.sheet.spells.penance_badge"}}</a>
+							{{/if}}
 							<div class="duration">
 								{{getSpellDuration spell.system.duration.type spell.system.duration.value}}
 							</div>

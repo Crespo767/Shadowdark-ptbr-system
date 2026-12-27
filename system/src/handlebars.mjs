@@ -1,4 +1,5 @@
 import EffectPanelSD from "./apps/EffectPanelSD.mjs";
+import SpellMishapSD from "./system/SpellMishapSD.mjs";
 
 export default function registerHandlebarsHelpers() {
 
@@ -48,6 +49,8 @@ export default function registerHandlebarsHelpers() {
 			? `${value} ${CONFIG.SHADOWDARK.SPELL_DURATIONS[type]}`
 			: CONFIG.SHADOWDARK.SPELL_DURATIONS[type];
 	});
+
+	Handlebars.registerHelper("hasPenance", spell => SpellMishapSD.hasPenance(spell));
 
 	Handlebars.registerHelper("ifCond", function(v1, operator, v2, options) {
 		switch (operator) {

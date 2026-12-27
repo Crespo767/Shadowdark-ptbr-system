@@ -4198,3 +4198,154 @@ body.theme-light .import-errors {
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+/* ===========================
+   Spell Mishap & Penance (Item 3)
+   =========================== */
+.sd-mishap-card,
+.sd-penance-card {
+  border: 1.5px solid #000000;
+  background: rgba(255, 255, 255, 0.65);
+  color: #111111;
+  font-family: var(--font-header);
+}
+.sd-mishap-card-hdr,
+.sd-penance-card-hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 8px;
+  background: #4b1111;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.sd-penance-card-hdr {
+  background: #3b2307;
+}
+.sd-penance-card.is-cleared .sd-penance-card-hdr {
+  background: #1f4d2e;
+}
+.sd-mishap-badge,
+.sd-penance-badge {
+  padding: 1px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: none;
+  white-space: nowrap;
+}
+.sd-mishap-card-body,
+.sd-penance-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 7px 9px;
+  font-size: 12px;
+  line-height: 1.38;
+  color: #111111;
+}
+.sd-mishap-card-body p,
+.sd-penance-card-body p {
+  margin: 0;
+}
+.sd-mishap-sub,
+.sd-penance-sub {
+  font-size: 11px;
+  font-weight: 600;
+  color: #554e42;
+}
+.sd-mishap-item {
+  border-left: 3px solid #4b1111;
+  padding-left: 7px;
+}
+.sd-mishap-item.is-intro {
+  border-left-color: #7a1c1c;
+}
+.sd-penance-btn {
+  width: 100%;
+  height: auto;
+  min-height: 28px;
+  margin: 0;
+  padding: 5px 8px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  background: #000000;
+  color: #ffffff;
+  font-family: var(--font-header) !important;
+  font-size: 11.5px !important;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sd-penance-btn:hover:not(:disabled) {
+  background: #4b1111;
+  border-color: #4b1111;
+  color: #ffffff;
+  box-shadow: none;
+}
+.sd-penance-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.sd-spell-penance-badge {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 2px;
+  background: #7a1c1c;
+  color: #ffffff !important;
+  font-family: var(--font-header);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.sd-spell-penance-badge:hover {
+  background: #4b1111;
+  text-shadow: none;
+}
+.sd-rest-dialog .sd-rest-row.is-stacked {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+}
+.sd-rest-dialog .sd-rest-spell-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+.sd-rest-dialog .sd-rest-spell-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.sd-rest-dialog .sd-rest-spell-item.is-blocked .sd-rest-spell-name {
+  color: #7a1c1c;
+}
+.sd-rest-dialog .sd-rest-badge-ok,
+.sd-rest-dialog .sd-rest-badge-penance {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+}
+.sd-rest-dialog .sd-rest-badge-ok {
+  background: #1f4d2e;
+}
+.sd-rest-dialog .sd-rest-badge-penance {
+  background: #7a1c1c;
+}

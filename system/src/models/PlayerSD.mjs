@@ -1,5 +1,6 @@
 import { ActorBaseSD } from "./_ActorBaseSD.mjs";
 import * as actorFields from "./_fields/actorFields.mjs";
+import SpellMishapSD from "../system/SpellMishapSD.mjs";
 
 const fields = foundry.data.fields;
 
@@ -735,8 +736,8 @@ export default class PlayerSD extends ActorBaseSD {
 
 		// After cast actions
 		if (triggeringItem?.system?.isSpell && !roll.success) {
-			if (!config.cast.focus) {
-				triggeringItem.update({"system.lost": true});
+			if (!config.cast.focus || roll.criticalFailure) {
+				await triggeringItem.update({"system.lost": true});
 			}
 		}
 		else if (triggeringItem?.system.isScroll) {
@@ -746,6 +747,16 @@ export default class PlayerSD extends ActorBaseSD {
 			if (!roll.success) {
 				triggeringItem.system.setSpellLost(spellUuid, true, roll.criticalFailure);
 			}
+		}
+
+		if (roll?.criticalFailure) {
+			await SpellMishapSD.handleCriticalFailure({
+				actor: this.parent,
+				spell,
+				triggeringItem,
+				config,
+				roll,
+			});
 		}
 
 		return roll.success;

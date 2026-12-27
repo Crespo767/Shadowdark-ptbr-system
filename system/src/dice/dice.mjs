@@ -288,7 +288,11 @@ export async function rerollFromMessage(msg, rollType) {
 			}
 			// Revert spell
 			else if (spell) {
-				await spell.update({"system.lost": !result?.success});
+				const spellUpdate = {"system.lost": !result?.success};
+				if (result?.success) {
+					spellUpdate["flags.shadowdark-ptbr-system.-=penance"] = null;
+				}
+				await spell.update(spellUpdate);
 			}
 		}
 
@@ -377,7 +381,8 @@ export async function rollFromConfig(config) {
 
 	// render roll
 	const chatData = await shadowdark.chat.renderRollMessage(config, rolls);
-	await ChatMessage.create(chatData);
+	const msg = await ChatMessage.create(chatData);
+	if (msg?.id) mainRoll._chatMessageId = msg.id;
 
 	return mainRoll;
 }

@@ -157,20 +157,21 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Cronômetro da Morte em card único e visibilidade por papel`;
+  const releaseTitle = `${tag} — Automação de Falha Crítica em Magia (Falha Mágica e Penitência)`;
   const releaseBody = [
-    `## Melhorias e Correções (\`${tag}\`)`,
+    `## Novidades (\`${tag}\`)`,
     '',
-    '- **Card único no Cronômetro da Morte (`DeathTimerSD.mjs`):**',
-    '  - Removida a mensagem bruta duplicada (`1d20 + 0`, `1d20`, `1d4 + CON`) antes dos cards de resultado.',
-    '  - Mantida a animação 3D do *Dice So Nice!* via `game.dice3d.showForRoll(roll, game.user, true)` antes da postagem do único card (com fallback `diceSound(true)` sem *Dice So Nice!*).',
-    '- **Visibilidade dos botões por papel (`ChatMessageSD.mjs` / `shadowdark.css`):**',
-    '  - **Jogador que caiu (`0 PV`):** vê apenas `Rolar d20 (20 = 1 PV)` (largura total).',
-    '  - **Outros jogadores (aliados):** veem apenas `Estabilizar (INT CD 15)` (largura total).',
-    '  - **Mestre (GM):** vê os 2 botões lado a lado.',
-    '- **Bloqueio de auto-estabilização e textos (`DeathTimerSD.mjs` / `pt-BR.json`):**',
-    '  - Personagens a `0 PV` estão inconscientes e não podem mais se estabilizar (com avisos claros para jogador e GM).',
-    '  - Adicionadas chaves `stabilize_fail_body_self` e `stabilized_body_self` evitando repetição de nome.',
+    '- **Automação de Falha Mágica Arcana (`SpellMishapSD.mjs`):**',
+    '  - Ao tirar **1 Natural** em conjuração arcana (`INT`/`CAR` ou NPCs correspondentes), seleciona automaticamente a tabela oficial (`1-2`, `3-4` ou `5`).',
+    '  - Roda *Dice So Nice!* via `showForRoll` antes da postagem do único card `.sd-mishap-card` (sem mensagem bruta duplicada).',
+    '  - Trata automaticamente o resultado **`1` (`Devastação!`)**, re-rolando `1`s adicionais e combinando os 2 efeitos em um único card (`1 → X + Y`).',
+    '- **Automação de Penitência Divina (`SpellMishapSD.mjs` / `ChatMessageSD.mjs` / Fichas):**',
+    '  - Ao tirar **1 Natural** em conjuração divina (`SAB` / Sacerdote / Vidente), marca a magia como perdida + flag `penance` e posta card `.sd-penance-card` com **`1 Natural`** e sacrifício sugerido (`5 PO`–`150 PO`).',
+    '  - Botão **Cumprir Penitência** visível exclusivamente para o Mestre (GM), mantendo a magia perdida até o próximo descanso de 8h e postando card verde de confirmação.',
+    '  - Badge `Penitência` exibido com paridade nas fichas de **Jogador e NPC** (e limpeza automática se uma re-rolagem de Sorte obtiver sucesso).',
+    '- **Integração com Descanso 8h (`RestDialogSD.mjs` / `rest.hbs`):**',
+    '  - Seção **Magias** unificada listando cada magia como `Será restaurada` (verde) ou `Bloqueada (Penitência)` (vermelho escuro).',
+    '  - Magias em penitência não são restauradas no descanso até a penitência ser cumprida e aparecem no card de resumo do chat.',
   ].join('\n');
 
   let release;
