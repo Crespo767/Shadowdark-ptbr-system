@@ -268,6 +268,7 @@ export default class CrawlingTrackerSD extends foundry.applications.api.Handleba
 		const raw = parts.join(" · ");
 		const html = await this._enrichHtml(raw);
 		return {
+			uuid: tableUuid,
 			name: table.name ?? "",
 			roll: draw?.roll ?? null,
 			html,
@@ -440,10 +441,18 @@ export default class CrawlingTrackerSD extends foundry.applications.api.Handleba
 			const actLabel = game.i18n.localize("SHADOWDARK.chat.crawling_tracker.activity");
 			const reactLabel = game.i18n.localize("SHADOWDARK.chat.crawling_tracker.reaction");
 
+			const optRollHtml = optional?.roll?.total != null
+				? `<span class="sd-gen-roll-num">${escapeHtml(optional.roll.formula ? `${optional.roll.total} (${optional.roll.formula})` : String(optional.roll.total))}</span>`
+				: "";
 			const optionalBlock = optional
 				? `
 		<div class="sd-crawl-extra">
-			<div class="sd-crawl-extra-label">${escapeHtml(optional.name)}</div>
+			<div class="sd-crawl-extra-label">
+				<button type="button" class="sd-gen-table-link" data-action="open-roll-table" data-table-uuid="${escapeHtml(optional.uuid ?? "")}">
+					<i class="fa-solid fa-table-list"></i> ${escapeHtml(optional.name)}
+				</button>
+				${optRollHtml}
+			</div>
 			<div class="sd-crawl-extra-text">${optional.html}</div>
 		</div>`
 				: "";

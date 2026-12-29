@@ -47,7 +47,6 @@ export default class AwardXpDialogSD extends foundry.applications.api.Handlebars
 	constructor(options = {}) {
 		super(options);
 		this.amount = 3;
-		this.reason = "";
 		const pcs = AwardXpDialogSD.getPlayerActors();
 		const hasOwned = pcs.some(p => p.hasPlayerOwner);
 		this.selectedUuids = new Set(
@@ -92,7 +91,7 @@ export default class AwardXpDialogSD extends foundry.applications.api.Handlebars
 		return dialog;
 	}
 
-	static async awardXp({ actorUuids = [], amount = 1, reason = "" } = {}) {
+	static async awardXp({ actorUuids = [], amount = 1 } = {}) {
 		if (!globalThis.game?.user?.isGM) {
 			globalThis.ui?.notifications?.error?.(
 				game.i18n.localize("SHADOWDARK.error.general.gm_required")
@@ -141,19 +140,12 @@ export default class AwardXpDialogSD extends foundry.applications.api.Handlebars
 			});
 		}
 
-		const cleanReason = String(reason ?? "").trim();
 		const header = game.i18n.localize("SHADOWDARK.chat.award_xp.header");
 		const badge = `+${xpAmount} XP`;
-		const levelTag = escapeHtml(game.i18n.localize("SHADOWDARK.chat.award_xp.ready_short"));
 
 		const rowsHtml = results.map(r => {
-			const lvlBadge = r.readyToLevelUp ? ` <span class="sd-xp-level-tag">${levelTag}</span>` : "";
-			return `<div class="sd-xp-row"><span>${escapeHtml(r.name)}</span><span class="sd-xp-row-val">${r.after}/${r.nextLevelXp} XP${lvlBadge}</span></div>`;
+			return `<div class="sd-xp-row"><span>${escapeHtml(r.name)}</span><span class="sd-xp-row-val">${r.after} XP</span></div>`;
 		}).join("");
-
-		const reasonHtml = cleanReason
-			? `<div class="sd-xp-reason">${escapeHtml(cleanReason)}</div>`
-			: "";
 
 		const content = `
 <div class="shadowdark chat-card sd-xp-card">
@@ -162,13 +154,12 @@ export default class AwardXpDialogSD extends foundry.applications.api.Handlebars
 		<span class="sd-xp-badge">${escapeHtml(badge)}</span>
 	</div>
 	<div class="sd-xp-card-body">
-		${reasonHtml}
-		<div class="sd-xp-rows ${cleanReason ? "has-reason" : ""}">${rowsHtml}</div>
+		<div class="sd-xp-rows">${rowsHtml}</div>
 	</div>
 </div>`;
 
 		const message = await ChatMessage.create({ content });
-		return { amount: xpAmount, reason: cleanReason, results, message };
+		return { amount: xpAmount, results, message };
 	}
 
 	/** @override */
@@ -188,7 +179,6 @@ export default class AwardXpDialogSD extends foundry.applications.api.Handlebars
 		return {
 			presets,
 			amount: this.amount,
-			reason: this.reason,
 			actors,
 			hasActors: actors.length > 0,
 			canSubmit: actors.some(a => a.checked) && this.amount >= 1,
@@ -235,9 +225,6 @@ export default class AwardXpDialogSD extends foundry.applications.api.Handlebars
 			if (el?.name === "amount") {
 				this.amount = Math.max(1, Math.floor(Number(el.value) || 0));
 			}
-			else if (el?.name === "reason") {
-				this.reason = el.value ?? "";
-			}
 		});
 
 		this.element.addEventListener("change", event => {
@@ -256,7 +243,6 @@ export default class AwardXpDialogSD extends foundry.applications.api.Handlebars
 				const result = await AwardXpDialogSD.awardXp({
 					actorUuids: [...this.selectedUuids],
 					amount: this.amount,
-					reason: this.reason,
 				});
 				if (result) await this.close();
 			}

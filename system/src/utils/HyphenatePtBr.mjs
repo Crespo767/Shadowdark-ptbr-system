@@ -22,6 +22,7 @@ export const EDITORIAL_PROSE_SELECTOR = [
 	".sd-morale-card-body > p",
 	".sd-mishap-item",
 	".sd-penance-card-body > p",
+	".sd-system-card-body:not(.is-center) > p",
 ].join(", ");
 
 function isVowel(ch) {

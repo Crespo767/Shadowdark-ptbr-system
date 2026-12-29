@@ -91,12 +91,32 @@ export default class PassLuckDialogSD extends foundry.applications.api.Handlebar
 		}
 
 		const senderName = fromName || fromActor?.name || "";
+		const esc = val => (globalThis.foundry?.utils?.escapeHTML
+			? globalThis.foundry.utils.escapeHTML(String(val ?? ""))
+			: String(val ?? "")
+				.replace(/&/g, "&amp;")
+				.replace(/</g, "&lt;")
+				.replace(/>/g, "&gt;")
+				.replace(/"/g, "&quot;"));
+		const header = game.i18n.localize("SHADOWDARK.chat.luck_token.header");
+		const badge = game.i18n.localize("SHADOWDARK.chat.luck_token.badge_transferred");
+		const content = `
+<div class="shadowdark chat-card sd-luck-card">
+	<div class="sd-luck-card-header">
+		<span>${esc(header)}</span>
+		<span class="sd-luck-badge">${esc(badge)}</span>
+	</div>
+	<div class="sd-luck-card-body">
+		<div class="sd-luck-transfer">
+			<span>${esc(senderName)}</span>
+			<span class="sd-luck-arrow">→</span>
+			<span>${esc(toActor.name)}</span>
+		</div>
+	</div>
+</div>`;
 		await ChatMessage.create({
 			speaker: ChatMessage.getSpeaker({ actor: fromActor ?? toActor }),
-			content: game.i18n.format("SHADOWDARK.chat.luck_token.passed", {
-				from: senderName,
-				to: toActor.name,
-			}),
+			content,
 			user: game.user?.id,
 		});
 		return true;

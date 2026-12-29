@@ -252,11 +252,11 @@ export default class GmGeneratorsSD extends foundry.applications.api.HandlebarsA
 	static async _drawTable(tableKey) {
 		const uuid = TABLES[tableKey];
 		if (!uuid || typeof globalThis.fromUuid !== "function") {
-			return { raw: "", roll: null };
+			return { raw: "", roll: null, tableName: "", tableUuid: uuid || "" };
 		}
 		const table = await globalThis.fromUuid(uuid);
 		if (!table || typeof table.draw !== "function") {
-			return { raw: "", roll: null };
+			return { raw: "", roll: null, tableName: "", tableUuid: uuid || "" };
 		}
 		const draw = await table.draw({ displayChat: false });
 		const results = Array.isArray(draw?.results) ? draw.results : [];
@@ -270,6 +270,8 @@ export default class GmGeneratorsSD extends foundry.applications.api.HandlebarsA
 		return {
 			raw: parts.join(" · "),
 			roll: draw?.roll ?? null,
+			tableName: table.name ?? "",
+			tableUuid: uuid,
 		};
 	}
 
@@ -315,8 +317,42 @@ export default class GmGeneratorsSD extends foundry.applications.api.HandlebarsA
 			const enrichedParts = await Promise.all(draws.map(d => GmGeneratorsSD._enrichHtml(d.raw)));
 
 			const header = game.i18n.localize(def.headerKey);
-			const badge = def.badge ?? (def.badgeKey ? game.i18n.localize(def.badgeKey) : "");
-			const badgeHtml = badge ? `<span class="sd-gen-badge">${escapeHtml(badge)}</span>` : "";
+			let badge = "";
+			if (draws.length === 1 && draws[0]?.roll?.total != null) {
+				const formula = draws[0].roll.formula || def.badge || "";
+				badge = formula ? `${draws[0].roll.total} (${formula})` : String(draws[0].roll.total);
+			}
+			else if (draws.length > 1) {
+				const totals = draws.map(d => d.roll?.total).filter(t => t != null);
+				badge = totals.length > 0
+					? totals.join(" · ")
+					: (def.badgeKey ? game.i18n.localize(def.badgeKey) : "");
+			}
+			else {
+				badge = def.badge ?? (def.badgeKey ? game.i18n.localize(def.badgeKey) : "");
+			}
+
+			const toggleTip = game.i18n.localize("SHADOWDARK.chat.gm_generators.toggle_tables_tooltip");
+			const openTip = game.i18n.localize("SHADOWDARK.chat.gm_generators.open_table_tooltip");
+			const drawerRows = draws
+				.filter(d => d.tableUuid || d.roll)
+				.map(d => {
+					const rollLabel = d.roll?.total != null
+						? (d.roll.formula ? `${d.roll.total} (${d.roll.formula})` : String(d.roll.total))
+						: "";
+					const tableLabel = d.tableName || d.tableUuid || "";
+					return `<div class="sd-gen-drawer-row"><button type="button" class="sd-gen-table-link" data-action="open-roll-table" data-table-uuid="${escapeHtml(d.tableUuid)}" title="${escapeHtml(openTip)}"><i class="fa-solid fa-table-list"></i> ${escapeHtml(tableLabel)}</button><span class="sd-gen-roll-num">${escapeHtml(rollLabel)}</span></div>`;
+				});
+
+			const hasDrawer = drawerRows.length > 0;
+			const badgeHtml = badge
+				? (hasDrawer
+					? `<button type="button" class="sd-gen-badge is-toggle" data-action="toggle-gen-drawer" aria-expanded="false" title="${escapeHtml(toggleTip)}"><span>${escapeHtml(badge)}</span><span class="sd-gen-caret">▾</span></button>`
+					: `<span class="sd-gen-badge">${escapeHtml(badge)}</span>`)
+				: "";
+			const drawerHtml = hasDrawer
+				? `\n\t<div class="sd-gen-drawer">${drawerRows.join("")}</div>`
+				: "";
 
 			let bodyHtml = "";
 			if (def.mode === "rows") {
@@ -363,7 +399,7 @@ export default class GmGeneratorsSD extends foundry.applications.api.HandlebarsA
 	</div>
 	<div class="sd-gen-card-body">
 		${bodyHtml}
-	</div>
+	</div>${drawerHtml}
 </div>`;
 
 			const gmIds = this.whisper ? GmGeneratorsSD._gmWhisperIds() : [];

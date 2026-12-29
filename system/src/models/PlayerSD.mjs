@@ -1255,10 +1255,28 @@ export default class PlayerSD extends ActorBaseSD {
 		if (update) {
 			await this.parent.update(update);
 			if (postToChat) {
+				const esc = val => (globalThis.foundry?.utils?.escapeHTML
+					? globalThis.foundry.utils.escapeHTML(String(val ?? ""))
+					: String(val ?? "")
+						.replace(/&/g, "&amp;")
+						.replace(/</g, "&lt;")
+						.replace(/>/g, "&gt;")
+						.replace(/"/g, "&quot;"));
+				const header = game.i18n.localize("SHADOWDARK.chat.luck_token.header");
+				const badge = game.i18n.localize("SHADOWDARK.chat.luck_token.badge_used");
+				const body = game.i18n.localize("SHADOWDARK.chat.luck_token.used_body");
+				const content = `
+<div class="shadowdark chat-card sd-luck-card">
+	<div class="sd-luck-card-header">
+		<span>${esc(header)}</span>
+		<span class="sd-luck-badge">${esc(badge)}</span>
+	</div>
+	<div class="sd-luck-card-body">
+		<div class="sd-luck-center">${esc(body)}</div>
+	</div>
+</div>`;
 				await ChatMessage.create({
-					content: game.i18n.format(
-						"SHADOWDARK.chat.luck_token.used", { name: this.parent.name }
-					),
+					content,
 					speaker: ChatMessage.getSpeaker(
 						{ actor: this.parent, token: this.parent.token }
 					),

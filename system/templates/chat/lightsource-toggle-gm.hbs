@@ -1,12 +1,18 @@
 <div
-	class="shadowdark chat-card light-source-card"
+	class="shadowdark chat-card light-source-card sd-light-card is-off"
 	data-actor-id="{{data.actor.id}}"
 	{{#if tokenId}}
 		data-token-id="{{tokenId}}"
 	{{/if}}
 >
-	<header class="card-header flexrow">
-		<img src="{{img}}" data-tooltip="{{message}}"/>
-		<h3 class="light-source-name">{{message}}</h3>
-	</header>
+	<div class="sd-light-card-header">
+		<span>{{localize "SHADOWDARK.chat.light_source.header_plural"}}</span>
+		<span class="sd-light-badge">{{localize "SHADOWDARK.chat.light_source.badge_gm"}}</span>
+	</div>
+	<div class="sd-light-card-body">
+		<div class="sd-light-row">
+			<span class="sd-light-fa-icon" data-tooltip="{{message}}"><i class="fa-solid fa-moon"></i></span>
+			<span class="sd-light-name">{{message}}</span>
+		</div>
+	</div>
 </div>

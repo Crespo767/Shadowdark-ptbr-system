@@ -1,37 +1,49 @@
 <div
-	class="shadowdark chat-card light-source-card"
+	class="shadowdark chat-card light-source-card sd-light-card {{#if active}}is-on{{else}}is-off{{/if}}"
 	data-actor-id="{{data.actor.id}}"
 	{{#if tokenId}}
 		data-token-id="{{tokenId}}"
 	{{/if}}
 >
-	<header class="card-header flexrow">
-		<img
-			src="{{item.img}}"
+	<div class="sd-light-card-header">
+		<span>{{localize "SHADOWDARK.chat.light_source.header"}}</span>
+		<span class="sd-light-badge">
 			{{#if picked_up}}
-				data-tooltip="{{name}} {{localize 'SHADOWDARK.chat.light_source.source.picked_up'}}"
+				{{localize "SHADOWDARK.chat.light_source.badge_picked_up"}}
 			{{else}}
-				data-tooltip="{{name}} {{localize 'SHADOWDARK.chat.light_source.source.dropped'}}"
+				{{localize "SHADOWDARK.chat.light_source.badge_dropped"}}
 			{{/if}}
-		/>
-		<h3 class="light-source-name">
-			{{name}}
-			{{#if picked_up}}
-				{{localize "SHADOWDARK.chat.light_source.source.picked_up"}}
-			{{else}}
-				{{localize "SHADOWDARK.chat.light_source.source.dropped"}}
-			{{/if}}
-		</h3>
-	</header>
-	{{#if showRemainingMins}}
-	<div class="light-source {{#if active}}on{{else}}off{{/if}}">
-		<p>
+		</span>
+	</div>
+	<div class="sd-light-card-body">
+		<div class="sd-light-row">
+			<img
+				class="sd-light-img"
+				src="{{item.img}}"
+				alt="{{name}}"
+				{{#if picked_up}}
+					data-tooltip="{{name}} {{localize 'SHADOWDARK.chat.light_source.source.picked_up'}}"
+				{{else}}
+					data-tooltip="{{name}} {{localize 'SHADOWDARK.chat.light_source.source.dropped'}}"
+				{{/if}}
+			/>
+			<span class="sd-light-name">
+				{{name}}
+				{{#if picked_up}}
+					{{localize "SHADOWDARK.chat.light_source.source.picked_up"}}
+				{{else}}
+					{{localize "SHADOWDARK.chat.light_source.source.dropped"}}
+				{{/if}}
+			</span>
+		</div>
+		{{#if showRemainingMins}}
+		<div class="sd-light-footer">
 			{{#ifCond timeRemaining '<' 1}}
 				{{localize "SHADOWDARK.chat.light_source.seconds_remaining"}}
 			{{else}}
 				{{timeRemaining}} {{localize "SHADOWDARK.chat.light_source.remaining"}}
 			{{/ifCond}}
-		</p>
+		</div>
+		{{/if}}
 	</div>
-	{{/if}}
 </div>

@@ -1,4 +1,5 @@
 import SpellMishapSD from "../system/SpellMishapSD.mjs";
+import TurnUndeadSD from "../system/TurnUndeadSD.mjs";
 
 export default class RestDialogSD extends foundry.applications.api.HandlebarsApplicationMixin(
 	foundry.applications.api.ApplicationV2
@@ -209,50 +210,58 @@ export default class RestDialogSD extends foundry.applications.api.HandlebarsApp
 				.replace(/"/g, "&quot;"));
 
 		const modeLabel = game.i18n.localize(`SHADOWDARK.dialog.rest.mode_${plan.mode}`);
-		const rows = [];
+		const header = game.i18n.localize("SHADOWDARK.chat.rest.header");
+		const hpLabel = game.i18n.localize("SHADOWDARK.chat.rest.hp_short");
+		const hpVal = plan.healsHp
+			? `${plan.hpCurrent}/${plan.hpMax} → ${plan.hpAfter}/${plan.hpMax}`
+			: `${plan.hpCurrent}/${plan.hpMax} (${game.i18n.localize("SHADOWDARK.dialog.rest.hp_no_heal")})`;
 
-		if (plan.healsHp) {
-			rows.push(
-				`<li><strong>${esc(game.i18n.localize("SHADOWDARK.dialog.rest.hp_label"))}:</strong> ${plan.hpCurrent}/${plan.hpMax} → ${plan.hpAfter}/${plan.hpMax}</li>`
-			);
-		}
-		else {
-			rows.push(
-				`<li><strong>${esc(game.i18n.localize("SHADOWDARK.dialog.rest.hp_label"))}:</strong> ${plan.hpCurrent}/${plan.hpMax} (${esc(game.i18n.localize("SHADOWDARK.dialog.rest.hp_no_heal"))})</li>`
-			);
-		}
-
-		if (plan.lostSpells.length > 0) {
-			rows.push(
-				`<li><strong>${esc(game.i18n.localize("SHADOWDARK.dialog.rest.spells_label"))}:</strong> ${esc(plan.lostSpells.map(s => s.name).join(", "))}</li>`
-			);
-		}
-
-		if (plan.penanceSpells.length > 0) {
-			rows.push(
-				`<li><strong>${esc(game.i18n.localize("SHADOWDARK.dialog.rest.spells_blocked_label"))}:</strong> ${esc(plan.penanceSpells.map(s => s.name).join(", "))}</li>`
-			);
-		}
-
-		if (plan.abilitiesToRestore.length > 0) {
-			rows.push(
-				`<li><strong>${esc(game.i18n.localize("SHADOWDARK.dialog.rest.abilities_label"))}:</strong> ${esc(plan.abilitiesToRestore.map(a => a.name).join(", "))}</li>`
-			);
-		}
-
+		const kvRows = [
+			`<div class="sd-rest-row"><span class="sd-rest-label">${esc(hpLabel)}</span><span class="sd-rest-val">${esc(hpVal)}</span></div>`,
+		];
 		if (plan.mode === "ration") {
-			rows.push(
-				`<li><strong>${esc(game.i18n.localize("SHADOWDARK.dialog.rest.rations_label"))}:</strong> ${plan.totalRations} → ${plan.rationsAfter}</li>`
+			kvRows.push(
+				`<div class="sd-rest-row"><span class="sd-rest-label">${esc(game.i18n.localize("SHADOWDARK.dialog.rest.rations_label"))}</span><span class="sd-rest-val">${plan.totalRations} → ${plan.rationsAfter}</span></div>`
+			);
+		}
+
+		const sections = [];
+		if (plan.lostSpells.length > 0) {
+			const chips = plan.lostSpells
+				.map(s => `<span class="sd-rest-chip">${esc(TurnUndeadSD.getDisplaySpellName(s))}</span>`)
+				.join("");
+			sections.push(
+				`<div class="sd-rest-section"><div class="sd-rest-sec-head">${esc(game.i18n.localize("SHADOWDARK.chat.rest.spells_restored_label"))}</div><div class="sd-rest-chips">${chips}</div></div>`
+			);
+		}
+		if (plan.penanceSpells.length > 0) {
+			const chips = plan.penanceSpells
+				.map(s => `<span class="sd-rest-chip is-blocked">${esc(TurnUndeadSD.getDisplaySpellName(s))}</span>`)
+				.join("");
+			sections.push(
+				`<div class="sd-rest-section"><div class="sd-rest-sec-head is-blocked">${esc(game.i18n.localize("SHADOWDARK.dialog.rest.spells_blocked_label"))}</div><div class="sd-rest-chips">${chips}</div></div>`
+			);
+		}
+		if (plan.abilitiesToRestore.length > 0) {
+			const chips = plan.abilitiesToRestore
+				.map(a => `<span class="sd-rest-chip is-ability">${esc(a.name)}</span>`)
+				.join("");
+			sections.push(
+				`<div class="sd-rest-section"><div class="sd-rest-sec-head">${esc(game.i18n.localize("SHADOWDARK.chat.rest.abilities_short"))}</div><div class="sd-rest-chips">${chips}</div></div>`
 			);
 		}
 
 		const content = `
-			<div class="sd-rest-chat-card">
-				<h3>${esc(game.i18n.format("SHADOWDARK.dialog.rest.chat_heading", { name: actor.name }))}</h3>
-				<p class="sd-rest-chat-mode">${esc(modeLabel)}</p>
-				<ul>${rows.join("")}</ul>
-			</div>
-		`;
+<div class="shadowdark chat-card sd-rest-card">
+	<div class="sd-rest-card-header">
+		<span>${esc(header)}</span>
+		<span class="sd-rest-badge">${esc(modeLabel)}</span>
+	</div>
+	<div class="sd-rest-card-body">
+		<div class="sd-rest-kv">${kvRows.join("")}</div>
+		${sections.join("")}
+	</div>
+</div>`;
 
 		await ChatMessage.create({
 			speaker: ChatMessage.getSpeaker({ actor }),

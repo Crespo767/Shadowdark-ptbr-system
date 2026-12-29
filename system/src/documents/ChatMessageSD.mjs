@@ -175,6 +175,29 @@ export default class ChatMessageSD extends ChatMessage {
 				}
 			});
 		});
+
+		// generator / solodark roll drawer toggle
+		html.querySelectorAll('[data-action="toggle-gen-drawer"]').forEach(btn => {
+			btn.addEventListener("click", event => {
+				event.preventDefault();
+				const card = btn.closest(".sd-gen-card");
+				const drawer = card?.querySelector(".sd-gen-drawer");
+				if (!drawer) return;
+				const isOpen = drawer.classList.toggle("is-open");
+				btn.setAttribute("aria-expanded", String(isOpen));
+			});
+		});
+
+		// open RollTable sheet from chat card
+		html.querySelectorAll('[data-action="open-roll-table"]').forEach(btn => {
+			btn.addEventListener("click", async event => {
+				event.preventDefault();
+				const uuid = btn.dataset.tableUuid;
+				if (!uuid) return;
+				const doc = await fromUuid(uuid);
+				doc?.sheet?.render(true);
+			});
+		});
 	}
 
 	/** @override */

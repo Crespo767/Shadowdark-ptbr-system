@@ -157,16 +157,22 @@ async function publishRelease(version, zipPath, systemJsonPath) {
   }
 
   const tag = `v${version}`;
-  const releaseTitle = `${tag} — Refino dos Cards de Chat, Hifenização PT-BR e Penitência`;
+  const releaseTitle = `${tag} — Badges com Rolagem, SoloDark PT-BR, XP, Descanso, Sorte e Cards Nativos`;
   const releaseBody = [
     `## Novidades (\`${tag}\`)`,
     '',
-    '- **Armadilha Gerada (`GmGeneratorsSD.mjs`):** 4 linhas (`Gatilho`, `Armadilha`, `Dano`, `Efeito`), ocultando `Efeito` quando há só dano e removendo o prefixo redundante `Efeito:` nos links.',
-    '- **Consequência da Farra (`CarousingDialogSD.mjs`):** bloco inferior reestruturado com `XP Ganho:` e `Ouro Gasto:`, mantendo tags extras apenas quando aplicáveis.',
-    '- **Tipografia editorial no chat (`HyphenatePtBr.mjs`, `ChatMessageSD.mjs`, `shadowdark.css`):** margens horizontais simétricas (`8px 10px`) e texto justificado com hifenização silábica PT-BR (`&shy;`) apenas em textos corridos (preservando cards centralizados e grades).',
-    '- **Prompts em 1 linha (`FocusTrackerSD.mjs`, `pt-BR.json`, `shadowdark.css`):** removido badge/texto `CD` redundante no cabeçalho e botão de Concentração, e encurtados botões de Teste de Moral (`Rolar Moral`) e Cronômetro da Morte (`Rolar d20` / `Estabilizar`).',
-    '- **Valor do dado apenas no título (`pt-BR.json`):** removido número repetido no corpo em *Recuperação Crítica*, *Estabilizado*, *Falha ao Estabilizar*, *Continua Morrendo* e *Moral Mantida/Quebrada*.',
-    '- **Penitência & Falha Mágica (`SpellMishapSD.mjs`, `rollable-tables.json`):** novo layout com destaque na magia, badge `1 · Grau X`, normalização de `Turn Undead` → `Expulsar Mortos-Vivos` / `Turn Unholy` → `Expulsar Profano`, e correção de `<0>Puft!</0>` → `<b>Puft!</b>` e `<b>Infecção arcana!</b> Você` no compêndio `rollable-tables`.',
+    '- **Badges clicáveis com valor rolado e links das tabelas (`GmGeneratorsSD.mjs`, `CrawlingTrackerSD.mjs`, `ChatMessageSD.mjs`):**',
+    '  - Os 12 Geradores do Mestre exibem agora `total (fórmula)` (1 tabela) ou `t1 · t2 · t3` (multi-tabela), expandindo em 1 clique a gaveta com cada dado rolado e link direto para abrir a tabela.',
+    '  - A tabela opcional de *Encontro Aleatório* também exibe o número rolado e link para a tabela.',
+    '- **SoloDark modernizado (`SoloDarkSD.mjs`):**',
+    '  - Card editorial em 100% PT-BR, integrado ao *Dice So Nice!*, compatível com Foundry v13 (`description || text || name`) e gaveta clicável das tabelas de Verbo/Substantivo.',
+    '- **Distribuir XP simplificado (`AwardXpDialogSD.mjs`, `award-xp.hbs`):**',
+    '  - Removidos o campo opcional *Motivo*, o sufixo `/xx` e a tag `Subir!`.',
+    '- **Grupo E — Descanso & Sorte no padrão editorial (`RestDialogSD.mjs`, `PlayerSD.mjs`, `PassLuckDialogSD.mjs`):**',
+    '  - *Descanso · 8 Horas* com `PV`/`Rações` em linha e chips empilhados em largura total para *Magias Recuperadas*, *Bloqueadas (Penitência)* e *Habilidades* (sem contadores e normalizando `Turn Undead`).',
+    '  - *Usar/Passar Ficha de Sorte* agora usam cards editoriais azul-petróleo.',
+    '- **Grupo F — Templates nativos editorial (`roll-request.hbs`, `general.hbs`, `lightsource-*.hbs`):**',
+    '  - *Pedido de Teste*, *Mensagem Geral* e os 3 cards de *Fontes de Luz* modernizados; ícone quebrado (404) do aviso do Mestre substituído por ícone Font Awesome (`fa-moon`).',
   ].join('\n');
 
   let release;

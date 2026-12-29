@@ -4854,6 +4854,10 @@ body.theme-light .import-errors {
   border-top: 1px solid #a8a090;
 }
 .sd-crawl-extra-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
   font-size: 10.5px;
   font-weight: 800;
   text-transform: uppercase;
@@ -5132,7 +5136,7 @@ body.theme-light .import-errors {
 }
 .sd-award-xp-dialog .sd-award-xp-fields {
   display: grid;
-  grid-template-columns: 1fr 2.2fr;
+  grid-template-columns: 1fr;
   gap: 8px;
 }
 .sd-award-xp-dialog .sd-award-xp-field {
@@ -5642,6 +5646,7 @@ body.theme-light .import-errors {
    ========================================== */
 .sd-gen-card-body,
 .sd-carousing-card-body,
+.sd-xp-card-body,
 .sd-crawl-card-body,
 .sd-turn-card-body,
 .sd-potion-card-body,
@@ -5662,7 +5667,8 @@ body.theme-light .import-errors {
 .sd-death-card-body > p,
 .sd-morale-card-body > p,
 .sd-mishap-item,
-.sd-penance-card-body > p {
+.sd-penance-card-body > p,
+.sd-system-card-body:not(.is-center) > p {
   text-align: justify;
   hyphens: manual;
   -webkit-hyphens: manual;
@@ -5701,4 +5707,369 @@ body.theme-light .import-errors {
 }
 .sd-penance-btn {
   white-space: nowrap;
+}
+
+/* ==========================================
+   Clickable Roll Badges, Drawers & SoloDark
+   ========================================== */
+.sd-gen-badge.is-toggle {
+  width: auto;
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 1px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+  font-family: var(--font-header) !important;
+  font-size: 11px !important;
+  font-weight: 700;
+  line-height: 1.3;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  box-shadow: none;
+}
+.sd-gen-badge.is-toggle:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #ffffff;
+  box-shadow: none;
+}
+.sd-gen-caret {
+  font-size: 9px;
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+.sd-gen-badge.is-toggle[aria-expanded="true"] .sd-gen-caret {
+  transform: rotate(180deg);
+}
+.sd-gen-drawer {
+  display: none;
+  border-top: 1px dashed rgba(0, 0, 0, 0.28);
+  background: #ece8db;
+  padding: 6px 10px;
+  font-size: 11px;
+}
+.sd-gen-drawer.is-open {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sd-gen-drawer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.sd-gen-table-link {
+  width: auto;
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #1d4ed8;
+  font-family: var(--font-header) !important;
+  font-size: 11px !important;
+  font-weight: 700;
+  line-height: 1.3;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  text-align: left;
+  text-transform: none;
+  box-shadow: none;
+}
+.sd-gen-table-link:hover {
+  text-decoration: underline;
+  background: transparent;
+  box-shadow: none;
+}
+.sd-gen-roll-num {
+  font-weight: 800;
+  color: #3a3832;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.sd-solodark-question {
+  font-size: 11.5px;
+  font-style: italic;
+  color: #3a3832;
+  text-align: center;
+  margin-bottom: 4px;
+}
+.sd-solodark-btn {
+  width: 100%;
+  height: auto;
+  min-height: 28px;
+  margin: 6px 0 0;
+  padding: 5px 8px;
+  border: 1.5px solid #000000;
+  border-radius: 0;
+  background: #000000;
+  color: #ffffff;
+  font-family: var(--font-header) !important;
+  font-size: 11.5px !important;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.sd-solodark-btn:hover {
+  background: #2f2342;
+  border-color: #2f2342;
+  box-shadow: none;
+}
+
+/* ==========================================
+   Rest & Luck Token Editorial Chat Cards
+   ========================================== */
+.sd-rest-card,
+.sd-luck-card {
+  margin: 2px 0;
+  border: 2px solid #000000;
+  background: #f5f3ec;
+  color: #111111;
+  font-family: var(--font-header);
+  font-size: 12px;
+}
+.sd-rest-card-header,
+.sd-luck-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 8px;
+  background: #1f3d4d;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.sd-luck-card-header {
+  background: #1f4e5f;
+}
+.sd-rest-badge,
+.sd-luck-badge {
+  flex: 0 0 auto;
+  padding: 1px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(0, 0, 0, 0.28);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-transform: none;
+}
+.sd-rest-card-body {
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  line-height: 1.35;
+}
+.sd-rest-kv {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sd-rest-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+  font-size: 11.5px;
+}
+.sd-rest-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+.sd-rest-label {
+  font-weight: 700;
+  color: #3a3832;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+.sd-rest-val {
+  font-weight: 800;
+  color: #111111;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.sd-rest-section {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+}
+.sd-rest-sec-head {
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #3a3832;
+}
+.sd-rest-sec-head.is-blocked {
+  color: #6b1414;
+}
+.sd-rest-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+.sd-rest-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  background: #ffffff;
+  color: #111111;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.sd-rest-chip.is-blocked {
+  border-color: #6b1414;
+  background: rgba(107, 20, 20, 0.08);
+  color: #6b1414;
+}
+.sd-rest-chip.is-ability {
+  border-color: #1f3d4d;
+  background: rgba(31, 61, 77, 0.08);
+  color: #1f3d4d;
+}
+.sd-luck-card-body {
+  padding: 8px 10px;
+  line-height: 1.35;
+}
+.sd-luck-center {
+  padding: 4px 0;
+  font-size: 12.5px;
+  font-weight: 800;
+  text-align: center;
+  color: #111111;
+}
+.sd-luck-transfer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px 0;
+  font-size: 12px;
+  font-weight: 800;
+  color: #111111;
+}
+.sd-luck-arrow {
+  color: #1f4e5f;
+  font-weight: 900;
+}
+
+/* ==========================================
+   Native System & Light Source Chat Cards
+   ========================================== */
+.sd-system-card,
+.sd-light-card {
+  margin: 2px 0;
+  border: 2px solid #000000;
+  background: #f5f3ec;
+  color: #111111;
+  font-family: var(--font-header);
+  font-size: 12px;
+}
+.sd-system-card-header,
+.sd-light-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 8px;
+  background: #1f2421;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.sd-light-card.is-on .sd-light-card-header {
+  background: #6b3400;
+}
+.sd-light-card.is-off .sd-light-card-header {
+  background: #262626;
+}
+.sd-light-badge {
+  flex: 0 0 auto;
+  padding: 1px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(0, 0, 0, 0.28);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-transform: none;
+}
+.sd-system-card-body,
+.sd-light-card-body {
+  padding: 8px 10px;
+  line-height: 1.38;
+}
+.sd-system-card-body p {
+  margin: 0;
+  font-weight: 600;
+}
+.sd-system-card-body.is-center {
+  text-align: center;
+}
+.sd-system-card-body.is-center p {
+  padding: 4px 0;
+  text-align: center;
+}
+.sd-light-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sd-light-img {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  border: 1px solid #000000;
+  border-radius: 0;
+  object-fit: cover;
+  background: #2f2318;
+}
+.sd-light-fa-icon {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  border: 1px solid #000000;
+  background: #262626;
+  color: #e4e4e7;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+}
+.sd-light-name {
+  font-weight: 800;
+  font-size: 12px;
+  color: #111111;
+}
+.sd-light-footer {
+  margin-top: 6px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+  font-size: 11px;
+  font-weight: 700;
+  color: #3a3832;
+  font-variant-numeric: tabular-nums;
 }
