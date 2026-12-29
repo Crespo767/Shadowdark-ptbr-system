@@ -176,14 +176,15 @@ export default class ChatMessageSD extends ChatMessage {
 			});
 		});
 
-		// generator / solodark roll drawer toggle
+		// generator / solodark / mishap roll drawer toggle
 		html.querySelectorAll('[data-action="toggle-gen-drawer"]').forEach(btn => {
 			btn.addEventListener("click", event => {
 				event.preventDefault();
-				const card = btn.closest(".sd-gen-card");
+				const card = btn.closest(".sd-gen-card, .sd-mishap-card");
 				const drawer = card?.querySelector(".sd-gen-drawer");
 				if (!drawer) return;
 				const isOpen = drawer.classList.toggle("is-open");
+				btn.classList.toggle("is-open", isOpen);
 				btn.setAttribute("aria-expanded", String(isOpen));
 			});
 		});

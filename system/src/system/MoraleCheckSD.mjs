@@ -1,3 +1,5 @@
+import { renderDndRollBox } from "../utils/RollBoxSD.mjs";
+
 const FLAG_SCOPE = "shadowdark-ptbr-system";
 const SOLO_FLAG = "moraleChecked";
 const GROUP_FLAG = "groupMoraleChecked";
@@ -113,7 +115,7 @@ export default class MoraleCheckSD {
 		return roll;
 	}
 
-	static async _postWhisperCard({ actor, header, badge = "", body, variant = "prompt", buttons = false, mode = "solo" }) {
+	static async _postWhisperCard({ actor, header, badge = "", rollBoxHtml = "", body, variant = "prompt", buttons = false, mode = "solo" }) {
 		const badgeHtml = badge ? `<span class="sd-morale-badge">${escapeHtml(badge)}</span>` : "";
 		let buttonsHtml = "";
 		if (buttons) {
@@ -139,6 +141,7 @@ export default class MoraleCheckSD {
 					${badgeHtml}
 				</div>
 				<div class="sd-morale-card-body">
+					${rollBoxHtml}
 					<p>${body}</p>
 					${buttonsHtml}
 				</div>
@@ -218,7 +221,6 @@ export default class MoraleCheckSD {
 		await this._postWhisperCard({
 			actor,
 			header: game.i18n.localize("SHADOWDARK.chat.morale.solo_title"),
-			badge: game.i18n.localize("SHADOWDARK.chat.morale.solo_badge"),
 			body,
 			variant: "prompt",
 			buttons: true,
@@ -272,10 +274,6 @@ export default class MoraleCheckSD {
 		await this._postWhisperCard({
 			actor: leader,
 			header: game.i18n.localize("SHADOWDARK.chat.morale.group_title"),
-			badge: game.i18n.format("SHADOWDARK.chat.morale.group_badge", {
-				defeated: defeated.length,
-				total: npcs.length,
-			}),
 			body,
 			variant: "prompt",
 			buttons: true,
@@ -318,10 +316,17 @@ export default class MoraleCheckSD {
 			})
 		);
 
+		const rollBoxHtml = renderDndRollBox({
+			formula: `${formula} · CD ${MORALE_DC}`,
+			total,
+			state: success ? "success" : "failure",
+			critical: d20Total === 20 || d20Total === 1,
+		});
+
 		await this._postWhisperCard({
 			actor,
 			header: game.i18n.localize(headerKey),
-			badge: `${total} / CD ${MORALE_DC}`,
+			rollBoxHtml,
 			body,
 			variant: success ? "hold" : "flee",
 			buttons: false,

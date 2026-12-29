@@ -1,3 +1,5 @@
+import { renderDndRollBox } from "../utils/RollBoxSD.mjs";
+
 function normalizeName(str) {
 	return String(str ?? "")
 		.normalize("NFD")
@@ -82,7 +84,11 @@ export default class ConsumablesSD {
 		const consumed = await this.consumeItem(actor, item);
 
 		const header = game.i18n.localize("SHADOWDARK.chat.potion_heal.header");
-		const badge = `${rolled} (${formula})`;
+		const rollBoxHtml = renderDndRollBox({
+			formula,
+			total: rolled,
+			state: "success",
+		});
 		const body = game.i18n.format("SHADOWDARK.chat.potion_heal.body", {
 			healed,
 			before: beforeHp,
@@ -97,9 +103,9 @@ export default class ConsumablesSD {
 <div class="shadowdark chat-card sd-potion-card">
 	<div class="sd-potion-card-header">
 		<span>${escapeHtml(header)}</span>
-		<span class="sd-potion-badge">${escapeHtml(badge)}</span>
 	</div>
 	<div class="sd-potion-card-body">
+		${rollBoxHtml}
 		<p>${body}</p>
 		<div class="sd-potion-footer">${escapeHtml(footer)}</div>
 	</div>

@@ -1,4 +1,5 @@
 import TurnUndeadSD from "./TurnUndeadSD.mjs";
+import { renderDndRollBox } from "../utils/RollBoxSD.mjs";
 
 const FLAG_SCOPE = "shadowdark-ptbr-system";
 const PENANCE_FLAG = "penance";
@@ -203,7 +204,9 @@ export default class SpellMishapSD {
 		const firstText = await this._enrich(this._findTableResultText(table, firstTotal));
 
 		let devastation = false;
-		let badge = `${firstTotal} / ${formula}`;
+		let rollTotalDisplay = String(firstTotal);
+		let rollFormulaDisplay = formula;
+		let drawerRollLabel = `${firstTotal} (${formula})`;
 
 		if (firstTotal === 1) {
 			devastation = true;
@@ -231,7 +234,9 @@ export default class SpellMishapSD {
 				});
 			}
 
-			badge = `1 → ${subTotals.join(" + ")}`;
+			rollTotalDisplay = `1 → ${subTotals.join(" · ")}`;
+			rollFormulaDisplay = `${formula} · ${game.i18n.localize("SHADOWDARK.chat.spell_mishap.devastation_header")}`;
+			drawerRollLabel = `${rollTotalDisplay} (${formula})`;
 		}
 		else {
 			entries.push({
@@ -247,16 +252,38 @@ export default class SpellMishapSD {
 			return `<div class="${cls}">${prefix}${e.html}</div>`;
 		}).join("");
 
+		const hasTable = Boolean(tableUuid);
+		const rollBoxHtml = renderDndRollBox({
+			formula: rollFormulaDisplay,
+			total: rollTotalDisplay,
+			state: "failure",
+			critical: devastation,
+			clickable: hasTable,
+			tooltip: hasTable ? tableName : "",
+		});
+		const drawerHtml = hasTable
+			? `
+				<div class="sd-gen-drawer">
+					<div class="sd-gen-drawer-row">
+						<button type="button" class="sd-gen-table-btn" data-action="open-roll-table" data-table-uuid="${escapeHtml(tableUuid)}">
+							<i class="fa-solid fa-table-list" aria-hidden="true"></i>
+							<span>${escapeHtml(tableName)}</span>
+						</button>
+						<span class="sd-gen-drawer-roll">${escapeHtml(drawerRollLabel)}</span>
+					</div>
+				</div>`
+			: "";
+
 		const content = `
 			<div class="sd-mishap-card">
 				<div class="sd-mishap-card-hdr">
 					<span>${escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.title"))}</span>
-					<span class="sd-mishap-badge">${escapeHtml(badge)}</span>
 				</div>
 				<div class="sd-mishap-card-body">
-					<div class="sd-mishap-sub">${escapeHtml(tableName)} · ${escapeHtml(spell?.name ?? "")}</div>
+					${rollBoxHtml}
 					${entriesHtml}
 				</div>
+				${drawerHtml}
 			</div>
 		`;
 

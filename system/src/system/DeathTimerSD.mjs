@@ -1,3 +1,5 @@
+import { renderDndRollBox } from "../utils/RollBoxSD.mjs";
+
 const FLAG_SCOPE = "shadowdark-ptbr-system";
 const FLAG_KEY = "deathTimer";
 
@@ -54,7 +56,7 @@ export default class DeathTimerSD {
 		`;
 	}
 
-	static async _postCard({ actor, header, badge = "", body, variant = "dying", buttons = false, rolls = [] }) {
+	static async _postCard({ actor, header, badge = "", rollBoxHtml = "", body, variant = "dying", buttons = false, rolls = [] }) {
 		const badgeHtml = badge ? `<span class="sd-death-badge">${escapeHtml(badge)}</span>` : "";
 		const buttonsHtml = buttons ? this._buildActionButtons(actor) : "";
 		const content = `
@@ -64,6 +66,7 @@ export default class DeathTimerSD {
 					${badgeHtml}
 				</div>
 				<div class="sd-death-card-body">
+					${rollBoxHtml}
 					<p>${body}</p>
 					${buttonsHtml}
 				</div>
@@ -245,7 +248,12 @@ export default class DeathTimerSD {
 			await this._postCard({
 				actor,
 				header: game.i18n.localize("SHADOWDARK.chat.death_timer.nat20_title"),
-				badge: "20",
+				rollBoxHtml: renderDndRollBox({
+					formula: "1d20",
+					total: 20,
+					state: "success",
+					critical: true,
+				}),
 				body: escapeHtml(game.i18n.format("SHADOWDARK.chat.death_timer.nat20_body", { name: actor.name })),
 				variant: "success",
 				buttons: false,
@@ -257,7 +265,12 @@ export default class DeathTimerSD {
 		await this._postCard({
 			actor,
 			header: game.i18n.localize("SHADOWDARK.chat.death_timer.save_fail_title"),
-			badge: String(total),
+			rollBoxHtml: renderDndRollBox({
+				formula: "1d20",
+				total,
+				state: "failure",
+				critical: total === 1,
+			}),
 			body: escapeHtml(
 				game.i18n.format("SHADOWDARK.chat.death_timer.save_fail_body", {
 					name: actor.name,
@@ -295,7 +308,7 @@ export default class DeathTimerSD {
 		}));
 	}
 
-	static async applyStabilized(targetActor, { helperName, total, initial } = {}) {
+	static async applyStabilized(targetActor, { helperName, total, initial, formula = "1d20 · CD 15", critical = false } = {}) {
 		const state = this.getState(targetActor);
 		if (!targetActor || state?.status !== "dying") return false;
 
@@ -308,7 +321,12 @@ export default class DeathTimerSD {
 		await this._postCard({
 			actor: targetActor,
 			header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilized_title"),
-			badge: `${total} / CD 15`,
+			rollBoxHtml: renderDndRollBox({
+				formula,
+				total,
+				state: "success",
+				critical: Boolean(critical),
+			}),
 			body: this._formatStabilizeBody(targetActor, helperName, total, true),
 			variant: "stable",
 			buttons: false,
@@ -392,6 +410,10 @@ export default class DeathTimerSD {
 			game.i18n.format("SHADOWDARK.chat.death_timer.roll_flavor_stabilize", { name: targetActor.name })
 		);
 		const total = Number(roll.total ?? 0);
+		const d20Total = Number(roll.dice?.[0]?.total ?? (total - intMod));
+		const stabilizeFormula = intMod === 0
+			? "1d20 · CD 15"
+			: (intMod > 0 ? `1d20 + ${intMod} · CD 15` : `1d20 - ${Math.abs(intMod)} · CD 15`);
 
 		if (total >= 15) {
 			if (targetActor.isOwner || game.user?.isGM) {
@@ -399,6 +421,8 @@ export default class DeathTimerSD {
 					helperName,
 					total,
 					initial: state.initial,
+					formula: stabilizeFormula,
+					critical: d20Total === 20,
 				});
 			}
 			else {
@@ -413,6 +437,8 @@ export default class DeathTimerSD {
 							helperName,
 							total,
 							initial: Number(state.initial ?? 1),
+							formula: stabilizeFormula,
+							critical: d20Total === 20,
 						},
 					});
 				}
@@ -423,7 +449,12 @@ export default class DeathTimerSD {
 					await this._postCard({
 						actor: targetActor,
 						header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilized_title"),
-						badge: `${total} / CD 15`,
+						rollBoxHtml: renderDndRollBox({
+							formula: stabilizeFormula,
+							total,
+							state: "success",
+							critical: d20Total === 20,
+						}),
 						body: this._formatStabilizeBody(targetActor, helperName, total, true),
 						variant: "stable",
 						buttons: false,
@@ -437,7 +468,12 @@ export default class DeathTimerSD {
 		await this._postCard({
 			actor: targetActor,
 			header: game.i18n.localize("SHADOWDARK.chat.death_timer.stabilize_fail_title"),
-			badge: `${total} / CD 15`,
+			rollBoxHtml: renderDndRollBox({
+				formula: stabilizeFormula,
+				total,
+				state: "failure",
+				critical: d20Total === 1,
+			}),
 			body: this._formatStabilizeBody(targetActor, helperName, total, false),
 			variant: "dying",
 			buttons: false,

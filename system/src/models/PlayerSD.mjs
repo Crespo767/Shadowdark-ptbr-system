@@ -785,6 +785,7 @@ export default class PlayerSD extends ActorBaseSD {
 		await TurnUndeadSD.onSpellCast({
 			actor: this.parent,
 			spell,
+			config,
 			roll,
 		});
 

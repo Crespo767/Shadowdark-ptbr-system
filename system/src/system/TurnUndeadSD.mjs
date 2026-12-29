@@ -115,31 +115,96 @@ export default class TurnUndeadSD {
 			.filter(t => t?.actor?.type === "NPC");
 	}
 
-	static async onSpellCast({ actor, spell, roll } = {}) {
-		if (!actor || !spell || !roll?.success || !this.isTurnSpell(spell)) return null;
+	static _isUnholySpell(spell) {
+		if (!spell) return false;
+		const orig = normalizeName(spell.flags?.["shadowdark-ptbr-system"]?.originalName ?? "");
+		if (orig === "turn unholy") return true;
+		const name = normalizeName(spell.name ?? "");
+		return /\bexpulsar\s+profano\b|\bturn\s+unholy\b/i.test(name);
+	}
+
+	static async onSpellCast({ actor, spell, config = null, roll } = {}) {
+		if (!actor || !spell || !roll || !this.isTurnSpell(spell)) return null;
 		await this._waitDice3D(roll);
 
-		const dc = Number(roll.total ?? 11);
-		const casterLevel = Number(actor.system?.level?.value ?? 1);
+		const total = Number(roll.total ?? 0);
+		const castDc = Number(
+			config?.target ?? roll?.target ?? (10 + Number(spell.system?.tier ?? 1))
+		);
 		const gmIds = this._gmWhisperIds();
-
 		const displaySpellName = this.getDisplaySpellName(spell);
 		const header = escapeHtml(displaySpellName);
-		const pill = game.i18n.format("SHADOWDARK.chat.turn_undead.dc_pill", { total: dc });
-		const body = game.i18n.format("SHADOWDARK.chat.turn_undead.prompt_body", {
+		const casterName = escapeHtml(actor.name ?? "");
+		const isUnholy = this._isUnholySpell(spell);
+
+		if (!roll.success) {
+			const failKey = isUnholy
+				? "SHADOWDARK.chat.turn_undead.fail_body_unholy"
+				: "SHADOWDARK.chat.turn_undead.fail_body";
+			const body = game.i18n.format(failKey, {
+				name: casterName,
+				total,
+				castDc,
+			});
+
+			const content = `
+<div class="shadowdark chat-card sd-turn-card is-fail">
+	<div class="sd-turn-card-header">
+		<span>${header}</span>
+	</div>
+	<div class="sd-turn-card-body">
+		<p>${body}</p>
+	</div>
+</div>`;
+
+			const message = await ChatMessage.create({
+				content,
+				...(gmIds.length > 0 ? { whisper: gmIds } : {}),
+			});
+			return { success: false, total, castDc, message };
+		}
+
+		const dc = total || 11;
+		const casterLevel = Number(actor.system?.level?.value ?? 1);
+		const fleeMax = Math.max(0, dc - 1);
+		const destroyMax = Math.max(0, dc - 10);
+
+		const promptKey = isUnholy
+			? "SHADOWDARK.chat.turn_undead.prompt_body_unholy"
+			: "SHADOWDARK.chat.turn_undead.prompt_body";
+		const body = game.i18n.format(promptKey, {
+			name: casterName,
+			total: dc,
+			castDc,
 			dc,
-			casterLevel,
 		});
-		const btnLabel = game.i18n.format("SHADOWDARK.chat.turn_undead.btn_roll", { dc });
+		const fleeCond = game.i18n.format("SHADOWDARK.chat.turn_undead.rule_flee_cond", {
+			max: fleeMax,
+		});
+		const fleeEffect = game.i18n.localize("SHADOWDARK.chat.turn_undead.rule_flee_effect");
+		const destroyCond = game.i18n.format("SHADOWDARK.chat.turn_undead.rule_destroy_cond", {
+			max: destroyMax,
+		});
+		const destroyEffect = game.i18n.localize("SHADOWDARK.chat.turn_undead.rule_destroy_effect");
+		const btnLabel = game.i18n.localize("SHADOWDARK.chat.turn_undead.btn_roll");
 
 		const content = `
 <div class="shadowdark chat-card sd-turn-card is-prompt">
 	<div class="sd-turn-card-header">
 		<span>${header}</span>
-		<span class="sd-turn-badge">${escapeHtml(pill)}</span>
 	</div>
 	<div class="sd-turn-card-body">
 		<p>${body}</p>
+		<div class="sd-turn-rules">
+			<div class="sd-turn-rule-row">
+				<span class="sd-turn-rule-cond">${escapeHtml(fleeCond)}</span>
+				<strong class="sd-turn-rule-flee">${escapeHtml(fleeEffect)}</strong>
+			</div>
+			<div class="sd-turn-rule-row">
+				<span class="sd-turn-rule-cond">${escapeHtml(destroyCond)}</span>
+				<strong class="sd-turn-rule-destroy">${escapeHtml(destroyEffect)}</strong>
+			</div>
+		</div>
 		<button
 			type="button"
 			class="sd-turn-btn"
@@ -155,7 +220,7 @@ export default class TurnUndeadSD {
 			content,
 			...(gmIds.length > 0 ? { whisper: gmIds } : {}),
 		});
-		return { dc, casterLevel, message };
+		return { success: true, dc, castDc, casterLevel, message };
 	}
 
 	static async rollSaves({ dc, casterLevel, spellName = "", tokens = null } = {}) {
@@ -201,21 +266,24 @@ export default class TurnUndeadSD {
 			};
 		});
 
+		const targetDc = Number(dc);
 		const rowsHtml = results.map(r => {
 			const badgeLabel = game.i18n.localize(`SHADOWDARK.chat.turn_undead.outcome_${r.outcome}`);
-			return `<div class="sd-turn-row"><span><strong>${escapeHtml(r.name)}</strong> (NV ${r.npcLevel}) · <span class="sd-turn-total">${r.total}</span></span><span class="sd-turn-outcome ${r.cls}">${escapeHtml(badgeLabel)}</span></div>`;
+			const metaLabel = game.i18n.format("SHADOWDARK.chat.turn_undead.target_meta", {
+				level: r.npcLevel,
+				total: r.total,
+				dc: targetDc,
+			});
+			return `<div class="sd-turn-row"><div class="sd-turn-target"><strong class="sd-turn-name">${escapeHtml(r.name)}</strong><span class="sd-turn-meta">${escapeHtml(metaLabel)}</span></div><span class="sd-turn-outcome ${r.cls}">${escapeHtml(badgeLabel)}</span></div>`;
 		}).join("");
 
-		const header = game.i18n.format("SHADOWDARK.chat.turn_undead.result_header", {
-			spell: this.getDisplaySpellName(spellName),
-		});
+		const header = this.getDisplaySpellName(spellName);
 		const gmIds = this._gmWhisperIds();
 
 		const content = `
 <div class="shadowdark chat-card sd-turn-card is-result">
 	<div class="sd-turn-card-header">
 		<span>${escapeHtml(header)}</span>
-		<span class="sd-turn-badge">vs ${Number(dc)}</span>
 	</div>
 	<div class="sd-turn-card-body">
 		<div class="sd-turn-rows">${rowsHtml}</div>

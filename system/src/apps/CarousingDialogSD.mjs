@@ -1,3 +1,5 @@
+import { renderDndRollBox } from "../utils/RollBoxSD.mjs";
+
 const SYS_ID = "shadowdark-ptbr-system";
 
 const TIERS = [
@@ -196,9 +198,12 @@ export default class CarousingDialogSD extends foundry.applications.api.Handleba
 
 		await actor.update(updateData);
 
-		const formulaLabel = tier.bonus > 0 ? `1d8+${tier.bonus}` : "1d8";
+		const formulaLabel = tier.bonus > 0 ? `1d8 + ${tier.bonus}` : "1d8";
 		const header = game.i18n.localize("SHADOWDARK.chat.carousing.header");
-		const badge = `${total} (${formulaLabel})`;
+		const rollBoxHtml = renderDndRollBox({
+			formula: formulaLabel,
+			total,
+		});
 		const outcomeText = game.i18n.localize(outcome.textKey);
 		const xpBadge = game.i18n.format("SHADOWDARK.chat.carousing.xp_badge", {
 			xp: outcome.xp,
@@ -238,9 +243,9 @@ export default class CarousingDialogSD extends foundry.applications.api.Handleba
 <div class="shadowdark chat-card sd-carousing-card">
 	<div class="sd-carousing-card-header">
 		<span>${escapeHtml(header)}</span>
-		<span class="sd-carousing-badge">${escapeHtml(badge)}</span>
 	</div>
 	<div class="sd-carousing-card-body">
+		${rollBoxHtml}
 		<p class="sd-carousing-text">${escapeHtml(outcomeText)}</p>
 		<div class="sd-carousing-meta">
 			<div class="sd-carousing-meta-row">

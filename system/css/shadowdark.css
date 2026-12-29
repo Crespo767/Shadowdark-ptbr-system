@@ -4261,11 +4261,109 @@ body.theme-light .import-errors {
   color: #554e42;
 }
 .sd-mishap-item {
-  border-left: 3px solid #4b1111;
-  padding-left: 7px;
+  border-left: none;
+  padding-left: 0;
 }
-.sd-mishap-item.is-intro {
-  border-left-color: #7a1c1c;
+.sd-mishap-item + .sd-mishap-item {
+  padding-top: 5px;
+  border-top: 1px dashed rgba(0, 0, 0, 0.18);
+}
+.sd-mishap-item b,
+.sd-mishap-item strong {
+  font-weight: 800;
+}
+
+/* ==========================================
+   D&D 5e-style Stacked Roll Box (Editorial Chat Cards)
+   ========================================== */
+.sd-dnd-roll {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sd-dnd-formula {
+  border: 1px solid #aba698;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.05);
+  padding: 3px 8px;
+  text-align: center;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #2b2924;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+.sd-dnd-total-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 36px;
+  margin: 0;
+  padding: 2px 10px;
+  border: 1px solid #aba698;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.05);
+  color: #111111;
+  box-shadow: none;
+}
+.sd-dnd-total-box.is-clickable {
+  padding: 2px 36px;
+  cursor: pointer;
+  user-select: none;
+}
+.sd-dnd-total-box.is-clickable:hover {
+  filter: brightness(0.96);
+  box-shadow: none;
+}
+.sd-dnd-total {
+  font-family: var(--font-header);
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  color: #111111;
+}
+.sd-dnd-chevron {
+  position: absolute;
+  right: 0;
+  top: 5px;
+  bottom: 5px;
+  width: 32px;
+  border-left: 1px solid rgba(0, 0, 0, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 600;
+  color: #555555;
+  transition: transform 160ms ease;
+}
+.sd-dnd-total-box.is-open .sd-dnd-chevron {
+  transform: rotate(90deg);
+}
+.sd-dnd-total-box.is-success {
+  background: #c7d0c0;
+  border-color: #006c00;
+}
+.sd-dnd-total-box.is-success .sd-dnd-total,
+.sd-dnd-total-box.is-success .sd-dnd-chevron {
+  color: #006c00;
+  border-left-color: rgba(0, 108, 0, 0.35);
+}
+.sd-dnd-total-box.is-failure {
+  background: #ffdddd;
+  border-color: #6e0000;
+}
+.sd-dnd-total-box.is-failure .sd-dnd-total,
+.sd-dnd-total-box.is-failure .sd-dnd-chevron {
+  color: #a40000;
+  border-left-color: rgba(110, 0, 0, 0.3);
+}
+.sd-dnd-total-box.is-critical {
+  border-width: 3px;
+  border-style: double;
 }
 .sd-penance-btn {
   width: 100%;
@@ -5556,6 +5654,9 @@ body.theme-light .import-errors {
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
+.sd-turn-card.is-fail .sd-turn-card-header {
+  background: #4a2328;
+}
 .sd-potion-card-header {
   background: #1f5c2e;
 }
@@ -5581,6 +5682,43 @@ body.theme-light .import-errors {
 .sd-potion-card-body p {
   margin: 0;
 }
+.sd-turn-success {
+  color: #1f6b35;
+  font-weight: 800;
+}
+.sd-turn-fail {
+  color: #991b1b;
+  font-weight: 800;
+}
+.sd-turn-rules {
+  border-top: 1px solid rgba(0, 0, 0, 0.16);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.16);
+}
+.sd-turn-rule-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 11px;
+  line-height: 1.3;
+}
+.sd-turn-rule-row + .sd-turn-rule-row {
+  border-top: 1px dashed rgba(0, 0, 0, 0.14);
+}
+.sd-turn-rule-cond {
+  color: #3e3a32;
+}
+.sd-turn-rule-flee {
+  color: #7c4d00;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.sd-turn-rule-destroy {
+  color: #6e1414;
+  font-weight: 800;
+  white-space: nowrap;
+}
 .sd-turn-btn {
   height: auto;
   min-height: 30px;
@@ -5593,6 +5731,7 @@ body.theme-light .import-errors {
   font-family: var(--font-header) !important;
   font-size: 11.5px !important;
   font-weight: 800;
+  white-space: nowrap;
   cursor: pointer;
 }
 .sd-turn-btn:hover:not(:disabled) {
@@ -5620,6 +5759,27 @@ body.theme-light .import-errors {
 .sd-turn-row:last-child {
   padding-bottom: 0;
   border-bottom: none;
+}
+.sd-turn-target {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  line-height: 1.25;
+}
+.sd-turn-name {
+  font-size: 12px;
+  font-weight: 800;
+  color: #111111;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sd-turn-meta {
+  font-size: 10.5px;
+  color: #555046;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 .sd-turn-total {
   font-variant-numeric: tabular-nums;
