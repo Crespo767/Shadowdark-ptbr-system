@@ -3577,8 +3577,258 @@ body.theme-light .import-errors {
 }
 .shadowdark.sheet.npc .tab-description.active {
   height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.shadowdark.sheet.npc .SD-box.sd-section-box.sd-npc-desc-box {
+  flex: 1 1 auto;
+  min-height: 220px;
   display: grid;
-  grid-template-rows: 30px 1fr;
+  grid-template-rows: 24px minmax(0, 1fr);
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  min-height: 0;
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor {
+  position: relative;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 180px;
+  height: 100%;
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor > a.editor-edit {
+  position: absolute;
+  top: -22px;
+  right: 6px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+  border-radius: 2px;
+  box-shadow: none;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor > a.editor-edit:hover {
+  color: #ffffff;
+  background: transparent;
+  text-shadow: none;
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor.editing > a.editor-edit,
+.shadowdark.sheet.npc .sd-npc-desc-box .editor:has(.editor-container) > a.editor-edit {
+  display: none;
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor-content {
+  flex: 1 1 auto;
+  padding: 10px 14px;
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #1a1a1a;
+  overflow-y: auto;
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor-content p {
+  margin: 0 0 0.6rem;
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor-content p:last-child {
+  margin-bottom: 0;
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor-content > p:first-child:has(> i:only-child, > em:only-child):not(:last-child) {
+  color: #2c2c2c;
+  padding-bottom: 8px;
+  margin-bottom: 9px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor.prosemirror menu {
+  margin: 0;
+  padding: 4px 6px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.18);
+  background: rgba(0, 0, 0, 0.04);
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor.prosemirror .editor-container {
+  flex: 1 1 auto;
+  min-height: 160px;
+  padding: 0;
+}
+.shadowdark.sheet.npc .sd-npc-desc-box .editor.prosemirror .editor-content.ProseMirror {
+  min-height: 160px;
+  padding: 10px 14px;
+}
+.shadowdark.sheet.npc .sd-npc-spellcasting-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.shadowdark.sheet.npc .SD-box.sd-section-box.sd-npc-cast-box .header label {
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  padding: 0 6px;
+}
+.shadowdark.sheet.npc .SD-box.sd-section-box.sd-npc-cast-box .content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 4px;
+  min-height: 0;
+}
+.shadowdark.sheet.npc .sd-npc-cast-input {
+  --input-background-color: transparent;
+  --input-border-color: transparent;
+  --input-focus-outline-color: transparent;
+  width: 100%;
+  height: 28px;
+  margin: 0;
+  padding: 0 6px;
+  background: transparent;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111111;
+  text-align: center;
+}
+.shadowdark.sheet.npc .sd-npc-cast-input:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+.shadowdark.sheet.npc .sd-npc-cast-input:focus {
+  outline: none;
+  box-shadow: none;
+  background-color: rgba(255, 255, 255, 0.85);
+  border-color: #222222;
+}
+.shadowdark.sheet.npc .SD-box.sd-section-box.sd-npc-spells-box .content {
+  padding: 4px 6px 6px;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list > li {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) 44px 98px 86px 72px;
+  column-gap: 8px;
+  align-items: center;
+  padding: 5px 4px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+  font-size: 13px;
+  line-height: 1.3;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list > li:last-child {
+  border-bottom: none;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list > li.sd-npc-spells-header {
+  padding: 3px 4px 5px;
+  border-bottom: 1.5px solid #000000;
+  font-family: var(--font-header);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #222222;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list > li.sd-npc-spells-header .sd-npc-spell-head-name {
+  grid-column: 2 / 3;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list > li.item:hover {
+  background-color: rgba(0, 0, 0, 0.03);
+}
+.shadowdark.sheet.npc .sd-npc-spell-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  padding: 0;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  text-decoration: none;
+}
+.shadowdark.sheet.npc .sd-npc-spell-icon i {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.65);
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list > li.item:hover .sd-npc-spell-icon i {
+  opacity: 1;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list > li .item-name {
+  min-width: 0;
+  font-weight: 600;
+  color: #111111;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.shadowdark.sheet.npc .sd-npc-spell-col {
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.shadowdark.sheet.npc .sd-npc-spell-dc {
+  font-weight: 600;
+}
+.shadowdark.sheet.npc .sd-npc-spell-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  font-size: 13px;
+}
+.shadowdark.sheet.npc .sd-npc-spell-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #333333;
+}
+.shadowdark.sheet.npc .sd-npc-spell-actions a:hover {
+  color: #000000;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list > li .item-details {
+  grid-column: 1 / -1;
+  margin: 6px 0 0;
+  padding: 6px 4px 2px 32px;
+  border-top: 1px dashed rgba(0, 0, 0, 0.18);
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #2a2a2a;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list > li .item-details p {
+  margin: 0 0 0.4rem;
+}
+.shadowdark.sheet.npc .sd-npc-spells-list > li .item-details p:last-child {
+  margin-bottom: 0;
 }
 
 .shadowdark.sheet.player,
@@ -3928,6 +4178,15 @@ body.theme-light .import-errors {
   background: rgba(0, 0, 0, 0.05);
   border: none;
   width: 100%;
+}
+.shadowdark input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+.shadowdark input[type="number"]::-webkit-outer-spin-button,
+.shadowdark input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 .shadowdark button:not(.icon):not(.header-control):not([class*="fa-"]) {
   font-size: 1.1rem;

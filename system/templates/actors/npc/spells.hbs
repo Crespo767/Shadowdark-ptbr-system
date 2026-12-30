@@ -1,113 +1,136 @@
 <section class="tab tab-spells" data-group="primary" data-tab="tab-spells">
 
-	<div class="grid-3-columns" >
-
-		<div class="item-detail">
-			<h3>{{localize "SHADOWDARK.item.npc.spell_count"}}</h3>
-			{{numberInput
-				system.spellcasting.attacks
-				name="system.spellcasting.attacks"
-				class="spell-attack-number"
-				placeholder="0"
-			}}
+	<div class="sd-npc-spellcasting-grid">
+		<div class="SD-box sd-section-box sd-npc-cast-box">
+			<div class="header">
+				<label>{{localize "SHADOWDARK.item.npc.spell_count"}}</label>
+			</div>
+			<div class="content">
+				<input
+					type="number"
+					name="system.spellcasting.attacks"
+					class="sd-npc-cast-input spell-attack-number"
+					value="{{system.spellcasting.attacks}}"
+					min="0"
+					step="1"
+					placeholder="0"
+				/>
+			</div>
 		</div>
-		<div class="item-detail">
-			<h3>{{localize "SHADOWDARK.item.npc.spell_bonus"}}</h3>
-			{{numberInput
-				system.spellcasting.bonus
-				name="system.spellcasting.bonus"
-				class="spell-casting-bonus"
-				placeholder="0"
-			}}
+		<div class="SD-box sd-section-box sd-npc-cast-box">
+			<div class="header">
+				<label>{{localize "SHADOWDARK.item.npc.spell_bonus"}}</label>
+			</div>
+			<div class="content">
+				<input
+					type="number"
+					name="system.spellcasting.bonus"
+					class="sd-npc-cast-input spell-casting-bonus"
+					value="{{system.spellcasting.bonus}}"
+					step="1"
+					placeholder="0"
+				/>
+			</div>
 		</div>
-		<div class="item-detail">
-			<h3>{{localize "SHADOWDARK.item.npc.spell_ability"}}</h3>
-			<select name="system.spellcasting.ability">
-				<option value="">&mdash;</option>
-				{{selectOptions
-					config.ABILITIES_LONG
-					selected=system.spellcasting.ability
-					localize=false
-				}}
-			</select>
+		<div class="SD-box sd-section-box sd-npc-cast-box">
+			<div class="header">
+				<label>{{localize "SHADOWDARK.item.npc.spell_ability"}}</label>
+			</div>
+			<div class="content">
+				<select name="system.spellcasting.ability" class="sd-npc-select">
+					<option value="">&mdash;</option>
+					{{selectOptions
+						config.ABILITIES_LONG
+						selected=system.spellcasting.ability
+						localize=false
+					}}
+				</select>
+			</div>
 		</div>
 	</div>
-	<br>
-	<div class="SD-banner">{{localize "SHADOWDARK.sheet.npc.tab.spells"}}</div>
 
-	<ol class="SD-list">
-		<li class="header">
-			<div class="item-name">
-				<a
-					class="fa-solid fa-square-plus"
-					style="margin:0px 8px 0px 4px"
-					data-tooltip="{{localize 'SHADOWDARK.sheet.general.item_create.tooltip' type='Spell'}}"
-					data-item-type="Spell"
-					data-action="item-create"
-				></a>
-				{{localize "SHADOWDARK.item.spell.label"}}
-			</div>
-			<div class="flex-60-px">{{localize "SHADOWDARK.class-ability.dc.label"}}</div>
-			<div class="duration">{{localize 'SHADOWDARK.item.spell_duration'}}</div>
-			<div class="range">{{localize 'SHADOWDARK.item.spell_range'}}</div>
-			<div class="actions"></div>
-		</li>
-		{{#each spells as |spell|}}
-		<li class="item expanded" data-item-id="{{spell._id}}" data-uuid="Actor.{{../actor._id}}.Item.{{spell._id}}">
-			<div class="item-image" style="background-image: url({{spell.img}})">
-				<i class="fas fa-comment"></i>
-			</div>
+	<div class="SD-box sd-section-box sd-npc-spells-box">
+		<div class="header">
+			<label>{{localize "SHADOWDARK.sheet.npc.tab.spells"}}</label>
 			<a
-				class="item-name {{#if spell.system.lost}}strike-through{{/if}} {{#if (hasPenance spell)}}is-penance{{/if}}"
-				data-action="show-details"
-				{{#if (hasPenance spell)}}data-tooltip="{{localize 'SHADOWDARK.sheet.spells.penance_tooltip'}}"{{/if}}
-			>
-				{{spell.name}}
-			</a>
-			<div class="flex-60-px">{{spell.system.dc}}</div>
-			<div class="duration">
-				{{getSpellDuration spell.system.duration.type spell.system.duration.value}}
-			</div>
-			<div class="range">
-				{{fromConfig "SPELL_RANGES"spell.system.range}}
-			</div>
-			<div class="actions">
-				{{#unless spell.system.lost}}
-					{{#if (eq spell.system.duration.type 'focus')}}
+				class="fas fa-square-plus sd-section-action"
+				data-tooltip="{{localize 'SHADOWDARK.sheet.general.item_create.tooltip' type=(localize 'TYPES.Item.Spell')}}"
+				data-item-type="Spell"
+				data-action="item-create"
+			></a>
+		</div>
+		<div class="content">
+			<ol class="sd-npc-spells-list">
+				<li class="sd-npc-spells-header">
+					<div class="sd-npc-spell-head-name">{{localize "SHADOWDARK.item.spell.label"}}</div>
+					<div class="sd-npc-spell-col">{{localize "SHADOWDARK.class-ability.dc.label"}}</div>
+					<div class="sd-npc-spell-col">{{localize 'SHADOWDARK.item.spell_duration'}}</div>
+					<div class="sd-npc-spell-col">{{localize 'SHADOWDARK.item.spell_range'}}</div>
+					<div class="sd-npc-spell-actions"></div>
+				</li>
+				{{#each spells as |spell|}}
+				<li class="item expanded" data-item-id="{{spell._id}}" data-uuid="{{spell.uuid}}">
+					<a
+						class="sd-npc-spell-icon"
+						data-action="item-chat"
+						data-item-id="{{spell._id}}"
+						style="background-image: url('{{spell.img}}')"
+					>
+						<i class="fas fa-comment"></i>
+					</a>
+					<a
+						class="item-name {{#if spell.system.lost}}strike-through{{/if}} {{#if (hasPenance spell)}}is-penance{{/if}}"
+						data-action="show-details"
+						{{#if (hasPenance spell)}}data-tooltip="{{localize 'SHADOWDARK.sheet.spells.penance_tooltip'}}"{{/if}}
+					>
+						{{spell.name}}
+					</a>
+					<div class="sd-npc-spell-col sd-npc-spell-dc">{{spell.system.dc}}</div>
+					<div class="sd-npc-spell-col">
+						{{getSpellDuration spell.system.duration.type spell.system.duration.value}}
+					</div>
+					<div class="sd-npc-spell-col">
+						{{fromConfig "SPELL_RANGES" spell.system.range}}
+					</div>
+					<div class="sd-npc-spell-actions actions">
+						{{#unless spell.system.lost}}
+							{{#if (eq spell.system.duration.type 'focus')}}
+								<a
+									data-action="focus-npc-spell"
+									data-item-id="{{spell._id}}"
+									data-item-uuid="{{spell.uuid}}"
+									data-tooltip="{{localize 'SHADOWDARK.sheet.player.tooltip.focus_on_spell'}}"
+								>
+									<i class="fa-solid fa-brain"></i>
+								</a>
+							{{/if}}
+							<a
+								data-action="cast-npc-spell"
+								data-item-id="{{spell._id}}"
+								data-item-uuid="{{spell.uuid}}"
+								data-tooltip="{{localize 'SHADOWDARK.sheet.player.tooltip.cast_spell'}}"
+							>
+								<i class="fa-solid fa-hand-sparkles"></i>
+							</a>
+						{{/unless}}
 						<a
-							data-action="focus-npc-spell"
+							data-action="toggle-lost"
 							data-item-id="{{spell._id}}"
 							data-item-uuid="{{spell.uuid}}"
-							data-tooltip="{{localize 'SHADOWDARK.sheet.player.tooltip.focus_on_spell'}}"
+							data-tooltip="{{localize "SHADOWDARK.sheet.player.toggle_spell_lost"}}"
 						>
-							<i class="fa-solid fa-brain"></i>
+							{{#if spell.system.lost}}
+								<i style="color:red;" class="fa-solid fa-xmark"></i>
+							{{else}}
+								<i class="fa-solid fa-check"></i>
+							{{/if}}
 						</a>
-					{{/if}}
-					<a
-						data-action="cast-npc-spell"
-						data-item-id="{{spell._id}}"
-						data-item-uuid="{{spell.uuid}}"
-						data-tooltip="{{localize 'SHADOWDARK.sheet.player.tooltip.cast_spell'}}"
-					>
-						<i class="fa-solid fa-hand-sparkles"></i>
-					</a>
-				{{/unless}}
-				<a
-					data-action="toggle-lost"
-					data-item-id="{{spell._id}}"
-					data-item-uuid="{{spell.uuid}}"
-					data-tooltip="{{localize "SHADOWDARK.sheet.player.toggle_spell_lost"}}"
-				>
-					{{#if spell.system.lost}}
-						<i style="color:red;" class="fa-solid fa-xmark"></i>
-					{{else}}
-						<i class="fa-solid fa-check"></i>
-					{{/if}}
-				</a>
-			</div>
-			<div class="item-details">{{{spell.description}}}</div>
-		</li>
-		{{/each}}
-	</ol>
+					</div>
+					<div class="item-details">{{{spell.description}}}</div>
+				</li>
+				{{/each}}
+			</ol>
+		</div>
+	</div>
 
 </section>

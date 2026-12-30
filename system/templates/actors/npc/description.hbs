@@ -1,11 +1,17 @@
 <section class="tab tab-description" data-group="primary" data-tab="tab-description">
-	<div class="SD-banner">Description</div>
-		{{editor
-			notesHTML
-			target="system.notes"
-			button=true
-			editable=editable
-			engine="prosemirror"
-			collaborate=false
-		}}
+	<div class="SD-box sd-section-box sd-npc-desc-box">
+		<div class="header">
+			<label>{{localize "SHADOWDARK.sheet.npc.description_label"}}</label>
+		</div>
+		<div class="content">
+			{{editor
+				notesHTML
+				target="system.notes"
+				button=true
+				editable=editable
+				engine="prosemirror"
+				collaborate=false
+			}}
+		</div>
+	</div>
 </section>
