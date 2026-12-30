@@ -2249,7 +2249,20 @@ body.theme-light .import-errors {
   -webkit-appearance: none;
   margin: 0;
 }
+.shadowdark.sheet.npc .SD-box.sd-stats-box .sd-stats-grid {
+  row-gap: 4px;
+}
+.shadowdark.sheet.npc .SD-box.sd-stats-box .sd-stats-grid .ability-score {
+  gap: 5px;
+}
+.shadowdark.sheet.npc .SD-box.sd-stats-box .sd-stats-grid .sd-stat-label {
+  flex: 0 0 34px;
+  width: 34px;
+  text-align: right;
+}
 .shadowdark.sheet.npc .SD-box.sd-stats-box .sd-stats-grid .sd-stat-input {
+  flex: 0 0 36px;
+  width: 36px;
   background: transparent;
   border-color: rgba(0, 0, 0, 0.25);
 }
@@ -2299,7 +2312,7 @@ body.theme-light .import-errors {
 }
 .shadowdark.sheet .SD-box.sd-section-box .attack {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
   margin: 0;
   padding: 5px 8px;
@@ -2350,6 +2363,7 @@ body.theme-light .import-errors {
 .shadowdark.sheet .SD-box.sd-section-box .attack .sd-attack-text {
   flex: 1 1 auto;
   min-width: 0;
+  padding-top: 2px;
   font-size: 14px;
   line-height: 1.3;
 }
@@ -3447,10 +3461,106 @@ body.theme-light .import-errors {
   row-gap: 8px;
   align-items: start;
 }
+.shadowdark.sheet.npc .SD-box.sd-section-box.sd-npc-move-box .content,
+.shadowdark.sheet.npc .SD-box.sd-section-box.sd-npc-alignment-box .content {
+  display: flex;
+  flex-direction: column;
+  padding: 2px 4px;
+  min-height: 0;
+}
+.shadowdark.sheet.npc .SD-box.sd-section-box.sd-npc-move-box .content {
+  padding-bottom: 3px;
+}
+.shadowdark.sheet.npc .sd-npc-select {
+  --input-background-color: transparent;
+  --input-border-color: transparent;
+  --input-focus-outline-color: transparent;
+  width: 100%;
+  height: 28px;
+  margin: 0;
+  padding: 0 6px;
+  background: transparent;
+  background-color: transparent;
+  border: none;
+  border-radius: 2px;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111111;
+  text-align: center;
+  text-align-last: center;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+.shadowdark.sheet.npc .sd-npc-select:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+.shadowdark.sheet.npc .sd-npc-select:focus {
+  outline: none;
+  box-shadow: none;
+  background-color: rgba(255, 255, 255, 0.75);
+}
+.shadowdark.sheet.npc .sd-npc-move-divider {
+  border-top: 1px solid rgba(0, 0, 0, 0.14);
+  margin: 1px 6px 2px;
+}
+.shadowdark.sheet.npc .sd-npc-move-note {
+  --input-background-color: transparent;
+  --input-border-color: transparent;
+  --input-focus-outline-color: transparent;
+  width: 100%;
+  height: 26px;
+  margin: 0;
+  padding: 0 6px;
+  background: transparent;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-style: italic;
+  color: #333333;
+  text-align: center;
+}
+.shadowdark.sheet.npc .sd-npc-move-note::placeholder {
+  color: rgba(0, 0, 0, 0.35);
+  font-style: italic;
+}
+.shadowdark.sheet.npc .sd-npc-move-note:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+.shadowdark.sheet.npc .sd-npc-move-note:focus {
+  outline: none;
+  box-shadow: none;
+  background-color: rgba(255, 255, 255, 0.85);
+  border-color: #222222;
+  font-style: normal;
+  color: #111111;
+}
 .shadowdark.sheet.npc .grid-dark-adapted {
-  display: grid;
-  grid-template-columns: 3fr 1fr;
+  display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 2px 2px;
+  margin: 0;
+  cursor: pointer;
+}
+.shadowdark.sheet.npc .grid-dark-adapted .sd-dark-adapted-label {
+  font-family: var(--font-header);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #111111;
+  white-space: nowrap;
+}
+.shadowdark.sheet.npc .grid-dark-adapted input[type="checkbox"] {
+  flex: 0 0 auto;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #000000;
 }
 .shadowdark.sheet.npc .tab-description.active {
   height: 100%;

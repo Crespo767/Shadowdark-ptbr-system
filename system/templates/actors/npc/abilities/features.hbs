@@ -1,30 +1,38 @@
-<div class="SD-box">
+<div class="SD-box sd-section-box">
 	<div class="header">
 		<label>{{localize 'SHADOWDARK.sheet.npc.features_label'}}</label>
-		<span>
-			<a
-				class="fas fa-square-plus"
-				data-tooltip="{{localize 'SHADOWDARK.sheet.general.item_create.tooltip' type='NPC Feature'}}"
-				data-action="item-create"
-				data-item-type="NPC Feature"
-			></a>
-		</span>
+		<a
+			class="fas fa-square-plus sd-section-action"
+			data-tooltip="{{localize 'SHADOWDARK.sheet.general.item_create.tooltip' type=(localize 'TYPES.Item.NPC Feature')}}"
+			data-action="item-create"
+			data-item-type="NPC Feature"
+		></a>
 	</div>
 	<div class="content">
-
 		{{#each features as |feature|}}
 			<div class="item attack" data-item-id="{{feature.itemId}}">
 				<a
-					class="rollable"
+					class="rollable sd-attack-icon"
 					data-action="display-feature"
 					data-item-id="{{feature.itemId}}"
+					style="background-image: url('{{feature.img}}')"
 				>
 					<i class="fas fa-comment"></i>
-					<b style="font-size:16px;">{{feature.name}}.</b>
 				</a>
-				{{{feature.description}}}
+				<div class="sd-attack-text">
+					<a
+						class="rollable"
+						data-action="display-feature"
+						data-item-id="{{feature.itemId}}"
+					>
+						<b class="item-name">{{feature.name}}</b>
+					</a>
+					{{#if feature.description}}
+						<span class="sd-attack-sep">-</span>
+						<span class="item-subtext">{{{remove-p-tag feature.description}}}</span>
+					{{/if}}
+				</div>
 			</div>
 		{{/each}}
-
 	</div>
 </div>

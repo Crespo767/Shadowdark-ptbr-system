@@ -9,30 +9,36 @@
 
 		<div class="grid-1-columns sd-npc-meta-col">
 			<!-- Movement -->
-			{{#> ui/sd-box
-				header-label=(localize 'SHADOWDARK.sheet.npc.movement')
-				content-class="grid-1-columns"
-			}}
-				<select name="system.move">
-					{{selectOptions
-						config.NPC_MOVES
-						selected=system.move
-						localize=false
-					}}
-				</select>
-				<input
-					name="system.moveNote"
-					type="text"
-					class="detail-value move-note"
-					value="{{ system.moveNote }}"
-				/>
-			{{/ui/sd-box}}
+			<div class="SD-box sd-section-box sd-npc-move-box">
+				<div class="header">
+					<label>{{localize 'SHADOWDARK.sheet.npc.movement'}}</label>
+				</div>
+				<div class="content">
+					<select name="system.move" class="sd-npc-select">
+						{{selectOptions
+							config.NPC_MOVES
+							selected=system.move
+							localize=false
+						}}
+					</select>
+					<div class="sd-npc-move-divider"></div>
+					<input
+						name="system.moveNote"
+						type="text"
+						class="detail-value move-note sd-npc-move-note"
+						value="{{ system.moveNote }}"
+						placeholder="{{localize 'SHADOWDARK.sheet.npc.move_note_placeholder'}}"
+					/>
+				</div>
+			</div>
 
 			<!-- Alignment -->
-			<div class="SD-box sd-inline-box is-editable">
-				<label class="sd-inline-label">{{localize 'SHADOWDARK.sheet.actor.alignment'}}:</label>
-				<div class="sd-inline-value sd-inline-select-wrap">
-					<select name="system.alignment" class="sd-inline-select">
+			<div class="SD-box sd-section-box sd-npc-alignment-box">
+				<div class="header">
+					<label>{{localize 'SHADOWDARK.sheet.actor.alignment'}}</label>
+				</div>
+				<div class="content">
+					<select name="system.alignment" class="sd-npc-select">
 						{{selectOptions
 							config.ALIGNMENTS
 							selected=system.alignment
@@ -43,10 +49,10 @@
 			</div>
 
 			<!-- Dark Adapted -->
-			<div class="grid-dark-adapted">
-				<h3>{{localize 'SHADOWDARK.sheet.npc.dark_adapted'}}</h3>
+			<label class="grid-dark-adapted">
+				<span class="sd-dark-adapted-label">{{localize 'SHADOWDARK.sheet.npc.dark_adapted'}}</span>
 				<input type="checkbox" name="system.darkAdapted" {{checked system.darkAdapted}}>
-			</div>
+			</label>
 		</div>
 
 		<div class="grid-1-columns">

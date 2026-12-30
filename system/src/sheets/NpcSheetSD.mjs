@@ -14,7 +14,7 @@ export default class NpcSheetSD extends ActorSheetSD {
 				{
 					navSelector: ".SD-nav",
 					contentSelector: ".SD-content-body",
-					initial: "tab-details",
+					initial: "tab-abilities",
 				},
 			],
 		});
@@ -104,16 +104,21 @@ export default class NpcSheetSD extends ActorSheetSD {
 			// Push Features
 			else if (i.type === "NPC Feature") {
 				// TODO remove jQuery
+				const rawDescription = i.system.description ?? "";
+				const plainDescription = rawDescription.trim().startsWith("<")
+					? jQuery(rawDescription).text()
+					: rawDescription;
 				const description =
-					await foundry.applications.ux.TextEditor.implementation.enrichHTML(
-						jQuery(i.system.description).text(),
+					(await foundry.applications.ux.TextEditor.implementation.enrichHTML(
+						plainDescription,
 						{
 							async: true,
 						}
-					);
+					)).trim();
 
 				features.push({
 					itemId: i._id,
+					img: i.img,
 					name: i.name,
 					description,
 				});

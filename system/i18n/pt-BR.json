@@ -976,6 +976,7 @@
   "SHADOWDARK.sheet.npc.features_label": "Características",
   "SHADOWDARK.sheet.npc.movement_short": "Mover",
   "SHADOWDARK.sheet.npc.movement": "Movimentação",
+  "SHADOWDARK.sheet.npc.move_note_placeholder": "Detalhe (ex.: voar)",
   "SHADOWDARK.sheet.npc.specials_label": "Ataques Especiais",
   "SHADOWDARK.sheet.npc.tab.abilities": "Habilidades",
   "SHADOWDARK.sheet.npc.tab.description": "Descrição",
