@@ -20,6 +20,7 @@ export function renderDndRollBox({
 	state = "",
 	critical = false,
 	clickable = false,
+	multi = false,
 	tooltip = "",
 } = {}) {
 	const classes = ["sd-dnd-total-box"];
@@ -29,6 +30,7 @@ export function renderDndRollBox({
 	if (clickable) classes.push("is-clickable");
 
 	const clsAttr = classes.join(" ");
+	const totalCls = multi ? "sd-dnd-total is-multi" : "sd-dnd-total";
 	const totalText = escapeHtml(total);
 	const formulaHtml = formula
 		? `<div class="sd-dnd-formula">${escapeHtml(formula)}</div>`
@@ -40,7 +42,7 @@ export function renderDndRollBox({
 <div class="sd-dnd-roll">
 	${formulaHtml}
 	<button type="button" class="${clsAttr}" data-action="toggle-gen-drawer" aria-expanded="false"${titleAttr}>
-		<span class="sd-dnd-total">${totalText}</span>
+		<span class="${totalCls}">${totalText}</span>
 		<span class="sd-dnd-chevron" aria-hidden="true">›</span>
 	</button>
 </div>`;
@@ -50,7 +52,7 @@ export function renderDndRollBox({
 <div class="sd-dnd-roll">
 	${formulaHtml}
 	<div class="${clsAttr}">
-		<span class="sd-dnd-total">${totalText}</span>
+		<span class="${totalCls}">${totalText}</span>
 	</div>
 </div>`;
 }

@@ -209,7 +209,6 @@ export default class RestDialogSD extends foundry.applications.api.HandlebarsApp
 				.replace(/>/g, "&gt;")
 				.replace(/"/g, "&quot;"));
 
-		const modeLabel = game.i18n.localize(`SHADOWDARK.dialog.rest.mode_${plan.mode}`);
 		const header = game.i18n.localize("SHADOWDARK.chat.rest.header");
 		const hpLabel = game.i18n.localize("SHADOWDARK.chat.rest.hp_short");
 		const hpVal = plan.healsHp
@@ -255,7 +254,6 @@ export default class RestDialogSD extends foundry.applications.api.HandlebarsApp
 <div class="shadowdark chat-card sd-rest-card">
 	<div class="sd-rest-card-header">
 		<span>${esc(header)}</span>
-		<span class="sd-rest-badge">${esc(modeLabel)}</span>
 	</div>
 	<div class="sd-rest-card-body">
 		<div class="sd-rest-kv">${kvRows.join("")}</div>

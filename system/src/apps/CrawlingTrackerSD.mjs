@@ -1,3 +1,5 @@
+import { renderDndRollBox } from "../utils/RollBoxSD.mjs";
+
 const SYS_ID = "shadowdark-ptbr-system";
 const STATE_SETTING = "crawlingTrackerState";
 
@@ -372,7 +374,10 @@ export default class CrawlingTrackerSD extends foundry.applications.api.Handleba
 				const header = game.i18n.format("SHADOWDARK.chat.crawling_tracker.clear_header", {
 					round: state.round,
 				});
-				const badge = `${checkTotal} / 1d6`;
+				const rollBoxHtml = renderDndRollBox({
+					formula: "1d6",
+					total: checkTotal,
+				});
 				const freqText = cfg.freq === 1
 					? game.i18n.localize("SHADOWDARK.app.crawling_tracker.every_round")
 					: game.i18n.format("SHADOWDARK.app.crawling_tracker.every_n_rounds", { count: cfg.freq });
@@ -386,9 +391,9 @@ export default class CrawlingTrackerSD extends foundry.applications.api.Handleba
 <div class="shadowdark chat-card sd-crawl-card is-clear">
 	<div class="sd-crawl-card-header">
 		<span>${escapeHtml(header)}</span>
-		<span class="sd-crawl-badge">${escapeHtml(badge)}</span>
 	</div>
 	<div class="sd-crawl-card-body">
+		${rollBoxHtml}
 		<div class="sd-crawl-clear-title">${escapeHtml(titleLine)}</div>
 		<p class="sd-crawl-clear-desc">${bodyLine}</p>
 	</div>
@@ -436,7 +441,11 @@ export default class CrawlingTrackerSD extends foundry.applications.api.Handleba
 				: `2d6${formatSignedMod(state.chaMod)}`;
 
 			const header = game.i18n.localize("SHADOWDARK.chat.crawling_tracker.encounter_header");
-			const badge = `1 / 1d6 · R${state.round}`;
+			const rollBoxHtml = renderDndRollBox({
+				formula: `1d6 · Rodada ${state.round}`,
+				total: 1,
+				state: "failure",
+			});
 			const distLabel = game.i18n.localize("SHADOWDARK.chat.crawling_tracker.distance");
 			const actLabel = game.i18n.localize("SHADOWDARK.chat.crawling_tracker.activity");
 			const reactLabel = game.i18n.localize("SHADOWDARK.chat.crawling_tracker.reaction");
@@ -461,9 +470,9 @@ export default class CrawlingTrackerSD extends foundry.applications.api.Handleba
 <div class="shadowdark chat-card sd-crawl-card is-encounter">
 	<div class="sd-crawl-card-header">
 		<span>${escapeHtml(header)}</span>
-		<span class="sd-crawl-badge">${escapeHtml(badge)}</span>
 	</div>
 	<div class="sd-crawl-card-body">
+		${rollBoxHtml}
 		<div class="sd-crawl-grid">
 			<div class="sd-crawl-cell">
 				<div class="sd-crawl-cell-label">${escapeHtml(distLabel)}</div>

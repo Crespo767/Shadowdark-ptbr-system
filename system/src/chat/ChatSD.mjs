@@ -81,6 +81,7 @@ export default class ChatSD {
 
 		templateData.messages = this.resolveMessages(config.messages, mainRoll);
 
+		let resolvedItem = null;
 		if (config.itemUuid) {
 			let item = await fromUuid(config.itemUuid);
 			if (item) {
@@ -106,6 +107,7 @@ export default class ChatSD {
 					item = spellItem ?? item;
 				}
 
+				resolvedItem = item;
 				templateData.itemHTML = await item.system.render({subtext, attackType});
 			}
 		}
@@ -113,12 +115,53 @@ export default class ChatSD {
 			templateData.target = await fromUuid(config.targetUuid);
 			if (config.type !== "check") templateData.showTargets = true;
 		}
+		if (templateData.showTargets && templateData.target && actor) {
+			const firstName = str => String(str ?? "").trim().split(/\s+/)[0] || "";
+			templateData.showVsHeader = true;
+			templateData.vsActorFullName = actor.name ?? "";
+			templateData.vsActorShortName = firstName(actor.name);
+			templateData.vsActorImg = (actor.isToken && actor.token?.texture?.src)
+				|| actor.prototypeToken?.texture?.src
+				|| actor.img
+				|| "";
+			templateData.vsTargetFullName = templateData.target.name ?? "";
+			templateData.vsTargetShortName = firstName(templateData.target.name);
+			templateData.vsTargetImg = templateData.target.texture?.src
+				|| templateData.target.actor?.img
+				|| "";
+			const isSpell = Boolean(config.cast?.spellUuid);
+			templateData.vsVerb = game.i18n.localize(
+				isSpell
+					? "SHADOWDARK.chat.roll_card.vs_verb_spell"
+					: "SHADOWDARK.chat.roll_card.vs_verb_attack"
+			);
+		}
 		if (mainRoll) {
 			templateData.mainRoll.html = await mainRoll.render();
 			templateData.mainRoll.success = mainRoll.success;
+			if (config.cast?.spellUuid && mainRoll.options?.dc) {
+				templateData.spellDcLabel = `CD ${mainRoll.options.dc}`;
+			}
 		}
 		if (damageRoll) {
 			templateData.damageRoll.html = await damageRoll.render();
+			const isHealing = config.cast?.damageType === "healing";
+			const dmgTotal = Number(damageRoll.total ?? 0);
+			templateData.applyDamageLabel = game.i18n.format(
+				isHealing
+					? "SHADOWDARK.chat.roll_card.apply_healing_btn"
+					: "SHADOWDARK.chat.roll_card.apply_damage_btn",
+				{ total: dmgTotal }
+			);
+			templateData.applyDamageSelectedLabel = game.i18n.format(
+				isHealing
+					? "SHADOWDARK.chat.roll_card.apply_healing_selected_btn"
+					: "SHADOWDARK.chat.roll_card.apply_damage_selected_btn",
+				{ total: dmgTotal }
+			);
+		}
+		else if (templateData.damageRoll?.needed && mainRoll?.success !== false) {
+			templateData.showRollDamageBtn = true;
 		}
 
 		return foundry.applications.handlebars.renderTemplate(
@@ -153,6 +196,50 @@ export default class ChatSD {
 		}
 
 		return chatData;
+	}
+
+	static _buildNarrativeSummary({ actor, item, target, config, mainRoll, damageRoll } = {}) {
+		const esc = val => (globalThis.foundry?.utils?.escapeHTML
+			? globalThis.foundry.utils.escapeHTML(String(val ?? ""))
+			: String(val ?? "")
+				.replace(/&/g, "&amp;")
+				.replace(/</g, "&lt;")
+				.replace(/>/g, "&gt;")
+				.replace(/"/g, "&quot;"));
+
+		const actorName = actor?.name ? `<strong>${esc(actor.name)}</strong>` : "";
+		if (!actorName) return "";
+
+		const targetLink = target?.name
+			? `<a class="target sd-roll-target-link" data-action="focus-target" data-target-uuid="${esc(target.uuid ?? "")}" data-actor-uuid="${esc(target.actor?.uuid ?? "")}">${esc(target.name)}</a>`
+			: "";
+
+		const isSpell = Boolean(config?.cast?.spellUuid);
+		const spellName = item?.name ? `<strong>${esc(item.name)}</strong>` : "";
+
+		if (isSpell && spellName) {
+			if (targetLink) {
+				return game.i18n.format("SHADOWDARK.chat.roll_card.summary_spell_target", {
+					actor: actorName,
+					spell: spellName,
+					target: targetLink,
+				});
+			}
+			return game.i18n.format("SHADOWDARK.chat.roll_card.summary_spell", {
+				actor: actorName,
+				spell: spellName,
+			});
+		}
+
+		// Attack (short: "XX atacou YY.")
+		if (targetLink) {
+			return game.i18n.format("SHADOWDARK.chat.roll_card.summary_attack_target", {
+				actor: actorName,
+				target: targetLink,
+			});
+		}
+
+		return "";
 	}
 
 	static resolveMessages(messages, roll) {

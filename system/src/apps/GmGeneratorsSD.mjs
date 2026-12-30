@@ -1,3 +1,5 @@
+import { renderDndRollBox } from "../utils/RollBoxSD.mjs";
+
 const PACK_PREFIX = "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.";
 
 const TABLES = {
@@ -317,21 +319,6 @@ export default class GmGeneratorsSD extends foundry.applications.api.HandlebarsA
 			const enrichedParts = await Promise.all(draws.map(d => GmGeneratorsSD._enrichHtml(d.raw)));
 
 			const header = game.i18n.localize(def.headerKey);
-			let badge = "";
-			if (draws.length === 1 && draws[0]?.roll?.total != null) {
-				const formula = draws[0].roll.formula || def.badge || "";
-				badge = formula ? `${draws[0].roll.total} (${formula})` : String(draws[0].roll.total);
-			}
-			else if (draws.length > 1) {
-				const totals = draws.map(d => d.roll?.total).filter(t => t != null);
-				badge = totals.length > 0
-					? totals.join(" · ")
-					: (def.badgeKey ? game.i18n.localize(def.badgeKey) : "");
-			}
-			else {
-				badge = def.badge ?? (def.badgeKey ? game.i18n.localize(def.badgeKey) : "");
-			}
-
 			const toggleTip = game.i18n.localize("SHADOWDARK.chat.gm_generators.toggle_tables_tooltip");
 			const openTip = game.i18n.localize("SHADOWDARK.chat.gm_generators.open_table_tooltip");
 			const drawerRows = draws
@@ -345,14 +332,50 @@ export default class GmGeneratorsSD extends foundry.applications.api.HandlebarsA
 				});
 
 			const hasDrawer = drawerRows.length > 0;
-			const badgeHtml = badge
-				? (hasDrawer
-					? `<button type="button" class="sd-gen-badge is-toggle" data-action="toggle-gen-drawer" aria-expanded="false" title="${escapeHtml(toggleTip)}"><span>${escapeHtml(badge)}</span><span class="sd-gen-caret">▾</span></button>`
-					: `<span class="sd-gen-badge">${escapeHtml(badge)}</span>`)
-				: "";
 			const drawerHtml = hasDrawer
 				? `\n\t<div class="sd-gen-drawer">${drawerRows.join("")}</div>`
 				: "";
+
+			let rollBoxHtml = "";
+			if (draws.length === 1 && draws[0]?.roll?.total != null) {
+				const formula = draws[0].roll.formula || def.badge || "";
+				rollBoxHtml = renderDndRollBox({
+					formula,
+					total: draws[0].roll.total,
+					clickable: hasDrawer,
+					tooltip: hasDrawer ? toggleTip : "",
+				});
+			}
+			else if (draws.length > 1) {
+				const totals = draws.map(d => d.roll?.total).filter(t => t != null);
+				const formulas = draws.map(d => d.roll?.formula).filter(Boolean);
+				const totalStr = totals.length > 0
+					? totals.join(" · ")
+					: (def.badgeKey ? game.i18n.localize(def.badgeKey) : "");
+				const formulaStr = formulas.length > 0
+					? formulas.join(" · ")
+					: (def.badgeKey ? game.i18n.localize(def.badgeKey) : "");
+				if (totalStr) {
+					rollBoxHtml = renderDndRollBox({
+						formula: formulaStr,
+						total: totalStr,
+						clickable: hasDrawer,
+						multi: true,
+						tooltip: hasDrawer ? toggleTip : "",
+					});
+				}
+			}
+			else if (hasDrawer) {
+				const fallback = def.badge ?? (def.badgeKey ? game.i18n.localize(def.badgeKey) : "");
+				if (fallback) {
+					rollBoxHtml = renderDndRollBox({
+						formula: fallback,
+						total: "—",
+						clickable: true,
+						tooltip: toggleTip,
+					});
+				}
+			}
 
 			let bodyHtml = "";
 			if (def.mode === "rows") {
@@ -395,9 +418,9 @@ export default class GmGeneratorsSD extends foundry.applications.api.HandlebarsA
 <div class="shadowdark chat-card sd-gen-card is-${escapeHtml(def.variant)}">
 	<div class="sd-gen-card-header">
 		<span>${escapeHtml(header)}</span>
-		${badgeHtml}
 	</div>
 	<div class="sd-gen-card-body">
+		${rollBoxHtml}
 		${bodyHtml}
 	</div>${drawerHtml}
 </div>`;

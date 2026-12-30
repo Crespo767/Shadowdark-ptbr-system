@@ -5,14 +5,12 @@
 		data-token-id="{{tokenId}}"
 	{{/if}}
 >
-	<div class="sd-light-card-header">
-		<span>{{localize "SHADOWDARK.chat.light_source.header_plural"}}</span>
-		<span class="sd-light-badge">{{localize "SHADOWDARK.chat.light_source.badge_gm"}}</span>
-	</div>
 	<div class="sd-light-card-body">
 		<div class="sd-light-row">
 			<span class="sd-light-fa-icon" data-tooltip="{{message}}"><i class="fa-solid fa-moon"></i></span>
-			<span class="sd-light-name">{{message}}</span>
+			<div class="sd-light-info">
+				<span class="sd-light-name">{{message}}</span>
+			</div>
 		</div>
 	</div>
 </div>

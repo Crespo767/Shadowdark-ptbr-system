@@ -33,6 +33,9 @@ export default class ChatMessageSD extends ChatMessage {
 		html.querySelectorAll('[data-action="apply-damage"]').forEach(btn => {
 			if (this.getFlag("shadowdark-ptbr-system", "damageApplied")) {
 				btn.classList.add("damage-applied");
+				if (btn.classList.contains("sd-roll-apply-btn")) {
+					btn.textContent = game.i18n.localize("SHADOWDARK.chat.roll_card.damage_applied_btn");
+				}
 			}
 			btn.addEventListener("click", event => this._onApplyDamage(event, btn));
 		});
@@ -249,11 +252,13 @@ export default class ChatMessageSD extends ChatMessage {
 					? "SHADOWDARK.chat_card.context.apply_damageType_to_target"
 					: "SHADOWDARK.chat_card.context.apply_damageType_to_selected_tokens";
 				a.dataset.tooltip = game.i18n.format(tooltipKey, { damageType });
-				const selectorhtml = await foundry.applications.handlebars.renderTemplate(
-					"systems/shadowdark-ptbr-system/templates/dice/_partials/damage-selectors.hbs",
-					context
-				);
-				a.innerHTML = selectorhtml;
+				if (!a.classList.contains("sd-roll-apply-btn")) {
+					const selectorhtml = await foundry.applications.handlebars.renderTemplate(
+						"systems/shadowdark-ptbr-system/templates/dice/_partials/damage-selectors.hbs",
+						context
+					);
+					a.innerHTML = selectorhtml;
+				}
 			}));
 			if (this.getFlag("shadowdark-ptbr-system", "moraleResolved")) {
 				html.querySelectorAll('[data-action="morale-roll"], [data-action="morale-ignore"]').forEach(btn => {

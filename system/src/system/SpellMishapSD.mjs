@@ -318,27 +318,18 @@ export default class SpellMishapSD {
 			},
 		});
 
-		const spellUuid = escapeHtml(spell.uuid ?? "");
 		const spellName = escapeHtml(TurnUndeadSD.getDisplaySpellName(spell));
 		const title = escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.penance_title"));
-		const badge = escapeHtml(game.i18n.format("SHADOWDARK.chat.spell_mishap.penance_badge", { tier }));
 		const desc = escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.penance_body"));
-		const sacrificeLabel = escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.penance_sacrifice"));
-		const btnLabel = escapeHtml(game.i18n.localize("SHADOWDARK.chat.spell_mishap.btn_clear_penance"));
 
 		const content = `
 			<div class="sd-penance-card">
 				<div class="sd-penance-card-hdr">
 					<span>${title}</span>
-					<span class="sd-penance-badge">${badge}</span>
 				</div>
 				<div class="sd-penance-card-body">
 					<div class="sd-penance-spell">${spellName}</div>
 					<div class="sd-penance-desc">${desc}</div>
-					<div class="sd-penance-row"><span class="sd-penance-row-label">${sacrificeLabel}</span><span class="sd-penance-row-val">${escapeHtml(cost)}</span></div>
-					<button type="button" class="sd-penance-btn" data-action="clear-spell-penance" data-spell-uuid="${spellUuid}">
-						${btnLabel}
-					</button>
 				</div>
 			</div>
 		`;

@@ -139,6 +139,9 @@ export default class DeathTimerSD {
 		}
 
 		const label = roundLabel(rounds);
+		const startFormula = conMod === 0
+			? "1d4"
+			: (conMod > 0 ? `1d4 + ${conMod}` : `1d4 - ${Math.abs(conMod)}`);
 		const body = escapeHtml(
 			game.i18n.format("SHADOWDARK.chat.death_timer.started_body", {
 				name: actor.name,
@@ -150,7 +153,11 @@ export default class DeathTimerSD {
 		await this._postCard({
 			actor,
 			header: game.i18n.localize("SHADOWDARK.chat.death_timer.title"),
-			badge: label,
+			rollBoxHtml: renderDndRollBox({
+				formula: startFormula,
+				total: rounds,
+				state: "failure",
+			}),
 			body,
 			variant: "dying",
 			buttons: true,
@@ -209,7 +216,6 @@ export default class DeathTimerSD {
 		await this._postCard({
 			actor,
 			header: game.i18n.localize("SHADOWDARK.chat.death_timer.turn_title"),
-			badge: label,
 			body: escapeHtml(
 				game.i18n.format("SHADOWDARK.chat.death_timer.turn_body", {
 					name: actor.name,

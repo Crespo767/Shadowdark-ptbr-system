@@ -1,3 +1,5 @@
+import { renderDndRollBox } from "../utils/RollBoxSD.mjs";
+
 const VERB_TABLE_UUID = "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.1xuTMmp7d9BKkAgk";
 const NOUN_TABLE_UUID = "Compendium.shadowdark-ptbr-system.rollable-tables.RollTable.7cYFj7NH2XbHVakm";
 
@@ -108,20 +110,25 @@ export default class SolodarkSD extends foundry.appv1.api.FormApplication {
 
 		const question = String(event.target?.question?.value ?? "").trim();
 		const header = game.i18n.localize("SHADOWDARK.chat.solodark.header_oracle");
-		const badge = `${total} (${formula})`;
 		const promptLabel = game.i18n.localize("SHADOWDARK.apps.solodark.roll_prompt");
 		const questionHtml = question
 			? `<div class="sd-solodark-question">&ldquo;${escapeHtml(question)}&rdquo;</div>`
 			: "";
+		const rollBoxHtml = renderDndRollBox({
+			formula,
+			total,
+			state: total === 20 ? "success" : (total === 1 ? "failure" : ""),
+			critical: total === 20 || total === 1,
+		});
 
 		const content = `
 <div class="shadowdark chat-card sd-gen-card is-oracle">
 	<div class="sd-gen-card-header">
 		<span>${escapeHtml(header)}</span>
-		<span class="sd-gen-badge">${escapeHtml(badge)}</span>
 	</div>
 	<div class="sd-gen-card-body">
 		${questionHtml}
+		${rollBoxHtml}
 		<div class="sd-gen-center">${escapeHtml(result)}</div>
 		<button type="button" class="sd-solodark-btn" data-action="roll-prompt">${escapeHtml(promptLabel)}</button>
 	</div>
@@ -157,10 +164,19 @@ export default class SolodarkSD extends foundry.appv1.api.FormApplication {
 		const nFormula = nounDraw?.roll?.formula;
 
 		const totals = [vTotal, nTotal].filter(t => t != null);
-		const badge = totals.length > 0 ? totals.join(" · ") : "2 tabelas";
+		const formulas = [vFormula, nFormula].filter(Boolean);
+		const totalStr = totals.length > 0 ? totals.join(" · ") : "2 tabelas";
+		const formulaStr = formulas.length > 0 ? formulas.join(" · ") : "2 tabelas";
 		const header = game.i18n.localize("SHADOWDARK.chat.solodark.header_prompt");
 		const toggleTip = game.i18n.localize("SHADOWDARK.chat.gm_generators.toggle_tables_tooltip");
 		const openTip = game.i18n.localize("SHADOWDARK.chat.gm_generators.open_table_tooltip");
+		const rollBoxHtml = renderDndRollBox({
+			formula: formulaStr,
+			total: totalStr,
+			clickable: true,
+			multi: true,
+			tooltip: toggleTip,
+		});
 
 		const drawerItems = [
 			{ uuid: VERB_TABLE_UUID, name: verbTable.name || "Verbo", total: vTotal, formula: vFormula },
@@ -174,9 +190,9 @@ export default class SolodarkSD extends foundry.appv1.api.FormApplication {
 <div class="shadowdark chat-card sd-gen-card is-oracle">
 	<div class="sd-gen-card-header">
 		<span>${escapeHtml(header)}</span>
-		<button type="button" class="sd-gen-badge is-toggle" data-action="toggle-gen-drawer" aria-expanded="false" title="${escapeHtml(toggleTip)}"><span>${escapeHtml(badge)}</span><span class="sd-gen-caret">▾</span></button>
 	</div>
 	<div class="sd-gen-card-body">
+		${rollBoxHtml}
 		<div class="sd-gen-center">${escapeHtml(verb)} · ${escapeHtml(noun)}</div>
 	</div>
 	<div class="sd-gen-drawer">${drawerItems}</div>

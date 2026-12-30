@@ -163,6 +163,19 @@ export default class ActorSheetSD extends foundry.appv1.sheets.ActorSheet {
 
 		return [
 			{
+				name: game.i18n.localize("SHADOWDARK.sheet.spells.penance_clear_menu"),
+				icon: '<i class="fas fa-check"></i>',
+				condition: element => {
+					if (!game.user?.isGM) return false;
+					const item = this.actor.items.get(element.dataset.itemId);
+					return Boolean(item && SpellMishapSD.hasPenance(item));
+				},
+				callback: element => {
+					const item = this.actor.items.get(element.dataset.itemId);
+					if (item) SpellMishapSD.clearPenance(item);
+				},
+			},
+			{
 				name: game.i18n.localize("SHADOWDARK.sheet.general.item_edit.title"),
 				icon: '<i class="fas fa-edit"></i>',
 				condition: element => canEdit(element, this.actor),

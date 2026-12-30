@@ -57,17 +57,13 @@
 			<div class="item-image" style="background-image: url({{spell.img}})">
 				<i class="fas fa-comment"></i>
 			</div>
-			<a class="item-name {{#if spell.system.lost}}strike-through{{/if}}" data-action="show-details">
+			<a
+				class="item-name {{#if spell.system.lost}}strike-through{{/if}} {{#if (hasPenance spell)}}is-penance{{/if}}"
+				data-action="show-details"
+				{{#if (hasPenance spell)}}data-tooltip="{{localize 'SHADOWDARK.sheet.spells.penance_tooltip'}}"{{/if}}
+			>
 				{{spell.name}}
 			</a>
-			{{#if (hasPenance spell)}}
-				<a
-					class="sd-spell-penance-badge"
-					data-action="clear-penance"
-					data-item-id="{{spell._id}}"
-					data-tooltip="{{localize 'SHADOWDARK.sheet.spells.penance_tooltip'}}"
-				>{{localize "SHADOWDARK.sheet.spells.penance_badge"}}</a>
-			{{/if}}
 			<div class="flex-60-px">{{spell.system.dc}}</div>
 			<div class="duration">
 				{{getSpellDuration spell.system.duration.type spell.system.duration.value}}
