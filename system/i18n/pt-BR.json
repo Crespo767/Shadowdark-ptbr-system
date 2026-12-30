@@ -1338,6 +1338,7 @@
   "SHADOWDARK.chat.potion_heal.body": "Recuperou <strong>+{healed} PV</strong> ({before}/{max} → <strong>{after}/{max}</strong>).",
   "SHADOWDARK.chat.potion_heal.remaining": "Resta(m) {count} frasco(s).",
   "SHADOWDARK.chat.potion_heal.removed": "Último frasco removido da mochila.",
+  "SHADOWDARK.chat.item_card.open_description": "Abrir Descrição",
   "SHADOWDARK.chat.roll_card.reroll": "Rerrolar",
   "SHADOWDARK.chat.roll_card.hit_label": "Acertou",
   "SHADOWDARK.chat.roll_card.miss_label": "Errou",

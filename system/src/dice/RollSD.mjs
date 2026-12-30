@@ -33,6 +33,23 @@ export default class RollSD extends foundry.dice.Roll {
 		return this.total >= this.options?.dc;
 	}
 
+	_simplifyEvaluatedFormula(rawFormula) {
+		const formula = String(rawFormula ?? "");
+		if (!this._evaluated || !Array.isArray(this.terms) || !this.terms.length) return formula;
+		if (!/\([^)]+\)\s*d/i.test(formula) && !/\b(?:floor|ceil|round|max|min)\s*\(/i.test(formula)) {
+			return formula;
+		}
+		return this.terms.map(term => {
+			if (term?.faces != null && typeof term.number === "number") {
+				const mods = Array.isArray(term.modifiers) ? term.modifiers.join("") : "";
+				return `${term.number}d${term.faces}${mods}`;
+			}
+			if (term?.operator) return ` ${term.operator} `;
+			if (term?.isDeterministic && term.total !== undefined) return String(term.total);
+			return String(term?.formula ?? term?.expression ?? "");
+		}).join("").replace(/\s+/g, " ").trim();
+	}
+
 	async _prepareChatRenderContext({flavor, isPrivate=false, ...options}={}) {
 		const context = await super._prepareChatRenderContext(
 			{flavor, isPrivate, ...options}
@@ -40,6 +57,10 @@ export default class RollSD extends foundry.dice.Roll {
 
 		context.options = this.options;
 		context.damage = this.options.type === "damage";
+		context.formula = this._simplifyEvaluatedFormula(context.formula);
+		context.dcLabel = (this.options?.showDc && this.options?.dc)
+			? `CD ${this.options.dc}`
+			: "";
 
 		// context for success or failure
 		if (this.criticalSuccess) {

@@ -16,9 +16,9 @@
 		<div class="sd-roll-card-top">
 			{{{itemHTML}}}
 		</div>
-	{{else if mainRoll.label}}
+	{{else if cardHeaderLabel}}
 		<div class="sd-roll-card-hdr">
-			<span>{{mainRoll.label}}</span>
+			<span>{{cardHeaderLabel}}</span>
 		</div>
 	{{/if}}
 
@@ -30,36 +30,26 @@
 					{{#if itemHTML}}
 						<div class="sd-roll-item-bar">
 							<div class="sd-roll-item-inline">{{{itemHTML}}}</div>
-							<div class="sd-roll-item-meta">
-								{{#if spellDcLabel}}<span class="sd-roll-dc-tag">· {{spellDcLabel}}</span>{{/if}}
-								{{#unless mainRoll.success}}
+							{{#unless mainRoll.success}}
+								<div class="sd-roll-item-meta">
 									<a class="sd-roll-reroll" data-action="reroll" data-roll-type="main" data-tooltip="{{localize 'SHADOWDARK.chat.roll_card.reroll'}}"><i class="fa-solid fa-arrows-rotate reroll-icon"></i></a>
-								{{/unless}}
-							</div>
+								</div>
+							{{/unless}}
 						</div>
 					{{else if mainRoll.label}}
 						<div class="sd-roll-sec-hdr">
-							<span>{{mainRoll.label}}{{#if spellDcLabel}} · {{spellDcLabel}}{{/if}}</span>
+							<span>{{mainRoll.label}}</span>
 							{{#unless mainRoll.success}}
 								<a class="sd-roll-reroll" data-action="reroll" data-roll-type="main" data-tooltip="{{localize 'SHADOWDARK.chat.roll_card.reroll'}}"><i class="fa-solid fa-arrows-rotate reroll-icon"></i></a>
 							{{/unless}}
 						</div>
 					{{/if}}
 				{{else}}
-					{{#if spellDcLabel}}
-						<div class="sd-roll-sec-hdr">
-							<span>{{spellDcLabel}}</span>
-							{{#unless mainRoll.success}}
-								<a class="sd-roll-reroll" data-action="reroll" data-roll-type="main" data-tooltip="{{localize 'SHADOWDARK.chat.roll_card.reroll'}}"><i class="fa-solid fa-arrows-rotate reroll-icon"></i></a>
-							{{/unless}}
+					{{#unless mainRoll.success}}
+						<div class="sd-roll-sec-hdr is-right">
+							<a class="sd-roll-reroll" data-action="reroll" data-roll-type="main" data-tooltip="{{localize 'SHADOWDARK.chat.roll_card.reroll'}}"><i class="fa-solid fa-arrows-rotate reroll-icon"></i></a>
 						</div>
-					{{else}}
-						{{#unless mainRoll.success}}
-							<div class="sd-roll-sec-hdr is-right">
-								<a class="sd-roll-reroll" data-action="reroll" data-roll-type="main" data-tooltip="{{localize 'SHADOWDARK.chat.roll_card.reroll'}}"><i class="fa-solid fa-arrows-rotate reroll-icon"></i></a>
-							</div>
-						{{/unless}}
-					{{/if}}
+					{{/unless}}
 				{{/if}}
 				{{{mainRoll.html}}}
 			</div>

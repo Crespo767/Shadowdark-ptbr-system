@@ -19,6 +19,10 @@ export default class ChatMessageSD extends ChatMessage {
 			damageButton.addEventListener("click", event => this._onRollDamage(event, damageButton));
 		}
 
+		html.querySelectorAll('[data-action="openItemDescription"]').forEach(el => {
+			el.addEventListener("click", event => this._onOpenItemDescription(event, el));
+		});
+
 		const expandDescription = html.querySelector('[data-action="expandDescription"]');
 		if (expandDescription) {
 			expandDescription.addEventListener("click", event => this._onExpandDescription(event));
@@ -409,6 +413,27 @@ export default class ChatMessageSD extends ChatMessage {
 		const deleteButton = metadata.querySelector(".message-delete");
 		deleteButton?.remove();
 
+	}
+
+	async _onOpenItemDescription(event, el) {
+		event.preventDefault();
+		event.stopPropagation();
+		const uuid = el?.dataset?.uuid;
+		if (!uuid) return;
+		const item = await fromUuid(uuid);
+		if (!item?.sheet) return;
+		const sheet = item.sheet;
+		if (!sheet.rendered) {
+			await sheet._render(true);
+		}
+		else {
+			sheet.bringToTop?.();
+		}
+		const hasDescTab = sheet.element?.[0]?.querySelector?.('[data-tab="tab-description"]');
+		if (hasDescTab) {
+			sheet.activateTab?.("tab-description", { group: "primary" });
+			sheet._tabs?.[0]?.activate?.("tab-description");
+		}
 	}
 
 	_onExpandDescription(event) {

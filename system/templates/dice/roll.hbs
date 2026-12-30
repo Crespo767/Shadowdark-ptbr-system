@@ -2,7 +2,7 @@
 	{{#if flavor}}<div class="dice-flavor">{{flavor}}</div>{{/if}}
 	<div class="dice-result {{success}}{{#if damage}} is-damage{{/if}}">
 		<div class="dice-formula">
-			{{formula}}{{#if options.modified}} <i class="fas fa-asterisk"></i>{{/if}}
+			{{formula}}{{#if dcLabel}} <span class="sd-formula-dc">({{dcLabel}})</span>{{/if}}{{#if options.modified}} <i class="fas fa-asterisk"></i>{{/if}}
 		</div>
 		<h4 class="dice-total">{{total}}</h4>
 	</div>

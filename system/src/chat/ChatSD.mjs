@@ -136,12 +136,16 @@ export default class ChatSD {
 					: "SHADOWDARK.chat.roll_card.vs_verb_attack"
 			);
 		}
+		templateData.cardHeaderLabel = config.heading || templateData.mainRoll?.label || "";
 		if (mainRoll) {
+			const isPublicDc = Boolean(
+				mainRoll.options?.dc
+				&& !config.attack
+				&& (config.cast?.spellUuid || config.type === "check" || config.ability)
+			);
+			if (isPublicDc) mainRoll.options.showDc = true;
 			templateData.mainRoll.html = await mainRoll.render();
 			templateData.mainRoll.success = mainRoll.success;
-			if (config.cast?.spellUuid && mainRoll.options?.dc) {
-				templateData.spellDcLabel = `CD ${mainRoll.options.dc}`;
-			}
 		}
 		if (damageRoll) {
 			templateData.damageRoll.html = await damageRoll.render();
@@ -184,7 +188,6 @@ export default class ChatSD {
 					rollConfig: config,
 				},
 			},
-			flavor: config.heading ?? undefined,
 			speaker: ChatMessage.getSpeaker({
 				actor,
 			}),

@@ -6461,6 +6461,16 @@ body.theme-light .import-errors {
   color: #555046;
   white-space: nowrap;
 }
+.sd-formula-dc {
+  color: #555046;
+  font-weight: 600;
+}
+.chat-message .message-content .item-wrapper .item-header[data-action="openItemDescription"] {
+  cursor: pointer;
+}
+.chat-message .message-content .item-wrapper .item-header[data-action="openItemDescription"]:hover .item-name {
+  text-decoration: underline;
+}
 .chat-message .message-content .sd-roll-item-inline .item-wrapper .item-header {
   margin: 0;
   padding: 0;
