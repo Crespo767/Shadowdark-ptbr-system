@@ -3539,26 +3539,39 @@ body.theme-light .import-errors {
   font-style: normal;
   color: #111111;
 }
+.shadowdark.sheet.npc .sd-npc-meta-col {
+  min-width: 0;
+}
 .shadowdark.sheet.npc .grid-dark-adapted {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 6px;
+  width: 100%;
+  box-sizing: border-box;
   padding: 2px 2px;
   margin: 0;
   cursor: pointer;
 }
 .shadowdark.sheet.npc .grid-dark-adapted .sd-dark-adapted-label {
+  flex: 1 1 auto;
+  min-width: 0;
   font-family: var(--font-header);
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 700;
   line-height: 1.2;
   color: #111111;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .shadowdark.sheet.npc .grid-dark-adapted input[type="checkbox"] {
-  flex: 0 0 auto;
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
   margin: 0;
+  padding: 0;
+  background: transparent;
   cursor: pointer;
   accent-color: #000000;
 }
