@@ -3,6 +3,7 @@ export async function welcomeMessage() {
 		const template = "systems/shadowdark-ptbr-system/templates/chat/welcome-message.hbs";
 		const chatCardData = {
 			title: game.i18n.localize("SHADOWDARK.chat.welcome_message.title"),
+			version: game.system?.version ?? "",
 		};
 
 		const content = await foundry.applications.handlebars.renderTemplate(
@@ -14,7 +15,7 @@ export async function welcomeMessage() {
 			user: game.user.id,
 			whisper: [game.user.id],
 			flags: { core: { canPopout: true } },
-			speaker: { alias: "Shadowdark-ptbr-system" },
+			speaker: { alias: "Shadowdark PT-BR" },
 		};
 		await ChatMessage.create(card);
 

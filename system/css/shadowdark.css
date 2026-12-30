@@ -1796,24 +1796,71 @@ body.theme-light .import-errors {
   font-size: var(--font-size-14);
 }
 
-.shadowdark.welcome-message .message-content {
-  display: grid;
-  grid-template-columns: repeat(1, 1fr);
-  row-gap: 18px;
+.shadowdark.chat-card.welcome-message {
+  background: #f4f1e8;
+  border: 2px solid #000000;
+  color: #111111;
+  padding: 0;
+  overflow: hidden;
 }
-.shadowdark.welcome-message .message-content p {
-  padding: 3px 0 3px;
+.shadowdark.welcome-message .sd-welcome-hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 6px 10px;
+  background: #1f2022;
+  color: #ffffff;
+  border-bottom: 2px solid #000000;
 }
-.shadowdark.welcome-message .shadowdark-logo {
+.shadowdark.welcome-message .sd-welcome-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   font-family: var(--font-header);
-  font-size: 26px;
-  color: var(--primary);
-  text-align: center;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   white-space: nowrap;
 }
-.shadowdark.welcome-message .shadowdark-logo span {
-  border-bottom: solid 2px var(--primary);
-  padding: 0px 10px 0px 10px;
+.shadowdark.welcome-message .sd-welcome-title i {
+  color: #e2a44c;
+  font-size: 12px;
+}
+.shadowdark.welcome-message .sd-welcome-ver {
+  font-size: 10px;
+  font-weight: 700;
+  color: #c7c3b8;
+  white-space: nowrap;
+}
+.shadowdark.welcome-message .sd-welcome-body {
+  padding: 9px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.shadowdark.welcome-message .sd-welcome-p {
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  line-height: 1.42;
+  color: #22201c;
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+.shadowdark.welcome-message .sd-welcome-divider {
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+  padding-top: 7px;
+}
+.shadowdark.welcome-message .sd-welcome-sec {
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #4f4a3f;
+  margin-bottom: 3px;
 }
 
 .shadowdark .SD-box {
@@ -6381,11 +6428,14 @@ body.theme-light .import-errors {
   white-space: nowrap;
 }
 .sd-vs-verb {
-  font-size: 10px;
-  font-weight: 600;
-  color: #c7c3b8;
-  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #d6d2c7;
+  line-height: 1;
   flex: 0 0 auto;
+  padding: 0 2px;
 }
 /* Inline Item/Spell Bar (replaces "Ataque"/"Conjuração" label) */
 .sd-roll-item-bar {
@@ -6523,18 +6573,24 @@ body.theme-light .import-errors {
 }
 
 /* Native D&D 5e Stacked Dice Roll (templates/dice/roll.hbs) */
-.dice-roll.sd-native-roll .dice-result {
+.chat-message .message-content .dice-roll.sd-native-roll .dice-result {
   display: flex;
   flex-direction: column;
+  align-items: stretch;
   gap: 4px;
   margin: 0;
   padding: 0;
   border: none;
+  border-radius: 0;
   background: transparent;
   box-shadow: none;
+  text-shadow: none;
+  min-height: 0;
 }
-.dice-roll.sd-native-roll .dice-formula {
+.chat-message .message-content .dice-roll.sd-native-roll .dice-result .dice-formula {
   flex: none;
+  width: 100%;
+  max-width: none;
   margin: 0;
   padding: 3px 8px;
   border: 1px solid #aba698;
@@ -6549,8 +6605,11 @@ body.theme-light .import-errors {
   line-height: 1.25;
   font-variant-numeric: tabular-nums;
 }
-.dice-roll.sd-native-roll .dice-total {
+.chat-message .message-content .dice-roll.sd-native-roll .dice-result .dice-total {
   flex: none;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
   margin: 0;
   min-height: 36px;
   padding: 2px 10px;
@@ -6561,6 +6620,7 @@ body.theme-light .import-errors {
   border-radius: 3px;
   background: rgba(0, 0, 0, 0.05);
   box-shadow: none;
+  text-shadow: none;
   font-family: var(--font-header);
   font-size: 21px;
   font-weight: 800;
@@ -6568,20 +6628,20 @@ body.theme-light .import-errors {
   color: #111111;
   font-variant-numeric: tabular-nums;
 }
-.dice-roll.sd-native-roll .dice-result.success .dice-total,
-.dice-roll.sd-native-roll .dice-result.critical-success .dice-total {
+.chat-message .message-content .dice-roll.sd-native-roll .dice-result.success .dice-total,
+.chat-message .message-content .dice-roll.sd-native-roll .dice-result.critical-success .dice-total {
   background: #c7d0c0;
   border-color: #006c00;
   color: #006c00;
 }
-.dice-roll.sd-native-roll .dice-result.failure .dice-total,
-.dice-roll.sd-native-roll .dice-result.critical-failure .dice-total {
+.chat-message .message-content .dice-roll.sd-native-roll .dice-result.failure .dice-total,
+.chat-message .message-content .dice-roll.sd-native-roll .dice-result.critical-failure .dice-total {
   background: #ffdddd;
   border-color: #6e0000;
   color: #a40000;
 }
-.dice-roll.sd-native-roll .dice-result.critical-success .dice-total,
-.dice-roll.sd-native-roll .dice-result.critical-failure .dice-total {
+.chat-message .message-content .dice-roll.sd-native-roll .dice-result.critical-success .dice-total,
+.chat-message .message-content .dice-roll.sd-native-roll .dice-result.critical-failure .dice-total {
   border-width: 3px;
   border-style: double;
 }

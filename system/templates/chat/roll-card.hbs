@@ -6,7 +6,7 @@
 				{{#if vsActorImg}}<img class="sd-vs-ico" src="{{vsActorImg}}" alt="{{vsActorShortName}}">{{/if}}
 				<span class="sd-vs-name">{{vsActorShortName}}</span>
 			</div>
-			<span class="sd-vs-verb">{{vsVerb}}</span>
+			<span class="sd-vs-verb" data-tooltip="{{vsVerb}}" aria-label="{{vsVerb}}"><i class="fa-solid fa-right-long"></i></span>
 			<a class="target sd-vs-side is-right" data-action="focus-target" data-target-uuid="{{target.uuid}}" data-actor-uuid="{{target.actor.uuid}}" data-tooltip="{{vsTargetFullName}}">
 				<span class="sd-vs-name">{{vsTargetShortName}}</span>
 				{{#if vsTargetImg}}<img class="sd-vs-ico" src="{{vsTargetImg}}" alt="{{vsTargetShortName}}">{{/if}}

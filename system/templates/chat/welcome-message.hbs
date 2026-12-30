@@ -1,15 +1,16 @@
-<div class="shadowdark chat-card welcome-message">
-	<div class="message-content">
-		<div>
-			<div class="shadowdark-logo">
-				<span>Shadowdark PT-BR</span>
-			</div>
-			<p>{{localize "SHADOWDARK.chat.welcome_message.title_text"}}</p>
+<div class="shadowdark chat-card welcome-message" lang="pt-BR">
+	<div class="sd-welcome-hdr">
+		<span class="sd-welcome-title">
+			<i class="fa-solid fa-fire-flame-curved"></i>
+			<span>{{localize "SHADOWDARK.chat.welcome_message.header_title"}}</span>
+		</span>
+		{{#if version}}<span class="sd-welcome-ver">v{{version}}</span>{{/if}}
+	</div>
+	<div class="sd-welcome-body">
+		<p class="sd-welcome-p">{{{localize "SHADOWDARK.chat.welcome_message.title_text"}}}</p>
+		<div class="sd-welcome-divider">
+			<div class="sd-welcome-sec">{{localize "SHADOWDARK.chat.welcome_message.arcane_library"}}</div>
+			<p class="sd-welcome-p">{{{localize "SHADOWDARK.chat.welcome_message.arcane_library_text"}}}</p>
 		</div>
-		<div>
-			<h3>{{localize "SHADOWDARK.chat.welcome_message.arcane_library"}}</h3>
-			<p>{{localize "SHADOWDARK.chat.welcome_message.arcane_library_text"}}</p>
-		</div>
-		<div></div>
 	</div>
 </div>

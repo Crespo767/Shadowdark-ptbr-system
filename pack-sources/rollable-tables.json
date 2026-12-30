@@ -34680,11 +34680,11 @@
   },
   "!tables.results!tXhX6Iv3rOc6GlF6.S2SRrlxctDoHACm1": {
     "_id": "S2SRrlxctDoHACm1",
-    "description": "<b>Você errou o encantamento!</b>Você conjura uma magia aleatória a partir de suas magias conhecidas nos mesmos alvos, até mesmo se isso normalmente não for possível",
+    "description": "<b>Você errou o encantamento!</b> Você conjura uma magia aleatória a partir de suas magias conhecidas nos mesmos alvos, até mesmo se isso normalmente não for possível",
     "drawn": false,
     "flags": {},
     "img": "icons/svg/d20-black.svg",
-    "name": "<b>Você errou o encantamento!</b>Você conjura uma magia aleatória a partir de suas magias conhecidas nos mesmos alvos, até mesmo se isso normalmente não for possível",
+    "name": "<b>Você errou o encantamento!</b> Você conjura uma magia aleatória a partir de suas magias conhecidas nos mesmos alvos, até mesmo se isso normalmente não for possível",
     "range": [
       4,
       4
